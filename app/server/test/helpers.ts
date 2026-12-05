@@ -25,6 +25,7 @@ export interface TestApp {
   advanceDays(days: number): void;
   get(url: string): Promise<{ status: number; body: any }>;
   post(url: string, payload?: unknown): Promise<{ status: number; body: any }>;
+  patch(url: string, payload?: unknown): Promise<{ status: number; body: any }>;
 }
 
 /** An app on a fresh in-memory database, with a clock starting at 2026-12-05 10:00 local time. */
@@ -44,7 +45,7 @@ export async function makeApp(
     dataDir,
     clock: () => new Date(now),
   });
-  const send = async (method: "GET" | "POST", url: string, payload?: unknown) => {
+  const send = async (method: "GET" | "POST" | "PATCH", url: string, payload?: unknown) => {
     const response = await app.inject(payload === undefined ? { method, url } : { method, url, payload: payload as object });
     return { status: response.statusCode, body: response.headers["content-type"]?.includes("json") ? response.json() : response.body };
   };
@@ -58,6 +59,7 @@ export async function makeApp(
     },
     get: (url) => send("GET", url),
     post: (url, payload) => send("POST", url, payload ?? {}),
+    patch: (url, payload) => send("PATCH", url, payload ?? {}),
   };
 }
 
@@ -65,7 +67,7 @@ export async function makeApp(
 export async function answerNext(
   t: TestApp,
   setId: string,
-  answer: { correct: boolean; seconds?: number; confidence?: "sure" | "unsure" | "guess"; options?: 4 | 5 },
+  answer: { correct: boolean; seconds?: number; confidence?: "sure" | "unsure" | "guess"; options?: 4 | 5; recognisedAfterReveal?: boolean },
 ): Promise<{ question: any; result: any }> {
   const question = (await t.get(`/api/practice-sets/${setId}/next${answer.options ? `?options=${answer.options}` : ""}`)).body;
   if (question.done) throw new Error(`no question: ${question.reason}`);
@@ -79,6 +81,7 @@ export async function answerNext(
     optionsServed: question.optionCount,
     seconds: answer.seconds ?? 30,
     confidence: answer.confidence ?? "sure",
+    ...(answer.recognisedAfterReveal === undefined ? {} : { recognisedAfterReveal: answer.recognisedAfterReveal }),
   });
   return { question, result: result.body };
 }

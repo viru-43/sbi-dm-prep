@@ -42,7 +42,8 @@ For mastery, SRS and priority, use `study-course/policy/revision_rules_effective
   - `app/core`: pure TypeScript domain logic, with no I/O, no Node APIs and no framework imports. `app/core/src` must stay free of Node APIs, and a test enforces this. Content arrives through the `ContentSource` interface, and the only Node adapter is `app/core/node/` (`@sbi-dm/core/node`).
   - Load content only through `loadContent()` in `app/core/src/content/`. It checks every input against `content-manifest.json` before parsing.
   - `app/server`: Fastify, with storage in `node:sqlite`.
-  - `app/web`: React + Vite.
+  - `app/web`: React + Vite. It talks to the server only through `/api` (Vite proxies it in development) and renders note markdown without raw HTML.
+- `npm run dev` (`scripts/dev.mjs`) starts the server (`node --watch`) and Vite together; open the web URL it prints. Both listen on 127.0.0.1 only.
 - Zod for validation, Vitest for tests.
 - Shell commands must work on Windows. Use Node scripts rather than POSIX-only tools in npm scripts.
 

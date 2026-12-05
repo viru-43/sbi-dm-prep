@@ -36,20 +36,20 @@ export interface Lesson {
   readonly bodyMarkdown: string;
 }
 
-const LESSON_HEADING = /^### (Bridge|Lesson) (\d+)\.(\d+) · (.+)$/;
+export const LESSON_HEADING = /^### (Bridge|Lesson) (\d+)\.(\d+) · (.+)$/;
 const LESSON_LIKE = /^### (Bridge|Lesson) \d/;
-const UNIT_HEADING = /^## Unit (\d+)\./;
+export const UNIT_HEADING = /^## Unit (\d+)\./;
 const SECTION_HEADING = /^(#{1,3}) /;
 const FENCE_OPEN = /^ {0,3}(`{3,}|~{3,})/;
 const SEPARATOR = " · ";
 
-interface Heading {
+export interface Heading {
   readonly line: number; // 1-based
   readonly level: number;
   readonly text: string;
 }
 
-function findHeadings(lines: readonly string[], path: string, issues: ContentIssue[]): Heading[] {
+export function findHeadings(lines: readonly string[], path: string, issues: ContentIssue[]): Heading[] {
   const headings: Heading[] = [];
   let fence: { char: string; length: number; line: number } | null = null;
   lines.forEach((text, index) => {

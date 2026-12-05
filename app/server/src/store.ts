@@ -29,6 +29,14 @@ export interface AttemptRow {
   readonly grade: number;
   readonly study_date: string;
   readonly at: string;
+  /** JSON of the review card before this attempt; null when the item had no card. */
+  readonly card_before: string | null;
+  readonly recognised_after_reveal: number;
+}
+
+/** A wrong attempt with its error tags, for the mistake log. */
+export interface MistakeRow extends AttemptRow {
+  readonly tags: string[];
 }
 
 export type NewAttempt = Omit<AttemptRow, "id">;
@@ -92,13 +100,14 @@ export class Store {
     const result = this.db
       .prepare(
         `INSERT INTO attempts (item_id, microtopic_id, practice_set_id, activity, counts_toward_mastery, mode, item_status,
-           item_hash, difficulty, chosen, chosen_original, correct, seconds, confidence, options_served, grade, study_date, at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+           item_hash, difficulty, chosen, chosen_original, correct, seconds, confidence, options_served, grade, study_date, at,
+           card_before, recognised_after_reveal)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
       )
       .run(
         a.item_id, a.microtopic_id, a.practice_set_id, a.activity, a.counts_toward_mastery, a.mode, a.item_status,
         a.item_hash, a.difficulty, a.chosen, a.chosen_original, a.correct, a.seconds, a.confidence, a.options_served,
-        a.grade, a.study_date, a.at,
+        a.grade, a.study_date, a.at, a.card_before, a.recognised_after_reveal,
       );
     return Number(result.lastInsertRowid);
   }
@@ -109,6 +118,27 @@ export class Store {
 
   attempts(): AttemptRow[] {
     return this.db.prepare("SELECT * FROM attempts ORDER BY id").all() as unknown as AttemptRow[];
+  }
+
+  /** Id of the item's most recent attempt. */
+  latestAttemptId(itemId: string): number | null {
+    const row = this.db.prepare("SELECT MAX(id) AS id FROM attempts WHERE item_id = ?").get(itemId) as { id: number | null };
+    return row.id;
+  }
+
+  regradeAttempt(id: number, grade: number, recognised: boolean): void {
+    this.db.prepare("UPDATE attempts SET grade = ?, recognised_after_reveal = ? WHERE id = ?").run(grade, recognised ? 1 : 0, id);
+  }
+
+  /** Wrong attempts, newest first, each with its error tags; only those with `tag` when given. */
+  wrongAttempts(tag?: string): MistakeRow[] {
+    const rows = this.db.prepare("SELECT * FROM attempts WHERE correct = 0 ORDER BY id DESC").all() as unknown as AttemptRow[];
+    const tagRows = this.db.prepare("SELECT attempt_id, error_tag FROM mistakes ORDER BY id").all() as { attempt_id: number; error_tag: string }[];
+    const tags = new Map<number, string[]>();
+    for (const t of tagRows) tags.set(t.attempt_id, [...(tags.get(t.attempt_id) ?? []), t.error_tag]);
+    return rows
+      .map((r) => ({ ...r, tags: tags.get(r.id) ?? [] }))
+      .filter((r) => tag === undefined || r.tags.includes(tag));
   }
 
   answeredItemIds(): Set<string> {

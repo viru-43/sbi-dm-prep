@@ -50,7 +50,7 @@ describe("database and migrations", () => {
 
   it("creates every table, and a second run applies nothing", () => {
     const db = openDatabase(":memory:");
-    expect(migrate(db)).toEqual(["001_initial.sql"]);
+    expect(migrate(db)).toEqual(["001_initial.sql", "002_recognised_and_card_before.sql"]);
     expect(tables(db)).toEqual([
       "attempts",
       "item_flags",
@@ -92,6 +92,14 @@ describe("database and migrations", () => {
     expect(() => flag.run("IT-10001", "DRAFT_FOR_REVIEW", hash, "KEY_CHECK", "preview", "x")).toThrow(/CHECK constraint/);
     expect(() => flag.run("IT-10001", "DRAFT_FOR_REVIEW", "short", "KEY_CHECK", "pilot_review", "x")).toThrow(/CHECK constraint/);
     expect(() => flag.run("IT-10001", "DRAFT_FOR_REVIEW", hash, "KEY_CHECK", "pilot_review", "x")).not.toThrow();
+    const attempt = db.prepare(
+      `INSERT INTO attempts (item_id, microtopic_id, activity, counts_toward_mastery, mode, item_status, item_hash, difficulty,
+         chosen, chosen_original, correct, seconds, confidence, options_served, grade, study_date, at, recognised_after_reveal)
+       VALUES ('IT-10001', 'S2.A.1.04', 'topic_practice', 1, 'pilot_review', 'DRAFT_FOR_REVIEW', ?, 'D2', 0, 0, 0, 5, 'sure', 5, 0, '2026-12-05', 'x', ?)`,
+    );
+    expect(() => attempt.run(hash, 2)).toThrow(/CHECK constraint/);
+    attempt.run(hash, 0);
+    expect(db.prepare("SELECT card_before, recognised_after_reveal FROM attempts").get()).toEqual({ card_before: null, recognised_after_reveal: 0 });
   });
 
   it("ignores files that are not numbered migrations", () => {

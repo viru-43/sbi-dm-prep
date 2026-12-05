@@ -22,3 +22,4 @@ export * from "./study/mastery.ts";
 export * from "./study/srs.ts";
 export * from "./study/priority.ts";
 export * from "./study/item-hash.ts";
+export * from "./content/note-sections.ts";

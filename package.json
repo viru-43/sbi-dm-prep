@@ -9,8 +9,12 @@
     "node": ">=24"
   },
   "scripts": {
+    "dev": "node scripts/dev.mjs",
     "test": "npm run test --workspaces --if-present",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "start": "npm run start -w @sbi-dm/server"
+  },
+  "overrides": {
+    "katex": "^0.19.1"
   }
 }

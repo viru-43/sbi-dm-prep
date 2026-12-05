@@ -4,6 +4,7 @@ import type { DatabaseSync } from "node:sqlite";
 import Fastify, { type FastifyInstance } from "fastify";
 import { z } from "zod";
 import {
+  activityCounts,
   dynamicPriority,
   effectivePMastery,
   gradeResponse,
@@ -15,8 +16,10 @@ import {
   newCard,
   type PilotItem,
   rankRevision,
+  type ReviewCard,
   scheduleReview,
   serveItem,
+  type Servability,
   type ServingMode,
   toCsv,
   updateMastery,
@@ -45,6 +48,9 @@ export const FEEDBACK_COLUMNS = [
 /** Flags the learner can raise: the user-raised quality flags from the rules file, plus OTHER. */
 const LEARNER_FLAGS = ["KEY_CHECK", "AMBIGUITY_REPORT"] as const;
 const CONFIDENCE = ["sure", "unsure", "guess"] as const;
+/** Activities the web app records answers for. Both count toward p_mastery in the rules file. */
+const ANSWER_ACTIVITIES = ["topic_practice", "srs_review"] as const;
+const OTHER_FLAG_DESCRIPTION = "Anything else about the item (a note is required).";
 
 class ApiError extends Error {
   readonly statusCode: number;
@@ -106,9 +112,36 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
   const lessonLink = (lesson: Lesson) => ({ id: lesson.id, ref: lesson.ref, title: lesson.title, href: `/api/lessons/${lesson.id}` });
   const lessonForItem = (item: PilotItem) => lessonsByRef.get(item.lesson_ref.replace(/^pilot_learning_notes\.md /, ""))!;
   const lessonForMicrotopic = (microtopicId: string) => content.lessons.find((l) => l.microtopicIds.includes(microtopicId)) ?? null;
+  const unitNotes = new Map(content.noteSections.units.map((u) => [u.unit, u]));
+  const unitNumbers = content.noteSections.units.map((u) => u.unit);
+
+  const parseOptionCount = (query: unknown) => {
+    const optionCount = parse(nextQuery, query).options ?? policy.serving.defaultOptionCount;
+    if (!policy.serving.allowedOptionCounts.includes(optionCount)) {
+      throw new ApiError(400, `options must be one of ${policy.serving.allowedOptionCounts.join(", ")}`);
+    }
+    return optionCount;
+  };
+  /** A question as served: never the key, the explanation or the rationales. */
+  const questionPayload = (item: PilotItem, servability: Extract<Servability, { servable: true }>, optionCount: number) => {
+    const served = serveItem(servability.item, optionCount, policy);
+    return {
+      mode,
+      setId: item.practice_set_id,
+      itemId: item.item_id,
+      position: item.set_position,
+      total: setItems.get(item.practice_set_id)?.length ?? 0,
+      stem: served.stem,
+      options: served.options,
+      optionCount: served.optionCount,
+      label: servability.label,
+      lessonLink: lessonLink(lessonForItem(item)),
+    };
+  };
   const today = () => localDay(clock());
   const nowIso = () => clock().toISOString();
 
+  const nextQuery = z.object({ options: z.coerce.number().int().optional() });
   const app = Fastify({ logger: false });
 
   app.setErrorHandler((error, _request, reply) => {
@@ -198,14 +231,10 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
   });
 
   // 4. Next question in a practice set
-  const nextQuery = z.object({ options: z.coerce.number().int().optional() });
   app.get<{ Params: { setId: string } }>("/api/practice-sets/:setId/next", async (request) => {
     const items = setItems.get(request.params.setId);
     if (!items) throw new ApiError(404, `no practice set ${request.params.setId}`);
-    const optionCount = parse(nextQuery, request.query).options ?? policy.serving.defaultOptionCount;
-    if (!policy.serving.allowedOptionCounts.includes(optionCount)) {
-      throw new ApiError(400, `options must be one of ${policy.serving.allowedOptionCounts.join(", ")}`);
-    }
+    const optionCount = parseOptionCount(request.query);
     const answered = store.answeredItemIds();
     const suspended = store.suspendedItemIds();
     const counts = { total: items.length, answered: 0, suspended: 0, notServable: 0 };
@@ -214,21 +243,7 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
       if (suspended.has(item.item_id)) { counts.suspended++; continue; }
       const servability = isServable(item, mode, policy);
       if (!servability.servable) { counts.notServable++; continue; }
-      const served = serveItem(servability.item, optionCount, policy);
-      return {
-        done: false,
-        mode,
-        setId: request.params.setId,
-        itemId: item.item_id,
-        position: item.set_position,
-        total: items.length,
-        stem: served.stem,
-        options: served.options,
-        optionCount: served.optionCount,
-        label: servability.label,
-        lessonLink: lessonLink(lessonForItem(item)),
-        counts,
-      };
+      return { done: false, ...questionPayload(item, servability, optionCount), counts };
     }
     const reason =
       counts.notServable > 0 ? `no servable items in ${mode} mode` : counts.suspended > 0 ? "remaining items are suspended for review" : "all items answered";
@@ -243,6 +258,7 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     seconds: z.number().nonnegative().max(24 * 3600),
     confidence: z.enum(CONFIDENCE),
     recognisedAfterReveal: z.boolean().optional(),
+    activity: z.enum(ANSWER_ACTIVITIES).optional(),
   });
   app.post("/api/answers", async (request) => {
     const body = parse(answerBody, request.body);
@@ -261,10 +277,15 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     }
     if (body.chosen >= served.options.length) throw new ApiError(400, `chosen must be below ${served.options.length}`);
 
+    const activity = body.activity ?? "topic_practice";
+    const countsTowardMastery = activityCounts(activity, policy);
+
     const correct = body.chosen === served.answerIndex;
+    // Recognition only matters for a wrong answer (grade 1 instead of 0).
+    const recognised = !correct && (body.recognisedAfterReveal ?? false);
     const chosenOriginal = item.options.indexOf(served.options[body.chosen]!);
     const grade = gradeResponse(
-      { correct, confidence: body.confidence, responseTimeSec: body.seconds, recognisedAfterReveal: body.recognisedAfterReveal ?? false },
+      { correct, confidence: body.confidence, responseTimeSec: body.seconds, recognisedAfterReveal: recognised },
       policy,
     );
     const day = today();
@@ -273,7 +294,7 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     const mastery = updateMastery(
       store.getMastery(item.microtopic_id, policy),
       {
-        activity: "topic_practice",
+        activity,
         correct,
         difficulty: item.difficulty,
         servedOptionCount: served.optionCount,
@@ -282,8 +303,9 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
       },
       policy,
     );
+    const cardBefore = store.getCard(item.item_id) ?? null;
     const scheduled = scheduleReview(
-      store.getCard(item.item_id) ?? newCard(item.item_id, policy),
+      cardBefore ?? newCard(item.item_id, policy),
       grade,
       examDate === null ? { reviewDate: day } : { reviewDate: day, examDate },
       policy,
@@ -295,8 +317,8 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
         item_id: item.item_id,
         microtopic_id: item.microtopic_id,
         practice_set_id: item.practice_set_id,
-        activity: "topic_practice",
-        counts_toward_mastery: 1,
+        activity,
+        counts_toward_mastery: countsTowardMastery ? 1 : 0,
         mode,
         item_status: item.status,
         item_hash: hashes.get(item.item_id)!,
@@ -310,6 +332,8 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
         grade,
         study_date: day,
         at,
+        card_before: cardBefore === null ? null : JSON.stringify(cardBefore),
+        recognised_after_reveal: recognised ? 1 : 0,
       });
       store.saveMastery(finalMastery, at);
       store.saveCard(scheduled.card, item.microtopic_id, at);
@@ -319,7 +343,9 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     return {
       attemptId,
       itemId: item.item_id,
+      activity,
       correct,
+      recognisedAfterReveal: recognised,
       chosen: body.chosen,
       answerIndex: served.answerIndex,
       correctOption: served.options[served.answerIndex],
@@ -503,6 +529,147 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     // A byte-order mark so Excel reads the file as UTF-8.
     writeFileSync(path, `﻿${toCsv(FEEDBACK_COLUMNS, rows)}`, "utf8");
     return { path, rows: rows.length };
+  });
+
+  // 11. Static facts the screens need, all read from the verified content.
+  app.get("/api/meta", async () => ({
+    mode,
+    today: today(),
+    examDate,
+    pilotModuleId: content.pilotManifest.module_id,
+    serving: {
+      allowedOptionCounts: policy.serving.allowedOptionCounts,
+      defaultOptionCount: policy.serving.defaultOptionCount,
+      approvedStatus: policy.serving.approvedStatus,
+    },
+    timing: { fastSeconds: policy.srs.fastSeconds, confidentSeconds: policy.srs.confidentSeconds },
+    confidence: CONFIDENCE,
+    errorTags: policy.errors.taxonomy.map((tag) => ({ tag, action: policy.errors.actions[tag] ?? null })),
+    flags: flagValues.map((flag) => ({ flag, description: flag === "OTHER" ? OTHER_FLAG_DESCRIPTION : policy.itemQualityFlags[flag]!, noteRequired: flag === "OTHER" })),
+  }));
+
+  // 12. Module-level notes: how to use, module map, final revision sheet, sources.
+  app.get<{ Params: { moduleId: string } }>("/api/modules/:moduleId/notes", async (request) => {
+    if (request.params.moduleId !== content.pilotManifest.module_id) {
+      throw new ApiError(404, `no notes for module ${request.params.moduleId}`);
+    }
+    const n = content.noteSections;
+    return {
+      moduleId: content.pilotManifest.module_id,
+      title: n.title,
+      preamble: n.preamble,
+      before: n.before,
+      after: n.after,
+      units: n.units.map((u) => ({ unit: u.unit, title: u.title })),
+    };
+  });
+
+  // 13. A unit: preamble, opening sections, lessons, closing sections and its practice set.
+  app.get<{ Params: { unit: string } }>("/api/units/:unit", async (request) => {
+    const unit = /^\d+$/.test(request.params.unit) ? Number(request.params.unit) : Number.NaN;
+    const notes = unitNotes.get(unit);
+    if (!notes) throw new ApiError(404, `no unit ${request.params.unit}`);
+    const studied = store.studiedLessons();
+    const lessons = content.lessons.filter((l) => l.unit === unit);
+    const setId = setForUnit(unit);
+    const index = unitNumbers.indexOf(unit);
+    return {
+      unit,
+      title: notes.title,
+      officialBulletId: bulletByUnit.get(unit) ?? null,
+      preamble: notes.preamble,
+      intro: notes.intro,
+      closing: notes.closing,
+      lessons: lessons.map((l) => ({ ...lessonLink(l), microtopicIds: l.microtopicIds, badge: l.badge, badges: l.badges, tags: l.tags, studied: studied.has(l.id), locked: false })),
+      studiedLessons: lessons.filter((l) => studied.has(l.id)).length,
+      practiceSet: setId ? { setId, itemCount: setItems.get(setId)!.length, locked: false } : null,
+      previousUnit: unitNumbers[index - 1] ?? null,
+      nextUnit: unitNumbers[index + 1] ?? null,
+    };
+  });
+
+  // 14. One item as a question, for spaced-repetition reviews. Same serving rules, no key.
+  app.get<{ Params: { itemId: string } }>("/api/items/:itemId/question", async (request) => {
+    const item = itemsById.get(request.params.itemId);
+    if (!item) throw new ApiError(404, `no item ${request.params.itemId}`);
+    const optionCount = parseOptionCount(request.query);
+    const servability = isServable(item, mode, policy);
+    if (!servability.servable) throw new ApiError(409, "item is not servable", { reason: servability.reason });
+    if (store.suspendedItemIds().has(item.item_id)) throw new ApiError(409, "item is suspended for review", { reason: "AMBIGUITY_REPORT flag" });
+    const card = store.getCard(item.item_id);
+    return { ...questionPayload(item, servability, optionCount), dueDate: card?.dueDate ?? null };
+  });
+
+  // 15. "I recognised it after seeing the answer": regrade a wrong answer 0 <-> 1 and reschedule it.
+  const recognisedBody = z.strictObject({ recognised: z.boolean() });
+  app.patch<{ Params: { id: string } }>("/api/attempts/:id/recognised", async (request) => {
+    const attemptId = /^\d+$/.test(request.params.id) ? Number(request.params.id) : Number.NaN;
+    const body = parse(recognisedBody, request.body);
+    const attempt = Number.isInteger(attemptId) ? store.getAttempt(attemptId) : undefined;
+    if (!attempt) throw new ApiError(404, `no attempt ${request.params.id}`);
+    if (attempt.correct === 1) throw new ApiError(409, "only a wrong answer can be marked as recognised");
+    if (store.latestAttemptId(attempt.item_id) !== attempt.id) {
+      throw new ApiError(409, "only the item's latest attempt can be changed: a later answer has already rescheduled it");
+    }
+    const grade = gradeResponse(
+      { correct: false, confidence: attempt.confidence as (typeof CONFIDENCE)[number], responseTimeSec: attempt.seconds, recognisedAfterReveal: body.recognised },
+      policy,
+    );
+    const before: ReviewCard = attempt.card_before === null ? newCard(attempt.item_id, policy) : (JSON.parse(attempt.card_before) as ReviewCard);
+    const scheduled = scheduleReview(
+      before,
+      grade,
+      examDate === null ? { reviewDate: attempt.study_date } : { reviewDate: attempt.study_date, examDate },
+      policy,
+    );
+    // p_mastery is untouched: the answer was still wrong. Only the grade and the schedule change.
+    transaction(options.db, () => {
+      store.regradeAttempt(attempt.id, grade, body.recognised);
+      store.saveCard(scheduled.card, attempt.microtopic_id, nowIso());
+    });
+    return { attemptId: attempt.id, recognised: body.recognised, grade, nextReviewDue: scheduled.card.dueDate, needsErrorTag: scheduled.lapse };
+  });
+
+  // 16. Mistake log: wrong answers, newest first, optionally only those with one error tag.
+  const mistakesQuery = z.object({ tag: z.string().optional() });
+  app.get("/api/mistakes", async (request) => {
+    const { tag } = parse(mistakesQuery, request.query);
+    if (tag !== undefined && !policy.errors.taxonomy.includes(tag)) {
+      throw new ApiError(400, `tag must be one of ${policy.errors.taxonomy.join(", ")}`);
+    }
+    const rows = store.wrongAttempts(tag);
+    const counts: Record<string, number> = Object.fromEntries(policy.errors.taxonomy.map((t) => [t, 0]));
+    for (const row of store.wrongAttempts()) for (const t of row.tags) counts[t] = (counts[t] ?? 0) + 1;
+    return {
+      mode,
+      tag: tag ?? null,
+      counts,
+      items: rows.map((r) => {
+        const item = itemsById.get(r.item_id);
+        return {
+          attemptId: r.id,
+          itemId: r.item_id,
+          microtopicId: r.microtopic_id,
+          microtopicTitle: microtopicsById.get(r.microtopic_id)?.title ?? r.microtopic_id,
+          practiceSetId: r.practice_set_id,
+          activity: r.activity,
+          at: r.at,
+          studyDate: r.study_date,
+          seconds: r.seconds,
+          confidence: r.confidence,
+          grade: r.grade,
+          recognisedAfterReveal: r.recognised_after_reveal === 1,
+          itemStatus: r.item_status,
+          stem: item?.stem ?? null,
+          chosenOption: item?.options[r.chosen_original] ?? null,
+          correctOption: item ? item.options[item.answer_index] : null,
+          chosenRationale: item?.distractor_rationales?.[String(r.chosen_original)] ?? null,
+          explanation: item?.explanation ?? null,
+          tags: r.tags.map((t) => ({ tag: t, action: policy.errors.actions[t] ?? null })),
+          lessonLink: item ? lessonLink(lessonForItem(item)) : null,
+        };
+      }),
+    };
   });
 
   return app;

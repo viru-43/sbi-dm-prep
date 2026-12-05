@@ -5,6 +5,7 @@ import { type Lesson, parseLessons } from "./lessons.ts";
 import { type ContentManifest, verifyContent } from "./manifest.ts";
 import { type Microtopic, parseMicrotopics } from "./microtopics.ts";
 import { type MockBlueprints, parseMockBlueprints } from "./mock-blueprints.ts";
+import { type ModuleNotes, parseNoteSections } from "./note-sections.ts";
 import { CONTENT_PATHS as P } from "./paths.ts";
 import { type PilotManifest, parsePilotManifest } from "./pilot-manifest.ts";
 import { type PriorityPlanRow, parsePriorityPlan } from "./priority-plan.ts";
@@ -26,6 +27,8 @@ export interface LoadedContent {
   readonly revisionRules: RevisionRules;
   /** Pilot lessons in teaching order. */
   readonly lessons: readonly Lesson[];
+  /** The non-lesson parts of the pilot notes: module sections and each unit's opening and closing sections. */
+  readonly noteSections: ModuleNotes;
   /** Keyed pilot items (author records). Loading them does not make them servable. */
   readonly pilotItems: readonly PilotItem[];
   /** Study-engine parameters parsed from revision_rules_effective.json and mock_blueprints.json. */
@@ -60,15 +63,24 @@ export async function loadContent(source: ContentSource): Promise<LoadedContent>
   const pilotManifest = step(P.pilotManifest, (t) => parsePilotManifest(t));
   const revisionRules = step(P.revisionRules, (t) => parseRevisionRules(t));
   const lessons = step(P.learningNotes, (t) => parseLessons(t));
+  const noteSections = step(P.learningNotes, (t) => parseNoteSections(t));
   const pilotItems = step(P.pilotItems, (t) => parsePilotItems(t));
 
   if (
     !syllabus || !microtopics || !priorityPlan || !mockBlueprints ||
-    !pilotManifest || !revisionRules || !lessons || !pilotItems
+    !pilotManifest || !revisionRules || !lessons || !noteSections || !pilotItems
   ) {
     throw new ContentLoadError(issues);
   }
   throwIfIssues(issues);
+
+  const lessonUnits = [...new Set(lessons.map((l) => l.unit))].join(",");
+  const noteUnits = noteSections.units.map((u) => u.unit).join(",");
+  if (lessonUnits !== noteUnits) {
+    throw new ContentLoadError([
+      { code: "CROSS_CHECK", path: P.learningNotes, message: `unit headings (${noteUnits}) do not match lesson units (${lessonUnits})` },
+    ]);
+  }
 
   const content = {
     syllabus,
@@ -83,5 +95,5 @@ export async function loadContent(source: ContentSource): Promise<LoadedContent>
   throwIfIssues(crossCheckContent({ verified, ...content }));
   const policy = parseStudyPolicy(revisionRules, mockBlueprints);
 
-  return { manifest: verified.manifest, verifiedFileCount: verified.paths.length, ...content, policy };
+  return { manifest: verified.manifest, verifiedFileCount: verified.paths.length, ...content, noteSections, policy };
 }
