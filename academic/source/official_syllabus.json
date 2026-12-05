@@ -1,0 +1,771 @@
+{
+  "version": "1.1.1",
+  "generated": "2026-12-05",
+  "document": "SBI Deputy Manager (Data Scientist) - official Professional Knowledge syllabus",
+  "source": {
+    "id": "SRC-001",
+    "advertisement": "CRPD/SCO/2026-27/31",
+    "dated": "20.11.2026",
+    "official_url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+    "official_portal": "https://sbi.bank.in/web/careers/current-openings",
+    "pages": "pattern p.11; syllabus pp.12-13 of 20",
+    "status": "Tentative pattern / indicative syllabus as stated by SBI",
+    "corrigendum_checked": "None listed on the official page as of 2026-12-04"
+  },
+  "official_caveat_verbatim": "Syllabus mentioned below is only indicative and not exhaustive. Syllabus prescribed is for candidates' reference purpose only. Online Examination may contain questions beyond the purview of the syllabus as deemed fit",
+  "post": "Deputy Manager (Data Scientist), MMGS-II",
+  "paper": "Professional Knowledge - AI/ML domain Knowledge",
+  "total_questions": 60,
+  "total_marks": 100,
+  "duration_minutes": 75,
+  "verification": {
+    "method": "pdftotext -layout; each bullet string-matched against normalised PDF text",
+    "bullet_count": 50,
+    "all_bullets_verbatim": true
+  },
+  "label_legend": {
+    "FACT-OFFICIAL": "stated in SBI notification",
+    "FACT-DERIVED": "arithmetic on official numbers",
+    "ASSUMPTION": "planning assumption, not SBI data",
+    "DESIGN": "platform choice",
+    "HYPOTHESIS": "testable inference"
+  },
+  "sections": [
+    {
+      "id": "S1",
+      "sl": "i",
+      "name": "Programming, Data Science & Machine Learning Fundamentals",
+      "questions": 15,
+      "marks": 25,
+      "derived_marks_per_question": 1.6667,
+      "bullet_count": 12,
+      "assumption_neutral_prior_questions_per_bullet": {
+        "value": 1.25,
+        "label": "ASSUMPTION - uniform allocation; SBI publishes no per-bullet weightage"
+      },
+      "subsections": [
+        {
+          "id": "S1.A",
+          "name": "Programming Fundamentals",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S1.A.1",
+              "text_verbatim": "Programming concepts, data types, operators, control structures, functions and exception handling",
+              "microtopic_count": 16,
+              "explicit": 6,
+              "implied": 9
+            },
+            {
+              "id": "S1.A.2",
+              "text_verbatim": "Object-Oriented Programming concepts and basic data structures",
+              "microtopic_count": 20,
+              "explicit": 2,
+              "implied": 14
+            },
+            {
+              "id": "S1.A.3",
+              "text_verbatim": "Python fundamentals and commonly used libraries for data handling and AI/ML",
+              "microtopic_count": 12,
+              "explicit": 1,
+              "implied": 10
+            },
+            {
+              "id": "S1.A.4",
+              "text_verbatim": "Version control and source-code management using Git",
+              "microtopic_count": 10,
+              "explicit": 2,
+              "implied": 7
+            }
+          ]
+        },
+        {
+          "id": "S1.B",
+          "name": "Data and Database Basics",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S1.B.1",
+              "text_verbatim": "Data preprocessing, data quality, feature preparation and exploratory data analysis",
+              "microtopic_count": 16,
+              "explicit": 4,
+              "implied": 9
+            },
+            {
+              "id": "S1.B.2",
+              "text_verbatim": "Relational databases, ACID properties, keys, indexes, normalization and joins",
+              "microtopic_count": 11,
+              "explicit": 6,
+              "implied": 3
+            },
+            {
+              "id": "S1.B.3",
+              "text_verbatim": "SQL basics; NoSQL and vector-database concepts",
+              "microtopic_count": 17,
+              "explicit": 3,
+              "implied": 12
+            },
+            {
+              "id": "S1.B.4",
+              "text_verbatim": "Batch and real-time data-processing concepts",
+              "microtopic_count": 9,
+              "explicit": 2,
+              "implied": 6
+            }
+          ]
+        },
+        {
+          "id": "S1.C",
+          "name": "Machine Learning and Deep Learning",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S1.C.1",
+              "text_verbatim": "Supervised and unsupervised learning; regression, classification and clustering",
+              "microtopic_count": 12,
+              "explicit": 4,
+              "implied": 6
+            },
+            {
+              "id": "S1.C.2",
+              "text_verbatim": "Training, validation and testing; cross-validation, overfitting and regularization",
+              "microtopic_count": 8,
+              "explicit": 4,
+              "implied": 4
+            },
+            {
+              "id": "S1.C.3",
+              "text_verbatim": "Common evaluation metrics: accuracy, precision, recall, F1 score, ROC-AUC and RMSE",
+              "microtopic_count": 10,
+              "explicit": 6,
+              "implied": 3
+            },
+            {
+              "id": "S1.C.4",
+              "text_verbatim": "Neural networks, deep learning, transformers, tokenisation and embeddings - overview",
+              "microtopic_count": 11,
+              "explicit": 5,
+              "implied": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "sl": "ii",
+      "name": "Generative AI, RAG & Agentic AI Fundamentals",
+      "questions": 20,
+      "marks": 33,
+      "derived_marks_per_question": 1.65,
+      "bullet_count": 13,
+      "assumption_neutral_prior_questions_per_bullet": {
+        "value": 1.538,
+        "label": "ASSUMPTION - uniform allocation; SBI publishes no per-bullet weightage"
+      },
+      "subsections": [
+        {
+          "id": "S2.A",
+          "name": "Generative AI and Large Language Models",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S2.A.1",
+              "text_verbatim": "Large Language Model concepts, prompts, context windows, parameters and model responses",
+              "microtopic_count": 9,
+              "explicit": 6,
+              "implied": 2
+            },
+            {
+              "id": "S2.A.2",
+              "text_verbatim": "Prompt-engineering basics: zero-shot, few-shot and structured output",
+              "microtopic_count": 7,
+              "explicit": 3,
+              "implied": 3
+            },
+            {
+              "id": "S2.A.3",
+              "text_verbatim": "Hallucination, non-determinism, limitations and model-evaluation fundamentals",
+              "microtopic_count": 7,
+              "explicit": 4,
+              "implied": 3
+            },
+            {
+              "id": "S2.A.4",
+              "text_verbatim": "Open-source and proprietary models; small language models - overview",
+              "microtopic_count": 6,
+              "explicit": 3,
+              "implied": 3
+            }
+          ]
+        },
+        {
+          "id": "S2.B",
+          "name": "Retrieval-Augmented Generation",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S2.B.1",
+              "text_verbatim": "RAG architecture and flow",
+              "microtopic_count": 5,
+              "explicit": 2,
+              "implied": 2
+            },
+            {
+              "id": "S2.B.2",
+              "text_verbatim": "Document ingestion, chunking, embeddings, vector search, retrieval and reranking",
+              "microtopic_count": 8,
+              "explicit": 6,
+              "implied": 1
+            },
+            {
+              "id": "S2.B.3",
+              "text_verbatim": "Groundedness, relevance, faithfulness and knowledge freshness - basic concepts",
+              "microtopic_count": 6,
+              "explicit": 4,
+              "implied": 1
+            }
+          ]
+        },
+        {
+          "id": "S2.C",
+          "name": "Agentic AI",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S2.C.1",
+              "text_verbatim": "AI-agent concepts, planning, memory and tool/function calling",
+              "microtopic_count": 6,
+              "explicit": 4,
+              "implied": 1
+            },
+            {
+              "id": "S2.C.2",
+              "text_verbatim": "Human-in-the-loop, task completion and guardrails",
+              "microtopic_count": 4,
+              "explicit": 3,
+              "implied": 1
+            },
+            {
+              "id": "S2.C.3",
+              "text_verbatim": "Model Context Protocol overview: hosts, clients, servers, tools and resources",
+              "microtopic_count": 11,
+              "explicit": 6,
+              "implied": 3
+            },
+            {
+              "id": "S2.C.4",
+              "text_verbatim": "Indicative banking applications of GenAI, RAG and agentic AI",
+              "microtopic_count": 8,
+              "explicit": 1,
+              "implied": 7
+            }
+          ]
+        },
+        {
+          "id": "S2.D",
+          "name": "Responsible AI",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S2.D.1",
+              "text_verbatim": "Fairness, transparency, explainability, privacy, safety and human oversight",
+              "microtopic_count": 7,
+              "explicit": 6,
+              "implied": 0
+            },
+            {
+              "id": "S2.D.2",
+              "text_verbatim": "Bias, toxicity, sensitive-information leakage and appropriate use of AI",
+              "microtopic_count": 4,
+              "explicit": 4,
+              "implied": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "sl": "iii",
+      "name": "Application Development, APIs & Integration Basics",
+      "questions": 15,
+      "marks": 25,
+      "derived_marks_per_question": 1.6667,
+      "bullet_count": 13,
+      "assumption_neutral_prior_questions_per_bullet": {
+        "value": 1.154,
+        "label": "ASSUMPTION - uniform allocation; SBI publishes no per-bullet weightage"
+      },
+      "subsections": [
+        {
+          "id": "S3.A",
+          "name": "Application Development Fundamentals",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S3.A.1",
+              "text_verbatim": "Client-server architecture and web-application concepts",
+              "microtopic_count": 5,
+              "explicit": 2,
+              "implied": 2
+            },
+            {
+              "id": "S3.A.2",
+              "text_verbatim": "Monolithic, layered and microservices architectures",
+              "microtopic_count": 6,
+              "explicit": 3,
+              "implied": 2
+            },
+            {
+              "id": "S3.A.3",
+              "text_verbatim": "HTTP/HTTPS, JSON, XML and data-serialization concepts",
+              "microtopic_count": 7,
+              "explicit": 5,
+              "implied": 2
+            },
+            {
+              "id": "S3.A.4",
+              "text_verbatim": "Synchronous, asynchronous and streaming communication",
+              "microtopic_count": 5,
+              "explicit": 3,
+              "implied": 1
+            },
+            {
+              "id": "S3.A.5",
+              "text_verbatim": "Input validation, error handling, logging, caching and application monitoring",
+              "microtopic_count": 6,
+              "explicit": 5,
+              "implied": 1
+            }
+          ]
+        },
+        {
+          "id": "S3.B",
+          "name": "API and Integration Fundamentals",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S3.B.1",
+              "text_verbatim": "REST and SOAP concepts; methods, status codes and request/response formats",
+              "microtopic_count": 7,
+              "explicit": 5,
+              "implied": 1
+            },
+            {
+              "id": "S3.B.2",
+              "text_verbatim": "API design, documentation, versioning, authentication, rate limiting and lifecycle management",
+              "microtopic_count": 6,
+              "explicit": 6,
+              "implied": 0
+            },
+            {
+              "id": "S3.B.3",
+              "text_verbatim": "Enterprise integration, API gateways, service-oriented architecture and message queues",
+              "microtopic_count": 7,
+              "explicit": 4,
+              "implied": 3
+            },
+            {
+              "id": "S3.B.4",
+              "text_verbatim": "Data transformation, validation, routing, orchestration and event-driven integration",
+              "microtopic_count": 7,
+              "explicit": 5,
+              "implied": 1
+            },
+            {
+              "id": "S3.B.5",
+              "text_verbatim": "Integration of enterprise applications and AI/ML services through APIs",
+              "microtopic_count": 5,
+              "explicit": 2,
+              "implied": 3
+            }
+          ]
+        },
+        {
+          "id": "S3.C",
+          "name": "User Interaction Fundamentals",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S3.C.1",
+              "text_verbatim": "Basic user-interface and user-experience concepts",
+              "microtopic_count": 5,
+              "explicit": 1,
+              "implied": 3
+            },
+            {
+              "id": "S3.C.2",
+              "text_verbatim": "Responsive design, accessibility and secure handling of user inputs",
+              "microtopic_count": 4,
+              "explicit": 3,
+              "implied": 1
+            },
+            {
+              "id": "S3.C.3",
+              "text_verbatim": "Presentation of AI-generated responses, citations, alerts and human-approval steps",
+              "microtopic_count": 5,
+              "explicit": 4,
+              "implied": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "sl": "iv",
+      "name": "Security, Testing, Cloud & Deployment Basics",
+      "questions": 10,
+      "marks": 17,
+      "derived_marks_per_question": 1.7,
+      "bullet_count": 12,
+      "assumption_neutral_prior_questions_per_bullet": {
+        "value": 0.833,
+        "label": "ASSUMPTION - uniform allocation; SBI publishes no per-bullet weightage"
+      },
+      "subsections": [
+        {
+          "id": "S4.A",
+          "name": "Security Fundamentals",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S4.A.1",
+              "text_verbatim": "Authentication and authorisation; IAM, OAuth 2.0, tokens and Single Sign-On",
+              "microtopic_count": 8,
+              "explicit": 5,
+              "implied": 3
+            },
+            {
+              "id": "S4.A.2",
+              "text_verbatim": "Encryption, hashing, certificates, secrets management and secure data handling",
+              "microtopic_count": 6,
+              "explicit": 5,
+              "implied": 0
+            },
+            {
+              "id": "S4.A.3",
+              "text_verbatim": "Common web and API risks: injection, Cross-Site Scripting, Cross-Site Request Forgery and insecure access control",
+              "microtopic_count": 6,
+              "explicit": 4,
+              "implied": 0
+            },
+            {
+              "id": "S4.A.4",
+              "text_verbatim": "AI-security basics: prompt injection, data leakage, insecure tool use and excessive agency",
+              "microtopic_count": 6,
+              "explicit": 4,
+              "implied": 0
+            },
+            {
+              "id": "S4.A.5",
+              "text_verbatim": "Guardrails, least privilege, audit logging and privacy controls",
+              "microtopic_count": 4,
+              "explicit": 4,
+              "implied": 0
+            }
+          ]
+        },
+        {
+          "id": "S4.B",
+          "name": "Software and AI Testing",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S4.B.1",
+              "text_verbatim": "Software-testing lifecycle; unit, functional, integration, API, regression and User Acceptance Testing",
+              "microtopic_count": 11,
+              "explicit": 7,
+              "implied": 2
+            },
+            {
+              "id": "S4.B.2",
+              "text_verbatim": "Test cases, test data, defect lifecycle and basic performance testing",
+              "microtopic_count": 6,
+              "explicit": 4,
+              "implied": 2
+            },
+            {
+              "id": "S4.B.3",
+              "text_verbatim": "Testing AI/ML and GenAI outputs for quality, relevance, groundedness, safety and non-determinism",
+              "microtopic_count": 7,
+              "explicit": 5,
+              "implied": 2
+            }
+          ]
+        },
+        {
+          "id": "S4.C",
+          "name": "Cloud and Deployment",
+          "prerequisites": [],
+          "bullets": [
+            {
+              "id": "S4.C.1",
+              "text_verbatim": "Cloud-computing characteristics; public, private and hybrid cloud; IaaS, PaaS and SaaS",
+              "microtopic_count": 5,
+              "explicit": 3,
+              "implied": 1
+            },
+            {
+              "id": "S4.C.2",
+              "text_verbatim": "Virtual machines, containers and Kubernetes basics",
+              "microtopic_count": 6,
+              "explicit": 3,
+              "implied": 2
+            },
+            {
+              "id": "S4.C.3",
+              "text_verbatim": "Continuous Integration and Continuous Delivery/Deployment concepts",
+              "microtopic_count": 5,
+              "explicit": 2,
+              "implied": 2
+            },
+            {
+              "id": "S4.C.4",
+              "text_verbatim": "Availability, scalability, observability, backup, recovery and production-support fundamentals",
+              "microtopic_count": 6,
+              "explicit": 6,
+              "implied": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prerequisite_graph_design_D03": {
+    "S1.A.2": [
+      "S1.A.1"
+    ],
+    "S1.A.3": [
+      "S1.A.1",
+      "S1.A.2"
+    ],
+    "S1.B.1": [
+      "S1.A.3"
+    ],
+    "S1.B.3": [
+      "S1.B.2"
+    ],
+    "S1.C.1": [
+      "S1.B.1"
+    ],
+    "S1.C.2": [
+      "S1.C.1"
+    ],
+    "S1.C.3": [
+      "S1.C.1"
+    ],
+    "S1.C.4": [
+      "S1.C.1"
+    ],
+    "S2.A.1": [
+      "S1.C.4"
+    ],
+    "S2.A.2": [
+      "S2.A.1"
+    ],
+    "S2.A.3": [
+      "S2.A.1"
+    ],
+    "S2.A.4": [
+      "S2.A.1"
+    ],
+    "S2.B.1": [
+      "S2.A.1",
+      "S2.A.3"
+    ],
+    "S2.B.2": [
+      "S2.B.1",
+      "S1.C.4",
+      "S1.B.3"
+    ],
+    "S2.B.3": [
+      "S2.B.2"
+    ],
+    "S2.C.1": [
+      "S2.A.2"
+    ],
+    "S2.C.2": [
+      "S2.C.1"
+    ],
+    "S2.C.3": [
+      "S2.C.1",
+      "S3.A.3"
+    ],
+    "S2.C.4": [
+      "S2.B.1",
+      "S2.C.1"
+    ],
+    "S2.D.1": [
+      "S2.A.3"
+    ],
+    "S2.D.2": [
+      "S2.D.1"
+    ],
+    "S3.A.2": [
+      "S3.A.1"
+    ],
+    "S3.A.3": [
+      "S3.A.1"
+    ],
+    "S3.A.4": [
+      "S3.A.3"
+    ],
+    "S3.A.5": [
+      "S3.A.3"
+    ],
+    "S3.B.1": [
+      "S3.A.3"
+    ],
+    "S3.B.2": [
+      "S3.B.1",
+      "S4.A.1"
+    ],
+    "S3.B.3": [
+      "S3.B.1",
+      "S3.A.2"
+    ],
+    "S3.B.4": [
+      "S3.B.3"
+    ],
+    "S3.B.5": [
+      "S3.B.1",
+      "S3.B.2"
+    ],
+    "S3.C.2": [
+      "S3.C.1"
+    ],
+    "S3.C.3": [
+      "S3.C.1",
+      "S2.B.3",
+      "S2.C.2"
+    ],
+    "S4.A.1": [
+      "S3.A.1"
+    ],
+    "S4.A.2": [
+      "S3.A.3"
+    ],
+    "S4.A.3": [
+      "S3.A.5",
+      "S1.B.3"
+    ],
+    "S4.A.4": [
+      "S2.A.2",
+      "S2.C.1"
+    ],
+    "S4.A.5": [
+      "S4.A.4",
+      "S4.A.1"
+    ],
+    "S4.B.2": [
+      "S4.B.1"
+    ],
+    "S4.B.3": [
+      "S4.B.1",
+      "S2.A.3",
+      "S2.B.3"
+    ],
+    "S4.C.2": [
+      "S4.C.1"
+    ],
+    "S4.C.3": [
+      "S1.A.4",
+      "S4.C.2"
+    ],
+    "S4.C.4": [
+      "S4.C.1"
+    ]
+  },
+  "manager_syllabus_for_reference_only": {
+    "warning": "NOT part of the Deputy Manager syllabus.",
+    "pattern": [
+      {
+        "section": "Programming, Data Structures & Machine Learning Fundamentals",
+        "questions": 10,
+        "marks": 17,
+        "items_verbatim": [
+          "Python basics, Object Oriented Programming Concepts (Abstraction, Encapsulation, Inheritance, Polymorphism)",
+          "Arrays, Linked List, Stacks, Queues, Trees, Heaps, Hashing and Recursion",
+          "Searching and Sorting Algorithms along with their Space-Time Complexities",
+          "Basic Probability and Statistics, Hypothesis Testing",
+          "Supervised, Unsupervised and Reinforcement Learning; Regression, Classification, Clustering",
+          "Overfitting, Bias-Variance, Feature Engineering, Evaluation Metrics (Accuracy, Precision, Recall, F1, ROC-AUC)",
+          "Neural Networks, CNN, RNN, LSTM and Deep Learning Frameworks (PyTorch, TensorFlow)"
+        ]
+      },
+      {
+        "section": "Generative AI, LLMs, RAG & Agentic AI",
+        "questions": 12,
+        "marks": 20,
+        "items_verbatim": [
+          "Transformer Architecture, Attention, Tokenization and Embeddings",
+          "Pre-training, Fine-tuning (LoRA, QLoRA), RLHF, Quantization",
+          "Prompt Engineering (Zero-shot, Few-shot, Chain-of-Thought), Hallucination",
+          "Retrieval-Augmented Generation: Chunking, Vector Databases, Similarity Search",
+          "AI Agents: Planning, Memory, Tool Calling, Multi-agent Systems, MCP",
+          "Frameworks like LangChain, LangGraph, LlamaIndex (basic awareness)",
+          "HTTP/HTTPS, REST APIs (get, post, put, delete), JSON",
+          "Version control systems like Git; Monolith vs Microservice architecture"
+        ]
+      },
+      {
+        "section": "MLOps, LLMOps & DevSecOps",
+        "questions": 12,
+        "marks": 20,
+        "items_verbatim": [
+          "ML Lifecycle, Experiment Tracking, Model Registry, Feature Store (MLflow and similar tools)",
+          "Pipeline Orchestration, Model Deployment (Batch, Real-time), Canary and Blue-Green Deployment",
+          "Model Monitoring: Data Drift, Concept Drift, Performance Decay, Retraining",
+          "LLMOps: Prompt Versioning, Model Serving, Latency and Cost Management, Guardrails",
+          "Continuous Integration and Continuous Delivery (CI/CD), Git workflows, Jenkins, GitHub Actions",
+          "Docker, Kubernetes, Infrastructure as Code (Terraform, Ansible)",
+          "Shift-left Security: SAST, DAST, Dependency Scanning, Secrets Management, Container Security"
+        ]
+      },
+      {
+        "section": "AI Security, Governance & Responsible AI",
+        "questions": 9,
+        "marks": 15,
+        "items_verbatim": [
+          "Adversarial Attacks, Data Poisoning, Model Theft, Model Inversion",
+          "Prompt Injection, Jailbreaking, Data Leakage; OWASP Top 10 for LLM Applications",
+          "Guardrails, Red Teaming, Access Control and Data Privacy (PII masking)",
+          "Fairness, Bias, Transparency, Explainability (SHAP, LIME), Accountability",
+          "Model Risk Management and Model Validation",
+          "Frameworks and Regulations: NIST AI RMF, EU AI Act, ISO/IEC 42001, DPDP Act 2023, RBI guidelines on AI/ML (FREE-AI)"
+        ]
+      },
+      {
+        "section": "Software Testing & AI Quality Engineering",
+        "questions": 7,
+        "marks": 11,
+        "items_verbatim": [
+          "Software Development Lifecycle Phases and Testing Life Cycle",
+          "Basic Software Testing Concepts (Black Box Testing, White Box Testing, Unit/Integration/Regression Testing, and UAT)",
+          "Test Automation tools (Selenium, PyTest, Postman, JMeter), Defect Life Cycle",
+          "Data Quality Testing, Model Validation, Bias and Robustness Testing",
+          "Evaluation of LLMs: BLEU, ROUGE, LLM-as-a-Judge, Golden Datasets, Human Evaluation",
+          "RAG Evaluation (Faithfulness, Relevance, Groundedness) and Agent Testing"
+        ]
+      },
+      {
+        "section": "Cloud, Infrastructure, Databases, Networking & Security Basics",
+        "questions": 10,
+        "marks": 17,
+        "items_verbatim": [
+          "Characteristics of Cloud Computing; Types of Cloud Services (SAAS, PAAS, IAAS); Public vs Private Cloud",
+          "Virtualization, Virtual Machines vs Containers, Type 1 vs Type 2 Hypervisor",
+          "Relational DBMS, ER Diagram, Transactions (ACID Properties), Keys, Indexes, Normalization and Joins",
+          "DDL, DML and TCL commands; Basic SQL Functions; Views, Triggers and Cursors; NoSQL and Vector Databases",
+          "Processes, Threads, Deadlock, Memory Management, CPU Scheduling Algorithms; Windows and Unix/Linux environments",
+          "OSI and TCP/IP Model, TCP, UDP, IPv4 vs IPv6, DNS, HTTP, Types of Networks",
+          "Web application attacks: Cross-Site Scripting (XSS), Cross-Site Request Forgery (CSRF), Injection Attacks, DDoS, Brute Force Attack; OWASP 10",
+          "Symmetric and Asymmetric Keys, Public-Private Key Encryption, Digital Signatures",
+          "Firewall, Access Control, Remote Access VPN; Backup and Recovery practices"
+        ]
+      }
+    ]
+  }
+}

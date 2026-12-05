@@ -1,0 +1,121 @@
+{
+ "override_id": "SC-RR-OVERRIDE-1",
+ "version": "1.0",
+ "date": "2026-12-05",
+ "status": "ADOPTED by Virendra 2026-12-05 (study-first is the governing preparation methodology)",
+ "label": "DESIGN: study-course learner-workflow policy. Not an SBI fact.",
+ "base": {
+  "file": "academic-handoff/revision_rules.json",
+  "package_version": "1.1.1",
+  "sha256": "c4bde3fe1e00568dd622129d3df6ea1a85b8e4ab1bf644148192854cf124872d",
+  "rule": "The base file is frozen and is never edited. This override is applied to a copy by build_effective_rules.py, which writes revision_rules_effective.json."
+ },
+ "precedence": [
+  {"rank": 1, "layer": "Official SBI syllabus and notification (SRC-001)", "governs": "Scope: what can be examined, exam pattern"},
+  {"rank": 2, "layer": "Approved academic package v1.1.1 (academic-handoff/)", "governs": "Academic taxonomy (bullets, 391 micro-topics, classifications, tiers, ceilings, estimates), evidence, and foundational rules (mastery thresholds, retention, SRS, error taxonomy, time budget, mock limits)"},
+  {"rank": 3, "layer": "Study-course policy override (this file)", "governs": "Learner workflow and preparation sequence. Where it conflicts with a workflow statement in layer 2, it wins; it never changes layer-2 taxonomy or evidence"},
+  {"rank": 4, "layer": "Diagnostic blueprints (BP-DIAG-1, BP-DIAG-2 in mock_blueprints.json; diagnostic/ datasets)", "governs": "Optional assessment mechanisms only: how a diagnostic is built and scored when the learner chooses to take one"}
+ ],
+ "operations": [
+  {"id": "OV-01", "op": "add", "path": "/study_first_policy",
+   "value": {
+    "label": "DESIGN (Virendra, 5 Dec 2026)",
+    "governing_principle": "Study first, practise after learning, and use assessments to measure and improve preparation, never to decide whether the learner may study.",
+    "sequence": [
+     {"step": 1, "name": "Study lessons in the recommended learning order", "detail": "study-course/course_structure.md section 5.2; lessons in each module's teaching order"},
+     {"step": 2, "name": "Complete topic-specific practice after learning", "detail": "one practice set per unit, taken after that unit's lessons"},
+     {"step": 3, "name": "Review answers and explanations", "detail": "answer key with explanation, wrong-option rationales and lesson link"},
+     {"step": 4, "name": "Record mistakes and revise weak concepts", "detail": "error_taxonomy tag per miss, error_actions, spaced_repetition"},
+     {"step": 5, "name": "Progress to mixed-topic practice and full mocks", "detail": "interleaving rule; mock blueprints and the 300 min/week mock block"}
+    ],
+    "mandatory_assessment_before_study": false,
+    "lesson_access": "Every lesson is always available. No rule in this configuration locks, hides, removes or skips a lesson or module.",
+    "progression_gate_note": "Step 5 needs material to mix: mixed practice and full mocks draw on units already studied and on approved items. This is a content-availability fact, not a lock on study."
+   },
+   "reason": "Virendra's decision points 2-3: the effective policy must follow this sequence."},
+  {"id": "OV-02", "op": "add", "path": "/precedence", "value": "@precedence",
+   "reason": "Virendra's decision point 6: make the precedence explicit."},
+  {"id": "OV-03", "op": "add", "path": "/assessment_policy",
+   "value": {
+    "label": "DESIGN (Virendra, 5 Dec 2026)",
+    "diagnostic_stage_1": "OPTIONAL",
+    "diagnostic_stage_2": "OPTIONAL",
+    "when": "At any time: before, during or after study, or never",
+    "must_not": [
+     "be required before studying",
+     "lock or hide learning material",
+     "automatically skip topics or modules",
+     "independently establish mastery"
+    ],
+    "permitted_uses": [
+     "Self-check and performance analytics (single_user_analytics metrics)",
+     "Revision-priority information: a bullet screened WEAK or UNCERTAIN is a tie-break among equally due revision items of micro-topics already studied (see dynamic_priority.study_first_application)",
+     "Suggestions shown to the learner (for example 'you may want to revisit Lesson X'), which the learner may ignore"
+    ],
+    "diagnostic_signal": "Stage 1 status (STRONG_SIGNAL / UNCERTAIN / WEAK, per BP-DIAG-1) and Stage 2 probe results are stored as a separate diagnostic_signal per bullet / micro-topic. They do not update p_mastery.",
+    "blueprint_statements_not_applied": [
+     {"where": "mock_blueprints.json /diagnostic_policy/stage1_to_prior", "frozen_text": "Stage 1 raises/lowers micro-topic p_init (0.40 / 0.25 / 0.15)", "effective": "Not applied. p_init stays at bkt_defaults.p_init (0.25) for every micro-topic."},
+     {"where": "mock_blueprints.json /blueprints BP-DIAG-2 output", "frozen_text": "Micro-topic evidence that seeds BKT", "effective": "Stage 2 results are diagnostic_signal only and do not seed BKT."},
+     {"where": "mock_blueprints.json /blueprints BP-DIAG-2 rule.stop_rule", "frozen_text": "stop probing it and route the bullet to lessons", "effective": "Stopping the probe is kept. 'Route to lessons' is a suggestion only; the lessons are already open."},
+     {"where": "mock_blueprints.json /mock_series_plan/runway_4_weeks week 1", "frozen_text": "Diagnostic Stage 1 (95) + 4 sectional mocks (180)", "effective": "Diagnostic Stage 1 is optional. If it is not taken, those 95 min of the weekend mock block go to sectional mocks or mock review. The 300 min/week mock block and the maximum of 2 full PK mocks a week are unchanged."}
+    ],
+    "blueprint_rules_kept": "When a diagnostic is taken, BP-DIAG-1/BP-DIAG-2 item rules, timing, scoring statuses and diagnostic_policy.standards_detail_rule apply unchanged. Diagnostics stay scored_for_readiness = false."
+   },
+   "reason": "Virendra's decision point 4."},
+  {"id": "OV-04", "op": "replace", "path": "/mastery_model/initialisation",
+   "value": "Every micro-topic starts at bkt_defaults.p_init (0.25) in state NOT_STARTED. BKT updates come only from items answered after study (see evidence_sources). Optional Diagnostic Stage 1 and Stage 2 results are kept as a separate diagnostic_signal and never change p_mastery, so a diagnostic can never establish mastery on its own. No micro-topic and no section (including Section 1) is presumed mastered.",
+   "reason": "Genuine conflict: the frozen text initialises mastery from the two-stage diagnostic (and stage1_to_prior moves p_init). Decision point 4: diagnostics must not independently establish mastery. The thresholds in mastery_model.states are unchanged."},
+  {"id": "OV-05", "op": "add", "path": "/mastery_model/evidence_sources",
+   "value": {
+    "counts_toward_p_mastery": ["topic-wise practice sets", "spaced-repetition reviews", "mixed practice", "sectional mocks", "full mocks"],
+    "excluded": ["Diagnostic Stage 1 (BP-DIAG-1)", "Diagnostic Stage 2 (BP-DIAG-2)"],
+    "attempt_counting": "The MASTERED rule (>= 0.80 with >= 4 attempts incl. >= 1 at D3+) and the AUTOMATIC rule count attempts from the included sources only."
+   },
+   "reason": "Makes OV-04 testable. Thresholds, BKT defaults, difficulty weights and decay are unchanged."},
+  {"id": "OV-06", "op": "replace", "path": "/short_runway_mode/rules",
+   "value": [
+    "Skip PH-1; start in PH-2",
+    "Study first (study_first_policy): lessons in the recommended learning order, topic practice after each unit, review of answers and explanations, mistakes recorded and revised, then mixed practice and full mocks.",
+    "Diagnostic Stage 1 and Stage 2 are optional (assessment_policy). They may be taken at any time or never; they are not required before studying and never lock, hide or skip lessons, topics or modules.",
+    "Teaching order = the recommended study sequence (Section ii first, by marks and lack of external precedent; Section 1 is NOT skipped and is taught in full in Phase 2). dynamic_priority orders revision and practice of micro-topics already studied; it does not control access to lessons.",
+    "Within a module, lessons follow the module's prerequisite teaching order (core P1 and P2 lessons, then P3 supporting, then optional boxes). P1 explicit before P2 implied applies to the learner-chosen time-short pass and to revision priority. P3 supporting is taught where an official lesson needs it, and for repair. ENRICHMENT/MANAGER_ADJACENT only in BP-BEYOND."
+   ],
+   "reason": "Genuine conflict: frozen rules 2-3 require the diagnostic in days 1-7 and set teaching order from it. Frozen rule 4 orders P1 before P2 globally, which can contradict prerequisite order inside a module (in M09, decoding strategies S2.A.1.06, a P2 topic, are taught before generation parameters S2.A.1.05, a P1 topic, because temperature and top-p presuppose sampling). Rule 1 and the BP-BEYOND clause are kept verbatim."},
+  {"id": "OV-07", "op": "replace", "path": "/time_budget_working_professional/coverage_feasibility/consequence",
+   "value": "Full from-zero teaching of all in-scope micro-topics (89 h core; 51.7 h for P1 alone) does not fit a 4-8 week runway at 15.5 h/week. Under the study-first policy this is shown to the learner openly: lessons run in the recommended order (Section ii first), the learner may choose a time-short pass (P1 lessons first), and nothing is skipped automatically. est_learning_minutes are DESIGN estimates (L2 10, L3 15, L4/L5 20 min) for a learner new to the topic.",
+   "reason": "Genuine conflict: the frozen text makes the diagnostic 'essential' and gives practice-only treatment to topics it shows as known. The arithmetic (5,340 min, 295 min/week, 18.1 weeks) is unchanged."},
+  {"id": "OV-08", "op": "add", "path": "/dynamic_priority/study_first_application",
+   "value": {
+    "applies_to": "Revision, spaced review, practice and repair scheduling of micro-topics the learner has already studied (state not NOT_STARTED). It does not decide which lessons the learner may open or in which order new lessons are taught.",
+    "p_mastery_effective_source": "BKT from evidence_sources only (no diagnostic input)",
+    "diagnostic_tie_break": "Optional: among revision items with equal dynamic priority, items whose bullet has a WEAK, then UNCERTAIN, diagnostic_signal come first. No numeric weight is added and the formula is unchanged."
+   },
+   "reason": "Decision point 4 (diagnostics may inform revision priorities) and point 5 (keep the formula). The frozen formula and terms are unchanged."},
+  {"id": "OV-09", "op": "add", "path": "/scheduling_access_rule",
+   "value": "Phases, daily caps, leech handling, PH-4 'no new micro-topics except P1 gaps' and dynamic priority set what is recommended next. None of them hides, locks or removes a lesson; the learner can open any lesson at any time. In PH-4, 'P1 gaps' means P1 micro-topics not yet studied or still below MASTERED from practice evidence, not diagnostic results.",
+   "reason": "Decision point 4 (no locking or hiding) without changing any phase mix, cap or rule."},
+  {"id": "OV-10", "op": "add", "path": "/handoff_statements_superseded",
+   "value": [
+    {"where": "Handoff §9.4 'Dynamic priority (adaptive; replaces the static order once the diagnostic is done)' and the line 'The two-stage diagnostic decides, for every section'", "effective": "Dynamic priority schedules revision of studied micro-topics (OV-08). Teaching order is the recommended study sequence. No section is presumed mastered; mastery comes from practice evidence."},
+    {"where": "Handoff §11 principle 8 'Diagnostic first, no presumed mastery ... Lessons are then skipped only where evidence shows mastery'", "effective": "No presumed mastery is kept. 'Diagnostic first' and lesson skipping are superseded: study first, no automatic skipping."},
+    {"where": "Handoff §16 short-runway paragraph (diagnostic in the first 2 days, then teach by dynamic priority)", "effective": "short_runway_mode rules as replaced by OV-06."},
+    {"where": "Handoff §16 mastery model item 1 'two-stage diagnostic initialisation'", "effective": "mastery_model.initialisation as replaced by OV-04."},
+    {"where": "Handoff §16.1 'The diagnostic therefore decides the plan. Topics it shows as known get practice items only' and 'not skipped or reordered unless the diagnostic justifies it'", "effective": "coverage_feasibility.consequence as replaced by OV-07."},
+    {"where": "Handoff §16.1 indicative 6-week allocation 'applies only if the diagnostic shows typical gaps; the diagnostic recomputes it' and Section i 'as set by the diagnostic'", "effective": "The allocation stays indicative. It is adjusted from practice and mock evidence and the learner's own choice, not by a diagnostic."},
+    {"where": "Handoff §13 4-week runway 'W1 diagnostic + 4 sectionals'", "effective": "Diagnostic optional (assessment_policy.blueprint_statements_not_applied). The mock budget is unchanged."},
+    {"where": "Handoff assumption A-02 'No section is presumed mastered; the diagnostic decides'", "effective": "No section is presumed mastered. Every section is taught, and mastery comes from practice evidence."}
+   ],
+   "reason": "The handoff markdown is frozen. These are its workflow statements that this override supersedes, listed so nothing conflicts silently."}
+ ],
+ "preserved_unchanged": [
+  "/units", "/mastery_model/bkt_defaults", "/mastery_model/difficulty_evidence_weight", "/mastery_model/states", "/mastery_model/decay",
+  "/spaced_repetition", "/error_taxonomy", "/error_actions", "/interleaving", "/phases", "/phase_mix_note",
+  "/short_runway_mode/trigger",
+  "/time_budget_working_professional/assumption", "/time_budget_working_professional/weekday_minutes", "/time_budget_working_professional/weekend_day_minutes",
+  "/time_budget_working_professional/weekday_template", "/time_budget_working_professional/weekend_template", "/time_budget_working_professional/micro_sessions",
+  "/time_budget_working_professional/weekly_hours", "/time_budget_working_professional/runway_totals", "/time_budget_working_professional/budget_split_per_week_default",
+  "/time_budget_working_professional/coverage_feasibility/label", "/time_budget_working_professional/coverage_feasibility/in_scope_learning_minutes",
+  "/time_budget_working_professional/coverage_feasibility/lesson_capacity_per_week_min", "/time_budget_working_professional/coverage_feasibility/weeks_to_teach_everything_from_zero",
+  "/readiness", "/dynamic_priority/label", "/dynamic_priority/formula", "/dynamic_priority/terms", "/dynamic_priority/note", "/single_user_analytics"
+ ]
+}

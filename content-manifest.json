@@ -1,0 +1,132 @@
+{
+  "description": "SHA-256 of every file under academic/ and study-course/ (read-only inputs), hashed as raw bytes.",
+  "generated": "2026-12-05T09:17:59.493Z",
+  "algorithm": "sha256",
+  "roots": [
+    "academic",
+    "study-course"
+  ],
+  "file_count": 24,
+  "files": [
+    {
+      "path": "academic/diagnostic/diagnostic_stage1_v1.json",
+      "bytes": 104396,
+      "sha256": "70aad365e907803a60101bdcf531be344a4700ea7c8e8df7d68b6ee16ecc8d1d"
+    },
+    {
+      "path": "academic/diagnostic/diagnostic_stage1_v1_review.md",
+      "bytes": 69159,
+      "sha256": "43c28e0996a46c2b52991867533d823931f5d161dfec99918c5bdeb10b6ca113"
+    },
+    {
+      "path": "academic/source/CHANGELOG.md",
+      "bytes": 19977,
+      "sha256": "3d53ef41154291449da768ce94cea824831261c2b7177f75cc5aaf7fb700ac61"
+    },
+    {
+      "path": "academic/source/SBI_DEPUTY_MANAGER_DATA_SCIENCE_ACADEMIC_HANDOFF.md",
+      "bytes": 66009,
+      "sha256": "0538e2f8b38d730543ae829adfaed9810105bf22bcbd4eaf31bdcbb21a88adae"
+    },
+    {
+      "path": "academic/source/exam_pattern.json",
+      "bytes": 7691,
+      "sha256": "f168c7353dd1712131cd532f1e29f58c18460c7e5bd7b8c557d1def4dcd5c156"
+    },
+    {
+      "path": "academic/source/external_question_analysis.csv",
+      "bytes": 118860,
+      "sha256": "08eba67936789888951834bf818d9b50d309730298c5d5be681415798965d1d9"
+    },
+    {
+      "path": "academic/source/microtopics.csv",
+      "bytes": 177401,
+      "sha256": "592e74d46c1e3660844cd61d9e0a099e2c68909adc194906c8c3deee32d8e480"
+    },
+    {
+      "path": "academic/source/mock_blueprints.json",
+      "bytes": 31773,
+      "sha256": "8f68e1d55e1cfc2c2120705af5523e198b144c9fbfa4b42d8d53a4ab268f52cc"
+    },
+    {
+      "path": "academic/source/official_syllabus.json",
+      "bytes": 25494,
+      "sha256": "4c2cf29497d7631be1235fa28b0e83927371b7f1746b54dd98758ae31f3dae32"
+    },
+    {
+      "path": "academic/source/research_findings.md",
+      "bytes": 18999,
+      "sha256": "b3a892f477ada98cd4fe0998f106a936a9c1a0ca45d63b641e62507d30ad3713"
+    },
+    {
+      "path": "academic/source/revision_rules.json",
+      "bytes": 12489,
+      "sha256": "c4bde3fe1e00568dd622129d3df6ea1a85b8e4ab1bf644148192854cf124872d"
+    },
+    {
+      "path": "academic/source/source_register.csv",
+      "bytes": 48266,
+      "sha256": "3be8e69347b777b956d187de00ab9b77451a32959863eac6740dd8154a1a2e68"
+    },
+    {
+      "path": "study-course/CHANGELOG.md",
+      "bytes": 12723,
+      "sha256": "9bcc2feb067dc638244dd422a5736bf5dce515ec7a4ba6b5f157bf5dd8b0a614"
+    },
+    {
+      "path": "study-course/authoring/pilot_items_full.json",
+      "bytes": 116544,
+      "sha256": "146952b04e71c97814682da3217b445acb3d5ef22e75fb45b9031fdc7720f21a"
+    },
+    {
+      "path": "study-course/course_structure.md",
+      "bytes": 28248,
+      "sha256": "53bcd4b478be920d1c585ed1831323ac2d5c349e4efbf7971ce04293af861b06"
+    },
+    {
+      "path": "study-course/learning_priority_plan.csv",
+      "bytes": 149616,
+      "sha256": "678c323a9b6bf2d1dde10e6d212f4eb055bdd369b403b93899ded264c9034792"
+    },
+    {
+      "path": "study-course/pilot_answer_key.md",
+      "bytes": 68798,
+      "sha256": "02c23bc4477295ff75fad1bffb9f11de3f73c405e35dea25bfacafa1ab4a07e1"
+    },
+    {
+      "path": "study-course/pilot_content_manifest.json",
+      "bytes": 84274,
+      "sha256": "709e11d865cc1be3f2a3ea5c05c35ebd3090a1c4fc9383614117693d68f038b9"
+    },
+    {
+      "path": "study-course/pilot_learning_notes.md",
+      "bytes": 122260,
+      "sha256": "08f34b01eeceb8835cd39b68a458e36676948137f42de7e57156a1ec0bf7b81b"
+    },
+    {
+      "path": "study-course/pilot_practice_questions.json",
+      "bytes": 65686,
+      "sha256": "73fbfa329c6e78572ec01955e206eaf55ae1f6b7da37a44e7161f5f6313b486d"
+    },
+    {
+      "path": "study-course/policy/effective_preparation_policy.md",
+      "bytes": 5869,
+      "sha256": "1203551347819328fc8b6b6bb82cd2ad87c500071a100aa46c75b8428d4b93ce"
+    },
+    {
+      "path": "study-course/policy/revision_rules_effective.json",
+      "bytes": 26678,
+      "sha256": "3a3d2314bdaf3a1ebeff179f8761f712f9e5a4d44a10e2a02e0e04f17456f1ff"
+    },
+    {
+      "path": "study-course/policy/revision_rules_override_v1.json",
+      "bytes": 14480,
+      "sha256": "8784f50dc9b230f29e482b9b57ae24c0c38f15d4833b0c1ffc8d9230ec7edf3f"
+    },
+    {
+      "path": "study-course/source_register_additions.csv",
+      "bytes": 19570,
+      "sha256": "7ed7993310d9523b60723edf50c04876bd0fca36da11d9c89af8e47c3181f55e"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "exam": "SBI Specialist Cadre Officer recruitment - Deputy Manager (Data Scientist)",
+  "advertisement": "CRPD/SCO/2026-27/31",
+  "advertisement_date": "20.11.2026",
+  "source_id": "SRC-001",
+  "generated": "2026-12-05",
+  "facts": {
+    "post": {
+      "name": "Deputy Manager (Data Scientist)",
+      "grade": "MMGS-II",
+      "nature": "Regular",
+      "vacancies": {
+        "total": 4,
+        "regular_UR": 2,
+        "backlog_SC": 1,
+        "backlog_OBC": 1,
+        "PwBD_horizontal": {
+          "VI": 1
+        },
+        "page": 3
+      },
+      "age": {
+        "min": 24,
+        "max": 32,
+        "as_on": "31.10.2026"
+      },
+      "basic_pay_scale": "64820-2340/1-67160-2680/10-93960",
+      "place_of_posting": "Mumbai or anywhere in India"
+    },
+    "eligibility": {
+      "qualification": "B.E./B.Tech/M.Tech (CS/IT/Electronics/EEE/ECE/Data Science/AI & ML or equivalent) / M.Sc Data Science / M.Sc (Statistics/CS) / MA (Statistics) / M.Stat / MCA; minimum 60% in both Graduation and Post Graduation",
+      "experience": [
+        "3 years overall after basic qualification, of which minimum 2+ years full-time in Analytics/AI/ML/GenAI",
+        "Minimum 1+ year full-time developing AI/ML/Deep Learning/GenAI models"
+      ],
+      "preferred_certifications": [
+        "Flutter / Angular / React or equivalent",
+        "OR Mulesoft or equivalent"
+      ],
+      "page": "6-7"
+    },
+    "job_profile_tracks": [
+      "Front end",
+      "Integration (EIS/MuleSoft)"
+    ],
+    "key_dates": {
+      "online_registration": "20.11.2026 to 10.12.2026",
+      "eligibility_cut_off": "31.10.2026",
+      "online_test": "tentatively December 2026 / January 2027",
+      "apply_online_link_official": "https://ibpsreg.ibps.in/sbifteoct26/"
+    },
+    "selection_process": {
+      "stages": [
+        "Online Written Test",
+        "Interview"
+      ],
+      "written_test_may_be_dispensed": true,
+      "final_weightage": {
+        "written_test": 70,
+        "interview": 30,
+        "method": "normalization of marks scored in Online Written Test and Interview with 70:30 weightage"
+      },
+      "interview_marks": 100,
+      "interview_qualifying_marks": "decided by the Bank",
+      "shortlisting_for_interview": "Score >= PK cut-off (decided by Bank) AND minimum qualifying marks in the other papers; category-wise, top ranked in descending order of merit",
+      "tie_break": "Age in descending order (older candidate ranked higher)"
+    },
+    "online_test": {
+      "negative_marking": false,
+      "calculators_allowed": false,
+      "mode": "Online",
+      "papers": [
+        {
+          "paper": "General Aptitude",
+          "duration_minutes": 45,
+          "timing": "single 45-minute block for the three tests",
+          "qualifying_only": true,
+          "tests": [
+            {
+              "name": "Test of Reasoning",
+              "questions": 15,
+              "marks": 15
+            },
+            {
+              "name": "Quantitative Aptitude",
+              "questions": 15,
+              "marks": 15
+            },
+            {
+              "name": "English Language",
+              "questions": 20,
+              "marks": 20
+            }
+          ],
+          "total_questions": 50,
+          "total_marks": 50,
+          "note": "Marks not reckoned for merit; minimum qualifying marks decided by the Bank or may be waived."
+        },
+        {
+          "paper": "Professional Knowledge",
+          "subtitle": "AI/ML domain Knowledge",
+          "duration_minutes": 75,
+          "qualifying_only": false,
+          "counts_for_merit": true,
+          "total_questions": 60,
+          "total_marks": 100,
+          "sections": [
+            {
+              "id": "S1",
+              "sl": "i",
+              "name": "Programming, Data Science & Machine Learning Fundamentals",
+              "questions": 15,
+              "marks": 25,
+              "derived_marks_per_question": 1.6667
+            },
+            {
+              "id": "S2",
+              "sl": "ii",
+              "name": "Generative AI, RAG & Agentic AI Fundamentals",
+              "questions": 20,
+              "marks": 33,
+              "derived_marks_per_question": 1.65
+            },
+            {
+              "id": "S3",
+              "sl": "iii",
+              "name": "Application Development, APIs & Integration Basics",
+              "questions": 15,
+              "marks": 25,
+              "derived_marks_per_question": 1.6667
+            },
+            {
+              "id": "S4",
+              "sl": "iv",
+              "name": "Security, Testing, Cloud & Deployment Basics",
+              "questions": 10,
+              "marks": 17,
+              "derived_marks_per_question": 1.7
+            }
+          ]
+        }
+      ],
+      "pattern_status": "Tentative (SBI wording: 'Tentative pattern / syllabus')"
+    }
+  },
+  "derived": {
+    "pk_seconds_per_question": 75.0,
+    "ga_seconds_per_question": 54.0,
+    "pk_marks_share": {
+      "S1": 0.25,
+      "S2": 0.33,
+      "S3": 0.25,
+      "S4": 0.17
+    },
+    "note": "FACT-DERIVED: arithmetic on official numbers. Per-bullet figures are ASSUMPTIONS (uniform allocation), not SBI weightages."
+  },
+  "unresolved": [
+    {
+      "id": "U-01",
+      "issue": "Per-question marks are fractional if uniform within a section (25/15=1.667, 33/20=1.65, 17/10=1.7). SBI does not say whether questions in a section carry equal marks or how fractions are handled."
+    },
+    {
+      "id": "U-02",
+      "issue": "Section E says the merit list after interview is 'based on scores obtained in interview only', yet the same section states 70:30 written:interview weightage. Platform should model 70:30 (the specific provision) and flag the conflict."
+    },
+    {
+      "id": "U-03",
+      "issue": "Number of options per question (4 or 5) not stated. Past SBI/IBPS PK samples used 5 options (hypothesis H-01)."
+    },
+    {
+      "id": "U-04",
+      "issue": "Whether PK sections are separately timed or freely navigable within 75 minutes is not stated (hypothesis H-04: freely navigable)."
+    },
+    {
+      "id": "U-05",
+      "issue": "Order of GA and PK papers and whether the 45-min and 75-min blocks are separately locked is not stated."
+    },
+    {
+      "id": "U-06",
+      "issue": "PK cut-off and GA qualifying marks are not published in advance."
+    },
+    {
+      "id": "U-07",
+      "issue": "Exact exam date: 'tentatively December 2026 / January 2027'. Call letter will give the date."
+    },
+    {
+      "id": "U-08",
+      "issue": "Language medium of the PK paper is not stated."
+    },
+    {
+      "id": "U-09",
+      "issue": "The Bank may dispense with the written test and select by shortlisting + interview."
+    }
+  ],
+  "version": "1.1.1",
+  "source_official_url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+  "assumptions": {
+    "neutral_prior_questions_per_bullet": {
+      "S1": 1.25,
+      "S2": 1.538,
+      "S3": 1.154,
+      "S4": 0.833
+    },
+    "label": "ASSUMPTION: section questions spread uniformly across official bullets. Used only as a planning prior; replaced by learner data."
+  },
+  "format_status": {
+    "options_per_question": {
+      "confirmed": false,
+      "provisional_default": 5,
+      "allowed": [
+        4,
+        5
+      ],
+      "evidence": [
+        "SBI SCO 2021 PK samples: 5 options (SRC-003)",
+        "IBPS 2024 PK sample: 5 options (SRC-014)",
+        "NIELIT/ICERT/STQC and ISRO papers: 4 options (SRC-031, SRC-034)"
+      ],
+      "resolve_with": "SBI 'Acquaint Yourself' booklet for this advertisement (SRC-002)"
+    }
+  }
+}

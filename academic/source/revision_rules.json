@@ -1,0 +1,375 @@
+{
+  "version": "1.1.1",
+  "generated": "2026-12-04",
+  "status": "DESIGN: platform methodology, not SBI facts. Every numeric default is configurable.",
+  "units": {
+    "review_item": "question or flashcard linked to one micro-topic",
+    "mastery_unit": "micro-topic; aggregated to official bullet, subsection, section"
+  },
+  "mastery_model": {
+    "method": "Bayesian Knowledge Tracing per micro-topic on the learner's own responses. Item difficulty is the author-assigned D-level (fixed); it is not re-estimated from response data, because a single learner cannot calibrate item parameters.",
+    "bkt_defaults": {
+      "p_init": 0.25,
+      "p_learn": 0.15,
+      "p_slip": 0.1,
+      "p_guess": "1/options_per_question (0.20 for 5 options, 0.25 for 4)",
+      "note": "p_guess follows the served option count (mock_blueprints.global_defaults.options_per_question)."
+    },
+    "difficulty_evidence_weight": {
+      "D1": 0.6,
+      "D2": 0.8,
+      "D3": 1.0,
+      "D4": 1.2,
+      "D5": 1.4
+    },
+    "states": {
+      "NOT_STARTED": "no attempts",
+      "LEARNING": "p_mastery < 0.60",
+      "DEVELOPING": "0.60-0.80",
+      "MASTERED": ">= 0.80 with >= 4 attempts incl. >= 1 at D3+",
+      "AUTOMATIC": ">= 0.90 and median response time <= 60 s"
+    },
+    "decay": "p_mastery decays toward p_init with half-life = current SRS interval x 2 if not reviewed",
+    "initialisation": "Two-stage diagnostic (mock_blueprints BP-DIAG-1, BP-DIAG-2). Stage 1 sets only a bullet-level screening status and adjusts p_init (diagnostic_policy.stage1_to_prior). Stage 2 probes micro-topics adaptively. No micro-topic and no section (including Section 1) is marked mastered from one question or from the learner profile."
+  },
+  "spaced_repetition": {
+    "algorithm": "SM-2 variant with exam-date compression",
+    "grades": {
+      "0": "wrong",
+      "1": "wrong but recognised answer after seeing it",
+      "2": "correct with low confidence or > 120 s",
+      "3": "correct, confident, <= 75 s",
+      "4": "correct, fast (<= 45 s), confident"
+    },
+    "initial_intervals_days": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "ease": {
+      "start": 2.5,
+      "min": 1.3,
+      "max": 2.8,
+      "on_grade": {
+        "0": -0.2,
+        "1": -0.15,
+        "2": -0.05,
+        "3": 0.0,
+        "4": 0.1
+      }
+    },
+    "lapse_rule": "grade <= 1 resets interval to 1 day and logs an error tag",
+    "exam_compression": {
+      "rule": "interval = min(computed_interval, max(1, floor(days_to_exam / 3)))",
+      "rationale": "Guarantees at least ~3 more exposures before exam day for every active item."
+    },
+    "leech": {
+      "threshold_lapses": 4,
+      "action": "Suspend card, push micro-topic to concept-repair lesson, rewrite card with a new angle"
+    },
+    "daily_caps": {
+      "new_items": {
+        "weekday": 15,
+        "weekend": 40
+      },
+      "reviews": {
+        "weekday": 60,
+        "weekend": 150
+      },
+      "overflow": "defer lowest static_priority_score items first"
+    }
+  },
+  "error_taxonomy": [
+    "CONCEPT_GAP",
+    "CONFUSION_BETWEEN_SIMILAR_TERMS",
+    "MISREAD_QUESTION",
+    "CALCULATION_SLIP",
+    "TIME_PRESSURE_GUESS",
+    "OVERTHINKING_CHANGED_CORRECT",
+    "OUT_OF_SYLLABUS_UNKNOWN"
+  ],
+  "error_actions": {
+    "CONCEPT_GAP": "re-teach + 3 new items in 48h",
+    "CONFUSION_BETWEEN_SIMILAR_TERMS": "generate contrast card (A vs B table)",
+    "MISREAD_QUESTION": "flag negation/qualifier words drill",
+    "CALCULATION_SLIP": "mental-math drill (no calculator in exam)",
+    "TIME_PRESSURE_GUESS": "speed sprint BP-SPEED-30",
+    "OVERTHINKING_CHANGED_CORRECT": "track answer-change ratio; coach first-instinct policy",
+    "OUT_OF_SYLLABUS_UNKNOWN": "log to beyond-syllabus bank; do not penalise readiness"
+  },
+  "interleaving": {
+    "rule": "After first exposure, review sessions mix >= 3 subsections; never more than 5 consecutive items from one bullet",
+    "contrast_pairs": [
+      [
+        "precision",
+        "recall"
+      ],
+      [
+        "authentication",
+        "authorisation"
+      ],
+      [
+        "Continuous Delivery",
+        "Continuous Deployment"
+      ],
+      [
+        "REST",
+        "SOAP"
+      ],
+      [
+        "PUT",
+        "PATCH"
+      ],
+      [
+        "401",
+        "403"
+      ],
+      [
+        "hashing",
+        "encryption"
+      ],
+      [
+        "groundedness",
+        "relevance"
+      ],
+      [
+        "MCP host",
+        "MCP client"
+      ],
+      [
+        "tools",
+        "resources"
+      ],
+      [
+        "L1",
+        "L2 regularization"
+      ],
+      [
+        "bagging",
+        "boosting"
+      ],
+      [
+        "IaaS",
+        "PaaS"
+      ],
+      [
+        "VM",
+        "container"
+      ],
+      [
+        "XSS",
+        "CSRF"
+      ],
+      [
+        "RPO",
+        "RTO"
+      ],
+      [
+        "queue",
+        "topic (pub/sub)"
+      ],
+      [
+        "orchestration",
+        "choreography"
+      ],
+      [
+        "zero-shot",
+        "few-shot"
+      ],
+      [
+        "open-weight",
+        "proprietary"
+      ]
+    ]
+  },
+  "phases": [
+    {
+      "id": "PH-1",
+      "name": "Foundation",
+      "when": "days_to_exam > 42",
+      "mix": {
+        "new": 0.55,
+        "review": 0.13,
+        "mock": 0.32
+      },
+      "full_mocks_per_week": "0-1"
+    },
+    {
+      "id": "PH-2",
+      "name": "Consolidation",
+      "when": "21 < days_to_exam <= 42",
+      "mix": {
+        "new": 0.35,
+        "review": 0.33,
+        "mock": 0.32
+      },
+      "full_mocks_per_week": "1 (plus sectionals)"
+    },
+    {
+      "id": "PH-3",
+      "name": "Exam mode",
+      "when": "7 < days_to_exam <= 21",
+      "mix": {
+        "new": 0.15,
+        "review": 0.53,
+        "mock": 0.32
+      },
+      "full_mocks_per_week": "2"
+    },
+    {
+      "id": "PH-4",
+      "name": "Final week",
+      "when": "days_to_exam <= 7",
+      "mix": {
+        "new": 0.0,
+        "review": 0.68,
+        "mock": 0.32
+      },
+      "full_mocks_per_week": "1 full exam simulation + sectionals",
+      "rules": [
+        "No new micro-topics except P1 gaps",
+        "Daily 20-min contrast-pair and formula sheet review",
+        "Last full-length attempt on day -2",
+        "Day -1: light review only"
+      ]
+    }
+  ],
+  "short_runway_mode": {
+    "trigger": "days_to_exam <= 35 at onboarding (true for the Dec 2026/Jan 2027 window)",
+    "rules": [
+      "Skip PH-1; start in PH-2",
+      "Run Diagnostic Stage 1 (50 items, one per bullet) in the first 2 days, then Stage 2 adaptive micro-topic probes over days 2-7 inside the weekday practice blocks",
+      "Teaching order = dynamic priority after the diagnostic. Defaults: S2 first (33 marks; no external precedent, so least prior exposure likely), then the weakest diagnostic sections. Section 1 is NOT skipped; it is scheduled by diagnostic result like the others.",
+      "P1 explicit micro-topics before P2 implied; P3 supporting only for repair; ENRICHMENT/MANAGER_ADJACENT only in BP-BEYOND"
+    ]
+  },
+  "time_budget_working_professional": {
+    "assumption": "User-set (Virendra, 4 Dec 2026): 90 min on 5 weekdays + 240 min on 2 weekend days",
+    "weekday_minutes": 90,
+    "weekend_day_minutes": 240,
+    "weekday_template": [
+      [
+        "Spaced review (due cards)",
+        25
+      ],
+      [
+        "New micro-topic lesson",
+        35
+      ],
+      [
+        "Practice set 10-15 Q",
+        25
+      ],
+      [
+        "Error log",
+        5
+      ]
+    ],
+    "weekend_template": [
+      [
+        "Full PK mock (75 min) or sectional mocks",
+        75
+      ],
+      [
+        "Mock review",
+        75
+      ],
+      [
+        "Weak-area repair lessons",
+        60
+      ],
+      [
+        "GA practice 1 set",
+        30
+      ]
+    ],
+    "micro_sessions": "Optional 10-min mobile review bursts (commute) consume due cards only",
+    "weekly_hours": {
+      "formula": "5 x 90 + 2 x 240 = 450 + 480 = 930 min",
+      "hours": 15.5,
+      "correction": "v1.0 stated 13.5 h; correct value is 15.5 h/week"
+    },
+    "runway_totals": {
+      "4_weeks_h": 62.0,
+      "6_weeks_h": 93.0,
+      "8_weeks_h": 124.0
+    },
+    "budget_split_per_week_default": {
+      "label": "DESIGN",
+      "spaced_review_min": 125,
+      "new_lessons_min": 175,
+      "practice_min": 125,
+      "error_log_min": 25,
+      "mock_and_review_min": 300,
+      "repair_min": 120,
+      "ga_min": 60,
+      "check": "125+175+125+25+300+120+60 = 930 min = 15.5 h"
+    },
+    "coverage_feasibility": {
+      "label": "ARITHMETIC on DESIGN estimates",
+      "in_scope_learning_minutes": {
+        "OFFICIAL_EXPLICIT": 3100,
+        "OFFICIAL_IMPLIED": 2240,
+        "total": 5340,
+        "hours": 89.0,
+        "by_section_min": {
+          "S1": 2070,
+          "S2": 1245,
+          "S3": 985,
+          "S4": 1040
+        }
+      },
+      "lesson_capacity_per_week_min": 295,
+      "weeks_to_teach_everything_from_zero": 18.1,
+      "consequence": "Full from-zero teaching of all in-scope micro-topics does not fit a 4-8 week runway at 15.5 h/week. The diagnostic is therefore essential: micro-topics shown as known get practice items only, and lessons go to diagnosed gaps by dynamic priority. est_learning_minutes are DESIGN estimates (L2 10, L3 15, L4/L5 20 min) for a learner new to the topic."
+    }
+  },
+  "readiness": {
+    "definition": "Predicted PK score = sum over sections (section_marks x predicted_accuracy); predicted_accuracy from mastery-weighted bullet coverage, calibrated on last 3 full mocks",
+    "go_targets": {
+      "pk_predicted": ">= 75 (DESIGN target, not an SBI cut-off; none is published)",
+      "every_section": ">= 65% accuracy",
+      "coverage": "100% of official bullets attempted >= 3 times"
+    },
+    "note": "Predicted score is a personal projection from the learner's own mock and practice accuracy; it is not a percentile or a cut-off estimate."
+  },
+  "dynamic_priority": {
+    "label": "DESIGN",
+    "formula": "dynamic = static_priority_score x (1 - p_mastery_effective) x (1 + 0.5 x overdue_ratio) x section_gap_boost",
+    "terms": {
+      "static_priority_score": "microtopics.csv (see handoff section 9)",
+      "p_mastery_effective": "BKT mastery after decay (retention)",
+      "overdue_ratio": "min(1, days_overdue / current_interval)",
+      "section_gap_boost": "1 + max(0, target_section_accuracy - recent_section_accuracy), from the last 2 mocks"
+    },
+    "note": "Retention enters twice: through decay of p_mastery and through overdue_ratio."
+  },
+  "phase_mix_note": "v1.1.1: mock share is fixed at 300/930 = 0.32 of the weekly budget in every phase, because the 300-min weekend mock block is the only mock time. v1.1 values (0.35, 2.5-3 full mocks/week) exceeded the budget and are withdrawn. Phases shift weekday time from new lessons to review instead.",
+  "single_user_analytics": {
+    "label": "DESIGN (v1.1.1, per Virendra audit item 4)",
+    "context": "One learner. Cohort psychometrics (classical p-value as item difficulty, point-biserial discrimination, IRT/Elo item calibration, percentiles) need many respondents and are NOT valid here. They are not computed or displayed.",
+    "valid_metrics": {
+      "accuracy": "personal % correct by micro-topic, bullet, subsection, section and D-level, with attempt counts shown",
+      "response_time": "median seconds per item by section and D-level vs the 75 s budget",
+      "confidence": "self-rated sure / unsure / guess per answer; confident-wrong rate; Brier score of confidence vs correctness",
+      "error_patterns": "error-tag counts over 7 and 14 days (error_taxonomy)",
+      "answer_changes": "right-to-wrong vs wrong-to-right changes in mocks",
+      "retention": "accuracy on items re-seen after >= 7 days",
+      "coverage": "attempts per bullet and per micro-topic"
+    },
+    "item_quality_flags_single_user": {
+      "KEY_CHECK": "learner is confidently wrong on the same item twice, or disputes the key: re-verify the key against the cited source before counting the response",
+      "AMBIGUITY_REPORT": "learner marks the stem or options ambiguous: item suspended until reviewed",
+      "MEMORISED": "correct 3 times in a row in < 30 s: item retired from mocks (stays available for SRS)",
+      "EXPOSURE": "times seen; items seen in practice are excluded from full mocks for 21 days"
+    },
+    "not_used": [
+      "point-biserial",
+      "cohort p-value difficulty targets",
+      "IRT/Elo item calibration",
+      "percentile ranks"
+    ]
+  }
+}

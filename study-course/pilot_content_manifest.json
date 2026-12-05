@@ -1,0 +1,2730 @@
+{
+ "manifest": "Module M09 pilot content manifest",
+ "version": "pilot-v1.1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "module_id": "M09",
+ "module_title": "Generative AI and LLM fundamentals",
+ "section": {
+  "id": "S2",
+  "questions": 20,
+  "marks": 33,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S2.A",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "pilot_learning_notes.md",
+  "questions_learner": "pilot_practice_questions.json",
+  "answer_key": "pilot_answer_key.md",
+  "item_author_records": "_build/pilot_items_full.json",
+  "validation_report": "pilot_content_validation.md",
+  "source_register": "../academic-handoff/source_register.csv (SRC-087 to SRC-120 appended in v1, SRC-121 to SRC-128 in v1.1; v1.1 metadata corrections to SRC-057, 060, 062, 083, 084, 086, 087, 092)",
+  "changelog": "CHANGELOG.md",
+  "source_additions_copy": "source_register_additions.csv"
+ },
+ "prerequisites": {
+  "bullets_D03": [
+   "S1.C.4"
+  ],
+  "transitive_D03": [
+   "S1.C.1",
+   "S1.B.1",
+   "S1.A.3"
+  ],
+  "handled_by": "Unit 0 foundations bridge BR-M09 (teaches S1.C.4 and the S1.C.1 ideas M09 uses, mapped by microtopic ID). S1.B.1 and S1.A.3 are not used as concepts in M09; the one code snippet (Lesson 2.5) is annotated in plain language.",
+  "recommended_sequence_position": 1,
+  "canonical_sequence_position": 9
+ },
+ "foundations_bridge": {
+  "bridge_id": "BR-M09",
+  "unit": "Unit 0",
+  "design_minutes": 60,
+  "package_minutes_counted_in": "M07/M08 (no double count)",
+  "sections": [
+   {
+    "bridge_section": "Bridge 0.1",
+    "heading": "Bridge 0.1 · S1.C.1.01 · Learning from data: supervised, unsupervised, self-supervised · `EXPLICIT` · P1 · bridge preview (full lesson in M07)",
+    "previews_microtopics": [
+     {
+      "microtopic_id": "S1.C.1.01",
+      "classification": "OFFICIAL_EXPLICIT",
+      "priority_tier": "P1",
+      "max_cognitive_level": "L4",
+      "home_module": "M07"
+     }
+    ],
+    "start_line": 91,
+    "end_line": 105,
+    "source_ids_cited": [
+     "SRC-107",
+     "SRC-126"
+    ],
+    "labels_used": [
+     "EXPLANATION",
+     "FACT"
+    ],
+    "practice_items": [],
+    "note": "Bridge preview only; full lesson and practice items stay in the home module."
+   },
+   {
+    "bridge_section": "Bridge 0.2",
+    "heading": "Bridge 0.2 · S1.C.4.01 · Neurons, weights, bias and layers · `EXPLICIT` · P1 · bridge preview (full lesson in M08)",
+    "previews_microtopics": [
+     {
+      "microtopic_id": "S1.C.4.01",
+      "classification": "OFFICIAL_EXPLICIT",
+      "priority_tier": "P1",
+      "max_cognitive_level": "L2",
+      "home_module": "M08"
+     }
+    ],
+    "start_line": 106,
+    "end_line": 119,
+    "source_ids_cited": [
+     "SRC-123"
+    ],
+    "labels_used": [
+     "EXPLANATION",
+     "FACT",
+     "ILLUSTRATIVE"
+    ],
+    "practice_items": [],
+    "note": "Bridge preview only; full lesson and practice items stay in the home module."
+   },
+   {
+    "bridge_section": "Bridge 0.3",
+    "heading": "Bridge 0.3 · S1.C.4.03 with S1.C.1.11 · Training: loss, gradient descent and backpropagation · `IMPLIED` · P2 (S1.C.4.03) and `SUPPORTING` · P3 (S1.C.1.11) · bridge preview (full lessons in M08 an",
+    "previews_microtopics": [
+     {
+      "microtopic_id": "S1.C.4.03",
+      "classification": "OFFICIAL_IMPLIED",
+      "priority_tier": "P2",
+      "max_cognitive_level": "L2",
+      "home_module": "M08"
+     },
+     {
+      "microtopic_id": "S1.C.1.11",
+      "classification": "SUPPORTING",
+      "priority_tier": "P3",
+      "max_cognitive_level": "L3",
+      "home_module": "M07"
+     }
+    ],
+    "start_line": 120,
+    "end_line": 135,
+    "source_ids_cited": [
+     "SRC-123"
+    ],
+    "labels_used": [
+     "EXPLANATION",
+     "FACT"
+    ],
+    "practice_items": [],
+    "note": "Bridge preview only; full lesson and practice items stay in the home module."
+   },
+   {
+    "bridge_section": "Bridge 0.4",
+    "heading": "Bridge 0.4 · S1.C.4.02 (softmax only) · Softmax: turning scores into probabilities · `IMPLIED` · P2 · bridge preview (full lesson in M08)",
+    "previews_microtopics": [
+     {
+      "microtopic_id": "S1.C.4.02",
+      "classification": "OFFICIAL_IMPLIED",
+      "priority_tier": "P2",
+      "max_cognitive_level": "L3",
+      "home_module": "M08"
+     }
+    ],
+    "start_line": 136,
+    "end_line": 149,
+    "source_ids_cited": [
+     "SRC-123"
+    ],
+    "labels_used": [
+     "EXPLANATION",
+     "FACT",
+     "ILLUSTRATIVE"
+    ],
+    "practice_items": [],
+    "note": "Bridge preview only; full lesson and practice items stay in the home module."
+   },
+   {
+    "bridge_section": "Bridge 0.5",
+    "heading": "Bridge 0.5 · S1.C.4.06 · Transformers and self-attention · `EXPLICIT` · P1 · bridge preview (full lesson in M08)",
+    "previews_microtopics": [
+     {
+      "microtopic_id": "S1.C.4.06",
+      "classification": "OFFICIAL_EXPLICIT",
+      "priority_tier": "P1",
+      "max_cognitive_level": "L3",
+      "home_module": "M08"
+     }
+    ],
+    "start_line": 150,
+    "end_line": 161,
+    "source_ids_cited": [
+     "SRC-057"
+    ],
+    "labels_used": [
+     "EXPLANATION",
+     "FACT"
+    ],
+    "practice_items": [],
+    "note": "Bridge preview only; full lesson and practice items stay in the home module."
+   },
+   {
+    "bridge_section": "Bridge 0.6",
+    "heading": "Bridge 0.6 · S1.C.4.07 · Encoder-only, decoder-only and encoder-decoder models · `IMPLIED` · P2 · bridge preview (full lesson in M08)",
+    "previews_microtopics": [
+     {
+      "microtopic_id": "S1.C.4.07",
+      "classification": "OFFICIAL_IMPLIED",
+      "priority_tier": "P2",
+      "max_cognitive_level": "L4",
+      "home_module": "M08"
+     }
+    ],
+    "start_line": 162,
+    "end_line": 179,
+    "source_ids_cited": [
+     "SRC-057",
+     "SRC-060",
+     "SRC-127"
+    ],
+    "labels_used": [
+     "EXPLANATION",
+     "FACT"
+    ],
+    "practice_items": [],
+    "note": "Bridge preview only; full lesson and practice items stay in the home module."
+   },
+   {
+    "bridge_section": "Bridge 0.7",
+    "heading": "Bridge 0.7 · S1.C.4.08 · Tokens and tokenisation · `EXPLICIT` · P1 · bridge preview (full lesson in M08)",
+    "previews_microtopics": [
+     {
+      "microtopic_id": "S1.C.4.08",
+      "classification": "OFFICIAL_EXPLICIT",
+      "priority_tier": "P1",
+      "max_cognitive_level": "L4",
+      "home_module": "M08"
+     }
+    ],
+    "start_line": 180,
+    "end_line": 193,
+    "source_ids_cited": [
+     "SRC-058",
+     "SRC-107"
+    ],
+    "labels_used": [
+     "EXPLANATION",
+     "FACT",
+     "ILLUSTRATIVE"
+    ],
+    "practice_items": [],
+    "note": "Bridge preview only; full lesson and practice items stay in the home module."
+   },
+   {
+    "bridge_section": "Bridge 0.8",
+    "heading": "Bridge 0.8 · S1.C.4.09 · Embeddings and cosine similarity · `EXPLICIT` · P1 · bridge preview (full lesson in M08)",
+    "previews_microtopics": [
+     {
+      "microtopic_id": "S1.C.4.09",
+      "classification": "OFFICIAL_EXPLICIT",
+      "priority_tier": "P1",
+      "max_cognitive_level": "L3",
+      "home_module": "M08"
+     }
+    ],
+    "start_line": 194,
+    "end_line": 209,
+    "source_ids_cited": [
+     "SRC-124",
+     "SRC-125",
+     "SRC-128"
+    ],
+    "labels_used": [
+     "EXPLANATION",
+     "FACT",
+     "ILLUSTRATIVE"
+    ],
+    "practice_items": [],
+    "note": "Bridge preview only; full lesson and practice items stay in the home module."
+   },
+   {
+    "bridge_section": "Bridge 0.9",
+    "heading": "Bridge 0.9 · S1.C.4.10 · Pre-training and fine-tuning · `IMPLIED` · P2 · bridge preview (full lesson in M08)",
+    "previews_microtopics": [
+     {
+      "microtopic_id": "S1.C.4.10",
+      "classification": "OFFICIAL_IMPLIED",
+      "priority_tier": "P2",
+      "max_cognitive_level": "L4",
+      "home_module": "M08"
+     }
+    ],
+    "start_line": 210,
+    "end_line": 224,
+    "source_ids_cited": [
+     "SRC-107",
+     "SRC-127"
+    ],
+    "labels_used": [
+     "EXPLANATION",
+     "FACT"
+    ],
+    "practice_items": [],
+    "note": "Bridge preview only; full lesson and practice items stay in the home module."
+   }
+  ]
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M09-U1",
+   "bullet": "S2.A.1",
+   "item_ids": [
+    "IT-10001",
+    "IT-10002",
+    "IT-10003",
+    "IT-10004",
+    "IT-10005",
+    "IT-10006",
+    "IT-10007",
+    "IT-10008",
+    "IT-10009",
+    "IT-10010",
+    "IT-10011",
+    "IT-10012",
+    "IT-10013",
+    "IT-10014",
+    "IT-10015"
+   ]
+  },
+  {
+   "set_id": "PS-M09-U2",
+   "bullet": "S2.A.2",
+   "item_ids": [
+    "IT-10016",
+    "IT-10017",
+    "IT-10018",
+    "IT-10019",
+    "IT-10020",
+    "IT-10021",
+    "IT-10022",
+    "IT-10023",
+    "IT-10024",
+    "IT-10025"
+   ]
+  },
+  {
+   "set_id": "PS-M09-U3",
+   "bullet": "S2.A.3",
+   "item_ids": [
+    "IT-10026",
+    "IT-10027",
+    "IT-10028",
+    "IT-10029",
+    "IT-10030",
+    "IT-10031",
+    "IT-10032",
+    "IT-10033",
+    "IT-10034",
+    "IT-10035",
+    "IT-10036",
+    "IT-10037",
+    "IT-10038",
+    "IT-10039",
+    "IT-10040"
+   ]
+  },
+  {
+   "set_id": "PS-M09-U4",
+   "bullet": "S2.A.4",
+   "item_ids": [
+    "IT-10041",
+    "IT-10042",
+    "IT-10043",
+    "IT-10044",
+    "IT-10045",
+    "IT-10046",
+    "IT-10047",
+    "IT-10048",
+    "IT-10049",
+    "IT-10050",
+    "IT-10051"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S2.A.1",
+   "text_verbatim": "Large Language Model concepts, prompts, context windows, parameters and model responses",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S2.A.1.01",
+     "microtopic": "LLM concepts: next-token prediction, autoregressive generation, pre-training on large corpora",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S2.A.1.01 · LLM concepts: next-token prediction, autoregressive generation, pre-training · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.1",
+      "start_line": 271,
+      "end_line": 337,
+      "source_ids_cited": [
+       "SRC-060",
+       "SRC-107"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10004",
+       "set": "PS-M09-U1",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-107",
+        "SRC-060"
+       ]
+      },
+      {
+       "item_id": "IT-10010",
+       "set": "PS-M09-U1",
+       "position": 10,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-060",
+        "SRC-107"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-060",
+      "SRC-107"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.1.02",
+     "microtopic": "Prompts: system, user and assistant roles; prompt templates",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S2.A.1.02 · Prompts: system, user and assistant roles; prompt templates · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.4",
+      "start_line": 419,
+      "end_line": 474,
+      "source_ids_cited": [
+       "SRC-101",
+       "SRC-105",
+       "SRC-121",
+       "SRC-122"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10002",
+       "set": "PS-M09-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-101",
+        "SRC-121",
+        "SRC-122",
+        "SRC-105"
+       ]
+      },
+      {
+       "item_id": "IT-10005",
+       "set": "PS-M09-U1",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-101"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-101",
+      "SRC-105",
+      "SRC-121",
+      "SRC-122"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.1.03",
+     "microtopic": "Context window: token limits, truncation, input + output tokens, long-context cost/latency trade-offs",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S2.A.1.03 · Context window: token limits, truncation, input + output tokens, long-context cost and latency trade-offs · `EXPLICIT` · P1 · max L",
+      "lesson": "1.5",
+      "start_line": 475,
+      "end_line": 536,
+      "source_ids_cited": [
+       "SRC-097",
+       "SRC-100",
+       "SRC-107"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10012",
+       "set": "PS-M09-U1",
+       "position": 12,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-100"
+       ]
+      },
+      {
+       "item_id": "IT-10015",
+       "set": "PS-M09-U1",
+       "position": 15,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-100",
+        "SRC-097"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-097",
+      "SRC-100",
+      "SRC-107"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.1.04",
+     "microtopic": "Parameters (model size): parameter counts (e.g., 7B, 70B) and what they imply",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S2.A.1.04 · Parameters (model size): parameter counts such as 7B and 70B and what they imply · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.2",
+      "start_line": 338,
+      "end_line": 384,
+      "source_ids_cited": [
+       "SRC-060",
+       "SRC-093",
+       "SRC-094",
+       "SRC-117"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10001",
+       "set": "PS-M09-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-093",
+        "SRC-060"
+       ]
+      },
+      {
+       "item_id": "IT-10011",
+       "set": "PS-M09-U1",
+       "position": 11,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-117"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-060",
+      "SRC-093",
+      "SRC-094",
+      "SRC-117"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.1.05",
+     "microtopic": "Parameters (generation/decoding): temperature, top-p, top-k, max tokens, stop sequences, frequency/presence penalties",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S2.A.1.05 · Generation parameters: temperature, top-p, top-k, max tokens, stop sequences, frequency and presence penalties · `EXPLICIT` · P1 ·",
+      "lesson": "1.7",
+      "start_line": 575,
+      "end_line": 653,
+      "source_ids_cited": [
+       "SRC-061",
+       "SRC-087",
+       "SRC-092",
+       "SRC-101",
+       "SRC-107",
+       "SRC-112",
+       "SRC-113"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10006",
+       "set": "PS-M09-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-112",
+        "SRC-113"
+       ]
+      },
+      {
+       "item_id": "IT-10008",
+       "set": "PS-M09-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-107",
+        "SRC-112"
+       ]
+      },
+      {
+       "item_id": "IT-10014",
+       "set": "PS-M09-U1",
+       "position": 14,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-087",
+        "SRC-113",
+        "SRC-112"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-061",
+      "SRC-087",
+      "SRC-092",
+      "SRC-101",
+      "SRC-107",
+      "SRC-112",
+      "SRC-113"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.1.06",
+     "microtopic": "Decoding strategies: greedy, beam search, sampling",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S2.A.1.06 · Decoding strategies: greedy, beam search, sampling · `IMPLIED` · P2 · max L3",
+      "lesson": "1.6",
+      "start_line": 537,
+      "end_line": 574,
+      "source_ids_cited": [
+       "SRC-087",
+       "SRC-088"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10013",
+       "set": "PS-M09-U1",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-088"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-087",
+      "SRC-088"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.1.07",
+     "microtopic": "Model responses: completion structure, finish/stop reasons, streaming, token usage, latency",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S2.A.1.07 · Model responses: completion structure, finish/stop reasons, streaming, token usage, latency · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.8",
+      "start_line": 654,
+      "end_line": 708,
+      "source_ids_cited": [
+       "SRC-101",
+       "SRC-102",
+       "SRC-103",
+       "SRC-106",
+       "SRC-112"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10003",
+       "set": "PS-M09-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-103",
+        "SRC-106"
+       ]
+      },
+      {
+       "item_id": "IT-10009",
+       "set": "PS-M09-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-102",
+        "SRC-101"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-101",
+      "SRC-102",
+      "SRC-103",
+      "SRC-106",
+      "SRC-112"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.1.08",
+     "microtopic": "Knowledge cut-off and training data recency",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S2.A.1.08 · Knowledge cut-off and training-data recency · `IMPLIED` · P2 · max L2",
+      "lesson": "1.3",
+      "start_line": 385,
+      "end_line": 408,
+      "source_ids_cited": [
+       "SRC-059",
+       "SRC-104"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10007",
+       "set": "PS-M09-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-104",
+        "SRC-059"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-059",
+      "SRC-104"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.1.09",
+     "microtopic": "Instruction tuning and RLHF - named only in Manager syllabus",
+     "classification": "MANAGER_ADJACENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Manager syllabus · S2.A.1.09 · Instruction tuning and RLHF** · `MANAGER_ADJACENT` · P4 · recognition only (max L2)",
+      "lesson": "optional box (after Lesson 1.3)",
+      "start_line": 409,
+      "end_line": 418,
+      "source_ids_cited": [
+       "SRC-094",
+       "SRC-107"
+      ],
+      "labels_used": [
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-094",
+      "SRC-107"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S2.A.2",
+   "text_verbatim": "Prompt-engineering basics: zero-shot, few-shot and structured output",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S2.A.2.01",
+     "microtopic": "Zero-shot prompting",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S2.A.2.01 · Zero-shot prompting · `EXPLICIT` · P1 · max L2",
+      "lesson": "2.3",
+      "start_line": 843,
+      "end_line": 867,
+      "source_ids_cited": [
+       "SRC-060",
+       "SRC-061"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10017",
+       "set": "PS-M09-U2",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-060",
+        "SRC-061"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-060",
+      "SRC-061"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.2.02",
+     "microtopic": "Few-shot prompting / in-context learning; selection and ordering of examples",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S2.A.2.02 · Few-shot prompting and in-context learning; selecting and ordering examples · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.4",
+      "start_line": 868,
+      "end_line": 927,
+      "source_ids_cited": [
+       "SRC-060",
+       "SRC-095",
+       "SRC-105"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10021",
+       "set": "PS-M09-U2",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-060",
+        "SRC-105"
+       ]
+      },
+      {
+       "item_id": "IT-10025",
+       "set": "PS-M09-U2",
+       "position": 10,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-105",
+        "SRC-095"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-060",
+      "SRC-095",
+      "SRC-105"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.2.03",
+     "microtopic": "Structured output: JSON output, JSON Schema-constrained output, output parsers, validation and retry",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.5 · S2.A.2.03 · Structured output: JSON output, JSON Schema-constrained output, output parsers, validation and retry · `EXPLICIT` · P1 · max L2",
+      "lesson": "2.5",
+      "start_line": 928,
+      "end_line": 996,
+      "source_ids_cited": [
+       "SRC-110",
+       "SRC-111",
+       "SRC-114"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10022",
+       "set": "PS-M09-U2",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-111",
+        "SRC-110"
+       ]
+      },
+      {
+       "item_id": "IT-10024",
+       "set": "PS-M09-U2",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-114",
+        "SRC-111"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-110",
+      "SRC-111",
+      "SRC-114"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.2.04",
+     "microtopic": "Prompt components: instruction, context, input data, output format; delimiters",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S2.A.2.04 · Prompt components: instruction, context, input data, output format; delimiters · `IMPLIED` · P2 · max L2",
+      "lesson": "2.1",
+      "start_line": 787,
+      "end_line": 818,
+      "source_ids_cited": [
+       "SRC-105"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10016",
+       "set": "PS-M09-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-105"
+       ]
+      },
+      {
+       "item_id": "IT-10019",
+       "set": "PS-M09-U2",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-105"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-105"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.2.05",
+     "microtopic": "Role prompting and system prompts",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S2.A.2.05 · Role prompting and system prompts · `IMPLIED` · P2 · max L2",
+      "lesson": "2.2",
+      "start_line": 819,
+      "end_line": 842,
+      "source_ids_cited": [
+       "SRC-101",
+       "SRC-105"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10020",
+       "set": "PS-M09-U2",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-105",
+        "SRC-101"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-101",
+      "SRC-105"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.2.06",
+     "microtopic": "Chain-of-thought prompting (named explicitly only in Manager syllabus)",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.7 · S2.A.2.06 · Chain-of-thought prompting · `SUPPORTING` · P3 · max L2",
+      "lesson": "2.7",
+      "start_line": 1028,
+      "end_line": 1048,
+      "source_ids_cited": [
+       "SRC-090"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10018",
+       "set": "PS-M09-U2",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-090"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-090"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.2.07",
+     "microtopic": "Prompt templates and prompt versioning",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.6 · S2.A.2.07 · Prompt templates and prompt versioning · `IMPLIED` · P2 · max L2",
+      "lesson": "2.6",
+      "start_line": 997,
+      "end_line": 1027,
+      "source_ids_cited": [
+       "SRC-095",
+       "SRC-109"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10023",
+       "set": "PS-M09-U2",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-095",
+        "SRC-109"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-095",
+      "SRC-109"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S2.A.3",
+   "text_verbatim": "Hallucination, non-determinism, limitations and model-evaluation fundamentals",
+   "unit": "Unit 3",
+   "microtopics": [
+    {
+     "microtopic_id": "S2.A.3.01",
+     "microtopic": "Hallucination: definition, types (factual vs faithfulness/intrinsic vs extrinsic), causes",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.1 · S2.A.3.01 · Hallucination: definition, types, causes · `EXPLICIT` · P1 · max L4 · banking context",
+      "lesson": "3.1",
+      "start_line": 1129,
+      "end_line": 1180,
+      "source_ids_cited": [
+       "SRC-084",
+       "SRC-108",
+       "SRC-118"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10034",
+       "set": "PS-M09-U3",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-084"
+       ]
+      },
+      {
+       "item_id": "IT-10038",
+       "set": "PS-M09-U3",
+       "position": 13,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-084"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-084",
+      "SRC-108",
+      "SRC-118"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.3.02",
+     "microtopic": "Hallucination mitigation: grounding with RAG, citations, lower temperature, verification steps, constrained output, abstention",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.2 · S2.A.3.02 · Hallucination mitigation: grounding with RAG, citations, lower temperature, verification steps, constrained output, abstention · `I",
+      "lesson": "3.2",
+      "start_line": 1181,
+      "end_line": 1213,
+      "source_ids_cited": [
+       "SRC-059",
+       "SRC-108",
+       "SRC-118"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10026",
+       "set": "PS-M09-U3",
+       "position": 1,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-108",
+        "SRC-118"
+       ]
+      },
+      {
+       "item_id": "IT-10039",
+       "set": "PS-M09-U3",
+       "position": 14,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-059",
+        "SRC-108"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-059",
+      "SRC-108",
+      "SRC-118"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.3.03",
+     "microtopic": "Non-determinism: sampling, temperature, seeds; reproducibility and testing implications",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.3 · S2.A.3.03 · Non-determinism: sampling, temperature, seeds; reproducibility and testing implications · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.3",
+      "start_line": 1214,
+      "end_line": 1249,
+      "source_ids_cited": [
+       "SRC-107",
+       "SRC-109",
+       "SRC-112",
+       "SRC-113"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10027",
+       "set": "PS-M09-U3",
+       "position": 2,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-107",
+        "SRC-112",
+        "SRC-113"
+       ]
+      },
+      {
+       "item_id": "IT-10040",
+       "set": "PS-M09-U3",
+       "position": 15,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-112",
+        "SRC-109"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-107",
+      "SRC-109",
+      "SRC-112",
+      "SRC-113"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.3.04",
+     "microtopic": "Limitations: knowledge cut-off, context limits, arithmetic/reasoning errors, bias, prompt sensitivity, sycophancy",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.4 · S2.A.3.04 · Limitations: knowledge cut-off, context limits, arithmetic and reasoning errors, bias, prompt sensitivity, sycophancy · `EXPLICIT`",
+      "lesson": "3.4",
+      "start_line": 1250,
+      "end_line": 1274,
+      "source_ids_cited": [
+       "SRC-086",
+       "SRC-090",
+       "SRC-095",
+       "SRC-096",
+       "SRC-097",
+       "SRC-100",
+       "SRC-104"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10028",
+       "set": "PS-M09-U3",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-104",
+        "SRC-095",
+        "SRC-096",
+        "SRC-090",
+        "SRC-097"
+       ]
+      },
+      {
+       "item_id": "IT-10036",
+       "set": "PS-M09-U3",
+       "position": 11,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-090"
+       ]
+      },
+      {
+       "item_id": "IT-10037",
+       "set": "PS-M09-U3",
+       "position": 12,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-096"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-086",
+      "SRC-090",
+      "SRC-095",
+      "SRC-096",
+      "SRC-097",
+      "SRC-100",
+      "SRC-104"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.3.05",
+     "microtopic": "Model-evaluation fundamentals: reference-based metrics (exact match, BLEU, ROUGE), perplexity",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.5 · S2.A.3.05 · Model-evaluation fundamentals: reference-based metrics (exact match, BLEU, ROUGE), perplexity · `EXPLICIT` · P1 · max L2",
+      "lesson": "3.5",
+      "start_line": 1275,
+      "end_line": 1326,
+      "source_ids_cited": [
+       "SRC-089",
+       "SRC-098",
+       "SRC-099",
+       "SRC-109"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10029",
+       "set": "PS-M09-U3",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-099",
+        "SRC-098",
+        "SRC-089",
+        "SRC-109"
+       ]
+      },
+      {
+       "item_id": "IT-10030",
+       "set": "PS-M09-U3",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-089"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-089",
+      "SRC-098",
+      "SRC-099",
+      "SRC-109"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.3.06",
+     "microtopic": "Model evaluation: LLM-as-a-judge, human evaluation, golden datasets, benchmarks awareness",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.6 · S2.A.3.06 · Model evaluation: LLM-as-a-judge, human evaluation, golden datasets, benchmarks awareness · `IMPLIED` · P2 · max L2",
+      "lesson": "3.6",
+      "start_line": 1327,
+      "end_line": 1369,
+      "source_ids_cited": [
+       "SRC-091",
+       "SRC-109",
+       "SRC-119"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10031",
+       "set": "PS-M09-U3",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-091"
+       ]
+      },
+      {
+       "item_id": "IT-10032",
+       "set": "PS-M09-U3",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-109",
+        "SRC-119"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-091",
+      "SRC-109",
+      "SRC-119"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.3.07",
+     "microtopic": "Evaluating cost, latency and throughput",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.7 · S2.A.3.07 · Evaluating cost, latency and throughput · `IMPLIED` · P2 · max L2",
+      "lesson": "3.7",
+      "start_line": 1370,
+      "end_line": 1404,
+      "source_ids_cited": [
+       "SRC-106",
+       "SRC-107"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10033",
+       "set": "PS-M09-U3",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-107",
+        "SRC-106"
+       ]
+      },
+      {
+       "item_id": "IT-10035",
+       "set": "PS-M09-U3",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-106"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-106",
+      "SRC-107"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S2.A.4",
+   "text_verbatim": "Open-source and proprietary models; small language models - overview",
+   "unit": "Unit 4",
+   "microtopics": [
+    {
+     "microtopic_id": "S2.A.4.01",
+     "microtopic": "Open-source / open-weight models (e.g., Llama, Mistral, Gemma, Qwen, Phi) - characteristics",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 4.1 · S2.A.4.01 · Open-source and open-weight models: characteristics · `EXPLICIT` · P1 · max L2",
+      "lesson": "4.1",
+      "start_line": 1482,
+      "end_line": 1512,
+      "source_ids_cited": [
+       "SRC-093",
+       "SRC-115",
+       "SRC-116"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10043",
+       "set": "PS-M09-U4",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-116",
+        "SRC-115",
+        "SRC-093"
+       ]
+      },
+      {
+       "item_id": "IT-10044",
+       "set": "PS-M09-U4",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-115"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-093",
+      "SRC-115",
+      "SRC-116"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.4.02",
+     "microtopic": "Proprietary API models (e.g., GPT, Claude, Gemini) - characteristics",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 4.2 · S2.A.4.02 · Proprietary API models: characteristics · `EXPLICIT` · P1 · max L2",
+      "lesson": "4.2",
+      "start_line": 1513,
+      "end_line": 1537,
+      "source_ids_cited": [
+       "SRC-104"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10041",
+       "set": "PS-M09-U4",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-104"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-104"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.4.03",
+     "microtopic": "Open vs proprietary trade-offs: data privacy/on-premises deployment, cost, customisation, licensing, support, latency",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 4.3 · S2.A.4.03 · Open vs proprietary trade-offs: data privacy and on-premises deployment, cost, customisation, licensing, support, latency · `IMPLIE",
+      "lesson": "4.3",
+      "start_line": 1538,
+      "end_line": 1576,
+      "source_ids_cited": [
+       "SRC-116"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10048",
+       "set": "PS-M09-U4",
+       "position": 8,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-117"
+       ]
+      },
+      {
+       "item_id": "IT-10050",
+       "set": "PS-M09-U4",
+       "position": 10,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-116",
+        "SRC-120"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-116",
+      "SRC-117",
+      "SRC-120"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.4.04",
+     "microtopic": "Small language models: definition, benefits (cost, latency, on-device/on-prem), limitations",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 4.4 · S2.A.4.04 · Small language models: definition, benefits, limitations · `EXPLICIT` · P1 · max L4",
+      "lesson": "4.4",
+      "start_line": 1577,
+      "end_line": 1606,
+      "source_ids_cited": [
+       "SRC-062"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10042",
+       "set": "PS-M09-U4",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-062"
+       ]
+      },
+      {
+       "item_id": "IT-10049",
+       "set": "PS-M09-U4",
+       "position": 9,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-062",
+        "SRC-117"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-062",
+      "SRC-117"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.4.05",
+     "microtopic": "Knowledge distillation and quantization as routes to smaller models - concept level",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 4.5 · S2.A.4.05 · Knowledge distillation and quantization as routes to smaller models (concept level) · `IMPLIED` · P2 · max L2",
+      "lesson": "4.5",
+      "start_line": 1607,
+      "end_line": 1640,
+      "source_ids_cited": [
+       "SRC-092",
+       "SRC-117"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10045",
+       "set": "PS-M09-U4",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-092",
+        "SRC-117"
+       ]
+      },
+      {
+       "item_id": "IT-10046",
+       "set": "PS-M09-U4",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-117"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-092",
+      "SRC-117"
+     ]
+    },
+    {
+     "microtopic_id": "S2.A.4.06",
+     "microtopic": "Model selection criteria for a regulated bank (data residency, auditability, vendor lock-in)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 4.6 · S2.A.4.06 · Model selection criteria for a regulated bank: data residency, auditability, vendor lock-in · `IMPLIED` · P2 · max L5 · banking con",
+      "lesson": "4.6",
+      "start_line": 1641,
+      "end_line": 1687,
+      "source_ids_cited": [
+       "SRC-086",
+       "SRC-104",
+       "SRC-109",
+       "SRC-116",
+       "SRC-120"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10047",
+       "set": "PS-M09-U4",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-086"
+       ]
+      },
+      {
+       "item_id": "IT-10051",
+       "set": "PS-M09-U4",
+       "position": 11,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-109"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-086",
+      "SRC-104",
+      "SRC-109",
+      "SRC-116",
+      "SRC-120"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "new_in_pilot": false,
+   "added_in": "earlier package pass",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026."
+  },
+  {
+   "source_id": "SRC-057",
+   "title": "Attention Is All You Need",
+   "publisher": "Vaswani et al. (arXiv 1706.03762)",
+   "url": "https://arxiv.org/abs/1706.03762",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_pilot": false,
+   "added_in": "earlier package pass",
+   "cited_in_bridge_sections": [
+    "Bridge 0.5",
+    "Bridge 0.6"
+   ],
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "Transformer based solely on attention | Re-accessed 2026-12-05 for study course M09 v1.1: full PDF via WEBFETCH, sections 3, 3.1 (decoder masking), 3.2.2 (multi-head), 3.2.3 (self-attention), 3.5 (positional encoding). Used in bridge BR-M09."
+  },
+  {
+   "source_id": "SRC-058",
+   "title": "Tokenizers summary (Transformers docs)",
+   "publisher": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers/tokenizer_summary",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_pilot": false,
+   "added_in": "earlier package pass",
+   "cited_in_bridge_sections": [
+    "Bridge 0.7"
+   ],
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "Subword tokenisation; BPE, WordPiece, SentencePiece"
+  },
+  {
+   "source_id": "SRC-059",
+   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "publisher": "Lewis et al. (arXiv 2005.11401)",
+   "url": "https://arxiv.org/abs/2005.11401",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_pilot": false,
+   "added_in": "earlier package pass",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.08",
+    "S2.A.3.02"
+   ],
+   "access_method_and_notes": "RAG: parametric + non-parametric memory, provenance, updating knowledge"
+  },
+  {
+   "source_id": "SRC-060",
+   "title": "Language Models are Few-Shot Learners (GPT-3)",
+   "publisher": "Brown et al. (arXiv 2005.14165)",
+   "url": "https://arxiv.org/abs/2005.14165",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_pilot": false,
+   "added_in": "earlier package pass",
+   "cited_in_bridge_sections": [
+    "Bridge 0.6"
+   ],
+   "cited_in_microtopics": [
+    "S2.A.1.01",
+    "S2.A.1.04",
+    "S2.A.2.01",
+    "S2.A.2.02"
+   ],
+   "access_method_and_notes": "Autoregressive LM; few-shot via text, no gradient updates | Re-accessed 2026-12-05 for study course M09 v1.1: abstract and section 2 (zero/one/few-shot definitions) via WEBFETCH (first pilot pass)."
+  },
+  {
+   "source_id": "SRC-061",
+   "title": "Gemini API: Prompt design strategies",
+   "publisher": "Google",
+   "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_pilot": false,
+   "added_in": "earlier package pass",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.05",
+    "S2.A.2.01"
+   ],
+   "access_method_and_notes": "Temperature controls randomness; zero-shot vs few-shot. Note: page says newest Gemini models ignore custom temperature."
+  },
+  {
+   "source_id": "SRC-062",
+   "title": "Phi-3 Technical Report",
+   "publisher": "Abdin et al. (arXiv 2404.14219)",
+   "url": "https://arxiv.org/abs/2404.14219",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_pilot": false,
+   "added_in": "earlier package pass",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.4.04"
+   ],
+   "access_method_and_notes": "3.8B SLM deployable on a phone | Re-accessed 2026-12-05 for study course M09 v1.1: abstract and section 6 Weakness (limited capacity for factual knowledge, low TriviaQA, augmentation with search) via WEBFETCH."
+  },
+  {
+   "source_id": "SRC-084",
+   "title": "Survey of Hallucination in Natural Language Generation",
+   "publisher": "Ji et al. (ACM Computing Surveys; arXiv 2202.03629)",
+   "url": "https://arxiv.org/abs/2202.03629",
+   "access_status": "ACCESSED_DIAG_V1.2_DRAFT",
+   "new_in_pilot": false,
+   "added_in": "earlier package pass",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.3.01"
+   ],
+   "access_method_and_notes": "Framework-neutral: faithfulness = staying consistent and truthful to the provided source; extrinsic hallucination = output that cannot be verified from the source; no single faithfulness metric (statistical, model-based, human evaluation) | Re-accessed 2026-12-05 for study course M09 v1.1: full text via WEBFETCH, sections 2.1 (intrinsic/extrinsic; extrinsic not always erroneous), 2.2 (source = world knowledge in generative QA), 2.3 (faithfulness vs factuality depend on what serves as the fact)."
+  },
+  {
+   "source_id": "SRC-086",
+   "title": "AI Risk Management Framework (AI RMF 1.0), NIST AI 100-1",
+   "publisher": "NIST",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "access_status": "ACCESSED_DIAG_V1.2_DRAFT",
+   "new_in_pilot": false,
+   "added_in": "earlier package pass",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.3.04",
+    "S2.A.4.06"
+   ],
+   "access_method_and_notes": "Section 3.4 Accountable and Transparent: transparency about the system and its outputs; provenance and attribution; MAP 2.2/3.5 human oversight. General principle only, not an SBI or RBI requirement | Re-accessed 2026-12-05 for study course M09 v1.1: PDF sections 3.4 and 3.7 (three bias categories) via WEBFETCH."
+  },
+  {
+   "source_id": "SRC-087",
+   "title": "The Curious Case of Neural Text Degeneration",
+   "publisher": "Holtzman et al. (arXiv 1904.09751)",
+   "url": "https://arxiv.org/abs/1904.09751",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.05",
+    "S2.A.1.06"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Likelihood-maximising decoding gives bland, repetitive text; decoding strategy alone changes quality; proposes nucleus (top-p) sampling. Accessed 2026-12-05. | Re-accessed 2026-12-05 for study course M09 v1.1: full PDF via WEBFETCH, sections 3.1 (nucleus set, rescaling), 3.2 (top-k), 3.3 (temperature divides logits before softmax)."
+  },
+  {
+   "source_id": "SRC-088",
+   "title": "Generation strategies (Transformers docs)",
+   "publisher": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers/generation_strategies",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.06"
+   ],
+   "access_method_and_notes": "WEBFETCH. Greedy is the default and repeats on long text; beam search keeps several beams, num_beams=1 equals greedy; multinomial sampling via do_sample. Page does not cover top-k/top-p/temperature. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-089",
+   "title": "Perplexity of fixed-length models (Transformers docs)",
+   "publisher": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers/perplexity",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.3.05"
+   ],
+   "access_method_and_notes": "WEBFETCH. PPL = exp of average negative log-likelihood; lower is better; not well defined for masked LMs; tokenisation affects comparisons. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-090",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "publisher": "Wei et al. (arXiv 2201.11903)",
+   "url": "https://arxiv.org/abs/2201.11903",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.2.06",
+    "S2.A.3.04"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Few exemplars with intermediate steps; gains on arithmetic, commonsense, symbolic tasks; emerges in sufficiently large models. Used for SUPPORTING topic S2.A.2.06 only. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-091",
+   "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+   "publisher": "Zheng et al. (arXiv 2306.05685)",
+   "url": "https://arxiv.org/abs/2306.05685",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.3.06"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Position, verbosity and self-enhancement biases; strong judges >80% agreement with humans. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-092",
+   "title": "Distilling the Knowledge in a Neural Network",
+   "publisher": "Hinton, Vinyals, Dean (arXiv 1503.02531)",
+   "url": "https://arxiv.org/abs/1503.02531",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.05",
+    "S2.A.4.05"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Compress knowledge of a large model/ensemble into a smaller deployable model. Accessed 2026-12-05. | Re-accessed 2026-12-05 for study course M09 v1.1: full PDF via WEBFETCH, section 2 Eq. 1 (softmax with temperature T; higher T gives softer distribution)."
+  },
+  {
+   "source_id": "SRC-093",
+   "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+   "publisher": "Touvron et al. (arXiv 2307.09288)",
+   "url": "https://arxiv.org/abs/2307.09288",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.04",
+    "S2.A.4.01"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Pretrained and chat models from 7B to 70B parameters; released to the community. Licence terms not on the abstract page (see SRC-116). Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-094",
+   "title": "Training language models to follow instructions with human feedback (InstructGPT)",
+   "publisher": "Ouyang et al. (arXiv 2203.02155)",
+   "url": "https://arxiv.org/abs/2203.02155",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.04",
+    "S2.A.1.09"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. SFT on demonstrations then RLHF from rankings; 1.3B InstructGPT preferred over 175B GPT-3. Used in the optional MANAGER_ADJACENT box (S2.A.1.09) and for the model-size caveat in S2.A.1.04. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-095",
+   "title": "Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity",
+   "publisher": "Lu et al. (arXiv 2104.08786)",
+   "url": "https://arxiv.org/abs/2104.08786",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.2.02",
+    "S2.A.2.07",
+    "S2.A.3.04"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Example order swings few-shot performance from near SOTA to near random; good orders do not transfer across models. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-096",
+   "title": "Towards Understanding Sycophancy in Language Models",
+   "publisher": "Sharma et al. (arXiv 2310.13548)",
+   "url": "https://arxiv.org/abs/2310.13548",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.3.04"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Sycophancy = matching user beliefs over truthful ones; likely driven in part by human preference judgements. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-097",
+   "title": "Lost in the Middle: How Language Models Use Long Contexts",
+   "publisher": "Liu et al. (arXiv 2307.03172; TACL)",
+   "url": "https://arxiv.org/abs/2307.03172",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.03",
+    "S2.A.3.04"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Performance drops when relevant information is in the middle of long inputs, including long-context models. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-098",
+   "title": "BLEU: a Method for Automatic Evaluation of Machine Translation",
+   "publisher": "Papineni et al. (ACL 2002)",
+   "url": "https://aclanthology.org/P02-1040.pdf",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.3.05"
+   ],
+   "access_method_and_notes": "Full PDF via WEBFETCH. Modified n-gram precision up to 4-grams, geometric mean, brevity penalty; 0 to 1, higher is closer to references. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-099",
+   "title": "ROUGE: A Package for Automatic Evaluation of Summaries",
+   "publisher": "Lin (ACL Workshop 2004)",
+   "url": "https://aclanthology.org/W04-1013.pdf",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.3.05"
+   ],
+   "access_method_and_notes": "Full PDF via WEBFETCH. Recall-Oriented Understudy for Gisting Evaluation; ROUGE-N n-gram recall vs references; ROUGE-L longest common subsequence. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-100",
+   "title": "Context windows (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.03",
+    "S2.A.3.04"
+   ],
+   "access_method_and_notes": "CURL_HTML. Context window = all text the model can reference incl. the response; working memory, distinct from training corpus; accuracy/recall degrade as tokens grow (context rot); current vs earlier-model overflow behaviour. VERSIONED. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-101",
+   "title": "Messages API: Create a Message (API reference)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/api/messages/create",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.02",
+    "S2.A.1.05",
+    "S2.A.1.07",
+    "S2.A.2.05"
+   ],
+   "access_method_and_notes": "CURL_HTML. max_tokens (model may stop before it), stop_sequences, system prompt (goal or role), messages as alternating user/assistant turns, usage fields. VERSIONED. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-102",
+   "title": "Handling stop reasons (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.07"
+   ],
+   "access_method_and_notes": "CURL_HTML. end_turn, max_tokens, stop_sequence, tool_use, pause_turn, refusal and recommended actions. VERSIONED. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-103",
+   "title": "Streaming messages (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.07"
+   ],
+   "access_method_and_notes": "CURL_HTML. stream=true sends the response incrementally using server-sent events. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-104",
+   "title": "Models overview (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/models/overview",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.08",
+    "S2.A.3.04",
+    "S2.A.4.02",
+    "S2.A.4.06"
+   ],
+   "access_method_and_notes": "CURL_HTML. Per-model context window, max output, reliable knowledge cutoff, training data cutoff, retirement dates. VERSIONED as of 2026-12-05. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-105",
+   "title": "Prompting best practices (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.02",
+    "S2.A.2.02",
+    "S2.A.2.04",
+    "S2.A.2.05"
+   ],
+   "access_method_and_notes": "CURL_HTML. Role in system prompt focuses behaviour and tone; examples relevant, diverse, structured (3-5 suggested); XML tags reduce misinterpretation. Vendor guidance, not a universal standard. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-106",
+   "title": "Reducing latency (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.07",
+    "S2.A.3.07"
+   ],
+   "access_method_and_notes": "CURL_HTML. Baseline latency and TTFT definitions; reduce latency by model choice, trimming prompt/output tokens, streaming. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-107",
+   "title": "Glossary (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/about-claude/glossary",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [
+    "Bridge 0.1",
+    "Bridge 0.7",
+    "Bridge 0.9"
+   ],
+   "cited_in_microtopics": [
+    "S2.A.1.01",
+    "S2.A.1.03",
+    "S2.A.1.05",
+    "S2.A.1.09",
+    "S2.A.3.03",
+    "S2.A.3.07"
+   ],
+   "access_method_and_notes": "CURL_HTML. Definitions of context window, pretraining (next-word prediction on unlabeled corpus; not inherently instruction-following), RLHF, temperature, tokens (chars per token vary by model and language), latency, TTFT. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-108",
+   "title": "Reduce hallucinations (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.3.01",
+    "S2.A.3.02"
+   ],
+   "access_method_and_notes": "CURL_HTML. Allow \"I don't know\"; direct quotes; cite and verify; best-of-N; restrict to provided documents; techniques reduce but do not eliminate hallucinations. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-109",
+   "title": "Define success criteria and build evaluations (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.2.07",
+    "S2.A.3.03",
+    "S2.A.3.05",
+    "S2.A.3.06",
+    "S2.A.4.06"
+   ],
+   "access_method_and_notes": "CURL_HTML. Develop test cases incl. edge cases; held-out evals; code-based (exact/string match), human and LLM-based grading with rubrics. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-110",
+   "title": "Structured outputs (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.2.03"
+   ],
+   "access_method_and_notes": "CURL_HTML. JSON Schema-compliant responses via constrained decoding; required fields and types. VERSIONED. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-111",
+   "title": "Structured model outputs (OpenAI API docs)",
+   "publisher": "OpenAI",
+   "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.2.03"
+   ],
+   "access_method_and_notes": "WEBFETCH. JSON mode and Structured Outputs both give valid JSON; only Structured Outputs ensure schema adherence; still handle refusals, incomplete responses, business rules. VERSIONED. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-112",
+   "title": "Chat Completions: create (API reference)",
+   "publisher": "OpenAI",
+   "url": "https://developers.openai.com/api/reference/python/resources/chat/subresources/completions/methods/create",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.05",
+    "S2.A.1.07",
+    "S2.A.3.03"
+   ],
+   "access_method_and_notes": "WEBFETCH (two passes). temperature 0-2, alter temperature or top_p not both; top_p mass example; frequency/presence penalty -2 to 2 definitions; seed best effort, determinism not guaranteed, system_fingerprint; stop up to 4; usage field names; finish_reason example \"stop\". VERSIONED. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-113",
+   "title": "Chat parameters (Together AI docs)",
+   "publisher": "Together AI",
+   "url": "https://docs.together.ai/docs/inference/chat/parameters",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.05",
+    "S2.A.3.03"
+   ],
+   "access_method_and_notes": "WEBFETCH. top_k (k=1 greedy), top_p smallest set exceeding p, repetition/presence/frequency penalties, seed best-effort. Used as a second, provider-neutral confirmation. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-114",
+   "title": "What is JSON Schema?",
+   "publisher": "JSON Schema project",
+   "url": "https://json-schema.org/overview/what-is-jsonschema",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.2.03"
+   ],
+   "access_method_and_notes": "CURL_HTML. Declarative language for structure and constraints of JSON data; validation requires a validator. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-115",
+   "title": "The Open Source AI Definition 1.0",
+   "publisher": "Open Source Initiative",
+   "url": "https://opensource.org/ai/open-source-ai-definition",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.4.01"
+   ],
+   "access_method_and_notes": "WEBFETCH. Freedoms to use, study, modify, share; preferred form for modification: data information, code, parameters. Published 28 Oct 2024. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-116",
+   "title": "Llama 2 Community License Agreement",
+   "publisher": "Meta",
+   "url": "https://dev.meta.ai/llama/llama2/license",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.4.01",
+    "S2.A.4.03",
+    "S2.A.4.06"
+   ],
+   "access_method_and_notes": "WEBFETCH (redirected from llama.com). 700 million MAU clause requires a separate licence; Acceptable Use Policy incorporated. Illustrates open weights with use restrictions. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-117",
+   "title": "Optimizing LLMs for speed and memory (Transformers docs)",
+   "publisher": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers/llm_tutorial_optimization",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.04",
+    "S2.A.4.03",
+    "S2.A.4.04",
+    "S2.A.4.05"
+   ],
+   "access_method_and_notes": "WEBFETCH. ~4 x X GB (float32) and ~2 x X GB (bf16/fp16) to load X billion parameters; 8-bit and 4-bit measured savings; quantization trades memory against accuracy and sometimes speed. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-118",
+   "title": "Why Language Models Hallucinate",
+   "publisher": "Kalai et al. (arXiv 2509.04664)",
+   "url": "https://arxiv.org/abs/2509.04664",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.3.01",
+    "S2.A.3.02"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Training and evaluation reward guessing over acknowledging uncertainty; abstention should not be penalised. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-119",
+   "title": "Measuring Massive Multitask Language Understanding (MMLU)",
+   "publisher": "Hendrycks et al. (arXiv 2009.03300)",
+   "url": "https://arxiv.org/abs/2009.03300",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.3.06"
+   ],
+   "access_method_and_notes": "Abstract page via WEBFETCH. 57-task multiple-choice benchmark of knowledge and problem solving. Used as a benchmark-awareness example only. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-120",
+   "title": "Storage of Payment System Data (RBI/2017-18/153, DPSS.CO.OD No.2785/06.08.005/2017-2018), 6 Apr 2018",
+   "publisher": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11244",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.4.03",
+    "S2.A.4.06"
+   ],
+   "access_method_and_notes": "WEBFETCH. System providers must store entire payment-system data (full end-to-end transaction details) only in India. Used only as one example of a data-residency rule; not claimed to govern all GenAI use. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-121",
+   "title": "Text generation guide (OpenAI API docs)",
+   "publisher": "OpenAI",
+   "url": "https://developers.openai.com/api/docs/guides/text",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1.1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.02"
+   ],
+   "access_method_and_notes": "WEBFETCH (markdown version of the page). Message roles: developer messages are instructions from the application developer, prioritised ahead of user messages; user messages rank behind them; assistant messages are model output; an instructions parameter gives high-level instructions. The guide does not describe a system role. VERSIONED. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-122",
+   "title": "Use system instructions to steer the behavior of a model",
+   "publisher": "Google (Firebase AI Logic)",
+   "url": "https://firebase.google.com/docs/ai-logic/system-instructions",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1.1",
+   "cited_in_bridge_sections": [],
+   "cited_in_microtopics": [
+    "S2.A.1.02"
+   ],
+   "access_method_and_notes": "WEBFETCH (text version of the page). Gemini systemInstruction acts as a preamble before end-user instructions (persona, output format, rules); supported by Gemini models except TTS models. Used only for the provider name of the instruction level. VERSIONED. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-123",
+   "title": "Neural network models (supervised), user guide section 1.17",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/neural_networks_supervised.html",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1.1",
+   "cited_in_bridge_sections": [
+    "Bridge 0.2",
+    "Bridge 0.3",
+    "Bridge 0.4"
+   ],
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "WEBFETCH. MLP input/hidden/output layers; each hidden neuron = weighted linear sum then non-linear activation; coefs_ and intercepts_ hold weights and biases; trained by backpropagation with gradient-descent updates; cross-entropy loss for classification; softmax output formula. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-124",
+   "title": "Pairwise metrics, affinities and kernels, user guide section 8.8 (cosine similarity)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/metrics.html",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1.1",
+   "cited_in_bridge_sections": [
+    "Bridge 0.8"
+   ],
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "WEBFETCH. Cosine similarity k(x, y) = x y^T / (||x|| ||y||), the cosine of the angle between the vectors. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-125",
+   "title": "Embeddings (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/embeddings",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1.1",
+   "cited_in_bridge_sections": [
+    "Bridge 0.8"
+   ],
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "WEBFETCH (re-checked 2026-12-05). Embeddings are lower-dimensional representations of sparse data. Only this definition is cited. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-126",
+   "title": "Supervised learning (Introduction to Machine Learning)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/intro-to-ml/supervised",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1.1",
+   "cited_in_bridge_sections": [
+    "Bridge 0.1"
+   ],
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "WEBFETCH (re-checked 2026-12-05). Supervised learning uses labeled data to predict outcomes for unseen data; features are the values used to predict the label; the label is the answer; a model is the collection of numbers defining the relationship. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-127",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "publisher": "Devlin et al. (arXiv 1810.04805; NAACL 2019)",
+   "url": "https://arxiv.org/abs/1810.04805",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1.1",
+   "cited_in_bridge_sections": [
+    "Bridge 0.6",
+    "Bridge 0.9"
+   ],
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Bidirectional Encoder Representations from Transformers; pre-trained on unlabeled text conditioning on left and right context; fine-tuned with one additional output layer. Accessed 2026-12-05."
+  },
+  {
+   "source_id": "SRC-128",
+   "title": "Efficient Estimation of Word Representations in Vector Space (Word2Vec)",
+   "publisher": "Mikolov et al. (arXiv 1301.3781)",
+   "url": "https://arxiv.org/abs/1301.3781",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_pilot": true,
+   "added_in": "pilot v1.1",
+   "cited_in_bridge_sections": [
+    "Bridge 0.8"
+   ],
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "Abstract page via WEBFETCH. Continuous vector representations of words learned from large data; quality measured on word-similarity tasks. Accessed 2026-12-05."
+  }
+ ],
+ "counts": {
+  "microtopics": 29,
+  "bridge_sections": 9,
+  "bridge_microtopics_previewed": 10,
+  "items": 51,
+  "sources_cited": 51,
+  "new_sources": 42,
+  "new_sources_v1_1": 8
+ }
+}

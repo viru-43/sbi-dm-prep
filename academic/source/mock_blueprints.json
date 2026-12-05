@@ -1,0 +1,928 @@
+{
+  "version": "1.1.1",
+  "generated": "2026-12-04",
+  "source_ids": [
+    "SRC-001",
+    "SRC-003",
+    "SRC-014",
+    "SRC-027",
+    "SRC-030",
+    "SRC-031",
+    "SRC-033",
+    "SRC-034",
+    "SRC-036"
+  ],
+  "principles": [
+    "FACT: section question counts and marks (15/25, 20/33, 15/25, 10/17) and 60 Q / 100 marks / 75 min are fixed in every full mock.",
+    "ASSUMPTION: within-section allocation is not published. neutral_prior_questions spreads a section evenly over its official bullets; it is a neutral starting prior, not an SBI weightage, and must be labelled so in any UI.",
+    "DESIGN: every full mock touches every subsection; across any 3 consecutive full mocks every official bullet appears at least once.",
+    "DESIGN: all mixes below are configurable defaults, calibrated against external evidence where it exists and marked NO_EVIDENCE where it does not.",
+    "Item schema and blueprints share one options rule: 4 or 5 options; default 5 is PROVISIONAL (H-01) until the Acquaint Yourself booklet for this advertisement is published."
+  ],
+  "global_defaults": {
+    "question_format": "single_correct_mcq",
+    "options_per_question": {
+      "default": 5,
+      "allowed": [
+        4,
+        5
+      ],
+      "status": "PROVISIONAL (H-01)",
+      "evidence": [
+        "5 options: SBI SCO 2021 samples (SRC-003), IBPS 2024 PK sample (SRC-014)",
+        "4 options: NIELIT 2024 / ICERT 2023 / STQC 2021 (SRC-030, SRC-031, SRC-033), ISRO 2023 (SRC-034)"
+      ],
+      "resolve_with": "SBI Acquaint Yourself booklet for CRPD/SCO/2026-27/31 (SRC-002)",
+      "rule": "A mock uses one option count for all its items; items authored with 5 options can be served as 4 by dropping the designated weakest distractor (field drop_if_4)."
+    },
+    "negative_marking": {
+      "value": false,
+      "label": "FACT (SRC-001)"
+    },
+    "marks_mode": "section_uniform_fractional",
+    "marks_mode_note": "Each question = section marks / section questions (1.6667/1.65/1.6667/1.7) so section and paper totals match the notification exactly; display rounded to 2 decimals.",
+    "navigation": "free_within_paper (DESIGN; unconfirmed, H-04)",
+    "calculator": false,
+    "on_screen_timer": true
+  },
+  "classification_mix": {
+    "OFFICIAL_EXPLICIT": ">=0.65",
+    "OFFICIAL_IMPLIED": "<=0.30",
+    "SUPPORTING": "<=0.05",
+    "ENRICHMENT": 0,
+    "MANAGER_ADJACENT": 0,
+    "label": "DESIGN",
+    "note": "v1.1 audit moved 30 micro-topics from EXPLICIT to IMPLIED, so the IMPLIED ceiling rises from 0.25 to 0.30. Supporting material is never promoted into scope."
+  },
+  "banking_scenario_share": {
+    "min": 0.1,
+    "max": 0.2,
+    "label": "DESIGN, NO_EXTERNAL_EVIDENCE",
+    "note": "Lowered from 0.15-0.30. No analysed paper (GATE, NIELIT, ISRO, SBI/IBPS samples) contains banking-scenario PK items. The SBI syllabus names banking only in S2.C.4. Kept as a design target to build applied reasoning; revisit after the first real paper."
+  },
+  "blueprints": [
+    {
+      "id": "BP-PK-FULL",
+      "name": "Full Professional Knowledge mock",
+      "duration_minutes": 75,
+      "questions": 60,
+      "marks": 100,
+      "sections": [
+        {
+          "section_id": "S1",
+          "name": "Programming, Data Science & Machine Learning Fundamentals",
+          "questions": 15,
+          "marks": 25,
+          "subsection_constraints": [
+            {
+              "subsection_id": "S1.A",
+              "name": "Programming Fundamentals",
+              "neutral_prior_questions": 5.0,
+              "min_questions": 1,
+              "max_questions": 8
+            },
+            {
+              "subsection_id": "S1.B",
+              "name": "Data and Database Basics",
+              "neutral_prior_questions": 5.0,
+              "min_questions": 1,
+              "max_questions": 8
+            },
+            {
+              "subsection_id": "S1.C",
+              "name": "Machine Learning and Deep Learning",
+              "neutral_prior_questions": 5.0,
+              "min_questions": 1,
+              "max_questions": 8
+            }
+          ]
+        },
+        {
+          "section_id": "S2",
+          "name": "Generative AI, RAG & Agentic AI Fundamentals",
+          "questions": 20,
+          "marks": 33,
+          "subsection_constraints": [
+            {
+              "subsection_id": "S2.A",
+              "name": "Generative AI and Large Language Models",
+              "neutral_prior_questions": 6.15,
+              "min_questions": 1,
+              "max_questions": 10
+            },
+            {
+              "subsection_id": "S2.B",
+              "name": "Retrieval-Augmented Generation",
+              "neutral_prior_questions": 4.62,
+              "min_questions": 1,
+              "max_questions": 7
+            },
+            {
+              "subsection_id": "S2.C",
+              "name": "Agentic AI",
+              "neutral_prior_questions": 6.15,
+              "min_questions": 1,
+              "max_questions": 10
+            },
+            {
+              "subsection_id": "S2.D",
+              "name": "Responsible AI",
+              "neutral_prior_questions": 3.08,
+              "min_questions": 1,
+              "max_questions": 5
+            }
+          ]
+        },
+        {
+          "section_id": "S3",
+          "name": "Application Development, APIs & Integration Basics",
+          "questions": 15,
+          "marks": 25,
+          "subsection_constraints": [
+            {
+              "subsection_id": "S3.A",
+              "name": "Application Development Fundamentals",
+              "neutral_prior_questions": 5.77,
+              "min_questions": 1,
+              "max_questions": 9
+            },
+            {
+              "subsection_id": "S3.B",
+              "name": "API and Integration Fundamentals",
+              "neutral_prior_questions": 5.77,
+              "min_questions": 1,
+              "max_questions": 9
+            },
+            {
+              "subsection_id": "S3.C",
+              "name": "User Interaction Fundamentals",
+              "neutral_prior_questions": 3.46,
+              "min_questions": 1,
+              "max_questions": 6
+            }
+          ]
+        },
+        {
+          "section_id": "S4",
+          "name": "Security, Testing, Cloud & Deployment Basics",
+          "questions": 10,
+          "marks": 17,
+          "subsection_constraints": [
+            {
+              "subsection_id": "S4.A",
+              "name": "Security Fundamentals",
+              "neutral_prior_questions": 4.17,
+              "min_questions": 1,
+              "max_questions": 7
+            },
+            {
+              "subsection_id": "S4.B",
+              "name": "Software and AI Testing",
+              "neutral_prior_questions": 2.5,
+              "min_questions": 1,
+              "max_questions": 4
+            },
+            {
+              "subsection_id": "S4.C",
+              "name": "Cloud and Deployment",
+              "neutral_prior_questions": 3.33,
+              "min_questions": 1,
+              "max_questions": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BP-FULL-EXAM",
+      "name": "Full exam simulation (GA + PK)",
+      "components": [
+        {
+          "paper": "General Aptitude",
+          "duration_minutes": 45,
+          "tests": [
+            [
+              "Reasoning",
+              15,
+              15
+            ],
+            [
+              "Quantitative Aptitude",
+              15,
+              15
+            ],
+            [
+              "English Language",
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "paper": "Professional Knowledge",
+          "blueprint_ref": "BP-PK-FULL",
+          "duration_minutes": 75
+        }
+      ],
+      "total_minutes": 120,
+      "note": "Paper order and locking are unresolved (U-05); default GA first, configurable."
+    },
+    {
+      "id": "BP-GA-QUAL",
+      "name": "General Aptitude qualifying mock",
+      "duration_minutes": 45,
+      "questions": 50,
+      "marks": 50,
+      "tests": [
+        {
+          "name": "Test of Reasoning",
+          "questions": 15
+        },
+        {
+          "name": "Quantitative Aptitude",
+          "questions": 15
+        },
+        {
+          "name": "English Language",
+          "questions": 20
+        }
+      ],
+      "pass_target": "DESIGN target >= 60% per test; ASSUMPTION: qualifying marks unpublished"
+    },
+    {
+      "id": "BP-SEC-S1",
+      "name": "Sectional mock - Programming, Data Science & Machine Learning Fundamentals",
+      "questions": 15,
+      "marks": 25,
+      "duration_minutes": 19,
+      "subsection_constraints": [
+        {
+          "subsection_id": "S1.A",
+          "name": "Programming Fundamentals",
+          "neutral_prior_questions": 5.0,
+          "min_questions": 1,
+          "max_questions": 8
+        },
+        {
+          "subsection_id": "S1.B",
+          "name": "Data and Database Basics",
+          "neutral_prior_questions": 5.0,
+          "min_questions": 1,
+          "max_questions": 8
+        },
+        {
+          "subsection_id": "S1.C",
+          "name": "Machine Learning and Deep Learning",
+          "neutral_prior_questions": 5.0,
+          "min_questions": 1,
+          "max_questions": 8
+        }
+      ]
+    },
+    {
+      "id": "BP-SEC-S2",
+      "name": "Sectional mock - Generative AI, RAG & Agentic AI Fundamentals",
+      "questions": 20,
+      "marks": 33,
+      "duration_minutes": 25,
+      "subsection_constraints": [
+        {
+          "subsection_id": "S2.A",
+          "name": "Generative AI and Large Language Models",
+          "neutral_prior_questions": 6.15,
+          "min_questions": 1,
+          "max_questions": 10
+        },
+        {
+          "subsection_id": "S2.B",
+          "name": "Retrieval-Augmented Generation",
+          "neutral_prior_questions": 4.62,
+          "min_questions": 1,
+          "max_questions": 7
+        },
+        {
+          "subsection_id": "S2.C",
+          "name": "Agentic AI",
+          "neutral_prior_questions": 6.15,
+          "min_questions": 1,
+          "max_questions": 10
+        },
+        {
+          "subsection_id": "S2.D",
+          "name": "Responsible AI",
+          "neutral_prior_questions": 3.08,
+          "min_questions": 1,
+          "max_questions": 5
+        }
+      ]
+    },
+    {
+      "id": "BP-SEC-S3",
+      "name": "Sectional mock - Application Development, APIs & Integration Basics",
+      "questions": 15,
+      "marks": 25,
+      "duration_minutes": 19,
+      "subsection_constraints": [
+        {
+          "subsection_id": "S3.A",
+          "name": "Application Development Fundamentals",
+          "neutral_prior_questions": 5.77,
+          "min_questions": 1,
+          "max_questions": 9
+        },
+        {
+          "subsection_id": "S3.B",
+          "name": "API and Integration Fundamentals",
+          "neutral_prior_questions": 5.77,
+          "min_questions": 1,
+          "max_questions": 9
+        },
+        {
+          "subsection_id": "S3.C",
+          "name": "User Interaction Fundamentals",
+          "neutral_prior_questions": 3.46,
+          "min_questions": 1,
+          "max_questions": 6
+        }
+      ]
+    },
+    {
+      "id": "BP-SEC-S4",
+      "name": "Sectional mock - Security, Testing, Cloud & Deployment Basics",
+      "questions": 10,
+      "marks": 17,
+      "duration_minutes": 12,
+      "subsection_constraints": [
+        {
+          "subsection_id": "S4.A",
+          "name": "Security Fundamentals",
+          "neutral_prior_questions": 4.17,
+          "min_questions": 1,
+          "max_questions": 7
+        },
+        {
+          "subsection_id": "S4.B",
+          "name": "Software and AI Testing",
+          "neutral_prior_questions": 2.5,
+          "min_questions": 1,
+          "max_questions": 4
+        },
+        {
+          "subsection_id": "S4.C",
+          "name": "Cloud and Deployment",
+          "neutral_prior_questions": 3.33,
+          "min_questions": 1,
+          "max_questions": 5
+        }
+      ]
+    },
+    {
+      "id": "BP-DIAG-1",
+      "name": "Diagnostic Stage 1 - bullet screen",
+      "questions": 50,
+      "duration_minutes": 63,
+      "rule": "Exactly one item per official bullet (50); STANDARD tier, D2-D3; 75 s per item as in the real paper. Learner records confidence (sure / unsure / guess) on each item.",
+      "output": "Per-bullet screening status only: STRONG_SIGNAL (correct, sure, <= 90 s), UNCERTAIN (correct but unsure/guess or > 90 s), WEAK (wrong). Never sets micro-topic mastery.",
+      "dataset": "diagnostic/diagnostic_stage1_v1.json",
+      "scored_for_readiness": false,
+      "item_schema_ref": "bp_diag_1_item_schema (urn:sbi-dm:schema:bp-diag-1-item)"
+    },
+    {
+      "id": "BP-DIAG-2",
+      "name": "Diagnostic Stage 2 - adaptive micro-topic probes",
+      "questions": "adaptive",
+      "duration_minutes": "sessions of 15-20 items (about 20-25 min), spread over days 2-7",
+      "rule": {
+        "WEAK": "probe every P1 (explicit) micro-topic of the bullet plus the top 3 P2 (implied) micro-topics by static priority",
+        "UNCERTAIN": "probe every P1 micro-topic of the bullet plus the top 2 P2 micro-topics",
+        "STRONG_SIGNAL": "probe 2 micro-topics (highest-priority P1 and P2) as a verification sample",
+        "stop_rule": "within a bullet, if 2 consecutive probes are wrong, stop probing it and route the bullet to lessons (it is clearly a gap)"
+      },
+      "output": "Micro-topic evidence that seeds BKT. A micro-topic counts as MASTERED only under revision_rules mastery_model.states (>= 4 attempts incl. >= 1 at D3+); Stage 1 plus 1 probe can never mark mastery.",
+      "scored_for_readiness": false,
+      "expected_load": "Arithmetic: if all 50 bullets were WEAK the probe count would be 197 P1 + 150 capped P2 (about 330); a typical mixed profile is estimated at 120-200 probes, i.e. 6-10 sessions inside the weekday practice blocks."
+    },
+    {
+      "id": "BP-DRILL-15",
+      "name": "Timed micro-drill",
+      "questions": 15,
+      "duration_minutes": 19,
+      "rule": "Adaptive selection from weakest bullets (see revision_rules.json); 75 s per question."
+    },
+    {
+      "id": "BP-SPEED-30",
+      "name": "Speed sprint",
+      "questions": 30,
+      "duration_minutes": 30,
+      "rule": "L1-L2 items only; DESIGN pace 60 s/question to bank time for L3+ items (official average is 75 s/question: FACT 75 min / 60 Q)."
+    },
+    {
+      "id": "BP-BEYOND",
+      "name": "Beyond-syllabus awareness drill",
+      "questions": 15,
+      "duration_minutes": 19,
+      "rule": "ENRICHMENT and MANAGER_ADJACENT micro-topics only; never mixed into readiness score.",
+      "justification": "Official clause: exam may contain questions beyond the purview of the syllabus."
+    }
+  ],
+  "mock_series_plan": {
+    "label": "DESIGN (v1.1.1, reconciled with the 300 min/week weekend mock block)",
+    "weekly_mock_capacity_min": 300,
+    "unit_costs_min": {
+      "full_pk_mock_plus_review": 150,
+      "full_exam_simulation_plus_review": 210,
+      "sectional_mock_plus_review": 45,
+      "diagnostic_stage1_plus_review": 95
+    },
+    "max_full_pk_per_week": 2,
+    "rule": "Mocks and their review must fit inside 300 min/week. A third full mock in a week is allowed only by explicitly moving the 120 min weekend repair block into the mock block, and the plan must show that swap.",
+    "runway_4_weeks": [
+      {
+        "week": 1,
+        "contents": "Diagnostic Stage 1 (95) + 4 sectional mocks (180)",
+        "minutes": 275
+      },
+      {
+        "week": 2,
+        "contents": "1 full PK mock (150) + 3 sectional mocks (135)",
+        "minutes": 285
+      },
+      {
+        "week": 3,
+        "contents": "2 full PK mocks (300)",
+        "minutes": 300
+      },
+      {
+        "week": 4,
+        "contents": "1 full exam simulation GA+PK (210) + 2 sectional mocks (90); last full attempt on day -2",
+        "minutes": 300
+      }
+    ],
+    "runway_4_weeks_totals": {
+      "full_length_pk_attempts": 4,
+      "of_which_full_exam_simulations": 1
+    },
+    "runway_6_weeks": "Weeks 1-2 as weeks 1-2 above; weeks 3-5 two full PK mocks each; week 6 as week 4. Total full-length PK attempts = 1 + 6 + 1 = 8, incl. 1 full exam simulation.",
+    "long_term_target": "10 full PK mocks remains a bank target, not a schedule requirement.",
+    "full_mock_spacing_days": {
+      "minimum": 2
+    }
+  },
+  "label_legend": {
+    "FACT": "Stated in the SBI notification SRC-001; never configurable.",
+    "ASSUMPTION": "Arithmetic or planning prior with no SBI basis; shown to the learner as such.",
+    "DESIGN": "Platform decision; configurable; must be revisited when evidence arrives.",
+    "HYPOTHESIS": "Testable claim about the real exam; see handoff section 8."
+  },
+  "difficulty_mix": {
+    "label": "DESIGN, configurable",
+    "D1": 0.15,
+    "D2": 0.35,
+    "D3": 0.3,
+    "D4": 0.15,
+    "D5": 0.05,
+    "calibration_v11": "Lowered D3 and raised D2 vs v1.0 (0.30/0.35). Evidence: closest-format exams are L2-dominant: NIELIT-family 124/209 L2 (59%), ISRO 2023 51/74 L2 (69%) (external_question_analysis.csv, auto_cognitive_level). D4-D5 retained for rank-1 stretch.",
+    "scale": "D1 recall, D2 single-step understanding, D3 two-step application, D4 multi-step or close distractors, D5 GATE-2-mark-like depth",
+    "note_v111": "D-levels are author intent checked by review, not cohort-calibrated difficulty."
+  },
+  "cognitive_mix": {
+    "label": "DESIGN, configurable",
+    "L1_remember": 0.15,
+    "L2_understand": 0.4,
+    "L3_apply": 0.3,
+    "L4_analyse": 0.12,
+    "L5_evaluate": 0.03,
+    "calibration_v11": "Auto-classified external items: NIELIT-family L1 7%, L2 59%, L3 33%; ISRO L1 3%, L2 69%, L3 28%; GATE DA L3 45%. SBI 2026 has no paper yet, so the mix sits between NIELIT/ISRO and GATE.",
+    "per_item_rule": "An item may not exceed the max_cognitive_level of its micro-topic (microtopics.csv)."
+  },
+  "format_mix": {
+    "label": "DESIGN",
+    "single_correct_mcq": 1.0,
+    "note": "SRC-001 gives no item types. GATE MSQ/NAT items are converted to single-correct MCQ before use (see qbank_tier_sourcing)."
+  },
+  "rotation": {
+    "label": "DESIGN",
+    "rule": "An item is not reused in another full mock for 21 days; no more than 20% of a full mock may be items seen before."
+  },
+  "qbank_tier_sourcing": {
+    "label": "DESIGN, derived from research_findings.md section 4",
+    "FOUNDATION": {
+      "use": "warm-up, diagnostics, D1-D2",
+      "reference_sources": [
+        "SBI SCO 2021 samples SRC-003",
+        "IBPS 2024 sample SRC-014",
+        "NIELIT-family L1 direct items"
+      ]
+    },
+    "STANDARD": {
+      "use": "core SBI-level, D2-D3",
+      "reference_sources": [
+        "NIELIT-family and ISRO 2023 L2 DIRECT_CONCEPT items"
+      ],
+      "note": "NIELIT/ISRO are strong potential format comparators, but their similarity to SBI DM is PROVISIONAL: SBI has not published the DM question format (H-13)."
+    },
+    "CHALLENGING": {
+      "use": "upper SBI-level, D3-D4",
+      "reference_sources": [
+        "NIELIT-family and ISRO L3 DIRECT_CONCEPT items",
+        "GATE DA 1-mark MCQ DIRECT_CONCEPT items"
+      ]
+    },
+    "STRETCH": {
+      "use": "rank-1 depth, D4-D5; max 10% of a full mock",
+      "reference_sources": [
+        "GATE DA 2-mark / MSQ / NAT DIRECT_CONCEPT items, converted to single-correct 4/5-option MCQ, computation reduced to no-calculator level"
+      ]
+    },
+    "PREREQUISITE_PRACTICE": {
+      "use": "repair drills only; never in full mocks"
+    },
+    "EXCLUDE": {
+      "use": "never (OS, COA, TOC, compilers, digital logic, calculus, etc.)"
+    },
+    "rule": "External items are reference patterns. Authored items must be original; no external item is copied verbatim into the bank."
+  },
+  "item_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "required": [
+      "item_id",
+      "microtopic_id",
+      "bullet_id",
+      "section_id",
+      "stem",
+      "options",
+      "answer_index",
+      "difficulty",
+      "cognitive_level",
+      "qbank_tier",
+      "classification",
+      "source_basis",
+      "status",
+      "reference_source_ids",
+      "explanation"
+    ],
+    "properties": {
+      "item_id": {
+        "type": "string",
+        "pattern": "^IT-[0-9]{5}$"
+      },
+      "microtopic_id": {
+        "type": "string",
+        "pattern": "^S[1-4]\\.[A-D]\\.[0-9]+\\.[0-9]{2}$"
+      },
+      "bullet_id": {
+        "type": "string"
+      },
+      "section_id": {
+        "enum": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "stem": {
+        "type": "string",
+        "minLength": 10
+      },
+      "options": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 5,
+        "items": {
+          "type": "string"
+        }
+      },
+      "answer_index": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 4
+      },
+      "drop_if_4": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Index of the distractor to drop when served as 4-option; required if options has 5 items"
+      },
+      "difficulty": {
+        "enum": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5"
+        ]
+      },
+      "cognitive_level": {
+        "enum": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+        ]
+      },
+      "qbank_tier": {
+        "enum": [
+          "FOUNDATION",
+          "STANDARD",
+          "CHALLENGING",
+          "STRETCH",
+          "PREREQUISITE_PRACTICE"
+        ]
+      },
+      "classification": {
+        "enum": [
+          "OFFICIAL_EXPLICIT",
+          "OFFICIAL_IMPLIED",
+          "SUPPORTING",
+          "ENRICHMENT",
+          "MANAGER_ADJACENT"
+        ]
+      },
+      "banking_context": {
+        "type": "boolean"
+      },
+      "source_basis": {
+        "enum": [
+          "ORIGINAL",
+          "PATTERN_FROM_EXTERNAL"
+        ]
+      },
+      "ext_pattern_record_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^(GATE20(24|25|26)|NIELIT2024|ICERT2023|STQC2021|ISRO2023)-Q[0-9]{3}$|^SAMPLE-0[1-3]$"
+        },
+        "description": "Traceability: record_id values in external_question_analysis.csv that inspired the pattern"
+      },
+      "ext_source_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^SRC-[0-9]{3}$"
+        }
+      },
+      "explanation": {
+        "type": "string",
+        "minLength": 1
+      },
+      "reference_source_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^SRC-[0-9]{3}$"
+        },
+        "description": "Sources that verify the keyed answer. Each must resolve to a source_register.csv entry whose access_status starts with ACCESSED.",
+        "minItems": 1
+      },
+      "distractor_rationales": {
+        "type": "object",
+        "patternProperties": {
+          "^[0-4]$": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "description": "Author explanation for each wrong option, keyed by its 5-option index (as a string)."
+      },
+      "four_option_variant": {
+        "type": "object",
+        "required": [
+          "options",
+          "answer_index",
+          "derived_from",
+          "shuffle_seed"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "options": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "answer_index": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "derived_from": {
+            "type": "string"
+          },
+          "shuffle_seed": {
+            "type": "string"
+          }
+        },
+        "description": "Precomputed 4-option form: options minus options[drop_if_4], shuffled with shuffle_seed, answer_index recalculated. Pipeline check: four_option_variant.options[answer_index] == options[answer_index] of the 5-option item, and options[drop_if_4] is absent."
+      },
+      "standards_detail_flag": {
+        "type": "boolean",
+        "description": "True when the item tests recall of an exact clause or threshold in a named standard rather than general understanding. Screening rule: a miss on a flagged item alone gives UNCERTAIN, not WEAK, for its bullet."
+      },
+      "standards_detail_note": {
+        "type": "string",
+        "minLength": 10,
+        "description": "Names the exact standard detail tested. Required when standards_detail_flag is true."
+      },
+      "stage": {
+        "type": "string",
+        "description": "Blueprint the item was written for, e.g. BP-DIAG-1."
+      },
+      "status": {
+        "enum": [
+          "DRAFT_FOR_REVIEW",
+          "REVISE",
+          "APPROVED",
+          "RETIRED"
+        ],
+        "description": "Required review status. Only the exact value APPROVED may be served in an assessment (see assessment_serving_schema). A missing or unknown status fails this schema."
+      },
+      "as_of_date": {
+        "type": "string",
+        "format": "date"
+      },
+      "author": {
+        "type": "string"
+      },
+      "reviewer": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "source_basis": {
+              "const": "PATTERN_FROM_EXTERNAL"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "ext_pattern_record_ids",
+            "ext_source_ids"
+          ]
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "options": {
+              "minItems": 5
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "drop_if_4",
+            "four_option_variant"
+          ]
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "standards_detail_flag": {
+              "const": true
+            }
+          },
+          "required": [
+            "standards_detail_flag"
+          ]
+        },
+        "then": {
+          "required": [
+            "standards_detail_note"
+          ]
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "stage": {
+              "const": "BP-DIAG-1"
+            }
+          },
+          "required": [
+            "stage"
+          ]
+        },
+        "then": {
+          "required": [
+            "as_of_date",
+            "author",
+            "reviewer"
+          ]
+        }
+      }
+    ],
+    "compatibility_note": "answer_index must be < len(options) and != drop_if_4; validated by the content pipeline. Every blueprint draws only items valid under this schema. This schema includes the diagnostic v1.2-draft overlay (see schema_overlay_diagnostic_v1_2_draft); the underlying academic package version remains 1.1.1.",
+    "$id": "urn:sbi-dm:schema:item"
+  },
+  "bank_targets": {
+    "label": "DESIGN. Scalable targets, not blockers to starting preparation.",
+    "mvp_initial": {
+      "items": 400,
+      "rule": "Stage 1: 50 items (1 per bullet). Stage 2: >= 1 probe item per P1 micro-topic (197) plus top P2 probes. Remaining items are practice spread across FOUNDATION/STANDARD/CHALLENGING. Total about 400.",
+      "full_pk_mocks": 2,
+      "diagnostic": 1,
+      "rationale": "Enough for diagnostic + first two full mocks + targeted drills in the short runway before a Dec 2026/Jan 2027 test."
+    },
+    "phase_2": {
+      "items": 900,
+      "full_pk_mocks": 5
+    },
+    "long_term": {
+      "items": "1735+",
+      "full_pk_mocks": 10,
+      "rule": "ceil(est_learning_minutes / 4) items per micro-topic, as in v1.0"
+    }
+  },
+  "diagnostic_policy": {
+    "label": "DESIGN (v1.1.1, per Virendra audit item 2)",
+    "principle": "One question per bullet screens; it does not establish mastery of the bullet or of any micro-topic. Mastery is inferred only at micro-topic level from repeated evidence.",
+    "stage1_to_prior": {
+      "STRONG_SIGNAL": "micro-topic p_init raised from 0.25 to 0.40 for that bullet (still LEARNING state)",
+      "UNCERTAIN": "p_init stays 0.25",
+      "WEAK": "p_init lowered to 0.15"
+    },
+    "standards_detail_rule": "DESIGN (diagnostic v1.2-draft): an item with standards_detail_flag true tests recall of an exact standard detail. A miss on that item alone marks its bullet UNCERTAIN, not WEAK; Stage 2 probes the general concept."
+  },
+  "bp_diag_1_item_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "urn:sbi-dm:schema:bp-diag-1-item",
+    "description": "Profile for every BP-DIAG-1 item: item_schema plus stage (exactly BP-DIAG-1), as_of_date, author and reviewer (reviewer may be null until a human reviews it).",
+    "allOf": [
+      {
+        "$ref": "urn:sbi-dm:schema:item"
+      }
+    ],
+    "required": [
+      "stage",
+      "as_of_date",
+      "author",
+      "reviewer"
+    ],
+    "properties": {
+      "stage": {
+        "const": "BP-DIAG-1"
+      },
+      "reviewer": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    }
+  },
+  "assessment_serving_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "urn:sbi-dm:schema:assessment-serving-item",
+    "description": "Gate applied by the application before any item is served in an assessment (mock, drill, section test or diagnostic run). An item is servable only if it validates here.",
+    "allOf": [
+      {
+        "$ref": "urn:sbi-dm:schema:item"
+      }
+    ],
+    "required": [
+      "status"
+    ],
+    "properties": {
+      "status": {
+        "const": "APPROVED"
+      }
+    }
+  },
+  "schema_overlay_diagnostic_v1_2_draft": {
+    "label": "DESIGN overlay (diagnostic v1.2-draft, 4-5 Dec 2026). Not part of the approved v1.1.1 academic package; pending review with the diagnostic.",
+    "base_package_version": "1.1.1",
+    "overlay_version": "diagnostic-1.2-draft",
+    "status": "DRAFT_FOR_REVIEW",
+    "touches": [
+      "item_schema",
+      "bp_diag_1_item_schema",
+      "assessment_serving_schema",
+      "blueprints[BP-DIAG-1].item_schema_ref",
+      "diagnostic_policy.standards_detail_rule"
+    ],
+    "changes": [
+      "item_schema declares four_option_variant, standards_detail_flag, standards_detail_note, distractor_rationales, stage, status, as_of_date, author, reviewer.",
+      "item_schema requires status, reference_source_ids (at least 1) and explanation; a 5-option item requires drop_if_4 and four_option_variant; a flagged item requires standards_detail_note; stage BP-DIAG-1 requires as_of_date, author, reviewer.",
+      "bp_diag_1_item_schema: every BP-DIAG-1 item must carry stage = BP-DIAG-1, as_of_date, author and reviewer (null allowed).",
+      "assessment_serving_schema: serving gate, status must be exactly APPROVED.",
+      "diagnostic_policy.standards_detail_rule: a miss on a standards-detail item alone gives UNCERTAIN, not WEAK."
+    ],
+    "serving_rule": "The application serves an item in any assessment only if it validates against assessment_serving_schema: it must pass item_schema and have status exactly \"APPROVED\". A missing status fails item_schema; an unknown status fails the status enum; DRAFT_FOR_REVIEW, REVISE and RETIRED are never served. Reject, do not default, when status is absent.",
+    "validation_note": "The three schemas reference each other by $id (urn:sbi-dm:schema:*). Register item_schema under its $id before validating against the profile or the serving gate."
+  }
+}

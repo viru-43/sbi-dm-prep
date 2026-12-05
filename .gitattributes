@@ -1,0 +1,5 @@
+# Read-only inputs must stay byte-exact so content-manifest.json hashes keep matching.
+# Disable all line-ending conversion for them, whatever core.autocrlf is set to.
+academic/** -text
+study-course/** -text
+content-manifest.json -text

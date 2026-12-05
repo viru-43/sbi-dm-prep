@@ -1,0 +1,1568 @@
+{
+ "dataset": "SBI DM study course - Module M09 pilot practice questions (learner-facing)",
+ "version": "pilot-v1.1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "pilot_answer_key.md (separate file). Author records with keys: _build/pilot_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision_rules.json).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M09-U1",
+   "title": "Unit 1: LLM concepts, prompts, context windows, parameters and model responses",
+   "official_bullet_id": "S2.A.1",
+   "module_id": "M09",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8"
+   ],
+   "item_count": 15,
+   "suggested_time_minutes": 19,
+   "items": [
+    {
+     "item_id": "IT-10001",
+     "position": 1,
+     "microtopic_id": "S2.A.1.04",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the phrase \"a 70B model\", what does \"70B\" refer to?",
+     "options": [
+      "A context window that can hold about 70 billion tokens",
+      "A vocabulary of about 70 billion distinct tokens it can produce",
+      "A training corpus of about 70 billion separate documents",
+      "About 70 billion requests the model can serve per day",
+      "About 70 billion learned weights and biases"
+     ],
+     "options_4": [
+      "A vocabulary of about 70 billion distinct tokens it can produce",
+      "A training corpus of about 70 billion separate documents",
+      "About 70 billion learned weights and biases",
+      "A context window that can hold about 70 billion tokens"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10002",
+     "position": 2,
+     "microtopic_id": "S2.A.1.02",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In chat-style LLM APIs, which kind of input does the application developer normally use to set the assistant's role, rules and tone for the whole conversation? (Field names differ by provider, for example Anthropic's separate system parameter or OpenAI's developer messages.)",
+     "options": [
+      "The stop-sequence parameter of the request",
+      "A user message sent with each request",
+      "An assistant message from earlier turns",
+      "The max-tokens parameter",
+      "System- or developer-level instructions"
+     ],
+     "options_4": [
+      "An assistant message from earlier turns",
+      "A user message sent with each request",
+      "The stop-sequence parameter of the request",
+      "System- or developer-level instructions"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10003",
+     "position": 3,
+     "microtopic_id": "S2.A.1.07",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Streaming an LLM response with server-sent events mainly improves which of these?",
+     "options": [
+      "The maximum size of the context window",
+      "The model's knowledge cut-off date",
+      "The factual accuracy of the final answer",
+      "How soon the user sees the first words",
+      "The total number of input and output tokens billed"
+     ],
+     "options_4": [
+      "How soon the user sees the first words",
+      "The maximum size of the context window",
+      "The factual accuracy of the final answer",
+      "The total number of input and output tokens billed"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10004",
+     "position": 4,
+     "microtopic_id": "S2.A.1.01",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is a language model trained to do in its pre-training stage?",
+     "options": [
+      "Translating sentences using aligned pairs of sentences written in two languages",
+      "Classifying documents into categories that human annotators have labelled in advance",
+      "Predicting the next token from the preceding text in a large unlabeled corpus",
+      "Retrieving the most similar documents from a vector index for each query",
+      "Compressing articles into summaries written by editors"
+     ],
+     "options_4": [
+      "Classifying documents into categories that human annotators have labelled in advance",
+      "Translating sentences using aligned pairs of sentences written in two languages",
+      "Predicting the next token from the preceding text in a large unlabeled corpus",
+      "Retrieving the most similar documents from a vector index for each query"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10005",
+     "position": 5,
+     "microtopic_id": "S2.A.1.02",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A chatbot built on a chat API \"remembers\" what the customer said three turns earlier. How is this normally achieved?",
+     "options": [
+      "The model stores the conversation inside its knowledge cut-off for later turns",
+      "The model rewrites its own system prompt after every turn to include new facts",
+      "The model updates its internal weights after every turn of the conversation",
+      "Streaming keeps the previous answer stored inside the model",
+      "The application re-sends the earlier messages with each new request"
+     ],
+     "options_4": [
+      "The model stores the conversation inside its knowledge cut-off for later turns",
+      "The model rewrites its own system prompt after every turn to include new facts",
+      "The model updates its internal weights after every turn of the conversation",
+      "The application re-sends the earlier messages with each new request"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10006",
+     "position": 6,
+     "microtopic_id": "S2.A.1.05",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "In the OpenAI Chat Completions API, which statement correctly distinguishes frequency_penalty from presence_penalty?",
+     "options": [
+      "Both are alternative names for temperature, used by different providers for the same randomness control",
+      "Presence penalty scales with how often a token has appeared; frequency penalty applies once it has appeared at all",
+      "Frequency penalty scales with how often a token has appeared; presence penalty applies once it has appeared at all",
+      "Frequency penalty applies only to the prompt; presence penalty applies only to the system message",
+      "Frequency penalty caps the number of output tokens, while presence penalty decides which stop sequence ends the output"
+     ],
+     "options_4": [
+      "Frequency penalty caps the number of output tokens, while presence penalty decides which stop sequence ends the output",
+      "Frequency penalty scales with how often a token has appeared; presence penalty applies once it has appeared at all",
+      "Presence penalty scales with how often a token has appeared; frequency penalty applies once it has appeared at all",
+      "Both are alternative names for temperature, used by different providers for the same randomness control"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10007",
+     "position": 7,
+     "microtopic_id": "S2.A.1.08",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A model whose training data ends in March is asked in October about a regulation issued in July. No documents are supplied in the prompt. What is the most likely result?",
+     "options": [
+      "It may give an outdated or invented answer, since July is after its cut-off",
+      "It answers correctly only if the temperature is set to 0",
+      "It answers correctly, because the context window automatically covers recent months",
+      "It answers correctly, because deployed models keep learning from user conversations",
+      "It refuses automatically, because it detects that the question is about a recent date"
+     ],
+     "options_4": [
+      "It may give an outdated or invented answer, since July is after its cut-off",
+      "It answers correctly, because deployed models keep learning from user conversations",
+      "It answers correctly, because the context window automatically covers recent months",
+      "It refuses automatically, because it detects that the question is about a recent date"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10008",
+     "position": 8,
+     "microtopic_id": "S2.A.1.05",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A bank wants its FAQ assistant to give consistent, conservative answers with little variation in wording. Assuming the model exposes the setting, which change best supports this?",
+     "options": [
+      "Raise the presence penalty",
+      "Lower the temperature",
+      "Raise the temperature",
+      "Increase the max-tokens limit",
+      "Raise top-p to 1.0"
+     ],
+     "options_4": [
+      "Raise top-p to 1.0",
+      "Raise the presence penalty",
+      "Raise the temperature",
+      "Lower the temperature"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10009",
+     "position": 9,
+     "microtopic_id": "S2.A.1.07",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A KYC field-extraction call returns JSON that is cut off mid-object, and the stop reason shows the output token limit was reached. What is the most appropriate first fix?",
+     "options": [
+      "Add a stop sequence at the end of the expected JSON object",
+      "Raise the max-tokens limit and run it again",
+      "Switch to a model with an earlier knowledge cut-off",
+      "Raise the temperature so that the model writes faster",
+      "Enable streaming so that the full object arrives in chunks"
+     ],
+     "options_4": [
+      "Raise the temperature so that the model writes faster",
+      "Enable streaming so that the full object arrives in chunks",
+      "Add a stop sequence at the end of the expected JSON object",
+      "Raise the max-tokens limit and run it again"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10010",
+     "position": 10,
+     "microtopic_id": "S2.A.1.01",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Given the prompt \"The cheque was\", a model assigns \" returned\" 0.45, \" cleared\" 0.40 and \" lost\" 0.15, and greedy decoding outputs \" returned\". What input does the model use to predict the following token?",
+     "options": [
+      "The prompt followed by \" returned\"",
+      "The original prompt only, because each token is predicted independently",
+      "The prompt followed by all three candidate tokens",
+      "The token \" returned\" only, with the prompt discarded",
+      "A similar prompt retrieved from its training data"
+     ],
+     "options_4": [
+      "The prompt followed by \" returned\"",
+      "The prompt followed by all three candidate tokens",
+      "The original prompt only, because each token is predicted independently",
+      "The token \" returned\" only, with the prompt discarded"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10011",
+     "position": 11,
+     "microtopic_id": "S2.A.1.04",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Roughly how much GPU memory is needed just to load the weights of a 13-billion-parameter model stored in 16-bit (2-byte) precision?",
+     "options": [
+      "About 52 GB",
+      "About 2.6 GB",
+      "About 6.5 GB",
+      "About 26 GB",
+      "About 13 GB"
+     ],
+     "options_4": [
+      "About 52 GB",
+      "About 13 GB",
+      "About 26 GB",
+      "About 6.5 GB"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10012",
+     "position": 12,
+     "microtopic_id": "S2.A.1.03",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A model has a 16,000-token context window. A request has 9,500 input tokens and asks for up to 8,000 output tokens. Which single change makes the request fit?",
+     "options": [
+      "Enable streaming",
+      "Reduce the maximum output to 7,000 tokens",
+      "Shorten the system prompt by 500 tokens",
+      "Lower the temperature to 0.2",
+      "Reduce the maximum output to 6,000 tokens"
+     ],
+     "options_4": [
+      "Reduce the maximum output to 6,000 tokens",
+      "Shorten the system prompt by 500 tokens",
+      "Reduce the maximum output to 7,000 tokens",
+      "Lower the temperature to 0.2"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10013",
+     "position": 13,
+     "microtopic_id": "S2.A.1.06",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "First-token probabilities: \"Dear\" 0.6, \"Hello\" 0.4. After \"Dear\", the best second token has probability 0.3; after \"Hello\", 0.8. Which two-token sequence does greedy decoding produce, and is it the most probable one?",
+     "options": [
+      "\"Hello …\" (0.32); no, \"Dear …\" is more probable",
+      "\"Dear …\" (0.18); no, \"Hello …\" (0.32) is more probable",
+      "\"Dear …\" (0.18); yes, it is the most probable",
+      "Greedy compares whole sequences, so it outputs the 0.32 sequence",
+      "\"Hello …\" (0.32); yes, it is the most probable"
+     ],
+     "options_4": [
+      "\"Hello …\" (0.32); no, \"Dear …\" is more probable",
+      "\"Dear …\" (0.18); no, \"Hello …\" (0.32) is more probable",
+      "\"Dear …\" (0.18); yes, it is the most probable",
+      "\"Hello …\" (0.32); yes, it is the most probable"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10014",
+     "position": 14,
+     "microtopic_id": "S2.A.1.05",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Next-token probabilities are A 0.40, B 0.30, C 0.15, D 0.10 and E 0.05. With top-p (nucleus) sampling at p = 0.8, which tokens remain candidates?",
+     "options": [
+      "A, B, C and D",
+      "A, B and C",
+      "All five tokens",
+      "A and B",
+      "A only"
+     ],
+     "options_4": [
+      "A and B",
+      "A, B, C and D",
+      "A only",
+      "A, B and C"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10015",
+     "position": 15,
+     "microtopic_id": "S2.A.1.03",
+     "bullet_id": "S2.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank's policy assistant normally receives 5 retrieved text chunks per question. To \"be safe\", the team raises this to 40. Answers become slower and costlier, and sometimes miss a key clause that is present among the chunks. What best explains this?",
+     "options": [
+      "Longer inputs cost more, take longer, and are used less reliably, especially mid-context",
+      "Large requests disable streaming, which reduces accuracy",
+      "Adding chunks pushed the model's knowledge cut-off to an earlier date, so newer clauses are ignored",
+      "The context window overflowed, so the model quietly retrained itself on the extra chunks before answering",
+      "A larger context automatically raises the temperature, which makes the model skip clauses at random"
+     ],
+     "options_4": [
+      "Longer inputs cost more, take longer, and are used less reliably, especially mid-context",
+      "A larger context automatically raises the temperature, which makes the model skip clauses at random",
+      "Adding chunks pushed the model's knowledge cut-off to an earlier date, so newer clauses are ignored",
+      "The context window overflowed, so the model quietly retrained itself on the extra chunks before answering"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M09-U2",
+   "title": "Unit 2: Prompt-engineering basics",
+   "official_bullet_id": "S2.A.2",
+   "module_id": "M09",
+   "lessons_required": [
+    "Lesson 2.1",
+    "Lesson 2.2",
+    "Lesson 2.3",
+    "Lesson 2.4",
+    "Lesson 2.5",
+    "Lesson 2.6",
+    "Lesson 2.7"
+   ],
+   "item_count": 10,
+   "suggested_time_minutes": 12,
+   "items": [
+    {
+     "item_id": "IT-10016",
+     "position": 1,
+     "microtopic_id": "S2.A.2.04",
+     "bullet_id": "S2.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which prompt component tells the model what shape its answer should take, for example \"Reply with the category name only\"?",
+     "options": [
+      "Output format",
+      "Input data",
+      "Delimiter",
+      "Context",
+      "Temperature"
+     ],
+     "options_4": [
+      "Input data",
+      "Delimiter",
+      "Output format",
+      "Context"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10017",
+     "position": 2,
+     "microtopic_id": "S2.A.2.01",
+     "bullet_id": "S2.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A prompt contains only the instruction \"Translate the following sentence into Hindi\" and the sentence, with no examples. Which technique is this?",
+     "options": [
+      "Few-shot prompting",
+      "Chain-of-thought prompting",
+      "Fine-tuning",
+      "Zero-shot prompting",
+      "Retrieval-augmented generation"
+     ],
+     "options_4": [
+      "Chain-of-thought prompting",
+      "Zero-shot prompting",
+      "Few-shot prompting",
+      "Fine-tuning"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10018",
+     "position": 3,
+     "microtopic_id": "S2.A.2.06",
+     "bullet_id": "S2.A.2",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Including worked examples that show step-by-step reasoning, so that the model writes intermediate steps before its final answer, is called:",
+     "options": [
+      "Knowledge distillation",
+      "Zero-shot prompting",
+      "Beam search",
+      "Chain-of-thought prompting",
+      "Quantization"
+     ],
+     "options_4": [
+      "Beam search",
+      "Zero-shot prompting",
+      "Knowledge distillation",
+      "Chain-of-thought prompting"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 2.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10019",
+     "position": 4,
+     "microtopic_id": "S2.A.2.04",
+     "bullet_id": "S2.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Why are tags such as <complaint> ... </complaint> often placed around customer text inside a prompt?",
+     "options": [
+      "To encrypt the customer text so that the model provider cannot read or store it",
+      "To reduce the token count of the customer text to zero",
+      "To change the model's knowledge cut-off",
+      "To guarantee that instructions hidden in the customer text can never affect the model",
+      "To mark where each part of the prompt starts and ends, reducing misreading"
+     ],
+     "options_4": [
+      "To guarantee that instructions hidden in the customer text can never affect the model",
+      "To mark where each part of the prompt starts and ends, reducing misreading",
+      "To encrypt the customer text so that the model provider cannot read or store it",
+      "To reduce the token count of the customer text to zero"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10020",
+     "position": 5,
+     "microtopic_id": "S2.A.2.05",
+     "bullet_id": "S2.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A developer adds \"You are a credit officer explaining loan terms to first-time borrowers in plain language\" to the system prompt. What is the main expected effect?",
+     "options": [
+      "Answers are focused and phrased for that audience; no new facts are learned",
+      "The model's weights are fine-tuned for credit tasks for the rest of the conversation",
+      "The model gains up-to-date knowledge of the bank's current loan products and interest rates",
+      "Hallucinations on credit questions are eliminated because the model now acts as an expert",
+      "The context window doubles in size"
+     ],
+     "options_4": [
+      "The model gains up-to-date knowledge of the bank's current loan products and interest rates",
+      "The model's weights are fine-tuned for credit tasks for the rest of the conversation",
+      "Hallucinations on credit questions are eliminated because the model now acts as an expert",
+      "Answers are focused and phrased for that audience; no new facts are learned"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10021",
+     "position": 6,
+     "microtopic_id": "S2.A.2.02",
+     "bullet_id": "S2.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which statement about few-shot prompting is correct?",
+     "options": [
+      "It works only with open-weight models, because API models cannot read examples",
+      "It removes the need to describe the task at all",
+      "The model's weights are updated with the examples before it answers the new input",
+      "Examples are given in the prompt and the weights are not changed",
+      "It needs at least 1,000 labelled examples to work reliably on a classification task"
+     ],
+     "options_4": [
+      "It works only with open-weight models, because API models cannot read examples",
+      "The model's weights are updated with the examples before it answers the new input",
+      "It needs at least 1,000 labelled examples to work reliably on a classification task",
+      "Examples are given in the prompt and the weights are not changed"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10022",
+     "position": 7,
+     "microtopic_id": "S2.A.2.03",
+     "bullet_id": "S2.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What is the key difference between a \"JSON mode\" setting and schema-constrained structured output?",
+     "options": [
+      "JSON mode gives valid JSON; schema-constrained output also enforces your fields and types",
+      "JSON mode works only when the input is XML, while schema-constrained output works only with plain text",
+      "There is no real difference, because both settings simply lower the temperature to make output tidy",
+      "Schema-constrained output removes the need for any error handling",
+      "JSON mode guarantees the values are correct; schema-constrained output only guarantees valid syntax"
+     ],
+     "options_4": [
+      "JSON mode works only when the input is XML, while schema-constrained output works only with plain text",
+      "JSON mode gives valid JSON; schema-constrained output also enforces your fields and types",
+      "JSON mode guarantees the values are correct; schema-constrained output only guarantees valid syntax",
+      "There is no real difference, because both settings simply lower the temperature to make output tidy"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10023",
+     "position": 8,
+     "microtopic_id": "S2.A.2.07",
+     "bullet_id": "S2.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Why should a production prompt template be versioned and re-tested whenever it changes?",
+     "options": [
+      "Regulations require every production prompt to be written in XML with a version tag",
+      "Versioning automatically updates the knowledge cut-off",
+      "Small edits, even reordering examples, can change results, so each version must be tested and traceable",
+      "A versioned prompt cannot hallucinate because its wording has been approved",
+      "Versioning lowers the price charged per token because providers discount repeated prompts"
+     ],
+     "options_4": [
+      "Small edits, even reordering examples, can change results, so each version must be tested and traceable",
+      "A versioned prompt cannot hallucinate because its wording has been approved",
+      "Versioning lowers the price charged per token because providers discount repeated prompts",
+      "Regulations require every production prompt to be written in XML with a version tag"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10024",
+     "position": 9,
+     "microtopic_id": "S2.A.2.03",
+     "bullet_id": "S2.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A model returns schema-valid JSON for a KYC form, but the PAN value in it does not match the uploaded document. What does this show?",
+     "options": [
+      "Schema validation checks structure and types, not truth, so a separate check is needed",
+      "The temperature must be raised so that the model reconsiders the values it extracted",
+      "JSON mode must be switched off for KYC documents so that the model reads the image more carefully",
+      "The model's context window was exceeded",
+      "The schema must be wrong, because output that passes schema validation is always factually correct"
+     ],
+     "options_4": [
+      "The temperature must be raised so that the model reconsiders the values it extracted",
+      "The schema must be wrong, because output that passes schema validation is always factually correct",
+      "JSON mode must be switched off for KYC documents so that the model reads the image more carefully",
+      "Schema validation checks structure and types, not truth, so a separate check is needed"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10025",
+     "position": 10,
+     "microtopic_id": "S2.A.2.02",
+     "bullet_id": "S2.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A complaint classifier uses five examples in its prompt: four \"Card\" complaints followed by one \"Loan\" complaint. In testing it labels most new complaints \"Card\", including ATM and net-banking complaints. What is the most likely cause and best first fix?",
+     "options": [
+      "The knowledge cut-off is too old; retrain the model on complaints received this year",
+      "Grouped, unbalanced examples bias the labels; balance and mix them, then re-test",
+      "The temperature is too low; raise it to 1.5 so that the other labels have a chance to appear",
+      "Few-shot prompting cannot classify text; use zero-shot only",
+      "The context window is too small for five examples; switch to the largest available model"
+     ],
+     "options_4": [
+      "Grouped, unbalanced examples bias the labels; balance and mix them, then re-test",
+      "The knowledge cut-off is too old; retrain the model on complaints received this year",
+      "The context window is too small for five examples; switch to the largest available model",
+      "The temperature is too low; raise it to 1.5 so that the other labels have a chance to appear"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M09-U3",
+   "title": "Unit 3: Hallucination, non-determinism, limitations and evaluation",
+   "official_bullet_id": "S2.A.3",
+   "module_id": "M09",
+   "lessons_required": [
+    "Lesson 3.1",
+    "Lesson 3.2",
+    "Lesson 3.3",
+    "Lesson 3.4",
+    "Lesson 3.5",
+    "Lesson 3.6",
+    "Lesson 3.7"
+   ],
+   "item_count": 15,
+   "suggested_time_minutes": 19,
+   "items": [
+    {
+     "item_id": "IT-10026",
+     "position": 1,
+     "microtopic_id": "S2.A.3.02",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which mitigation most directly addresses a model's tendency to guess an answer when it does not know?",
+     "options": [
+      "Explicitly allowing it to say \"I don't know\"",
+      "Switching to a larger context window alone",
+      "Raising the temperature so it explores more answers",
+      "Increasing the max-tokens limit for longer answers",
+      "Enabling streaming"
+     ],
+     "options_4": [
+      "Switching to a larger context window alone",
+      "Explicitly allowing it to say \"I don't know\"",
+      "Raising the temperature so it explores more answers",
+      "Increasing the max-tokens limit for longer answers"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10027",
+     "position": 2,
+     "microtopic_id": "S2.A.3.03",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A team sends identical requests with a fixed seed and temperature 0. What should it expect?",
+     "options": [
+      "Bit-for-bit identical output on every call, permanently, across all model versions",
+      "Highly repeatable output, but identical results are not guaranteed",
+      "An error, because a seed cannot be combined with temperature 0",
+      "Identical output only when streaming is enabled",
+      "Completely random output on every call, because seeds are ignored at temperature 0"
+     ],
+     "options_4": [
+      "Highly repeatable output, but identical results are not guaranteed",
+      "Completely random output on every call, because seeds are ignored at temperature 0",
+      "Bit-for-bit identical output on every call, permanently, across all model versions",
+      "Identical output only when streaming is enabled"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10028",
+     "position": 3,
+     "microtopic_id": "S2.A.3.04",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which of the following is NOT a typical limitation of large language models?",
+     "options": [
+      "Sensitivity to prompt wording and to the order of few-shot examples",
+      "Errors in multi-step arithmetic such as interest calculations",
+      "Using information in the middle of a long input less reliably",
+      "Reliable awareness of events after the training cut-off",
+      "A tendency to agree with a user's incorrect belief when pressed"
+     ],
+     "options_4": [
+      "Sensitivity to prompt wording and to the order of few-shot examples",
+      "Errors in multi-step arithmetic such as interest calculations",
+      "Reliable awareness of events after the training cut-off",
+      "A tendency to agree with a user's incorrect belief when pressed"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10029",
+     "position": 4,
+     "microtopic_id": "S2.A.3.05",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which pairing of evaluation metric and description is correct?",
+     "options": [
+      "ROUGE-N: n-gram recall against reference summaries",
+      "Perplexity: a higher value means the model predicts the test text better",
+      "ROUGE-L: counts only exact repeats of the whole sentence",
+      "BLEU: n-gram recall against references, with no adjustment for short outputs",
+      "Exact match: partial credit for each overlapping word between output and reference"
+     ],
+     "options_4": [
+      "BLEU: n-gram recall against references, with no adjustment for short outputs",
+      "Exact match: partial credit for each overlapping word between output and reference",
+      "ROUGE-N: n-gram recall against reference summaries",
+      "Perplexity: a higher value means the model predicts the test text better"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10030",
+     "position": 5,
+     "microtopic_id": "S2.A.3.05",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "On the same test text and with the same tokeniser, model A has a perplexity of 12 and model B has 30. Which conclusion is correct?",
+     "options": [
+      "Model A's answers are guaranteed to be more factually accurate",
+      "Model B predicts the test text better, because higher perplexity is better",
+      "Model A predicts the test text better than model B",
+      "Model B has a larger context window",
+      "The values cannot be compared even with the same tokeniser and text"
+     ],
+     "options_4": [
+      "The values cannot be compared even with the same tokeniser and text",
+      "Model A's answers are guaranteed to be more factually accurate",
+      "Model A predicts the test text better than model B",
+      "Model B predicts the test text better, because higher perplexity is better"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10031",
+     "position": 6,
+     "microtopic_id": "S2.A.3.06",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "An LLM used as a judge tends to prefer whichever of two answers is longer, regardless of quality. What is this called?",
+     "options": [
+      "Position bias",
+      "Verbosity bias",
+      "Sycophancy",
+      "Hallucination",
+      "Self-enhancement bias"
+     ],
+     "options_4": [
+      "Verbosity bias",
+      "Self-enhancement bias",
+      "Position bias",
+      "Sycophancy"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10032",
+     "position": 7,
+     "microtopic_id": "S2.A.3.06",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What is the main purpose of a golden dataset when developing an LLM application?",
+     "options": [
+      "The large text corpus used to pre-train the model before any fine-tuning",
+      "A public leaderboard that ranks models on general knowledge across many subjects",
+      "A cache of earlier responses that is served to users to save cost",
+      "The list of tokens in the model's vocabulary",
+      "A fixed test set with agreed answers, re-run after every prompt or model change"
+     ],
+     "options_4": [
+      "A fixed test set with agreed answers, re-run after every prompt or model change",
+      "A cache of earlier responses that is served to users to save cost",
+      "A public leaderboard that ranks models on general knowledge across many subjects",
+      "The large text corpus used to pre-train the model before any fine-tuning"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10033",
+     "position": 8,
+     "microtopic_id": "S2.A.3.07",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "After scaling out, an LLM service handles more requests per second in total, but each individual user waits as long as before. Which measure improved?",
+     "options": [
+      "Perplexity",
+      "Time to first token",
+      "Context window",
+      "Throughput",
+      "Latency"
+     ],
+     "options_4": [
+      "Perplexity",
+      "Time to first token",
+      "Latency",
+      "Throughput"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10034",
+     "position": 9,
+     "microtopic_id": "S2.A.3.01",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A sanction letter states \"processing fee 0.5%\". The model's summary of the letter says \"processing fee 1%\". How is this best classified?",
+     "options": [
+      "A tokenisation error",
+      "Extrinsic hallucination: the output cannot be verified from the source",
+      "Intrinsic hallucination: the output contradicts the source",
+      "Not a hallucination, because the summary mentions a fee",
+      "A non-determinism error"
+     ],
+     "options_4": [
+      "Not a hallucination, because the summary mentions a fee",
+      "Extrinsic hallucination: the output cannot be verified from the source",
+      "A non-determinism error",
+      "Intrinsic hallucination: the output contradicts the source"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10035",
+     "position": 10,
+     "microtopic_id": "S2.A.3.07",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A high-volume summariser uses an API model billed per token. Without changing the model, which change most directly reduces the monthly cost?",
+     "options": [
+      "Raising the temperature to shorten the answers",
+      "Sending fewer, more relevant input tokens",
+      "Adding more few-shot examples to every prompt",
+      "Raising the max-tokens limit",
+      "Enabling streaming so that responses arrive sooner"
+     ],
+     "options_4": [
+      "Adding more few-shot examples to every prompt",
+      "Sending fewer, more relevant input tokens",
+      "Enabling streaming so that responses arrive sooner",
+      "Raising the temperature to shorten the answers"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10036",
+     "position": 11,
+     "microtopic_id": "S2.A.3.04",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "An assistant calculates EMI totals inside its text answers and is occasionally wrong by small amounts. Which control is most reliable?",
+     "options": [
+      "Compute the figures in code or a calculator tool",
+      "Ask the model in the prompt to be careful, and change nothing else",
+      "Switch to a model with a larger context window",
+      "Raise the temperature so the model double-checks its own figures",
+      "Turn on JSON mode"
+     ],
+     "options_4": [
+      "Raise the temperature so the model double-checks its own figures",
+      "Compute the figures in code or a calculator tool",
+      "Switch to a model with a larger context window",
+      "Ask the model in the prompt to be careful, and change nothing else"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10037",
+     "position": 12,
+     "microtopic_id": "S2.A.3.04",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A customer writes: \"I'm sure there is no processing fee on this personal loan, right?\" The policy document in the prompt states a 1% fee, but the assistant replies \"Yes, there is no processing fee.\" Which limitation does this show most directly?",
+     "options": [
+      "Tokenisation",
+      "Non-determinism",
+      "Sycophancy",
+      "Context-window truncation",
+      "Knowledge cut-off"
+     ],
+     "options_4": [
+      "Context-window truncation",
+      "Non-determinism",
+      "Sycophancy",
+      "Knowledge cut-off"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10038",
+     "position": 13,
+     "microtopic_id": "S2.A.3.01",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A model summarising a deposit-scheme brochure adds \"Offer valid till 31 March\". The brochure never mentions any date, although the bank's website does show that date. Judged against the brochure as the source, how is the added sentence best described?",
+     "options": [
+      "A context-window overflow that inserted text from elsewhere",
+      "Sycophancy",
+      "Intrinsic hallucination, because it contradicts what the brochure says",
+      "Acceptable output, because the added claim happens to be true",
+      "Extrinsic (unfaithful) hallucination, even if true"
+     ],
+     "options_4": [
+      "Extrinsic (unfaithful) hallucination, even if true",
+      "A context-window overflow that inserted text from elsewhere",
+      "Acceptable output, because the added claim happens to be true",
+      "Intrinsic hallucination, because it contradicts what the brochure says"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10039",
+     "position": 14,
+     "microtopic_id": "S2.A.3.02",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "After a revision of home-loan interest rates, a staff assistant keeps quoting the old rate confidently. The current rate circular exists on the intranet. Which response best addresses the cause?",
+     "options": [
+      "Lower the temperature to 0 so that the answer stops changing",
+      "Raise the presence penalty so that the model avoids repeating the old rate",
+      "Add more few-shot examples of past answers about the home-loan rate",
+      "Increase the max-tokens limit",
+      "Retrieve the current circular, require a citation, allow \"not found\""
+     ],
+     "options_4": [
+      "Add more few-shot examples of past answers about the home-loan rate",
+      "Retrieve the current circular, require a citation, allow \"not found\"",
+      "Raise the presence penalty so that the model avoids repeating the old rate",
+      "Lower the temperature to 0 so that the answer stops changing"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10040",
+     "position": 15,
+     "microtopic_id": "S2.A.3.03",
+     "bullet_id": "S2.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "During UAT of a GenAI complaint summariser, an automated test runs each prompt once and asserts that the output text exactly equals a stored expected text. The test passes and fails unpredictably without any code change. What is the best redesign?",
+     "options": [
+      "Run each case several times; check properties and the pass rate",
+      "Enable streaming during tests",
+      "Delete the test cases that fail intermittently so the suite becomes stable",
+      "Keep exact-match checks and re-run the whole suite until every test passes",
+      "Raise the temperature so that the failures become consistent and easier to debug"
+     ],
+     "options_4": [
+      "Run each case several times; check properties and the pass rate",
+      "Delete the test cases that fail intermittently so the suite becomes stable",
+      "Raise the temperature so that the failures become consistent and easier to debug",
+      "Keep exact-match checks and re-run the whole suite until every test passes"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M09-U4",
+   "title": "Unit 4: Open-source, proprietary and small language models",
+   "official_bullet_id": "S2.A.4",
+   "module_id": "M09",
+   "lessons_required": [
+    "Lesson 4.1",
+    "Lesson 4.2",
+    "Lesson 4.3",
+    "Lesson 4.4",
+    "Lesson 4.5",
+    "Lesson 4.6"
+   ],
+   "item_count": 11,
+   "suggested_time_minutes": 14,
+   "items": [
+    {
+     "item_id": "IT-10041",
+     "position": 1,
+     "microtopic_id": "S2.A.4.02",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which is a typical characteristic of a proprietary API model?",
+     "options": [
+      "It can be used without any usage charges",
+      "It must be deployed inside the customer's own data centre",
+      "Its versions are never retired once released",
+      "The vendor keeps the weights; access is via a paid API",
+      "Its weights can be downloaded and run on the customer's own servers"
+     ],
+     "options_4": [
+      "Its versions are never retired once released",
+      "The vendor keeps the weights; access is via a paid API",
+      "Its weights can be downloaded and run on the customer's own servers",
+      "It must be deployed inside the customer's own data centre"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10042",
+     "position": 2,
+     "microtopic_id": "S2.A.4.04",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which is a main benefit of a small language model compared with the largest LLMs?",
+     "options": [
+      "Immunity to hallucination on factual questions",
+      "Broader world knowledge than the largest models",
+      "No need for any task-specific evaluation before use",
+      "A guaranteed larger context window",
+      "Lower cost and latency; can run on-device"
+     ],
+     "options_4": [
+      "No need for any task-specific evaluation before use",
+      "Broader world knowledge than the largest models",
+      "Immunity to hallucination on factual questions",
+      "Lower cost and latency; can run on-device"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10043",
+     "position": 3,
+     "microtopic_id": "S2.A.4.01",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which statement best describes an open-weight model?",
+     "options": [
+      "It is available only through the vendor's hosted, paid API",
+      "Weights are published; licensed users can self-host and adapt it",
+      "Its weights cannot be fine-tuned by users",
+      "Its complete training data must always be published alongside it",
+      "It can be used for any purpose with no licence conditions of any kind"
+     ],
+     "options_4": [
+      "Weights are published; licensed users can self-host and adapt it",
+      "Its complete training data must always be published alongside it",
+      "It is available only through the vendor's hosted, paid API",
+      "It can be used for any purpose with no licence conditions of any kind"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10044",
+     "position": 4,
+     "microtopic_id": "S2.A.4.01",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Under the Open Source Initiative's Open Source AI Definition 1.0, what must be made available in addition to the model parameters?",
+     "options": [
+      "Hosting only through cloud providers approved by the model's publisher",
+      "At least 70 billion parameters, so that the model is broadly capable",
+      "Training-data information and the complete training and running code",
+      "A context window of at least one million tokens",
+      "A paid vendor support contract covering the model's production use"
+     ],
+     "options_4": [
+      "A paid vendor support contract covering the model's production use",
+      "At least 70 billion parameters, so that the model is broadly capable",
+      "Training-data information and the complete training and running code",
+      "Hosting only through cloud providers approved by the model's publisher"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10045",
+     "position": 5,
+     "microtopic_id": "S2.A.4.05",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which statement correctly distinguishes knowledge distillation from quantization?",
+     "options": [
+      "Distillation needs no training at all, while quantization adds new layers to the network",
+      "Quantization trains a smaller student model; distillation stores the same weights in fewer bits",
+      "Distillation trains a smaller student; quantization stores weights in fewer bits",
+      "Both are prompt-engineering techniques",
+      "Both techniques increase the number of parameters so that the model can store more knowledge"
+     ],
+     "options_4": [
+      "Distillation needs no training at all, while quantization adds new layers to the network",
+      "Quantization trains a smaller student model; distillation stores the same weights in fewer bits",
+      "Distillation trains a smaller student; quantization stores weights in fewer bits",
+      "Both techniques increase the number of parameters so that the model can store more knowledge"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10046",
+     "position": 6,
+     "microtopic_id": "S2.A.4.05",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A model is quantized from 16-bit to 4-bit weights. Which statement is correct?",
+     "options": [
+      "The number of parameters falls to one quarter of the original count",
+      "The memory needed to store the weights increases fourfold",
+      "Same parameter count, less weight memory, possible accuracy loss",
+      "Accuracy always improves because the weights become simpler",
+      "The context window becomes four times larger"
+     ],
+     "options_4": [
+      "Accuracy always improves because the weights become simpler",
+      "Same parameter count, less weight memory, possible accuracy loss",
+      "The memory needed to store the weights increases fourfold",
+      "The number of parameters falls to one quarter of the original count"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10047",
+     "position": 7,
+     "microtopic_id": "S2.A.4.06",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Which practice best supports the auditability of a GenAI assistant used by bank staff?",
+     "options": [
+      "Removing human review to speed up responses",
+      "Raising the temperature so that staff see more varied answers",
+      "Disabling all logging so that no customer data is ever retained",
+      "Always using the newest model release without pinning a version",
+      "Logging model and prompt versions, inputs and outputs, with masking"
+     ],
+     "options_4": [
+      "Disabling all logging so that no customer data is ever retained",
+      "Always using the newest model release without pinning a version",
+      "Logging model and prompt versions, inputs and outputs, with masking",
+      "Raising the temperature so that staff see more varied answers"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10048",
+     "position": 8,
+     "microtopic_id": "S2.A.4.03",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A team runs a low-volume internal pilot that needs high capability quickly. It has no infrastructure team and uses no restricted data. Which option is most appropriate?",
+     "options": [
+      "A rule-based keyword bot",
+      "A proprietary API model",
+      "Training a new LLM from scratch",
+      "Quantizing an open-weight model to 2-bit precision and hosting it locally",
+      "Buying a GPU cluster to self-host a 70B open-weight model"
+     ],
+     "options_4": [
+      "Buying a GPU cluster to self-host a 70B open-weight model",
+      "Quantizing an open-weight model to 2-bit precision and hosting it locally",
+      "A proprietary API model",
+      "Training a new LLM from scratch"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10049",
+     "position": 9,
+     "microtopic_id": "S2.A.4.04",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank's 3B-parameter on-premises model classifies complaints well, but when asked to draft detailed opinions on newly issued regulations it gives shallow, error-prone answers. What best explains this, and what is a sensible remedy?",
+     "options": [
+      "Its temperature is too low; raise it so that the answers become deeper and more detailed",
+      "The context window is too large; shrinking it will improve the model's reasoning on regulations",
+      "Less capacity for broad factual recall and complex reasoning; use a larger or grounded model",
+      "Quantizing it further will always increase its accuracy",
+      "Small models cannot perform classification, so the earlier classification results must be wrong"
+     ],
+     "options_4": [
+      "Its temperature is too low; raise it so that the answers become deeper and more detailed",
+      "Less capacity for broad factual recall and complex reasoning; use a larger or grounded model",
+      "The context window is too large; shrinking it will improve the model's reasoning on regulations",
+      "Small models cannot perform classification, so the earlier classification results must be wrong"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10050",
+     "position": 10,
+     "microtopic_id": "S2.A.4.03",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L5",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank must keep customer documents inside its own data centre, wants to fine-tune a model on internal data, and has a capable infrastructure team. Which option fits best?",
+     "options": [
+      "Any model, because data-location rules never apply to AI systems",
+      "A free public consumer chatbot",
+      "A proprietary API model whose processing happens outside the bank",
+      "An open-weight model, self-hosted on-premises",
+      "A proprietary API model used with a higher temperature"
+     ],
+     "options_4": [
+      "A free public consumer chatbot",
+      "An open-weight model, self-hosted on-premises",
+      "A proprietary API model whose processing happens outside the bank",
+      "A proprietary API model used with a higher temperature"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10051",
+     "position": 11,
+     "microtopic_id": "S2.A.4.06",
+     "bullet_id": "S2.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L5",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Bank policy requires loan files containing personal data to be processed inside the bank. Option A: proprietary API processed outside the bank, highest quality. Option B: 70B open-weight model on-premises, high quality, high hardware cost. Option C: 8B open-weight model on-premises with retrieval, slightly lower quality, much lower cost and latency, and it meets the quality bar on the bank's golden set. Which is most defensible?",
+     "options": [
+      "Option A, provided the temperature is set to 0 for every request",
+      "Option B, because a larger model is always the safer choice for regulated data",
+      "None, because banks cannot use generative AI",
+      "Option C: it meets the residency rule and quality bar at lower cost",
+      "Option A, because the highest quality score outweighs an internal data policy"
+     ],
+     "options_4": [
+      "Option B, because a larger model is always the safer choice for regulated data",
+      "Option A, because the highest quality score outweighs an internal data policy",
+      "Option C: it meets the residency rule and quality bar at lower cost",
+      "Option A, provided the temperature is set to 0 for every request"
+     ],
+     "lesson_ref": "pilot_learning_notes.md Lesson 4.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ]
+}
