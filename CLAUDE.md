@@ -39,7 +39,8 @@ For mastery, SRS and priority, use `study-course/policy/revision_rules_effective
 ## Stack
 
 - Windows, Node 24, npm workspaces:
-  - `app/core`: pure TypeScript domain logic, with no I/O, no Node APIs and no framework imports.
+  - `app/core`: pure TypeScript domain logic, with no I/O, no Node APIs and no framework imports. `app/core/src` must stay free of Node APIs, and a test enforces this. Content arrives through the `ContentSource` interface, and the only Node adapter is `app/core/node/` (`@sbi-dm/core/node`).
+  - Load content only through `loadContent()` in `app/core/src/content/`. It checks every input against `content-manifest.json` before parsing.
   - `app/server`: Fastify, with storage in `node:sqlite`.
   - `app/web`: React + Vite.
 - Zod for validation, Vitest for tests.
