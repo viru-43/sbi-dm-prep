@@ -83,6 +83,13 @@ describe("loadContent", () => {
     expect(messages).toContain("Lesson 1.1: pilot manifest puts it at line 271, but no lesson heading is there");
   });
 
+  it("fails when a study rule in revision_rules_effective.json changes wording", async () => {
+    const files = editJson(real, P.revisionRules, (d) => (d.mastery_model.states.MASTERED = ">= 0.80 eventually"));
+    const issues = await issuesOf(files);
+    expect(issues).toEqual([expect.objectContaining({ code: "SCHEMA_ERROR", path: P.revisionRules })]);
+    expect(issues[0]!.message).toContain("mastery_model.states.MASTERED: unexpected wording");
+  });
+
   it("collects problems from several files in one error", async () => {
     let files = editJson(real, P.pilotItems, (d) => (d.items[0].status = "LIVE"));
     files = editJson(files, P.pilotManifest, (d) => delete d.practice_sets);

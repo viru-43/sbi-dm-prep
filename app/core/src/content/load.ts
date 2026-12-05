@@ -12,6 +12,7 @@ import { type RevisionRules, parseRevisionRules } from "./revision-rules.ts";
 import type { ContentSource } from "./source.ts";
 import { type Syllabus, parseSyllabus } from "./syllabus.ts";
 import { decodeUtf8 } from "./text.ts";
+import { parseStudyPolicy, type StudyPolicy } from "../study/policy.ts";
 
 export interface LoadedContent {
   readonly manifest: ContentManifest;
@@ -27,6 +28,8 @@ export interface LoadedContent {
   readonly lessons: readonly Lesson[];
   /** Keyed pilot items (author records). Loading them does not make them servable. */
   readonly pilotItems: readonly PilotItem[];
+  /** Study-engine parameters parsed from revision_rules_effective.json and mock_blueprints.json. */
+  readonly policy: StudyPolicy;
 }
 
 /**
@@ -78,6 +81,7 @@ export async function loadContent(source: ContentSource): Promise<LoadedContent>
     pilotItems,
   };
   throwIfIssues(crossCheckContent({ verified, ...content }));
+  const policy = parseStudyPolicy(revisionRules, mockBlueprints);
 
-  return { manifest: verified.manifest, verifiedFileCount: verified.paths.length, ...content };
+  return { manifest: verified.manifest, verifiedFileCount: verified.paths.length, ...content, policy };
 }
