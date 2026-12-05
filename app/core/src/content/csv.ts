@@ -98,3 +98,18 @@ export function parseCsvTable(text: string, path: string, requiredColumns: reado
   });
   return { header, records };
 }
+
+/** Quotes a CSV field when it contains a comma, quote, CR or LF (RFC 4180). */
+function csvField(value: string | number | boolean | null | undefined): string {
+  const text = value === null || value === undefined ? "" : String(value);
+  return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
+}
+
+/** Writes RFC 4180 CSV with CRLF row ends: a header row, then one row per record. */
+export function toCsv(
+  header: readonly string[],
+  rows: readonly Readonly<Record<string, string | number | boolean | null | undefined>>[],
+): string {
+  const lines = [header.map(csvField).join(","), ...rows.map((row) => header.map((h) => csvField(row[h])).join(","))];
+  return `${lines.join("\r\n")}\r\n`;
+}

@@ -1,0 +1,509 @@
+import { mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import type { DatabaseSync } from "node:sqlite";
+import Fastify, { type FastifyInstance } from "fastify";
+import { z } from "zod";
+import {
+  dynamicPriority,
+  effectivePMastery,
+  gradeResponse,
+  isServable,
+  itemHash,
+  type Lesson,
+  type LoadedContent,
+  masteryState,
+  newCard,
+  type PilotItem,
+  rankRevision,
+  scheduleReview,
+  serveItem,
+  type ServingMode,
+  toCsv,
+  updateMastery,
+  withReviewInterval,
+} from "@sbi-dm/core";
+import { transaction } from "./db.ts";
+import { Store } from "./store.ts";
+
+export interface AppOptions {
+  readonly content: LoadedContent;
+  readonly db: DatabaseSync;
+  readonly mode: ServingMode;
+  readonly examDate: string | null;
+  /** Where exported files go (app/data). */
+  readonly dataDir: string;
+  /** Injectable clock for tests. */
+  readonly clock?: () => Date;
+}
+
+export const FEEDBACK_FILE = "pilot_review_feedback.csv";
+export const FEEDBACK_COLUMNS = [
+  "flag_id", "item_id", "practice_set_id", "set_position", "microtopic_id", "lesson_ref",
+  "item_status", "item_hash", "flag", "note", "mode", "flagged_at",
+] as const;
+
+/** Flags the learner can raise: the user-raised quality flags from the rules file, plus OTHER. */
+const LEARNER_FLAGS = ["KEY_CHECK", "AMBIGUITY_REPORT"] as const;
+const CONFIDENCE = ["sure", "unsure", "guess"] as const;
+
+class ApiError extends Error {
+  readonly statusCode: number;
+  readonly details: Record<string, unknown>;
+
+  constructor(statusCode: number, message: string, details: Record<string, unknown> = {}) {
+    super(message);
+    this.statusCode = statusCode;
+    this.details = details;
+  }
+}
+
+function parse<T>(schema: z.ZodType<T>, value: unknown): T {
+  const result = schema.safeParse(value);
+  if (!result.success) {
+    throw new ApiError(400, "invalid request", {
+      issues: result.error.issues.map((i) => `${i.path.join(".") || "(body)"}: ${i.message}`),
+    });
+  }
+  return result.data;
+}
+
+/** The learner's local calendar date. */
+export function localDay(date: Date): string {
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+}
+
+export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
+  const { content, mode, examDate, dataDir } = options;
+  const { policy } = content;
+  const clock = options.clock ?? (() => new Date());
+  const store = new Store(options.db);
+
+  for (const flag of LEARNER_FLAGS) {
+    if (!(flag in policy.itemQualityFlags)) throw new Error(`rules file no longer defines the ${flag} item quality flag`);
+  }
+  const flagValues = [...LEARNER_FLAGS, "OTHER"] as const;
+
+  // Indexes over the verified content.
+  const lessonsById = new Map(content.lessons.map((l) => [l.id, l]));
+  const lessonsByRef = new Map(content.lessons.map((l) => [l.ref, l]));
+  const itemsById = new Map(content.pilotItems.map((i) => [i.item_id, i]));
+  const hashes = new Map<string, string>();
+  for (const item of content.pilotItems) hashes.set(item.item_id, await itemHash(item));
+  const microtopicsById = new Map(content.microtopics.map((m) => [m.id, m]));
+  const setItems = new Map<string, PilotItem[]>();
+  for (const set of content.pilotManifest.practice_sets) {
+    setItems.set(set.set_id, set.item_ids.map((id) => itemsById.get(id)!));
+  }
+  const setByBullet = new Map(content.pilotManifest.practice_sets.map((s) => [s.bullet, s.set_id]));
+  const bulletByUnit = new Map(content.pilotManifest.official_bullets.map((b) => [Number(b.unit.replace("Unit ", "")), b.official_bullet_id]));
+  const setForUnit = (unit: number) => {
+    const bullet = bulletByUnit.get(unit);
+    return bullet === undefined ? null : (setByBullet.get(bullet) ?? null);
+  };
+  const pilotMicrotopicIds = content.pilotManifest.official_bullets.flatMap((b) => b.microtopics.map((m) => m.microtopic_id));
+
+  const lessonLink = (lesson: Lesson) => ({ id: lesson.id, ref: lesson.ref, title: lesson.title, href: `/api/lessons/${lesson.id}` });
+  const lessonForItem = (item: PilotItem) => lessonsByRef.get(item.lesson_ref.replace(/^pilot_learning_notes\.md /, ""))!;
+  const lessonForMicrotopic = (microtopicId: string) => content.lessons.find((l) => l.microtopicIds.includes(microtopicId)) ?? null;
+  const today = () => localDay(clock());
+  const nowIso = () => clock().toISOString();
+
+  const app = Fastify({ logger: false });
+
+  app.setErrorHandler((error, _request, reply) => {
+    if (error instanceof ApiError) return reply.code(error.statusCode).send({ error: error.message, ...error.details });
+    const status = (error as { statusCode?: number }).statusCode;
+    if (status !== undefined && status < 500) return reply.code(status).send({ error: (error as Error).message });
+    return reply.code(500).send({ error: "internal error", message: (error as Error).message });
+  });
+
+  // 1. Module map
+  app.get("/api/modules", async () => {
+    const studied = store.studiedLessons();
+    const modules = new Map<string, { rows: (typeof content.priorityPlan)[number][] }>();
+    for (const row of content.priorityPlan) {
+      const entry = modules.get(row.moduleId) ?? { rows: [] };
+      entry.rows.push(row);
+      modules.set(row.moduleId, entry);
+    }
+    const pilotModule = content.pilotManifest.module_id;
+    const list = [...modules.entries()].map(([moduleId, { rows }]) => {
+      const first = rows[0]!;
+      const isPilot = moduleId === pilotModule;
+      return {
+        moduleId,
+        title: first.moduleTitle,
+        canonicalSeq: first.moduleSeq,
+        recommendedSeq: Number(first.raw.recommended_module_seq),
+        microtopicCount: rows.length,
+        contentStatus: [...new Set(rows.map((r) => r.contentStatus))],
+        hasLessons: isPilot,
+        locked: false,
+        units: isPilot
+          ? [...new Set(content.lessons.map((l) => l.unit))].map((unit) => {
+              const bullet = bulletByUnit.get(unit);
+              const setId = setForUnit(unit);
+              return {
+                unit,
+                title: bullet ? content.syllabus.bullets.get(bullet)?.text ?? bullet : "Foundations bridge",
+                officialBulletId: bullet ?? null,
+                lessons: content.lessons
+                  .filter((l) => l.unit === unit)
+                  .map((l) => ({ ...lessonLink(l), microtopicIds: l.microtopicIds, badge: l.badge, studied: studied.has(l.id), locked: false })),
+                practiceSet: setId ? { setId, itemCount: setItems.get(setId)!.length } : null,
+              };
+            })
+          : [],
+      };
+    });
+    list.sort((a, b) => a.recommendedSeq - b.recommendedSeq || a.canonicalSeq - b.canonicalSeq);
+    return { mode, modules: list };
+  });
+
+  // 2. Lesson
+  app.get<{ Params: { id: string } }>("/api/lessons/:id", async (request) => {
+    const lesson = lessonsById.get(request.params.id);
+    if (!lesson) throw new ApiError(404, `no lesson ${request.params.id}`);
+    const studiedAt = store.studiedLessons().get(lesson.id) ?? null;
+    const previous = content.lessons[lesson.order - 1];
+    const next = content.lessons[lesson.order + 1];
+    const setId = setForUnit(lesson.unit);
+    return {
+      ...lessonLink(lesson),
+      kind: lesson.kind,
+      unit: lesson.unit,
+      microtopicId: lesson.microtopicId,
+      microtopicIds: lesson.microtopicIds,
+      badge: lesson.badge,
+      badges: lesson.badges,
+      tags: lesson.tags,
+      heading: lesson.heading,
+      bodyMarkdown: lesson.bodyMarkdown,
+      studied: studiedAt !== null,
+      studiedAt,
+      locked: false,
+      previous: previous ? lessonLink(previous) : null,
+      next: next ? lessonLink(next) : null,
+      practiceSet: setId ? { setId, itemCount: setItems.get(setId)!.length } : null,
+    };
+  });
+
+  // 3. Mark studied
+  app.post<{ Params: { id: string } }>("/api/lessons/:id/studied", async (request) => {
+    const lesson = lessonsById.get(request.params.id);
+    if (!lesson) throw new ApiError(404, `no lesson ${request.params.id}`);
+    const result = store.markStudied(lesson.id, lesson.ref, nowIso());
+    return { lessonId: lesson.id, ref: lesson.ref, ...result };
+  });
+
+  // 4. Next question in a practice set
+  const nextQuery = z.object({ options: z.coerce.number().int().optional() });
+  app.get<{ Params: { setId: string } }>("/api/practice-sets/:setId/next", async (request) => {
+    const items = setItems.get(request.params.setId);
+    if (!items) throw new ApiError(404, `no practice set ${request.params.setId}`);
+    const optionCount = parse(nextQuery, request.query).options ?? policy.serving.defaultOptionCount;
+    if (!policy.serving.allowedOptionCounts.includes(optionCount)) {
+      throw new ApiError(400, `options must be one of ${policy.serving.allowedOptionCounts.join(", ")}`);
+    }
+    const answered = store.answeredItemIds();
+    const suspended = store.suspendedItemIds();
+    const counts = { total: items.length, answered: 0, suspended: 0, notServable: 0 };
+    for (const item of items) {
+      if (answered.has(item.item_id)) { counts.answered++; continue; }
+      if (suspended.has(item.item_id)) { counts.suspended++; continue; }
+      const servability = isServable(item, mode, policy);
+      if (!servability.servable) { counts.notServable++; continue; }
+      const served = serveItem(servability.item, optionCount, policy);
+      return {
+        done: false,
+        mode,
+        setId: request.params.setId,
+        itemId: item.item_id,
+        position: item.set_position,
+        total: items.length,
+        stem: served.stem,
+        options: served.options,
+        optionCount: served.optionCount,
+        label: servability.label,
+        lessonLink: lessonLink(lessonForItem(item)),
+        counts,
+      };
+    }
+    const reason =
+      counts.notServable > 0 ? `no servable items in ${mode} mode` : counts.suspended > 0 ? "remaining items are suspended for review" : "all items answered";
+    return { done: true, mode, setId: request.params.setId, reason, counts };
+  });
+
+  // 5. Submit an answer
+  const answerBody = z.strictObject({
+    itemId: z.string(),
+    chosen: z.int().nonnegative(),
+    optionsServed: z.int(),
+    seconds: z.number().nonnegative().max(24 * 3600),
+    confidence: z.enum(CONFIDENCE),
+    recognisedAfterReveal: z.boolean().optional(),
+  });
+  app.post("/api/answers", async (request) => {
+    const body = parse(answerBody, request.body);
+    const item = itemsById.get(body.itemId);
+    if (!item) throw new ApiError(404, `no item ${body.itemId}`);
+    const servability = isServable(item, mode, policy);
+    if (!servability.servable) throw new ApiError(409, "item is not servable", { reason: servability.reason });
+    if (!policy.serving.allowedOptionCounts.includes(body.optionsServed)) {
+      throw new ApiError(400, `optionsServed must be one of ${policy.serving.allowedOptionCounts.join(", ")}`);
+    }
+    let served;
+    try {
+      served = serveItem(servability.item, body.optionsServed, policy);
+    } catch (error) {
+      throw new ApiError(400, (error as Error).message);
+    }
+    if (body.chosen >= served.options.length) throw new ApiError(400, `chosen must be below ${served.options.length}`);
+
+    const correct = body.chosen === served.answerIndex;
+    const chosenOriginal = item.options.indexOf(served.options[body.chosen]!);
+    const grade = gradeResponse(
+      { correct, confidence: body.confidence, responseTimeSec: body.seconds, recognisedAfterReveal: body.recognisedAfterReveal ?? false },
+      policy,
+    );
+    const day = today();
+    const at = nowIso();
+
+    const mastery = updateMastery(
+      store.getMastery(item.microtopic_id, policy),
+      {
+        activity: "topic_practice",
+        correct,
+        difficulty: item.difficulty,
+        servedOptionCount: served.optionCount,
+        responseTimeSec: body.seconds,
+        date: day,
+      },
+      policy,
+    );
+    const scheduled = scheduleReview(
+      store.getCard(item.item_id) ?? newCard(item.item_id, policy),
+      grade,
+      examDate === null ? { reviewDate: day } : { reviewDate: day, examDate },
+      policy,
+    );
+    const finalMastery = withReviewInterval(mastery, scheduled.card.intervalDays);
+
+    const attemptId = transaction(options.db, () => {
+      const id = store.insertAttempt({
+        item_id: item.item_id,
+        microtopic_id: item.microtopic_id,
+        practice_set_id: item.practice_set_id,
+        activity: "topic_practice",
+        counts_toward_mastery: 1,
+        mode,
+        item_status: item.status,
+        item_hash: hashes.get(item.item_id)!,
+        difficulty: item.difficulty,
+        chosen: body.chosen,
+        chosen_original: chosenOriginal,
+        correct: correct ? 1 : 0,
+        seconds: body.seconds,
+        confidence: body.confidence,
+        options_served: served.optionCount,
+        grade,
+        study_date: day,
+        at,
+      });
+      store.saveMastery(finalMastery, at);
+      store.saveCard(scheduled.card, item.microtopic_id, at);
+      return id;
+    });
+
+    return {
+      attemptId,
+      itemId: item.item_id,
+      correct,
+      chosen: body.chosen,
+      answerIndex: served.answerIndex,
+      correctOption: served.options[served.answerIndex],
+      explanation: item.explanation,
+      chosenRationale: correct ? null : (item.distractor_rationales?.[String(chosenOriginal)] ?? null),
+      lessonLink: lessonLink(lessonForItem(item)),
+      label: servability.label,
+      grade,
+      needsErrorTag: scheduled.lapse,
+      nextReviewDue: scheduled.card.dueDate,
+      mastery: {
+        microtopicId: item.microtopic_id,
+        state: masteryState(finalMastery, day, policy),
+        pMastery: finalMastery.pMastery,
+      },
+    };
+  });
+
+  // 6. Tag a mistake
+  const mistakeBody = z.strictObject({ errorTag: z.string() });
+  app.post<{ Params: { id: string } }>("/api/attempts/:id/mistakes", async (request) => {
+    const attemptId = Number(request.params.id);
+    const body = parse(mistakeBody, request.body);
+    if (!policy.errors.taxonomy.includes(body.errorTag)) {
+      throw new ApiError(400, `errorTag must be one of ${policy.errors.taxonomy.join(", ")}`);
+    }
+    const attempt = Number.isInteger(attemptId) ? store.getAttempt(attemptId) : undefined;
+    if (!attempt) throw new ApiError(404, `no attempt ${request.params.id}`);
+    if (attempt.correct === 1) throw new ApiError(409, "only a wrong answer can be tagged as a mistake");
+    const { alreadyTagged } = store.addMistake(attemptId, body.errorTag, nowIso());
+    return {
+      attemptId,
+      errorTag: body.errorTag,
+      action: policy.errors.actions[body.errorTag],
+      alreadyTagged,
+      tags: store.mistakes(attemptId),
+    };
+  });
+
+  // 7. Progress
+  app.get("/api/progress", async () => {
+    const day = today();
+    const studied = store.studiedLessons();
+    const units = [...new Set(content.lessons.map((l) => l.unit))];
+    const attempts = store.attempts();
+    const microtopics = pilotMicrotopicIds.map((id) => {
+      const mastery = store.getMastery(id, policy);
+      return {
+        microtopicId: id,
+        title: microtopicsById.get(id)?.title ?? id,
+        state: masteryState(mastery, day, policy),
+        pMastery: effectivePMastery(mastery, day, policy),
+        attempts: mastery.attempts.length,
+      };
+    });
+    const byState: Record<string, number> = { NOT_STARTED: 0, LEARNING: 0, DEVELOPING: 0, MASTERED: 0, AUTOMATIC: 0 };
+    for (const m of microtopics) byState[m.state] = (byState[m.state] ?? 0) + 1;
+    return {
+      mode,
+      today: day,
+      lessons: {
+        studied: content.lessons.filter((l) => studied.has(l.id)).length,
+        total: content.lessons.length,
+        perUnit: units.map((unit) => {
+          const inUnit = content.lessons.filter((l) => l.unit === unit);
+          return { unit, studied: inUnit.filter((l) => studied.has(l.id)).length, total: inUnit.length };
+        }),
+      },
+      practiceSets: [...setItems.entries()].map(([setId, items]) => {
+        const ids = new Set(items.map((i) => i.item_id));
+        const inSet = attempts.filter((a) => ids.has(a.item_id));
+        return {
+          setId,
+          totalItems: items.length,
+          answeredItems: new Set(inSet.map((a) => a.item_id)).size,
+          attempts: inSet.length,
+          correctAttempts: inSet.filter((a) => a.correct === 1).length,
+        };
+      }),
+      microtopics,
+      byState,
+    };
+  });
+
+  // 8. Revision list
+  app.get("/api/revision", async () => {
+    const day = today();
+    const suspended = store.suspendedItemIds();
+    const due = store.dueCards(day);
+    const entries = store.masteredMicrotopicIds().map((microtopicId) => {
+      const mastery = store.getMastery(microtopicId, policy);
+      const priority = dynamicPriority(
+        {
+          mastery,
+          staticPriorityScore: microtopicsById.get(microtopicId)?.staticPriorityScore ?? 0,
+          today: day,
+          dueDate: store.latestDueDate(microtopicId),
+          recentSectionAccuracy: null,
+        },
+        policy,
+      );
+      return { microtopicId, priority, mastery };
+    });
+    const ranked = rankRevision(entries.map((e) => ({ microtopicId: e.microtopicId, priority: e.priority })));
+    const byId = new Map(entries.map((e) => [e.microtopicId, e]));
+    return {
+      mode,
+      today: day,
+      items: ranked.map(({ microtopicId, priority }) => {
+        const { mastery } = byId.get(microtopicId)!;
+        const lesson = lessonForMicrotopic(microtopicId);
+        return {
+          microtopicId,
+          title: microtopicsById.get(microtopicId)?.title ?? microtopicId,
+          priority,
+          state: masteryState(mastery, day, policy),
+          pMastery: effectivePMastery(mastery, day, policy),
+          dueItems: due
+            .filter((d) => d.microtopicId === microtopicId && !d.card.leech && !suspended.has(d.card.itemId))
+            .filter((d) => {
+              const item = itemsById.get(d.card.itemId);
+              return item !== undefined && isServable(item, mode, policy).servable;
+            })
+            .map((d) => ({ itemId: d.card.itemId, dueDate: d.card.dueDate, practiceSetId: itemsById.get(d.card.itemId)!.practice_set_id })),
+          lessonLink: lesson ? lessonLink(lesson) : null,
+        };
+      }),
+    };
+  });
+
+  // 9. Flag an item
+  const flagBody = z
+    .strictObject({
+      flag: z.enum(flagValues),
+      note: z.string().trim().max(2000).optional(),
+      attemptId: z.int().positive().optional(),
+    })
+    .refine((b) => b.flag !== "OTHER" || (b.note !== undefined && b.note !== ""), { message: "OTHER needs a note", path: ["note"] });
+  app.post<{ Params: { itemId: string } }>("/api/items/:itemId/flags", async (request) => {
+    const item = itemsById.get(request.params.itemId);
+    if (!item) throw new ApiError(404, `no item ${request.params.itemId}`);
+    const body = parse(flagBody, request.body);
+    if (body.attemptId !== undefined) {
+      const attempt = store.getAttempt(body.attemptId);
+      if (!attempt || attempt.item_id !== item.item_id) throw new ApiError(400, `attempt ${body.attemptId} is not an attempt at ${item.item_id}`);
+    }
+    const flagId = store.addFlag({
+      item_id: item.item_id,
+      item_status: item.status,
+      item_hash: hashes.get(item.item_id)!,
+      flag: body.flag,
+      note: body.note === undefined || body.note === "" ? null : body.note,
+      mode,
+      attempt_id: body.attemptId ?? null,
+      at: nowIso(),
+    });
+    return { flagId, itemId: item.item_id, flag: body.flag, suspended: body.flag === "AMBIGUITY_REPORT" };
+  });
+
+  // 10. Export flags
+  app.post("/api/flags/export", async () => {
+    const rows = store.flags().map((f) => {
+      const item = itemsById.get(f.item_id);
+      return {
+        flag_id: f.id,
+        item_id: f.item_id,
+        practice_set_id: item?.practice_set_id ?? "",
+        set_position: item?.set_position ?? "",
+        microtopic_id: item?.microtopic_id ?? "",
+        lesson_ref: item?.lesson_ref ?? "",
+        item_status: f.item_status,
+        item_hash: f.item_hash,
+        flag: f.flag,
+        note: f.note,
+        mode: f.mode,
+        flagged_at: f.at,
+      };
+    });
+    mkdirSync(dataDir, { recursive: true });
+    const path = join(dataDir, FEEDBACK_FILE);
+    // A byte-order mark so Excel reads the file as UTF-8.
+    writeFileSync(path, `﻿${toCsv(FEEDBACK_COLUMNS, rows)}`, "utf8");
+    return { path, rows: rows.length };
+  });
+
+  return app;
+}

@@ -46,6 +46,24 @@ describe("parseStudyPolicy on the real files", () => {
     });
     expect(policy.priority).toEqual({ overdueWeight: 0.5, targetSectionAccuracy: 0.65, sectionGapMocks: 2 });
     expect(policy.serving).toEqual({ approvedStatus: "APPROVED", allowedOptionCounts: [4, 5], defaultOptionCount: 5 });
+    expect(policy.errors.taxonomy).toEqual([
+      "CONCEPT_GAP",
+      "CONFUSION_BETWEEN_SIMILAR_TERMS",
+      "MISREAD_QUESTION",
+      "CALCULATION_SLIP",
+      "TIME_PRESSURE_GUESS",
+      "OVERTHINKING_CHANGED_CORRECT",
+      "OUT_OF_SYLLABUS_UNKNOWN",
+    ]);
+    expect(policy.errors.actions.CONCEPT_GAP).toBe("re-teach + 3 new items in 48h");
+    expect(Object.keys(policy.itemQualityFlags)).toEqual(["KEY_CHECK", "AMBIGUITY_REPORT", "MEMORISED", "EXPOSURE"]);
+  });
+
+  it("fails when an error tag has no action or an action has no tag", () => {
+    expect(failureOf((d) => delete d.rules.error_actions.CONCEPT_GAP)).toEqual([expect.stringContaining("has no action for CONCEPT_GAP")]);
+    expect(failureOf((d) => (d.rules.error_actions.NEW_TAG = "do something"))).toEqual([
+      expect.stringContaining("NEW_TAG is not in error_taxonomy"),
+    ]);
   });
 
   it("takes the values from the file, not from code", () => {

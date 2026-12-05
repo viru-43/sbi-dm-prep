@@ -57,6 +57,13 @@ export interface StudyPolicy {
     readonly allowedOptionCounts: readonly number[];
     readonly defaultOptionCount: number;
   };
+  /** error_taxonomy and the error_actions text for each tag. */
+  readonly errors: {
+    readonly taxonomy: readonly string[];
+    readonly actions: Readonly<Record<string, string>>;
+  };
+  /** single_user_analytics.item_quality_flags_single_user: flag name to its rule text. */
+  readonly itemQualityFlags: Readonly<Record<string, string>>;
 }
 
 export const DIFFICULTIES = ["D1", "D2", "D3", "D4", "D5"] as const;
@@ -129,6 +136,11 @@ const rulesSchema = z.looseObject({
     terms: z.looseObject({ overdue_ratio: z.string(), section_gap_boost: z.string() }),
   }),
   readiness: z.looseObject({ go_targets: z.looseObject({ every_section: z.string() }) }),
+  error_taxonomy: z.array(z.string().min(1)).min(1),
+  error_actions: z.record(z.string(), z.string().min(1)),
+  single_user_analytics: z.looseObject({
+    item_quality_flags_single_user: z.record(z.string(), z.string().min(1)),
+  }),
 });
 
 const blueprintsSchema = z.looseObject({
@@ -275,6 +287,13 @@ export function parseStudyPolicy(
   );
   const [targetPercent] = numbers("readiness.go_targets.every_section", r.readiness.go_targets.every_section, String.raw`>= ${NUM}% accuracy`);
 
+  // Error tags: every tag needs an action, and every action a tag.
+  const taxonomy = r.error_taxonomy;
+  const actionTags = Object.keys(r.error_actions);
+  if (new Set(taxonomy).size !== taxonomy.length) bad("error_taxonomy", "lists a tag twice");
+  for (const tag of taxonomy) if (!actionTags.includes(tag)) bad("error_actions", `has no action for ${tag}`);
+  for (const tag of actionTags) if (!taxonomy.includes(tag)) bad("error_actions", `${tag} is not in error_taxonomy`);
+
   // Serving, from mock_blueprints.json.
   const options = b.global_defaults.options_per_question;
   if (!options.allowed.includes(options.default)) {
@@ -329,5 +348,7 @@ export function parseStudyPolicy(
       allowedOptionCounts: options.allowed,
       defaultOptionCount: options.default,
     },
+    errors: { taxonomy, actions: r.error_actions },
+    itemQualityFlags: r.single_user_analytics.item_quality_flags_single_user,
   };
 }
