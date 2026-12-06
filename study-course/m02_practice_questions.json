@@ -1,0 +1,741 @@
+{
+ "dataset": "SBI DM study course - Module M02 practice questions (learner-facing)",
+ "version": "m02-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m02_answer_key.md (separate file). Author records with keys: authoring/m02_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision rules).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M02-U1",
+   "title": "Unit 1: Python fundamentals and commonly used libraries for data handling and AI/ML",
+   "official_bullet_id": "S1.A.3",
+   "module_id": "M02",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8",
+    "Lesson 1.9",
+    "Lesson 1.10",
+    "Lesson 1.11"
+   ],
+   "item_count": 24,
+   "suggested_time_minutes": 30,
+   "items": [
+    {
+     "item_id": "IT-11063",
+     "position": 1,
+     "microtopic_id": "S1.A.3.04",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does the command pip freeze > requirements.txt do inside an activated virtual environment?",
+     "options": [
+      "Converts the virtual environment into a standalone executable file",
+      "Locks the environment so no further packages can ever be installed",
+      "Installs every package that is listed in the requirements.txt file",
+      "Deletes all packages from the environment that are not listed in the file",
+      "Writes the installed packages and their versions to requirements.txt"
+     ],
+     "options_4": [
+      "Writes the installed packages and their versions to requirements.txt",
+      "Deletes all packages from the environment that are not listed in the file",
+      "Locks the environment so no further packages can ever be installed",
+      "Installs every package that is listed in the requirements.txt file"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11064",
+     "position": 2,
+     "microtopic_id": "S1.A.3.05",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which property distinguishes a NumPy ndarray from a Python list?",
+     "options": [
+      "Its size can only ever be one-dimensional",
+      "All its elements share one data type",
+      "It cannot be indexed or sliced by position",
+      "It stores its values as text strings internally",
+      "It can hold elements of mixed types"
+     ],
+     "options_4": [
+      "Its size can only ever be one-dimensional",
+      "It can hold elements of mixed types",
+      "All its elements share one data type",
+      "It cannot be indexed or sliced by position"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11065",
+     "position": 3,
+     "microtopic_id": "S1.A.3.07",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In matplotlib, what is an Axes?",
+     "options": [
+      "A list of colours that matplotlib cycles through for successive lines",
+      "The region of a figure where data is plotted; it contains Axis objects",
+      "The whole canvas, which can hold several separate plotting regions at once",
+      "The seaborn object that stores the DataFrame used to draw a statistical plot",
+      "A single number line with ticks and labels, either the x axis or the y axis"
+     ],
+     "options_4": [
+      "The seaborn object that stores the DataFrame used to draw a statistical plot",
+      "The whole canvas, which can hold several separate plotting regions at once",
+      "The region of a figure where data is plotted; it contains Axis objects",
+      "A single number line with ticks and labels, either the x axis or the y axis"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11066",
+     "position": 4,
+     "microtopic_id": "S1.A.3.11",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the requests library, what happens if requests.get(url) is called without a timeout argument and the server never responds?",
+     "options": [
+      "The call returns None immediately because no data has arrived yet",
+      "requests retries the call three times and then returns an empty response",
+      "It can wait indefinitely, since requests sets no default timeout",
+      "raise_for_status is triggered automatically with a 408 status code",
+      "The call fails after 30 seconds, the default timeout built into requests"
+     ],
+     "options_4": [
+      "The call fails after 30 seconds, the default timeout built into requests",
+      "raise_for_status is triggered automatically with a 408 status code",
+      "It can wait indefinitely, since requests sets no default timeout",
+      "requests retries the call three times and then returns an empty response"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11067",
+     "position": 5,
+     "microtopic_id": "S1.A.3.01",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does this code print?\n\ncode = \"IFSC-PUNE-0042\"\nprint(code[5:9], code[-4:])",
+     "options": [
+      "PUNE 042",
+      "UNE- 0042",
+      "PUNE- 0042",
+      "PUNE 0042",
+      "-PUN 042"
+     ],
+     "options_4": [
+      "PUNE 042",
+      "PUNE 0042",
+      "-PUN 042",
+      "PUNE- 0042"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11068",
+     "position": 6,
+     "microtopic_id": "S1.A.3.03",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does this code print?\n\nrec = \"  ACC123,Asha  \"\nparts = rec.strip().split(\",\")\nprint(parts, rec.find(\"Z\"))",
+     "options": [
+      "['ACC123', 'Asha'] -1",
+      "['ACC123', 'Asha'] None",
+      "['ACC123,Asha'] -1",
+      "['  ACC123', 'Asha  '] -1",
+      "['ACC123', 'Asha'] ValueError"
+     ],
+     "options_4": [
+      "['ACC123,Asha'] -1",
+      "['ACC123', 'Asha'] None",
+      "['ACC123', 'Asha'] -1",
+      "['  ACC123', 'Asha  '] -1"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11069",
+     "position": 7,
+     "microtopic_id": "S1.A.3.02",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "After a = [[1, 2], [3, 4]] and b = copy.copy(a), which statement is true?",
+     "options": [
+      "b holds independent copies of the inner lists, so b[0] is a[0] is False",
+      "b is the same object as a, so b is a evaluates to True",
+      "b is a new outer list whose elements are the same inner list objects as in a",
+      "b is a tuple, because copy.copy always returns an immutable object",
+      "b is an empty list until one of its elements is first accessed"
+     ],
+     "options_4": [
+      "b is the same object as a, so b is a evaluates to True",
+      "b is a tuple, because copy.copy always returns an immutable object",
+      "b holds independent copies of the inner lists, so b[0] is a[0] is False",
+      "b is a new outer list whose elements are the same inner list objects as in a"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11070",
+     "position": 8,
+     "microtopic_id": "S1.A.3.03",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A script writes a report inside \"with open(path, 'w') as f:\" and an exception occurs halfway through the block. What happens to the file?",
+     "options": [
+      "It stays open until the program ends, because the exception skipped the close step",
+      "It is deleted automatically, because a failed write block is rolled back",
+      "It is closed only if the exception is caught by an except clause inside the block",
+      "It is still closed, because with runs the exit step even on an exception",
+      "It is reopened in append mode so that the remaining lines can still be written"
+     ],
+     "options_4": [
+      "It stays open until the program ends, because the exception skipped the close step",
+      "It is deleted automatically, because a failed write block is rolled back",
+      "It is closed only if the exception is caught by an except clause inside the block",
+      "It is still closed, because with runs the exit step even on an exception"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11071",
+     "position": 9,
+     "microtopic_id": "S1.A.3.06",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A DataFrame df has the integer index 0 to 9. How many rows do df.loc[2:5] and df.iloc[2:5] return?",
+     "options": [
+      "4 and 3",
+      "4 and 4",
+      "3 and 3",
+      "3 and 4",
+      "5 and 3"
+     ],
+     "options_4": [
+      "4 and 3",
+      "3 and 4",
+      "3 and 3",
+      "4 and 4"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11072",
+     "position": 10,
+     "microtopic_id": "S1.A.3.08",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A StandardScaler is fitted on training data whose feature has mean 50 and standard deviation 10. What does transform return for a new test value of 70?",
+     "options": [
+      "1.4",
+      "20.0",
+      "7.0",
+      "2.0",
+      "0.0"
+     ],
+     "options_4": [
+      "7.0",
+      "2.0",
+      "1.4",
+      "0.0"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11073",
+     "position": 11,
+     "microtopic_id": "S1.A.3.09",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement about tensors in PyTorch is correct?",
+     "options": [
+      "They are a Keras-only data type that PyTorch converts from before it can train",
+      "They hold only one-dimensional data, so images must be flattened into lists",
+      "They resemble NumPy arrays but also run on GPUs and support autograd",
+      "They store text tokens only and cannot hold numerical values of any kind",
+      "They are identical to NumPy arrays and can only be stored and processed on the CPU"
+     ],
+     "options_4": [
+      "They are a Keras-only data type that PyTorch converts from before it can train",
+      "They resemble NumPy arrays but also run on GPUs and support autograd",
+      "They hold only one-dimensional data, so images must be flattened into lists",
+      "They are identical to NumPy arrays and can only be stored and processed on the CPU"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11074",
+     "position": 12,
+     "microtopic_id": "S1.A.3.10",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A developer calls pipeline(task=\"sentiment-analysis\") from the Hugging Face transformers library without passing a model argument. What happens?",
+     "options": [
+      "An untrained model with random weights is returned for fine-tuning",
+      "A new model is trained from scratch on the inputs given to it",
+      "The task's default pretrained model and preprocessor are used",
+      "The call waits until a dataset is loaded with load_dataset first",
+      "An error is raised because a model name must always be supplied"
+     ],
+     "options_4": [
+      "A new model is trained from scratch on the inputs given to it",
+      "The call waits until a dataset is loaded with load_dataset first",
+      "An error is raised because a model name must always be supplied",
+      "The task's default pretrained model and preprocessor are used"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11075",
+     "position": 13,
+     "microtopic_id": "S1.A.3.11",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A team wraps a loan-scoring model in a web API. They want request bodies validated from Python type hints and interactive API documentation generated automatically. Which library fits this description?",
+     "options": [
+      "seaborn",
+      "FastAPI",
+      "requests",
+      "NumPy",
+      "Flask"
+     ],
+     "options_4": [
+      "requests",
+      "Flask",
+      "seaborn",
+      "FastAPI"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11076",
+     "position": 14,
+     "microtopic_id": "S1.A.3.01",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does this code print?\n\nx = [10, 20]\ny = [10, 20]\nx.append([30, 40])\ny.extend([30, 40])\nprint(len(x), len(y))",
+     "options": [
+      "4 3",
+      "4 4",
+      "2 4",
+      "3 4",
+      "3 3"
+     ],
+     "options_4": [
+      "3 4",
+      "4 3",
+      "4 4",
+      "3 3"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11077",
+     "position": 15,
+     "microtopic_id": "S1.A.3.04",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "File rates.py ends with:\n\nif __name__ == \"__main__\":\n    print(\"refresh\")\n\nAnother file runs import rates. What happens?",
+     "options": [
+      "Nothing is printed, because __name__ is \"rates\" when the file is imported",
+      "\"refresh\" is printed twice: once on import and once when the program ends",
+      "Python asks the user whether to run the guarded block during the import",
+      "An ImportError is raised, because modules with a main guard cannot be imported",
+      "\"refresh\" is printed, because importing a module runs every line in it"
+     ],
+     "options_4": [
+      "\"refresh\" is printed twice: once on import and once when the program ends",
+      "Nothing is printed, because __name__ is \"rates\" when the file is imported",
+      "\"refresh\" is printed, because importing a module runs every line in it",
+      "An ImportError is raised, because modules with a main guard cannot be imported"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11078",
+     "position": 16,
+     "microtopic_id": "S1.A.3.05",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\nimport numpy as np\nm = np.array([[2, 4, 6],\n              [1, 3, 5]])\nprint(m.sum(axis=0), m.shape)",
+     "options": [
+      "[ 3  7 11] (2, 3)",
+      "[ 3  7 11] (3, 2)",
+      "21 (2, 3)",
+      "[12  9] (2, 3)",
+      "[12  9] (3, 2)"
+     ],
+     "options_4": [
+      "[ 3  7 11] (2, 3)",
+      "[12  9] (2, 3)",
+      "[12  9] (3, 2)",
+      "[ 3  7 11] (3, 2)"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11079",
+     "position": 17,
+     "microtopic_id": "S1.A.3.08",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "X has 200 rows. What is the shape of X_test after\n\nX_train, X_test, y_train, y_test = train_test_split(X, y, random_state=1)\n\nwith no size argument given?",
+     "options": [
+      "150 rows",
+      "60 rows",
+      "100 rows",
+      "40 rows",
+      "50 rows"
+     ],
+     "options_4": [
+      "100 rows",
+      "50 rows",
+      "40 rows",
+      "60 rows"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11080",
+     "position": 18,
+     "microtopic_id": "S1.A.3.01",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\nA = {2, 4, 6, 8}\nB = {6, 8, 10}\nfor k in [4, 10, 12]:\n    A = A - {k}\n    B = B | {k}\nprint(sorted(A & B), len(A ^ B))",
+     "options": [
+      "[6, 8, 10] 4",
+      "[2, 6, 8] 5",
+      "[4, 6, 8, 10] 2",
+      "[6, 8] 3",
+      "[6, 8] 4"
+     ],
+     "options_4": [
+      "[6, 8] 4",
+      "[6, 8, 10] 4",
+      "[4, 6, 8, 10] 2",
+      "[6, 8] 3"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11081",
+     "position": 19,
+     "microtopic_id": "S1.A.3.02",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\nimport copy\np = [[5], [6]]\nq = p[:]\nr = copy.deepcopy(p)\np[0].append(7)\np.append([8])\nprint(q, r)",
+     "options": [
+      "[[5, 7], [6]] [[5, 7], [6]]",
+      "[[5, 7], [6]] [[5], [6]]",
+      "[[5, 7], [6], [8]] [[5, 7], [6], [8]]",
+      "[[5, 7], [6], [8]] [[5], [6]]",
+      "[[5], [6]] [[5], [6]]"
+     ],
+     "options_4": [
+      "[[5], [6]] [[5], [6]]",
+      "[[5, 7], [6], [8]] [[5], [6]]",
+      "[[5, 7], [6]] [[5, 7], [6]]",
+      "[[5, 7], [6]] [[5], [6]]"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11082",
+     "position": 20,
+     "microtopic_id": "S1.A.3.05",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "For NumPy arrays of the shapes below, which addition raises a ValueError instead of broadcasting?",
+     "options": [
+      "(3, 4) + (3, 1)",
+      "(3, 4) + (1, 4)",
+      "(3, 4) + (3,)",
+      "(3, 4) + (4,)",
+      "(3, 1) + (1, 4)"
+     ],
+     "options_4": [
+      "(3, 4) + (4,)",
+      "(3, 1) + (1, 4)",
+      "(3, 4) + (1, 4)",
+      "(3, 4) + (3,)"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11083",
+     "position": 21,
+     "microtopic_id": "S1.A.3.06",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "What does this code print?\n\nimport pandas as pd, numpy as np\ndf = pd.DataFrame({\"br\": [\"X\", \"Y\", \"X\", \"Y\"],\n                   \"amt\": [400, np.nan, 600, 900]})\nprint(df.groupby(\"br\")[\"amt\"].mean().tolist())",
+     "options": [
+      "[500.0, 900.0]",
+      "[1000.0, 900.0]",
+      "[475.0, 475.0]",
+      "[500.0, nan]",
+      "[500.0, 450.0]"
+     ],
+     "options_4": [
+      "[500.0, 900.0]",
+      "[1000.0, 900.0]",
+      "[500.0, 450.0]",
+      "[500.0, nan]"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11084",
+     "position": 22,
+     "microtopic_id": "S1.A.3.06",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "accts has customer IDs C1, C2, C3, C4. loans has customer IDs C2, C4, C5 (one row each). How many rows does accts.merge(loans, on=\"cust\") return, and how many with how=\"outer\"?",
+     "options": [
+      "4 and 5",
+      "2 and 7",
+      "4 and 7",
+      "3 and 4",
+      "2 and 5"
+     ],
+     "options_4": [
+      "4 and 5",
+      "2 and 7",
+      "2 and 5",
+      "3 and 4"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11085",
+     "position": 23,
+     "microtopic_id": "S1.A.3.02",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "An analyst stores branch limits as limits = {\"PUN\": [100, 200]} and makes a backup with backup = dict(limits) before a test run. The test appends 300 to limits[\"PUN\"] and adds a new key \"DEL\". Afterwards, backup[\"PUN\"] is [100, 200, 300] but backup has no \"DEL\" key. What explains this?",
+     "options": [
+      "dict() made a deep copy, but the append bypassed it by mutating the original",
+      "dict() made a shallow copy: a new outer dict sharing the same inner list",
+      "backup is an alias of limits, so every change made to limits appears in it",
+      "Lists stored in dictionaries are converted to tuples when the dict is copied",
+      "Python delays copying dictionaries until the first new key is added to them"
+     ],
+     "options_4": [
+      "backup is an alias of limits, so every change made to limits appears in it",
+      "Lists stored in dictionaries are converted to tuples when the dict is copied",
+      "dict() made a shallow copy: a new outer dict sharing the same inner list",
+      "dict() made a deep copy, but the append bypassed it by mutating the original"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11086",
+     "position": 24,
+     "microtopic_id": "S1.A.3.08",
+     "bullet_id": "S1.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A team building a default-risk model standardises all 10,000 loan records, then runs 5-fold cross-validation on a classifier and reports 91% accuracy. A reviewer says the score is optimistic. Which change best addresses the concern?",
+     "options": [
+      "Scale the data a second time after cross-validation has finished",
+      "Increase the number of folds from 5 to 10 and keep the current workflow",
+      "Fix random_state so that the cross-validation folds are the same every run",
+      "Cross-validate a Pipeline containing the scaler and the classifier",
+      "Replace standardisation with min-max scaling applied to all 10,000 rows"
+     ],
+     "options_4": [
+      "Fix random_state so that the cross-validation folds are the same every run",
+      "Cross-validate a Pipeline containing the scaler and the classifier",
+      "Scale the data a second time after cross-validation has finished",
+      "Increase the number of folds from 5 to 10 and keep the current workflow"
+     ],
+     "lesson_ref": "m02_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 24,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

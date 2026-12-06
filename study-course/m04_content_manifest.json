@@ -1,0 +1,1408 @@
+{
+ "manifest": "Module M04 content manifest",
+ "version": "m04-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M04",
+ "module_title": "Data preprocessing, data quality, feature preparation and exploratory data analysis",
+ "section": {
+  "id": "S1",
+  "questions": 15,
+  "marks": 25,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S1.B",
+ "recommended_sequence_position": 11,
+ "canonical_sequence_position": 4,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m04_learning_notes.md",
+  "questions_learner": "m04_practice_questions.json",
+  "answer_key": "m04_answer_key.md",
+  "item_author_records": "authoring/m04_items_full.json",
+  "validation_report": "m04_content_validation.md",
+  "source_additions": "m04_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv (new rows pending merge from m04_source_additions.csv)",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S1.B.1": [
+    "S1.A.3"
+   ]
+  },
+  "handled_by": "S1.B.1 code examples use pandas and scikit-learn from S1.A.3, taught in M02, which comes immediately before M04 in both the canonical and the recommended order. Each lesson that relies on M02 names the M02 lesson and restates the idea in one line. All statistics and probability are taught from zero inside M04 (supporting topics first). No bridge needed.",
+  "bridge": null
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M04-U1",
+   "bullet": "S1.B.1",
+   "item_ids": [
+    "IT-11107",
+    "IT-11108",
+    "IT-11109",
+    "IT-11110",
+    "IT-11111",
+    "IT-11112",
+    "IT-11113",
+    "IT-11114",
+    "IT-11115",
+    "IT-11116",
+    "IT-11117",
+    "IT-11118",
+    "IT-11119",
+    "IT-11120",
+    "IT-11121",
+    "IT-11122",
+    "IT-11123",
+    "IT-11124",
+    "IT-11125",
+    "IT-11126",
+    "IT-11127",
+    "IT-11128",
+    "IT-11129",
+    "IT-11130",
+    "IT-11131",
+    "IT-11132",
+    "IT-11133",
+    "IT-11134",
+    "IT-11135"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S1.B.1",
+   "text_verbatim": "Data preprocessing, data quality, feature preparation and exploratory data analysis",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.B.1.01",
+     "microtopic": "Data preprocessing: missing values (deletion, mean/median/mode imputation, model-based imputation)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S1.B.1.01 · Data preprocessing: missing values (deletion, mean/median/mode imputation, model-based imputation) · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.8",
+      "start_line": 438,
+      "end_line": 483,
+      "source_ids_cited": [
+       "SRC-048",
+       "SRC-225",
+       "SRC-266"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11123",
+       "set": "PS-M04-U1",
+       "position": 17,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-266",
+        "SRC-486"
+       ]
+      },
+      {
+       "item_id": "IT-11127",
+       "set": "PS-M04-U1",
+       "position": 21,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-048",
+        "SRC-266"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-048",
+      "SRC-225",
+      "SRC-266",
+      "SRC-486"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.02",
+     "microtopic": "Outlier detection and treatment (IQR rule, z-score, capping)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.9 · S1.B.1.02 · Outlier detection and treatment (IQR rule, z-score, capping) · `IMPLIED` · P2 · max L3",
+      "lesson": "1.9",
+      "start_line": 484,
+      "end_line": 535,
+      "source_ids_cited": [
+       "SRC-489",
+       "SRC-503"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11114",
+       "set": "PS-M04-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-503"
+       ]
+      },
+      {
+       "item_id": "IT-11128",
+       "set": "PS-M04-U1",
+       "position": 22,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-489"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-489",
+      "SRC-503"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.03",
+     "microtopic": "Data quality dimensions: accuracy, completeness, consistency, timeliness, validity, uniqueness",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S1.B.1.03 · Data quality dimensions: accuracy, completeness, consistency, timeliness, validity, uniqueness · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.6",
+      "start_line": 353,
+      "end_line": 397,
+      "source_ids_cited": [
+       "SRC-483"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11110",
+       "set": "PS-M04-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-483"
+       ]
+      },
+      {
+       "item_id": "IT-11131",
+       "set": "PS-M04-U1",
+       "position": 25,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-483"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-483"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.04",
+     "microtopic": "Duplicate detection, data validation rules and data profiling",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S1.B.1.04 · Duplicate detection, data validation rules and data profiling · `IMPLIED` · P2 · max L2",
+      "lesson": "1.7",
+      "start_line": 398,
+      "end_line": 437,
+      "source_ids_cited": [
+       "SRC-484",
+       "SRC-485"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11122",
+       "set": "PS-M04-U1",
+       "position": 16,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-484"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-484",
+      "SRC-485"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.05",
+     "microtopic": "Feature preparation: encoding (one-hot, label, ordinal, target/frequency encoding)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.10 · S1.B.1.05 · Feature preparation: encoding (one-hot, label, ordinal, target/frequency encoding) · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.10",
+      "start_line": 536,
+      "end_line": 586,
+      "source_ids_cited": [
+       "SRC-267"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11112",
+       "set": "PS-M04-U1",
+       "position": 6,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-267"
+       ]
+      },
+      {
+       "item_id": "IT-11132",
+       "set": "PS-M04-U1",
+       "position": 26,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-267"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-267"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.06",
+     "microtopic": "Feature scaling: standardisation (z-score), min-max normalisation, robust scaling; which models need scaling",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.11 · S1.B.1.06 · Feature scaling: standardisation (z-score), min-max normalisation, robust scaling; which models need scaling · `IMPLIED` · P2 · max L3",
+      "lesson": "1.11",
+      "start_line": 587,
+      "end_line": 631,
+      "source_ids_cited": [
+       "SRC-048",
+       "SRC-267",
+       "SRC-268",
+       "SRC-288",
+       "SRC-503"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11115",
+       "set": "PS-M04-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-267",
+        "SRC-288"
+       ]
+      },
+      {
+       "item_id": "IT-11124",
+       "set": "PS-M04-U1",
+       "position": 18,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-267"
+       ]
+      },
+      {
+       "item_id": "IT-11129",
+       "set": "PS-M04-U1",
+       "position": 23,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-267"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-048",
+      "SRC-267",
+      "SRC-268",
+      "SRC-288",
+      "SRC-503"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.07",
+     "microtopic": "Discretisation/binning and log/power transforms for skewed data",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.12 · S1.B.1.07 · Discretisation/binning and log/power transforms for skewed data · `IMPLIED` · P2 · max L2",
+      "lesson": "1.12",
+      "start_line": 632,
+      "end_line": 668,
+      "source_ids_cited": [
+       "SRC-267",
+       "SRC-503"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11116",
+       "set": "PS-M04-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-267"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-267",
+      "SRC-503"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.08",
+     "microtopic": "Feature selection (filter, wrapper, embedded) and feature extraction",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.13 · S1.B.1.08 · Feature selection (filter, wrapper, embedded) and feature extraction · `IMPLIED` · P2 · max L4",
+      "lesson": "1.13",
+      "start_line": 669,
+      "end_line": 726,
+      "source_ids_cited": [
+       "SRC-048",
+       "SRC-269",
+       "SRC-292"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11117",
+       "set": "PS-M04-U1",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-269",
+        "SRC-292"
+       ]
+      },
+      {
+       "item_id": "IT-11134",
+       "set": "PS-M04-U1",
+       "position": 28,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-269",
+        "SRC-292"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-048",
+      "SRC-269",
+      "SRC-292"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.09",
+     "microtopic": "Class imbalance handling: under/over-sampling, SMOTE, class weights",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.14 · S1.B.1.09 · Class imbalance handling: under/over-sampling, SMOTE, class weights · `IMPLIED` · P2 · max L2",
+      "lesson": "1.14",
+      "start_line": 727,
+      "end_line": 767,
+      "source_ids_cited": [
+       "SRC-230",
+       "SRC-480",
+       "SRC-481",
+       "SRC-482"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11111",
+       "set": "PS-M04-U1",
+       "position": 5,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-480",
+        "SRC-481",
+        "SRC-482"
+       ]
+      },
+      {
+       "item_id": "IT-11125",
+       "set": "PS-M04-U1",
+       "position": 19,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-482"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-230",
+      "SRC-480",
+      "SRC-481",
+      "SRC-482"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.10",
+     "microtopic": "Data leakage and train/test contamination",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.15 · S1.B.1.10 · Data leakage and train/test contamination · `IMPLIED` · P2 · max L4",
+      "lesson": "1.15",
+      "start_line": 768,
+      "end_line": 811,
+      "source_ids_cited": [
+       "SRC-048",
+       "SRC-232"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11130",
+       "set": "PS-M04-U1",
+       "position": 24,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-048",
+        "SRC-232"
+       ]
+      },
+      {
+       "item_id": "IT-11135",
+       "set": "PS-M04-U1",
+       "position": 29,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-048"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-048",
+      "SRC-232"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.11",
+     "microtopic": "Exploratory data analysis: mean, median, mode, variance, standard deviation, percentiles/quartiles, skewness, kurtosis",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S1.B.1.11 · Exploratory data analysis: mean, median, mode, variance, standard deviation, percentiles/quartiles, skewness, kurtosis · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.1",
+      "start_line": 96,
+      "end_line": 156,
+      "source_ids_cited": [
+       "SRC-485",
+       "SRC-486",
+       "SRC-487",
+       "SRC-488"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11107",
+       "set": "PS-M04-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-486",
+        "SRC-487"
+       ]
+      },
+      {
+       "item_id": "IT-11118",
+       "set": "PS-M04-U1",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-486"
+       ]
+      },
+      {
+       "item_id": "IT-11119",
+       "set": "PS-M04-U1",
+       "position": 13,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-487"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-485",
+      "SRC-486",
+      "SRC-487",
+      "SRC-488"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.12",
+     "microtopic": "Correlation vs covariance; Pearson vs Spearman; correlation is not causation",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S1.B.1.12 · Correlation vs covariance; Pearson vs Spearman; correlation is not causation · `IMPLIED` · P2 · max L4",
+      "lesson": "1.4",
+      "start_line": 270,
+      "end_line": 318,
+      "source_ids_cited": [
+       "SRC-492",
+       "SRC-493",
+       "SRC-494"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11113",
+       "set": "PS-M04-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-493"
+       ]
+      },
+      {
+       "item_id": "IT-11133",
+       "set": "PS-M04-U1",
+       "position": 27,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-492",
+        "SRC-494"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-492",
+      "SRC-493",
+      "SRC-494"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.13",
+     "microtopic": "EDA visualisations: histogram, box plot, scatter plot, correlation heatmap",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S1.B.1.13 · EDA visualisations: histogram, box plot, scatter plot, correlation heatmap · `IMPLIED` · P2 · max L2",
+      "lesson": "1.5",
+      "start_line": 319,
+      "end_line": 352,
+      "source_ids_cited": [
+       "SRC-490",
+       "SRC-491",
+       "SRC-492"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11109",
+       "set": "PS-M04-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-490",
+        "SRC-491",
+        "SRC-492"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-490",
+      "SRC-491",
+      "SRC-492"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.14",
+     "microtopic": "Basic probability: conditional probability, independence, Bayes theorem",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S1.B.1.14 · Basic probability: conditional probability, independence, Bayes theorem · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.2",
+      "start_line": 157,
+      "end_line": 216,
+      "source_ids_cited": [
+       "SRC-495",
+       "SRC-496",
+       "SRC-497"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11120",
+       "set": "PS-M04-U1",
+       "position": 14,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-495",
+        "SRC-496"
+       ]
+      },
+      {
+       "item_id": "IT-11126",
+       "set": "PS-M04-U1",
+       "position": 20,
+       "difficulty": "D3",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-497"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-495",
+      "SRC-496",
+      "SRC-497"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.15",
+     "microtopic": "Common distributions: normal, binomial, Poisson, uniform, exponential",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S1.B.1.15 · Common distributions: normal, binomial, Poisson, uniform, exponential · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.3",
+      "start_line": 217,
+      "end_line": 260,
+      "source_ids_cited": [
+       "SRC-498",
+       "SRC-499",
+       "SRC-500",
+       "SRC-501",
+       "SRC-502"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11108",
+       "set": "PS-M04-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-498",
+        "SRC-499",
+        "SRC-501",
+        "SRC-502"
+       ]
+      },
+      {
+       "item_id": "IT-11121",
+       "set": "PS-M04-U1",
+       "position": 15,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-501"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-498",
+      "SRC-499",
+      "SRC-500",
+      "SRC-501",
+      "SRC-502"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.1.16",
+     "microtopic": "Hypothesis testing (z-test, t-test, chi-square, p-values) - named only in Manager syllabus",
+     "classification": "MANAGER_ADJACENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Manager syllabus · S1.B.1.16 · Hypothesis testing (z-test, t-test, chi-square, p-values)** · `MANAGER_ADJACENT` · P4 · recognition only (max L2)",
+      "lesson": "optional box",
+      "start_line": 261,
+      "end_line": 269,
+      "source_ids_cited": [
+       "SRC-504"
+      ],
+      "labels_used": [
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-504"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-048",
+   "title": "Common pitfalls and recommended practices (data leakage)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Fit transformers on training data only",
+   "cited_in_microtopics": [
+    "S1.B.1.01",
+    "S1.B.1.06",
+    "S1.B.1.08",
+    "S1.B.1.10"
+   ]
+  },
+  {
+   "source_id": "SRC-225",
+   "title": "10 minutes to pandas",
+   "publisher": "pandas development team",
+   "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. Series 1-D labelled, DataFrame 2-D; .loc label slicing includes both endpoints; .iloc positional slicing like Python; boolean indexing; np.nan missing and excluded from computations; dropna/fillna/isna; groupby split-apply-combine; merge SQL-style; concat; pivot_table. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.01"
+   ]
+  },
+  {
+   "source_id": "SRC-230",
+   "title": "sklearn.model_selection.train_test_split (API reference, 1.9.1)",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH, first 100,000 of 101,116 characters. Random train/test subsets; test_size float/int/None, 0.25 when train_size also None; random_state reproducible; shuffle default True; stratify; example order X_train, X_test, y_train, y_test. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.09"
+   ]
+  },
+  {
+   "source_id": "SRC-232",
+   "title": "scikit-learn Glossary of Common Terms and API Elements",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/glossary.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH, first 100,000 of 120,000 characters. Estimator (must provide fit); fit returns fitted estimator; fit_transform (same shape as fit then transform, efficiency); predict; transform; transformer; predictor; data leakage definition. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.10"
+   ]
+  },
+  {
+   "source_id": "SRC-266",
+   "title": "Imputation of missing values (user guide 8.4, 1.9.1)",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/impute.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH. Estimators assume numerical meaningful values; discarding rows/columns loses data; impute = infer from known part; univariate (SimpleImputer: mean, median, most_frequent, constant) vs multivariate (IterativeImputer, round-robin regression, experimental, needs enable import); KNNImputer; MissingIndicator / add_indicator. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.01"
+   ]
+  },
+  {
+   "source_id": "SRC-267",
+   "title": "Preprocessing data (user guide 8.3, 1.9.1)",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (two passes, from start and from offset 20,000). Standardisation a common requirement (RBF SVM, l1/l2 regularisers); StandardScaler zero mean unit variance; MinMaxScaler range; RobustScaler for data with many outliers; OneHotEncoder n binary features; OrdinalEncoder integers implies order; TargetEncoder target mean with cross fitting; KBinsDiscretizer uniform/quantile/kmeans; PowerTransformer Yeo-Johnson and Box-Cox (strictly positive). VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.05",
+    "S1.B.1.06",
+    "S1.B.1.07"
+   ]
+  },
+  {
+   "source_id": "SRC-268",
+   "title": "sklearn.preprocessing.RobustScaler (API reference, 1.9.1)",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.RobustScaler.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH. Scale features using statistics robust to outliers: removes the median and scales by the quantile range (default IQR, 25th to 75th quantile). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.06"
+   ]
+  },
+  {
+   "source_id": "SRC-269",
+   "title": "Feature selection (user guide 1.13, 1.9.1)",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/feature_selection.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH. VarianceThreshold; SelectKBest with chi2/f_classif/mutual_info (F-test linear, MI any dependency, chi2 non-negative only); RFE and RFECV; SelectFromModel with L1 sparsity or tree importances; sequential forward/backward selection; selection inside a Pipeline. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.08"
+   ]
+  },
+  {
+   "source_id": "SRC-288",
+   "title": "Decision trees (user guide)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/tree.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: definition (non-parametric supervised method, simple decision rules); advantages (interpretable, little preparation) and disadvantages (overfitting, instability); impurity criteria Gini and entropy (log loss). Library implementation details (CART) noted only as library-specific.",
+   "cited_in_microtopics": [
+    "S1.B.1.06"
+   ]
+  },
+  {
+   "source_id": "SRC-292",
+   "title": "Decomposing signals in components: PCA (user guide)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/decomposition.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: PCA section only: successive orthogonal components explaining maximum variance; explained_variance_ratio_; centring (and the note that scaling matters). Other decomposition methods not read.",
+   "cited_in_microtopics": [
+    "S1.B.1.08"
+   ]
+  },
+  {
+   "source_id": "SRC-480",
+   "title": "imbalanced-learn user guide: Over-sampling (0.14.2)",
+   "publisher": "imbalanced-learn developers",
+   "url": "https://imbalanced-learn.org/stable/over_sampling.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). RandomOverSampler duplicates original minority samples; SMOTE generates new samples by interpolation between a sample and a nearest neighbour; ADASYN focuses on samples wrongly classified by k-NN. The page does not discuss train-only resampling. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.09"
+   ]
+  },
+  {
+   "source_id": "SRC-481",
+   "title": "imbalanced-learn user guide: Under-sampling (0.14.2)",
+   "publisher": "imbalanced-learn developers",
+   "url": "https://imbalanced-learn.org/stable/under_sampling.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). RandomUnderSampler balances data by randomly selecting a subset of data for the targeted classes. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.09"
+   ]
+  },
+  {
+   "source_id": "SRC-482",
+   "title": "sklearn.linear_model.LogisticRegression (API reference, 1.9.1)",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH, first 100,000 of 114,541 characters (class_weight entry read). class_weight dict or balanced; balanced uses n_samples / (n_classes * np.bincount(y)), inversely proportional to class frequencies. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.09"
+   ]
+  },
+  {
+   "source_id": "SRC-483",
+   "title": "Meet the data quality dimensions",
+   "publisher": "Government Data Quality Hub (GOV.UK), citing DAMA UK",
+   "url": "https://www.gov.uk/government/news/meet-the-data-quality-dimensions",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH. Published 24 June 2021. Six dimensions defined by DAMA UK with quoted definitions: accuracy (reflects reality), completeness (all data required for a use present), uniqueness (duplicates), consistency (no conflicts within a record or across data sets), timeliness (available when expected and needed), validity (conforms to expected format, type and range). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-484",
+   "title": "pandas.DataFrame.duplicated (API reference, pandas 3.1.2)",
+   "publisher": "pandas development team",
+   "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.duplicated.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH. Boolean Series denoting duplicate rows; subset limits columns (default all); keep first (default) / last / False marks all; worked example. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.04"
+   ]
+  },
+  {
+   "source_id": "SRC-485",
+   "title": "pandas.DataFrame.describe (API reference, pandas 3.1.2)",
+   "publisher": "pandas development team",
+   "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.describe.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH. Descriptive statistics summarising central tendency, dispersion and shape, excluding NaN; default percentiles 25/50/75; numeric output count, mean, std, min, max, percentiles; object output count, unique, top, freq. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.04",
+    "S1.B.1.11"
+   ]
+  },
+  {
+   "source_id": "SRC-486",
+   "title": "e-Handbook 1.3.5.1 Measures of Location",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Mean, median, mode definitions; extreme values distort the mean but not the median (rank-based); for a normal distribution mean, median and mode are equivalent; for skewed distributions mean and median differ. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.01",
+    "S1.B.1.11"
+   ]
+  },
+  {
+   "source_id": "SRC-487",
+   "title": "e-Handbook 1.3.5.6 Measures of Scale",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Variance with N-1 divisor; standard deviation = square root of variance; range; IQR = 75th minus 25th percentile; standard deviation lacks robustness, IQR and MAD are robust. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.11"
+   ]
+  },
+  {
+   "source_id": "SRC-488",
+   "title": "e-Handbook 1.3.5.11 Measures of Skewness and Kurtosis",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35b.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Skewness measures lack of symmetry; normal skewness zero; negative = skewed left, positive = skewed right; kurtosis = heavy- vs light-tailed relative to normal; standard normal kurtosis three; excess kurtosis subtracts 3. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.11"
+   ]
+  },
+  {
+   "source_id": "SRC-489",
+   "title": "e-Handbook 7.1.6 What are outliers in the data?",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH. Outlier = observation at an abnormal distance from other values; inner fences Q1-1.5*IQ and Q3+1.5*IQ, outer fences 3*IQ; beyond inner = mild, beyond outer = extreme. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.02"
+   ]
+  },
+  {
+   "source_id": "SRC-490",
+   "title": "e-Handbook 1.3.3.7 Box Plot",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/boxplot.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Box plots convey location and variation, useful for comparing groups; box between lower and upper quartiles; symbol or line at median; whiskers to extremes; fenced variant marks points beyond fences. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.13"
+   ]
+  },
+  {
+   "source_id": "SRC-491",
+   "title": "e-Handbook 1.3.3.14 Histogram",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/histogra.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Graphically summarises the distribution of a univariate data set (centre, spread, skewness, outliers, multiple modes); equal-sized bins (classes) with counts. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.13"
+   ]
+  },
+  {
+   "source_id": "SRC-492",
+   "title": "e-Handbook 1.3.3.26 Scatter Plot",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda33q.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Scatter plot reveals relationships or association between two variables; association does not imply causality. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.12",
+    "S1.B.1.13"
+   ]
+  },
+  {
+   "source_id": "SRC-493",
+   "title": "pandas.DataFrame.corr (API reference, pandas 3.1.2)",
+   "publisher": "pandas development team",
+   "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH. Pairwise correlation of columns excluding NA; method pearson (standard correlation coefficient, default), kendall, spearman (rank correlation). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.12"
+   ]
+  },
+  {
+   "source_id": "SRC-494",
+   "title": "numpy.corrcoef (NumPy v2.5 manual)",
+   "publisher": "NumPy Developers",
+   "url": "https://numpy.org/doc/stable/reference/generated/numpy.corrcoef.html",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH. Pearson product-moment correlation coefficients; R_ij = C_ij / sqrt(C_ii C_jj) with covariance matrix C; values between -1 and 1 inclusive. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.12"
+   ]
+  },
+  {
+   "source_id": "SRC-495",
+   "title": "Introductory Statistics 3.2: Independent and Mutually Exclusive Events",
+   "publisher": "OpenStax (Illowsky and Dean, Introductory Statistics)",
+   "url": "https://openstax.org/books/introductory-statistics/pages/3-2-independent-and-mutually-exclusive-events",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Independent if knowing one occurred does not affect the chance of the other; P(A|B)=P(A), P(A AND B)=P(A)P(B); mutually exclusive = cannot occur at the same time, P(A AND B)=0. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.14"
+   ]
+  },
+  {
+   "source_id": "SRC-496",
+   "title": "Introductory Statistics Chapter 3: Formula Review",
+   "publisher": "OpenStax (Illowsky and Dean, Introductory Statistics)",
+   "url": "https://openstax.org/books/introductory-statistics/pages/3-formula-review",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). P(A|B) = P(A AND B)/P(B); multiplication rule P(A AND B) = P(A|B)P(B); addition rule P(A OR B) = P(A)+P(B)-P(A AND B); independence and mutually exclusive formulas. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.14"
+   ]
+  },
+  {
+   "source_id": "SRC-497",
+   "title": "Bayes' Theorem (textbook section)",
+   "publisher": "Mario F. Triola (Elementary Statistics), PDF hosted at faculty.washington.edu",
+   "url": "https://faculty.washington.edu/tamre/BayesTheorem.pdf",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH of PDF text; the formula was garbled in extraction and reconstructed from the surrounding text: P(A|B) = P(A)P(B|A) / [P(A)P(B|A) + P(not A)P(B|not A)]; worked example result 0.853. Year not stated on the page. [FLAG] third-party host. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.14"
+   ]
+  },
+  {
+   "source_id": "SRC-498",
+   "title": "e-Handbook 1.3.6.6.1 Normal Distribution",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Probably the most important distribution in statistics; location mu and scale sigma; mean, median and mode equal mu; skewness 0, kurtosis 3. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.15"
+   ]
+  },
+  {
+   "source_id": "SRC-499",
+   "title": "e-Handbook 1.3.6.6.2 Uniform Distribution",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3662.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Equal probability over a range; f(x) = 1/(B-A) on [A, B]; mean (A+B)/2; standard deviation (B-A)/sqrt(12). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.15"
+   ]
+  },
+  {
+   "source_id": "SRC-500",
+   "title": "e-Handbook 1.3.6.6.7 Exponential Distribution",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3667.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Primarily used in reliability applications; models data with constant failure rate; scale often written lambda = 1/beta; mean mu + beta (1/lambda with location 0). Memoryless property and waiting-time framing not on the page. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.15"
+   ]
+  },
+  {
+   "source_id": "SRC-501",
+   "title": "e-Handbook 1.3.6.6.18 Binomial Distribution",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda366i.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Probability of x successes in N trials with success probability p; pmf C(n,x) p^x (1-p)^(n-x); mean np; standard deviation sqrt(np(1-p)). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.15"
+   ]
+  },
+  {
+   "source_id": "SRC-502",
+   "title": "e-Handbook 1.3.6.6.19 Poisson Distribution",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda366j.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Models the number of events in a given time interval; lambda = average number of events; pmf e^-lambda lambda^x / x!; mean lambda; standard deviation sqrt(lambda). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.15"
+   ]
+  },
+  {
+   "source_id": "SRC-503",
+   "title": "Numerical data: Normalization (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/numerical-data/normalization",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Goal: features on a similar scale; linear scaling when roughly uniform across range; z-score when roughly normal; log scaling for power-law data; clipping for extreme outliers. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.02",
+    "S1.B.1.06",
+    "S1.B.1.07"
+   ]
+  },
+  {
+   "source_id": "SRC-504",
+   "title": "e-Handbook 7.1.3 What are statistical tests?",
+   "publisher": "NIST/SEMATECH (e-Handbook of Statistical Methods)",
+   "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc13.htm",
+   "access_status": "ACCESSED_STUDY_M04",
+   "added_in": "M04",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Statistical test = mechanism for quantitative decisions; null hypothesis; alternative hypothesis; significance level alpha = risk of rejecting a true null; beta = error of the second kind. Used only in the optional Manager-syllabus box (no items). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.1.16"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 16,
+  "items": 29,
+  "sources_cited": 36,
+  "new_sources": 29
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 29,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

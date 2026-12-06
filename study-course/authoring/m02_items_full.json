@@ -1,0 +1,1384 @@
+{
+ "dataset": "M02 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m02-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic-handoff/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-11063",
+   "microtopic_id": "S1.A.3.04",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "What does the command pip freeze > requirements.txt do inside an activated virtual environment?",
+   "options": [
+    "Converts the virtual environment into a standalone executable file",
+    "Locks the environment so no further packages can ever be installed",
+    "Installs every package that is listed in the requirements.txt file",
+    "Deletes all packages from the environment that are not listed in the file",
+    "Writes the installed packages and their versions to requirements.txt"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "pip freeze lists the installed packages with versions; redirecting it into requirements.txt records them, and pip install -r requirements.txt installs the same set elsewhere (SRC-220).",
+   "distractor_rationales": {
+    "1": "freeze only prints a list; it does not lock anything.",
+    "2": "Installing from the file is pip install -r requirements.txt.",
+    "3": "freeze removes nothing.",
+    "0": "pip does not build executables."
+   },
+   "reference_source_ids": [
+    "SRC-220"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Writes the installed packages and their versions to requirements.txt",
+     "Deletes all packages from the environment that are not listed in the file",
+     "Locks the environment so no further packages can ever be installed",
+     "Installs every package that is listed in the requirements.txt file"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11063",
+    "shuffle_seed": "IT-11063-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-11063-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11064",
+   "microtopic_id": "S1.A.3.05",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "Which property distinguishes a NumPy ndarray from a Python list?",
+   "options": [
+    "Its size can only ever be one-dimensional",
+    "All its elements share one data type",
+    "It cannot be indexed or sliced by position",
+    "It stores its values as text strings internally",
+    "It can hold elements of mixed types"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An ndarray is homogeneous: all elements have the same type, recorded in its dtype, whereas a list can hold items of different types (SRC-224).",
+   "distractor_rationales": {
+    "4": "Mixed types describe a Python list, not an ndarray.",
+    "0": "Arrays can have any number of dimensions (ndim).",
+    "2": "Arrays support indexing, slicing and boolean indexing.",
+    "3": "Numeric arrays store numbers in their dtype, such as int64 or float64."
+   },
+   "reference_source_ids": [
+    "SRC-224"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Its size can only ever be one-dimensional",
+     "It can hold elements of mixed types",
+     "All its elements share one data type",
+     "It cannot be indexed or sliced by position"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11064",
+    "shuffle_seed": "IT-11064-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-11064-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11065",
+   "microtopic_id": "S1.A.3.07",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "In matplotlib, what is an Axes?",
+   "options": [
+    "A list of colours that matplotlib cycles through for successive lines",
+    "The region of a figure where data is plotted; it contains Axis objects",
+    "The whole canvas, which can hold several separate plotting regions at once",
+    "The seaborn object that stores the DataFrame used to draw a statistical plot",
+    "A single number line with ticks and labels, either the x axis or the y axis"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The Figure is the whole figure; an Axes is the region where data is plotted and contains Axis objects (SRC-233).",
+   "distractor_rationales": {
+    "4": "That describes an Axis (one number line), not an Axes.",
+    "2": "That describes the Figure.",
+    "3": "Axes is a matplotlib object; seaborn builds on matplotlib (SRC-234).",
+    "0": "That describes a colour cycle, not an Axes."
+   },
+   "reference_source_ids": [
+    "SRC-233",
+    "SRC-234"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The seaborn object that stores the DataFrame used to draw a statistical plot",
+     "The whole canvas, which can hold several separate plotting regions at once",
+     "The region of a figure where data is plotted; it contains Axis objects",
+     "A single number line with ticks and labels, either the x axis or the y axis"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11065",
+    "shuffle_seed": "IT-11065-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.7",
+   "shuffle_seed_5opt": "IT-11065-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11066",
+   "microtopic_id": "S1.A.3.11",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "In the requests library, what happens if requests.get(url) is called without a timeout argument and the server never responds?",
+   "options": [
+    "The call returns None immediately because no data has arrived yet",
+    "requests retries the call three times and then returns an empty response",
+    "It can wait indefinitely, since requests sets no default timeout",
+    "raise_for_status is triggered automatically with a 408 status code",
+    "The call fails after 30 seconds, the default timeout built into requests"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "If no timeout is specified explicitly, requests do not time out, and the documentation advises nearly all production code to set one to avoid hanging indefinitely (SRC-240).",
+   "distractor_rationales": {
+    "4": "requests has no default timeout.",
+    "1": "requests does not retry by default; the call simply waits.",
+    "3": "raise_for_status only runs when called, and only on a received 4XX/5XX response.",
+    "0": "requests.get blocks; it does not return None while waiting."
+   },
+   "reference_source_ids": [
+    "SRC-240"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The call fails after 30 seconds, the default timeout built into requests",
+     "raise_for_status is triggered automatically with a 408 status code",
+     "It can wait indefinitely, since requests sets no default timeout",
+     "requests retries the call three times and then returns an empty response"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11066",
+    "shuffle_seed": "IT-11066-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.11",
+   "shuffle_seed_5opt": "IT-11066-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11067",
+   "microtopic_id": "S1.A.3.01",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\ncode = \"IFSC-PUNE-0042\"\nprint(code[5:9], code[-4:])",
+   "options": [
+    "PUNE 042",
+    "UNE- 0042",
+    "PUNE- 0042",
+    "PUNE 0042",
+    "-PUN 042"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Positions count from 0, so code[5:9] takes positions 5, 6, 7 and 8 (\"PUNE\") and stops before 9; a negative index counts from the right, so code[-4:] is the last four characters, \"0042\". A slice always includes the start and excludes the end (SRC-221).",
+   "distractor_rationales": {
+    "2": "This includes position 9 (the second hyphen), but a slice excludes its end index.",
+    "4": "This starts at position 4, the first hyphen; position 5 is \"P\".",
+    "0": "code[-4:] keeps four characters, \"0042\", not three.",
+    "1": "This is code[6:10]; it shifts the slice one position to the right."
+   },
+   "reference_source_ids": [
+    "SRC-221"
+   ],
+   "four_option_variant": {
+    "options": [
+     "PUNE 042",
+     "PUNE 0042",
+     "-PUN 042",
+     "PUNE- 0042"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11067",
+    "shuffle_seed": "IT-11067-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 5,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-11067-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11068",
+   "microtopic_id": "S1.A.3.03",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nrec = \"  ACC123,Asha  \"\nparts = rec.strip().split(\",\")\nprint(parts, rec.find(\"Z\"))",
+   "options": [
+    "['ACC123', 'Asha'] -1",
+    "['ACC123', 'Asha'] None",
+    "['ACC123,Asha'] -1",
+    "['  ACC123', 'Asha  '] -1",
+    "['ACC123', 'Asha'] ValueError"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "strip() removes the leading and trailing spaces, then split(\",\") cuts at the comma. str.find returns -1 when the substring is not found (SRC-202); it is str.index that raises ValueError.",
+   "distractor_rationales": {
+    "1": "find returns the integer -1, not None, when the substring is missing.",
+    "3": "strip() runs before split, so the spaces are already gone.",
+    "2": "split(\",\") does split at the comma, giving two items.",
+    "4": "find does not raise; index would raise ValueError (SRC-202)."
+   },
+   "reference_source_ids": [
+    "SRC-202"
+   ],
+   "four_option_variant": {
+    "options": [
+     "['ACC123,Asha'] -1",
+     "['ACC123', 'Asha'] None",
+     "['ACC123', 'Asha'] -1",
+     "['  ACC123', 'Asha  '] -1"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11068",
+    "shuffle_seed": "IT-11068-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 6,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-11068-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11069",
+   "microtopic_id": "S1.A.3.02",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "After a = [[1, 2], [3, 4]] and b = copy.copy(a), which statement is true?",
+   "options": [
+    "b holds independent copies of the inner lists, so b[0] is a[0] is False",
+    "b is the same object as a, so b is a evaluates to True",
+    "b is a new outer list whose elements are the same inner list objects as in a",
+    "b is a tuple, because copy.copy always returns an immutable object",
+    "b is an empty list until one of its elements is first accessed"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A shallow copy constructs a new compound object and inserts references to the objects found in the original (SRC-217). So b is not a, but b[0] is a[0].",
+   "distractor_rationales": {
+    "1": "That describes plain assignment (b = a), which creates a binding, not a copy.",
+    "0": "Independent inner copies describe copy.deepcopy, not copy.copy.",
+    "3": "copy.copy returns an object of the same type: a list stays a list.",
+    "4": "The copy is built immediately; there is no lazy behaviour."
+   },
+   "reference_source_ids": [
+    "SRC-217"
+   ],
+   "four_option_variant": {
+    "options": [
+     "b is the same object as a, so b is a evaluates to True",
+     "b is a tuple, because copy.copy always returns an immutable object",
+     "b holds independent copies of the inner lists, so b[0] is a[0] is False",
+     "b is a new outer list whose elements are the same inner list objects as in a"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11069",
+    "shuffle_seed": "IT-11069-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-11069-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11070",
+   "microtopic_id": "S1.A.3.03",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "A script writes a report inside \"with open(path, 'w') as f:\" and an exception occurs halfway through the block. What happens to the file?",
+   "options": [
+    "It stays open until the program ends, because the exception skipped the close step",
+    "It is deleted automatically, because a failed write block is rolled back",
+    "It is closed only if the exception is caught by an except clause inside the block",
+    "It is still closed, because with runs the exit step even on an exception",
+    "It is reopened in append mode so that the remaining lines can still be written"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Using with means the file is properly closed after its block finishes, even if an exception is raised (SRC-218). In general, with calls the context manager's __exit__ method whenever __enter__ succeeded, passing the exception details (SRC-222).",
+   "distractor_rationales": {
+    "0": "with guarantees cleanup on the exception path too; that is its purpose.",
+    "1": "with does not delete or roll back files; any data already written stays.",
+    "4": "Nothing reopens the file; the exception propagates after cleanup.",
+    "2": "No except clause is needed; __exit__ runs either way (SRC-222)."
+   },
+   "reference_source_ids": [
+    "SRC-218",
+    "SRC-222"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It stays open until the program ends, because the exception skipped the close step",
+     "It is deleted automatically, because a failed write block is rolled back",
+     "It is closed only if the exception is caught by an except clause inside the block",
+     "It is still closed, because with runs the exit step even on an exception"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11070",
+    "shuffle_seed": "IT-11070-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-11070-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11071",
+   "microtopic_id": "S1.A.3.06",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "A DataFrame df has the integer index 0 to 9. How many rows do df.loc[2:5] and df.iloc[2:5] return?",
+   "options": [
+    "4 and 3",
+    "4 and 4",
+    "3 and 3",
+    "3 and 4",
+    "5 and 3"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": ".loc selects by label, and label slices include both endpoints, so labels 2, 3, 4 and 5 give 4 rows. .iloc selects by position and slices like Python, excluding the end, so positions 2, 3 and 4 give 3 rows (SRC-225).",
+   "distractor_rationales": {
+    "2": "loc slices include the end label, so loc returns four rows.",
+    "1": "iloc slices exclude the end position, so iloc returns three rows.",
+    "3": "This swaps the behaviours of loc and iloc.",
+    "4": "Labels 2 to 5 inclusive are four labels, not five."
+   },
+   "reference_source_ids": [
+    "SRC-225"
+   ],
+   "four_option_variant": {
+    "options": [
+     "4 and 3",
+     "3 and 4",
+     "3 and 3",
+     "4 and 4"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11071",
+    "shuffle_seed": "IT-11071-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-11071-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11072",
+   "microtopic_id": "S1.A.3.08",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "A StandardScaler is fitted on training data whose feature has mean 50 and standard deviation 10. What does transform return for a new test value of 70?",
+   "options": [
+    "1.4",
+    "20.0",
+    "7.0",
+    "2.0",
+    "0.0"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "fit learns the mean and standard deviation from the training data; transform applies them to new data, giving (70 - 50) / 10 = 2.0. The test value is not rescaled with its own statistics (SRC-229, SRC-232).",
+   "distractor_rationales": {
+    "4": "0.0 would be the result if the test value were scaled using itself as the mean.",
+    "2": "7.0 divides by 10 but forgets to subtract the learned mean.",
+    "0": "1.4 is 70 / 50, which is not how standardising works.",
+    "1": "20.0 subtracts the mean but forgets to divide by the standard deviation."
+   },
+   "reference_source_ids": [
+    "SRC-229",
+    "SRC-232"
+   ],
+   "four_option_variant": {
+    "options": [
+     "7.0",
+     "2.0",
+     "1.4",
+     "0.0"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11072",
+    "shuffle_seed": "IT-11072-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.8",
+   "shuffle_seed_5opt": "IT-11072-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11073",
+   "microtopic_id": "S1.A.3.09",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "Which statement about tensors in PyTorch is correct?",
+   "options": [
+    "They are a Keras-only data type that PyTorch converts from before it can train",
+    "They hold only one-dimensional data, so images must be flattened into lists",
+    "They resemble NumPy arrays but also run on GPUs and support autograd",
+    "They store text tokens only and cannot hold numerical values of any kind",
+    "They are identical to NumPy arrays and can only be stored and processed on the CPU"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Tensors are similar to NumPy ndarrays except that they can run on GPUs or other hardware accelerators, and they are optimised for automatic differentiation (SRC-236). Keras 3, separately, can use PyTorch as one of its backends (SRC-237).",
+   "distractor_rationales": {
+    "4": "Tensors can be placed on accelerators; their device attribute says where they are stored.",
+    "0": "Tensors are PyTorch's own core structure; Keras 3 can even use PyTorch as a backend (SRC-237).",
+    "1": "Tensors have a shape and can have many dimensions.",
+    "3": "Tensors hold numbers; tokens are converted to numeric IDs first."
+   },
+   "reference_source_ids": [
+    "SRC-236",
+    "SRC-237"
+   ],
+   "four_option_variant": {
+    "options": [
+     "They are a Keras-only data type that PyTorch converts from before it can train",
+     "They resemble NumPy arrays but also run on GPUs and support autograd",
+     "They hold only one-dimensional data, so images must be flattened into lists",
+     "They are identical to NumPy arrays and can only be stored and processed on the CPU"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11073",
+    "shuffle_seed": "IT-11073-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 11,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.9",
+   "shuffle_seed_5opt": "IT-11073-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11074",
+   "microtopic_id": "S1.A.3.10",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "A developer calls pipeline(task=\"sentiment-analysis\") from the Hugging Face transformers library without passing a model argument. What happens?",
+   "options": [
+    "An untrained model with random weights is returned for fine-tuning",
+    "A new model is trained from scratch on the inputs given to it",
+    "The task's default pretrained model and preprocessor are used",
+    "The call waits until a dataset is loaded with load_dataset first",
+    "An error is raised because a model name must always be supplied"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Each pipeline task is configured with a default pretrained model and preprocessor, which the model argument can override (SRC-238). The pipeline runs inference; it does not train.",
+   "distractor_rationales": {
+    "4": "model is optional; each task has a default.",
+    "1": "pipeline is an inference API; it does not train models.",
+    "3": "pipeline does not depend on the datasets library.",
+    "0": "The default model is pretrained, not randomly initialised."
+   },
+   "reference_source_ids": [
+    "SRC-238"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A new model is trained from scratch on the inputs given to it",
+     "The call waits until a dataset is loaded with load_dataset first",
+     "An error is raised because a model name must always be supplied",
+     "The task's default pretrained model and preprocessor are used"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11074",
+    "shuffle_seed": "IT-11074-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 12,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.10",
+   "shuffle_seed_5opt": "IT-11074-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11075",
+   "microtopic_id": "S1.A.3.11",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "A team wraps a loan-scoring model in a web API. They want request bodies validated from Python type hints and interactive API documentation generated automatically. Which library fits this description?",
+   "options": [
+    "seaborn",
+    "FastAPI",
+    "requests",
+    "NumPy",
+    "Flask"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "FastAPI builds APIs from standard Python type hints, uses Pydantic for automatic data validation, and serves interactive docs at /docs (SRC-241, SRC-242). requests is a client library for calling APIs (SRC-240).",
+   "distractor_rationales": {
+    "2": "requests calls APIs; it does not build them (SRC-240).",
+    "4": "Flask builds web apps and APIs, but its quickstart describes routes, not type-hint validation or automatic docs (SRC-243).",
+    "0": "seaborn is a plotting library.",
+    "3": "NumPy is a numerical array library."
+   },
+   "reference_source_ids": [
+    "SRC-240",
+    "SRC-241",
+    "SRC-242",
+    "SRC-243"
+   ],
+   "four_option_variant": {
+    "options": [
+     "requests",
+     "Flask",
+     "seaborn",
+     "FastAPI"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11075",
+    "shuffle_seed": "IT-11075-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 13,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.11",
+   "shuffle_seed_5opt": "IT-11075-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11076",
+   "microtopic_id": "S1.A.3.01",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nx = [10, 20]\ny = [10, 20]\nx.append([30, 40])\ny.extend([30, 40])\nprint(len(x), len(y))",
+   "options": [
+    "4 3",
+    "4 4",
+    "2 4",
+    "3 4",
+    "3 3"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "append adds its argument as one item, so x becomes [10, 20, [30, 40]] with length 3; extend appends every item of the iterable, so y becomes [10, 20, 30, 40] with length 4 (SRC-045).",
+   "distractor_rationales": {
+    "1": "append does not unpack the list; it is added as a single nested item.",
+    "4": "extend adds each element separately, giving four items in y.",
+    "0": "This swaps the behaviours of append and extend.",
+    "2": "append does change x; it gains one item."
+   },
+   "reference_source_ids": [
+    "SRC-045"
+   ],
+   "four_option_variant": {
+    "options": [
+     "3 4",
+     "4 3",
+     "4 4",
+     "3 3"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11076",
+    "shuffle_seed": "IT-11076-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 14,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-11076-5opt",
+   "ext_pattern_record_ids": [
+    "GATE2025-Q023"
+   ],
+   "ext_source_ids": [
+    "SRC-006"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11077",
+   "microtopic_id": "S1.A.3.04",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "File rates.py ends with:\n\nif __name__ == \"__main__\":\n    print(\"refresh\")\n\nAnother file runs import rates. What happens?",
+   "options": [
+    "Nothing is printed, because __name__ is \"rates\" when the file is imported",
+    "\"refresh\" is printed twice: once on import and once when the program ends",
+    "Python asks the user whether to run the guarded block during the import",
+    "An ImportError is raised, because modules with a main guard cannot be imported",
+    "\"refresh\" is printed, because importing a module runs every line in it"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Inside a module, __name__ holds the module name; it equals \"__main__\" only when the file is run as a script, so the guarded block is skipped on import (SRC-219).",
+   "distractor_rationales": {
+    "4": "The module body does run on import, but the if condition is False, so the print is skipped.",
+    "3": "A main guard does not stop a module from being imported.",
+    "1": "There is no second run at program exit.",
+    "2": "Imports never prompt the user."
+   },
+   "reference_source_ids": [
+    "SRC-219"
+   ],
+   "four_option_variant": {
+    "options": [
+     "\"refresh\" is printed twice: once on import and once when the program ends",
+     "Nothing is printed, because __name__ is \"rates\" when the file is imported",
+     "\"refresh\" is printed, because importing a module runs every line in it",
+     "An ImportError is raised, because modules with a main guard cannot be imported"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11077",
+    "shuffle_seed": "IT-11077-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 15,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-11077-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11078",
+   "microtopic_id": "S1.A.3.05",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nimport numpy as np\nm = np.array([[2, 4, 6],\n              [1, 3, 5]])\nprint(m.sum(axis=0), m.shape)",
+   "options": [
+    "[ 3  7 11] (2, 3)",
+    "[ 3  7 11] (3, 2)",
+    "21 (2, 3)",
+    "[12  9] (2, 3)",
+    "[12  9] (3, 2)"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Summing along axis 0 collapses the rows, leaving one total per column: 2+1, 4+3, 6+5. The shape is a tuple of lengths per axis: 2 rows, 3 columns (SRC-224).",
+   "distractor_rationales": {
+    "3": "[12 9] are the row totals, which is axis=1.",
+    "1": "The array has 2 rows and 3 columns, so its shape is (2, 3).",
+    "4": "Both the totals (axis=1) and the shape are wrong here.",
+    "2": "21 is the total of all elements, from sum() with no axis."
+   },
+   "reference_source_ids": [
+    "SRC-224"
+   ],
+   "four_option_variant": {
+    "options": [
+     "[ 3  7 11] (2, 3)",
+     "[12  9] (2, 3)",
+     "[12  9] (3, 2)",
+     "[ 3  7 11] (3, 2)"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11078",
+    "shuffle_seed": "IT-11078-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 16,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-11078-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11079",
+   "microtopic_id": "S1.A.3.08",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "X has 200 rows. What is the shape of X_test after\n\nX_train, X_test, y_train, y_test = train_test_split(X, y, random_state=1)\n\nwith no size argument given?",
+   "options": [
+    "150 rows",
+    "60 rows",
+    "100 rows",
+    "40 rows",
+    "50 rows"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "When neither test_size nor train_size is given, the test share is 0.25, so 200 x 0.25 = 50 rows go to X_test (SRC-230). random_state only makes the shuffle reproducible.",
+   "distractor_rationales": {
+    "3": "40 rows would need test_size=0.2, which is not the default.",
+    "1": "60 rows would need test_size=0.3.",
+    "2": "100 rows would be a 50/50 split.",
+    "0": "150 rows is the size of X_train, not X_test."
+   },
+   "reference_source_ids": [
+    "SRC-230"
+   ],
+   "four_option_variant": {
+    "options": [
+     "100 rows",
+     "50 rows",
+     "40 rows",
+     "60 rows"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11079",
+    "shuffle_seed": "IT-11079-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 17,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.8",
+   "shuffle_seed_5opt": "IT-11079-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11080",
+   "microtopic_id": "S1.A.3.01",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nA = {2, 4, 6, 8}\nB = {6, 8, 10}\nfor k in [4, 10, 12]:\n    A = A - {k}\n    B = B | {k}\nprint(sorted(A & B), len(A ^ B))",
+   "options": [
+    "[6, 8, 10] 4",
+    "[2, 6, 8] 5",
+    "[4, 6, 8, 10] 2",
+    "[6, 8] 3",
+    "[6, 8] 4"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "After the loop A = {2, 6, 8} (4 removed; 10 and 12 were never in A) and B = {4, 6, 8, 10, 12}. A & B (items in both) is {6, 8}. A ^ B (items in exactly one) is {2, 4, 10, 12}, so its length is 4 (SRC-045).",
+   "distractor_rationales": {
+    "3": "A ^ B has four items: 2 from A, and 4, 10 and 12 from B.",
+    "2": "A no longer contains 4, and 10 is not in A, so neither can be in A & B.",
+    "0": "10 is only in B, so it is not in the intersection.",
+    "1": "2 is only in A, so it is not in the intersection."
+   },
+   "reference_source_ids": [
+    "SRC-045"
+   ],
+   "four_option_variant": {
+    "options": [
+     "[6, 8] 4",
+     "[6, 8, 10] 4",
+     "[4, 6, 8, 10] 2",
+     "[6, 8] 3"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11080",
+    "shuffle_seed": "IT-11080-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 18,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-11080-5opt",
+   "ext_pattern_record_ids": [
+    "GATE2025-Q047"
+   ],
+   "ext_source_ids": [
+    "SRC-006"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11081",
+   "microtopic_id": "S1.A.3.02",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nimport copy\np = [[5], [6]]\nq = p[:]\nr = copy.deepcopy(p)\np[0].append(7)\np.append([8])\nprint(q, r)",
+   "options": [
+    "[[5, 7], [6]] [[5, 7], [6]]",
+    "[[5, 7], [6]] [[5], [6]]",
+    "[[5, 7], [6], [8]] [[5, 7], [6], [8]]",
+    "[[5, 7], [6], [8]] [[5], [6]]",
+    "[[5], [6]] [[5], [6]]"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "p[:] is a shallow copy: a new outer list sharing the inner lists (SRC-221, SRC-217). Appending 7 to the shared inner list shows in q, but appending [8] to p's outer list does not. The deep copy r has its own inner lists, so it sees neither change.",
+   "distractor_rationales": {
+    "3": "q is a separate outer list, so p.append([8]) does not reach it.",
+    "4": "q shares p's inner lists, so the in-place append of 7 is visible in q.",
+    "0": "deepcopy copies the inner lists too, so r is unaffected by p[0].append(7).",
+    "2": "This treats both q and r as aliases of p."
+   },
+   "reference_source_ids": [
+    "SRC-217",
+    "SRC-221"
+   ],
+   "four_option_variant": {
+    "options": [
+     "[[5], [6]] [[5], [6]]",
+     "[[5, 7], [6], [8]] [[5], [6]]",
+     "[[5, 7], [6]] [[5, 7], [6]]",
+     "[[5, 7], [6]] [[5], [6]]"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11081",
+    "shuffle_seed": "IT-11081-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 19,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-11081-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11082",
+   "microtopic_id": "S1.A.3.05",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "For NumPy arrays of the shapes below, which addition raises a ValueError instead of broadcasting?",
+   "options": [
+    "(3, 4) + (3, 1)",
+    "(3, 4) + (1, 4)",
+    "(3, 4) + (3,)",
+    "(3, 4) + (4,)",
+    "(3, 1) + (1, 4)"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Broadcasting compares dimensions from the trailing end; each pair must be equal or contain a 1 (SRC-223). For (3, 4) and (3,), the trailing pair is 4 and 3: unequal and neither is 1, so NumPy raises ValueError.",
+   "distractor_rationales": {
+    "3": "Trailing 4 vs 4 match, giving shape (3, 4).",
+    "1": "4 vs 4 match and 3 vs 1 stretches, giving (3, 4).",
+    "4": "1 vs 4 and 3 vs 1 both stretch, giving (3, 4).",
+    "0": "1 vs 4 stretches and 3 vs 3 match, giving (3, 4)."
+   },
+   "reference_source_ids": [
+    "SRC-223"
+   ],
+   "four_option_variant": {
+    "options": [
+     "(3, 4) + (4,)",
+     "(3, 1) + (1, 4)",
+     "(3, 4) + (1, 4)",
+     "(3, 4) + (3,)"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11082",
+    "shuffle_seed": "IT-11082-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 20,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-11082-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11083",
+   "microtopic_id": "S1.A.3.06",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nimport pandas as pd, numpy as np\ndf = pd.DataFrame({\"br\": [\"X\", \"Y\", \"X\", \"Y\"],\n                   \"amt\": [400, np.nan, 600, 900]})\nprint(df.groupby(\"br\")[\"amt\"].mean().tolist())",
+   "options": [
+    "[500.0, 900.0]",
+    "[1000.0, 900.0]",
+    "[475.0, 475.0]",
+    "[500.0, nan]",
+    "[500.0, 450.0]"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "groupby splits the rows by br and averages each group. Missing values (np.nan) are excluded from computations by default (SRC-225), so group Y's mean uses only 900. Group X is (400 + 600) / 2 = 500.",
+   "distractor_rationales": {
+    "4": "450 would treat NaN as 0; pandas skips NaN instead.",
+    "3": "A group with at least one real value does not return NaN; NaN is skipped.",
+    "1": "These are group sums, not means.",
+    "2": "475 is the overall mean of the three values, ignoring the groups."
+   },
+   "reference_source_ids": [
+    "SRC-225"
+   ],
+   "four_option_variant": {
+    "options": [
+     "[500.0, 900.0]",
+     "[1000.0, 900.0]",
+     "[500.0, 450.0]",
+     "[500.0, nan]"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11083",
+    "shuffle_seed": "IT-11083-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 21,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-11083-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11084",
+   "microtopic_id": "S1.A.3.06",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "accts has customer IDs C1, C2, C3, C4. loans has customer IDs C2, C4, C5 (one row each). How many rows does accts.merge(loans, on=\"cust\") return, and how many with how=\"outer\"?",
+   "options": [
+    "4 and 5",
+    "2 and 7",
+    "4 and 7",
+    "3 and 4",
+    "2 and 5"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "merge defaults to how=\"inner\", which keeps the intersection of keys (C2, C4: 2 rows). how=\"outer\" keeps the union of keys (C1 to C5: 5 rows) (SRC-226).",
+   "distractor_rationales": {
+    "0": "4 would be a left join; the default is inner.",
+    "1": "Outer is the union of keys, five distinct IDs, not the sum of row counts (7).",
+    "3": "Only two IDs appear in both frames.",
+    "2": "This is a left join and a simple row-count sum."
+   },
+   "reference_source_ids": [
+    "SRC-226"
+   ],
+   "four_option_variant": {
+    "options": [
+     "4 and 5",
+     "2 and 7",
+     "2 and 5",
+     "3 and 4"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11084",
+    "shuffle_seed": "IT-11084-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 22,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-11084-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11085",
+   "microtopic_id": "S1.A.3.02",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "An analyst stores branch limits as limits = {\"PUN\": [100, 200]} and makes a backup with backup = dict(limits) before a test run. The test appends 300 to limits[\"PUN\"] and adds a new key \"DEL\". Afterwards, backup[\"PUN\"] is [100, 200, 300] but backup has no \"DEL\" key. What explains this?",
+   "options": [
+    "dict() made a deep copy, but the append bypassed it by mutating the original",
+    "dict() made a shallow copy: a new outer dict sharing the same inner list",
+    "backup is an alias of limits, so every change made to limits appears in it",
+    "Lists stored in dictionaries are converted to tuples when the dict is copied",
+    "Python delays copying dictionaries until the first new key is added to them"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A shallow copy builds a new outer object but inserts references to the original inner objects (SRC-217). The new key goes only into limits, while the shared inner list shows the append in both. copy.deepcopy(limits) would have protected the list.",
+   "distractor_rationales": {
+    "0": "A deep copy would contain its own list, so the append could not appear in backup.",
+    "2": "If backup were an alias, the new \"DEL\" key would appear in it too.",
+    "3": "Copying does not convert lists to tuples; backup[\"PUN\"] is still a list.",
+    "4": "There is no delayed copy; dict() builds the new outer dict at once."
+   },
+   "reference_source_ids": [
+    "SRC-217"
+   ],
+   "four_option_variant": {
+    "options": [
+     "backup is an alias of limits, so every change made to limits appears in it",
+     "Lists stored in dictionaries are converted to tuples when the dict is copied",
+     "dict() made a shallow copy: a new outer dict sharing the same inner list",
+     "dict() made a deep copy, but the append bypassed it by mutating the original"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11085",
+    "shuffle_seed": "IT-11085-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 23,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-11085-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11086",
+   "microtopic_id": "S1.A.3.08",
+   "bullet_id": "S1.A.3",
+   "section_id": "S1",
+   "stem": "A team building a default-risk model standardises all 10,000 loan records, then runs 5-fold cross-validation on a classifier and reports 91% accuracy. A reviewer says the score is optimistic. Which change best addresses the concern?",
+   "options": [
+    "Scale the data a second time after cross-validation has finished",
+    "Increase the number of folds from 5 to 10 and keep the current workflow",
+    "Fix random_state so that the cross-validation folds are the same every run",
+    "Cross-validate a Pipeline containing the scaler and the classifier",
+    "Replace standardisation with min-max scaling applied to all 10,000 rows"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Scaling the whole dataset first lets test-fold statistics influence training, which is data leakage and over-estimates performance (SRC-232). A Pipeline refits the scaler on each training portion only, which prevents the leak (SRC-229, SRC-231).",
+   "distractor_rationales": {
+    "2": "random_state makes results repeatable; it does not stop test data reaching the scaler.",
+    "0": "Scaling again after evaluation cannot undo the leak in the reported score.",
+    "1": "More folds still leak if the scaler saw all rows beforehand.",
+    "4": "Any scaler fitted on all rows leaks in the same way."
+   },
+   "reference_source_ids": [
+    "SRC-229",
+    "SRC-231",
+    "SRC-232"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Fix random_state so that the cross-validation folds are the same every run",
+     "Cross-validate a Pipeline containing the scaler and the classifier",
+     "Scale the data a second time after cross-validation has finished",
+     "Increase the number of folds from 5 to 10 and keep the current workflow"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11086",
+    "shuffle_seed": "IT-11086-4opt"
+   },
+   "stage": "PRACTICE-M02",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M02 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M02-U1",
+   "set_position": 24,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m02_learning_notes.md Lesson 1.8",
+   "shuffle_seed_5opt": "IT-11086-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 24,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

@@ -1,40 +1,52 @@
 import type { LoadedContent } from "./load.ts";
+import { isServable, SERVING_MODES, type ServingMode } from "../study/serving.ts";
+
+export interface ModuleReport {
+  readonly moduleId: string;
+  readonly pilot: boolean;
+  readonly lessons: number;
+  readonly optionalBoxes: number;
+  readonly practiceSets: number;
+  readonly items: number;
+}
 
 export interface ContentReport {
   readonly filesVerified: number;
   readonly microtopicRows: number;
   readonly priorityPlanRows: number;
-  /** Keyed "Unit 0", "Unit 1", … in unit order. */
-  readonly lessonsPerUnit: Readonly<Record<string, number>>;
+  readonly modules: readonly ModuleReport[];
   readonly lessonTotal: number;
-  /** Keyed by practice set ID, in pilot-manifest order. */
-  readonly itemsPerPracticeSet: Readonly<Record<string, number>>;
+  readonly optionalBoxTotal: number;
   readonly itemTotal: number;
+  /** Counted by item_id, from each item's own status in its author record. */
   readonly itemsByStatus: Readonly<Record<string, number>>;
-}
-
-function countBy<T>(values: readonly T[], key: (v: T) => string, order?: readonly string[]): Record<string, number> {
-  const counts: Record<string, number> = {};
-  for (const k of order ?? []) counts[k] = 0;
-  for (const v of values) counts[key(v)] = (counts[key(v)] ?? 0) + 1;
-  return counts;
+  /** Items the serving rules allow in each mode. */
+  readonly servable: Readonly<Record<ServingMode, number>>;
 }
 
 export function buildContentReport(content: LoadedContent): ContentReport {
-  const units = [...new Set(content.lessons.map((l) => l.unit))].sort((a, b) => a - b);
+  const itemsByStatus: Record<string, number> = {};
+  for (const item of content.items) itemsByStatus[item.status] = (itemsByStatus[item.status] ?? 0) + 1;
+  const servable = Object.fromEntries(
+    SERVING_MODES.map((mode) => [mode, content.items.filter((i) => isServable(i, mode, content.policy).servable).length]),
+  ) as Record<ServingMode, number>;
   return {
     filesVerified: content.verifiedFileCount,
     microtopicRows: content.microtopics.length,
     priorityPlanRows: content.priorityPlan.length,
-    lessonsPerUnit: countBy(content.lessons, (l) => `Unit ${l.unit}`, units.map((u) => `Unit ${u}`)),
+    modules: content.modules.map((m) => ({
+      moduleId: m.moduleId,
+      pilot: m.pilot,
+      lessons: m.lessons.length,
+      optionalBoxes: m.optionalBoxes.length,
+      practiceSets: m.manifest.practice_sets.length,
+      items: m.items.length,
+    })),
     lessonTotal: content.lessons.length,
-    itemsPerPracticeSet: countBy(
-      content.pilotItems,
-      (i) => i.practice_set_id,
-      content.pilotManifest.practice_sets.map((s) => s.set_id),
-    ),
-    itemTotal: content.pilotItems.length,
-    itemsByStatus: countBy(content.pilotItems, (i) => i.status),
+    optionalBoxTotal: content.modules.reduce((n, m) => n + m.optionalBoxes.length, 0),
+    itemTotal: content.items.length,
+    itemsByStatus,
+    servable,
   };
 }
 
@@ -44,12 +56,17 @@ export function formatContentReport(report: ContentReport): string {
     `  Files verified against content-manifest.json: ${report.filesVerified}`,
     `  microtopics.csv rows: ${report.microtopicRows}`,
     `  learning_priority_plan.csv rows: ${report.priorityPlanRows}`,
+    `  Modules: ${report.modules.length}`,
+    ...report.modules.map(
+      (m) =>
+        `    ${m.moduleId}${m.pilot ? " (pilot)" : ""}: ${m.lessons} lessons, ${m.optionalBoxes} optional boxes, ${m.practiceSets} practice sets, ${m.items} items`,
+    ),
     `  Lessons: ${report.lessonTotal}`,
-    ...Object.entries(report.lessonsPerUnit).map(([unit, n]) => `    ${unit}: ${n}`),
-    `  Pilot items: ${report.itemTotal}`,
-    ...Object.entries(report.itemsPerPracticeSet).map(([set, n]) => `    ${set}: ${n}`),
-    "  Pilot items by status:",
+    `  Optional boxes: ${report.optionalBoxTotal}`,
+    `  Items: ${report.itemTotal}`,
     ...Object.entries(report.itemsByStatus).map(([status, n]) => `    ${status}: ${n}`),
+    "  Servable items:",
+    ...Object.entries(report.servable).map(([mode, n]) => `    ${mode}: ${n}`),
   ];
   return lines.join("\n");
 }

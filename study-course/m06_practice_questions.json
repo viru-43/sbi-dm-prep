@@ -1,0 +1,564 @@
+{
+ "dataset": "SBI DM study course - Module M06 practice questions (learner-facing)",
+ "version": "module-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m06_answer_key.md (separate file). Author records with keys: authoring/m06_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision_rules.json).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M06-U1",
+   "title": "Unit 1: Batch and real-time data-processing concepts",
+   "official_bullet_id": "S1.B.4",
+   "module_id": "M06",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8"
+   ],
+   "item_count": 18,
+   "suggested_time_minutes": 22,
+   "items": [
+    {
+     "item_id": "IT-12000",
+     "position": 1,
+     "microtopic_id": "S1.B.4.02",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which window type has a fixed size and never overlaps, so that each event falls into exactly one window?",
+     "options": [
+      "Global window with a custom trigger",
+      "Hopping window with a one-second hop",
+      "Session window",
+      "Sliding window with slide smaller than size",
+      "Tumbling window"
+     ],
+     "options_4": [
+      "Tumbling window",
+      "Sliding window with slide smaller than size",
+      "Session window",
+      "Global window with a custom trigger"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12001",
+     "position": 2,
+     "microtopic_id": "S1.B.4.08",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does change data capture (CDC) provide?",
+     "options": [
+      "A schema diagram showing the tables in a database and their keys",
+      "A stream of row-level changes made in a database",
+      "A full copy of every table, taken once a day at midnight",
+      "A log of the SQL queries that users run for reports",
+      "A backup image of the database server's disks"
+     ],
+     "options_4": [
+      "A schema diagram showing the tables in a database and their keys",
+      "A stream of row-level changes made in a database",
+      "A backup image of the database server's disks",
+      "A full copy of every table, taken once a day at midnight"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12002",
+     "position": 3,
+     "microtopic_id": "S1.B.4.05",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which tool is described by its documentation as a platform for developing, scheduling and monitoring batch-oriented workflows?",
+     "options": [
+      "Apache Spark Structured Streaming",
+      "Apache Flink",
+      "Debezium",
+      "Apache Kafka",
+      "Apache Airflow"
+     ],
+     "options_4": [
+      "Apache Kafka",
+      "Apache Flink",
+      "Apache Airflow",
+      "Apache Spark Structured Streaming"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12003",
+     "position": 4,
+     "microtopic_id": "S1.B.4.01",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which pair of characteristics best describes classic batch processing?",
+     "options": [
+      "Unbounded input with results after every event",
+      "Low throughput and high latency",
+      "High throughput and high latency",
+      "High throughput and per-event latency in milliseconds",
+      "Low throughput and low latency"
+     ],
+     "options_4": [
+      "Unbounded input with results after every event",
+      "High throughput and high latency",
+      "High throughput and per-event latency in milliseconds",
+      "Low throughput and low latency"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12004",
+     "position": 5,
+     "microtopic_id": "S1.B.4.01",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In an ELT pipeline, where is the data transformed?",
+     "options": [
+      "Inside the target system, after loading",
+      "On a separate staging server, before loading",
+      "On the end user's machine when a report opens",
+      "In the source OLTP database, before extraction",
+      "Nowhere; ELT loads data without transforming it"
+     ],
+     "options_4": [
+      "Nowhere; ELT loads data without transforming it",
+      "Inside the target system, after loading",
+      "In the source OLTP database, before extraction",
+      "On a separate staging server, before loading"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12005",
+     "position": 6,
+     "microtopic_id": "S1.B.4.03",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "According to the Spark documentation, how does Structured Streaming process a stream by default?",
+     "options": [
+      "By scheduling each event as a separate Airflow task",
+      "As a series of small batch jobs (micro-batches)",
+      "As one large nightly batch over the full day",
+      "One record at a time with about 1 ms latency",
+      "By copying events into an OLTP database first"
+     ],
+     "options_4": [
+      "One record at a time with about 1 ms latency",
+      "As one large nightly batch over the full day",
+      "As a series of small batch jobs (micro-batches)",
+      "By copying events into an OLTP database first"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12006",
+     "position": 7,
+     "microtopic_id": "S1.B.4.08",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why is log-based CDC usually preferred to polling a table for rows with a recent \"last updated\" time?",
+     "options": [
+      "It captures every change, deletes included",
+      "It needs a \"last updated\" column on every table",
+      "It copies only the rows that a downstream report has requested",
+      "It always processes each change more than once",
+      "It avoids reading the database transaction log"
+     ],
+     "options_4": [
+      "It captures every change, deletes included",
+      "It always processes each change more than once",
+      "It needs a \"last updated\" column on every table",
+      "It copies only the rows that a downstream report has requested"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12007",
+     "position": 8,
+     "microtopic_id": "S1.B.4.04",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the Lambda architecture, what is the role of the speed layer?",
+     "options": [
+      "Scheduling and retrying nightly batch jobs",
+      "Indexing batch views so that queries are answered quickly",
+      "Storing raw data as an append-only immutable master copy",
+      "Fast, possibly approximate results on recent data",
+      "Exact recomputation over the complete history of raw data"
+     ],
+     "options_4": [
+      "Fast, possibly approximate results on recent data",
+      "Exact recomputation over the complete history of raw data",
+      "Indexing batch views so that queries are answered quickly",
+      "Storing raw data as an append-only immutable master copy"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12008",
+     "position": 9,
+     "microtopic_id": "S1.B.4.05",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement about Apache Kafka is correct?",
+     "options": [
+      "It requires producers to know which consumers will read",
+      "Events stay stored after being read, until retention ends",
+      "It is a scheduler for nightly batch workflows that are written in Python",
+      "It guarantees a single global order across all partitions",
+      "It deletes each event as soon as one consumer reads it"
+     ],
+     "options_4": [
+      "It guarantees a single global order across all partitions",
+      "It deletes each event as soon as one consumer reads it",
+      "It is a scheduler for nightly batch workflows that are written in Python",
+      "Events stay stored after being read, until retention ends"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12009",
+     "position": 10,
+     "microtopic_id": "S1.B.4.06",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which description fits an OLTP system rather than an OLAP system?",
+     "options": [
+      "Many small real-time updates with millisecond responses",
+      "Star or snowflake schemas built for analytical queries",
+      "Aggregated history from many sources for trend reports",
+      "Queries that typically take seconds or minutes to answer",
+      "Data loaded in large batches daily, weekly or monthly"
+     ],
+     "options_4": [
+      "Data loaded in large batches daily, weekly or monthly",
+      "Star or snowflake schemas built for analytical queries",
+      "Aggregated history from many sources for trend reports",
+      "Many small real-time updates with millisecond responses"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12010",
+     "position": 11,
+     "microtopic_id": "S1.B.4.02",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Events for one user arrive at minutes 0, 2, 3, 9, 10 and 15. Using session windows with a 4-minute inactivity gap, how many sessions are formed?",
+     "options": [
+      "4",
+      "2",
+      "6",
+      "3",
+      "1"
+     ],
+     "options_4": [
+      "3",
+      "2",
+      "4",
+      "1"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12011",
+     "position": 12,
+     "microtopic_id": "S1.B.4.02",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A fraud rule must flag a card with more than 3 transactions in any 5-minute period, including bursts that cross a clock-minute boundary. Which window should the stream job use?",
+     "options": [
+      "A 5-minute tumbling window",
+      "A 5-minute sliding window",
+      "A session window with a 5-minute gap",
+      "A global window with no trigger",
+      "A daily batch aggregation"
+     ],
+     "options_4": [
+      "A session window with a 5-minute gap",
+      "A daily batch aggregation",
+      "A 5-minute sliding window",
+      "A 5-minute tumbling window"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12012",
+     "position": 13,
+     "microtopic_id": "S1.B.4.07",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Which banking use case is the best fit for online (dynamic) inference rather than batch scoring?",
+     "options": [
+      "Scoring a card transaction for fraud before authorisation",
+      "An overnight review of credit limits across the card portfolio",
+      "Annual propensity scores for an insurance mailing list",
+      "A quarterly churn score for every existing savings account",
+      "Monthly pre-approved loan offers for all salaried customers"
+     ],
+     "options_4": [
+      "A quarterly churn score for every existing savings account",
+      "Scoring a card transaction for fraud before authorisation",
+      "Monthly pre-approved loan offers for all salaried customers",
+      "An overnight review of credit limits across the card portfolio"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12013",
+     "position": 14,
+     "microtopic_id": "S1.B.4.07",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "Which is a genuine limitation of static (batch, precomputed) inference, according to the trade-offs taught in this module?",
+     "options": [
+      "It limits model complexity because of strict latency budgets",
+      "Its monitoring needs are heavier than online serving",
+      "It cannot serve inputs that were not in the precomputed set",
+      "Its predictions cannot be checked before they are used",
+      "It must run the model inside every user request"
+     ],
+     "options_4": [
+      "Its monitoring needs are heavier than online serving",
+      "It cannot serve inputs that were not in the precomputed set",
+      "Its predictions cannot be checked before they are used",
+      "It must run the model inside every user request"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12014",
+     "position": 15,
+     "microtopic_id": "S1.B.4.01",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank must send cleaned end-of-day balances to its reporting warehouse by 9 a.m. and wants customer personal data masked before it ever lands in the analytics store. Which approach fits best?",
+     "options": [
+      "A nightly ELT job that loads raw data, then masks it later",
+      "A record-at-a-time stream job with a one-minute window",
+      "A nightly ETL batch job that masks data before loading",
+      "Querying the core banking OLTP database for each report",
+      "An online inference service called for each account"
+     ],
+     "options_4": [
+      "Querying the core banking OLTP database for each report",
+      "A nightly ELT job that loads raw data, then masks it later",
+      "A record-at-a-time stream job with a one-minute window",
+      "A nightly ETL batch job that masks data before loading"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12015",
+     "position": 16,
+     "microtopic_id": "S1.B.4.03",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A UPI volume dashboard refreshes every 2 seconds and must never double-count transactions after a failure. A team proposes switching from Spark's micro-batch mode to its continuous mode. What is the best assessment?",
+     "options": [
+      "Switch: continuous mode gives exactly-once with lower latency",
+      "Replace both with a nightly ETL job to avoid duplicates",
+      "Switch: micro-batch cannot refresh faster than once a minute",
+      "Keep micro-batch: fast enough, and exactly-once",
+      "Keep micro-batch, because continuous mode loses events"
+     ],
+     "options_4": [
+      "Keep micro-batch, because continuous mode loses events",
+      "Switch: micro-batch cannot refresh faster than once a minute",
+      "Keep micro-batch: fast enough, and exactly-once",
+      "Switch: continuous mode gives exactly-once with lower latency"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12016",
+     "position": 17,
+     "microtopic_id": "S1.B.4.04",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "A team runs Lambda and keeps finding that its batch code and streaming code give different totals. It moves to Kappa. After a bug fix, how does it recompute historical results?",
+     "options": [
+      "Restore last night's backup of the serving database",
+      "Recompute only new events and leave history unchanged",
+      "Run the old batch layer again over the raw files",
+      "Ask the speed layer to correct its last hour of results",
+      "Replay the retained log through the fixed job"
+     ],
+     "options_4": [
+      "Replay the retained log through the fixed job",
+      "Recompute only new events and leave history unchanged",
+      "Ask the speed layer to correct its last hour of results",
+      "Run the old batch layer again over the raw files"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12017",
+     "position": 18,
+     "microtopic_id": "S1.B.4.06",
+     "bullet_id": "S1.B.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank keeps raw call-centre audio and scanned documents in a data lake and copies curated tables into a separate warehouse for BI. Reports lag the lake by days and the copies drift apart. Which design addresses this most directly?",
+     "options": [
+      "Converting all audio and scans into star-schema tables",
+      "A second data lake that mirrors the first one",
+      "A lakehouse with transactions over lake storage",
+      "Moving all BI reports onto the core OLTP database",
+      "A larger data mart for each business unit"
+     ],
+     "options_4": [
+      "A second data lake that mirrors the first one",
+      "Moving all BI reports onto the core OLTP database",
+      "A larger data mart for each business unit",
+      "A lakehouse with transactions over lake storage"
+     ],
+     "lesson_ref": "m06_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 18,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

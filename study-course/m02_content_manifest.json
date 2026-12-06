@@ -1,0 +1,1212 @@
+{
+ "manifest": "Module M02 content manifest",
+ "version": "m02-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M02",
+ "module_title": "Python fundamentals and libraries for data handling and AI/ML",
+ "section": {
+  "id": "S1",
+  "questions": 15,
+  "marks": 25,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S1.A",
+ "recommended_sequence_position": 9,
+ "canonical_sequence_position": 2,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m02_learning_notes.md",
+  "questions_learner": "m02_practice_questions.json",
+  "answer_key": "m02_answer_key.md",
+  "item_author_records": "authoring/m02_items_full.json",
+  "validation_report": "m02_content_validation.md",
+  "source_additions": "m02_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv (new rows pending merge from m02_source_additions.csv)",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S1.A.3": []
+  },
+  "handled_by": "M01 (S1.A.1, S1.A.2) comes immediately before M02 in both the canonical and the recommended order, so containers, mutability, comprehensions and lists are already taught. Each M02 lesson that relies on an M01 idea names the M01 lesson and restates it in one line. No bridge needed.",
+  "bridge": null
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M02-U1",
+   "bullet": "S1.A.3",
+   "item_ids": [
+    "IT-11063",
+    "IT-11064",
+    "IT-11065",
+    "IT-11066",
+    "IT-11067",
+    "IT-11068",
+    "IT-11069",
+    "IT-11070",
+    "IT-11071",
+    "IT-11072",
+    "IT-11073",
+    "IT-11074",
+    "IT-11075",
+    "IT-11076",
+    "IT-11077",
+    "IT-11078",
+    "IT-11079",
+    "IT-11080",
+    "IT-11081",
+    "IT-11082",
+    "IT-11083",
+    "IT-11084",
+    "IT-11085",
+    "IT-11086"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S1.A.3",
+   "text_verbatim": "Python fundamentals and commonly used libraries for data handling and AI/ML",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.A.3.01",
+     "microtopic": "Python fundamentals: lists, tuples, dictionaries, sets, strings, slicing, comprehensions; role of commonly used data-handling and AI/ML libraries (overview)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S1.A.3.01 · Python fundamentals: lists, tuples, dictionaries, sets, strings, slicing, comprehensions; role of commonly used data-handling and AI/ML libraries (overview) · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.1",
+      "start_line": 97,
+      "end_line": 199,
+      "source_ids_cited": [
+       "SRC-045",
+       "SRC-202",
+       "SRC-221"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11067",
+       "set": "PS-M02-U1",
+       "position": 5,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-221"
+       ]
+      },
+      {
+       "item_id": "IT-11076",
+       "set": "PS-M02-U1",
+       "position": 14,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-045"
+       ]
+      },
+      {
+       "item_id": "IT-11080",
+       "set": "PS-M02-U1",
+       "position": 18,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-045"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-045",
+      "SRC-202",
+      "SRC-221"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.02",
+     "microtopic": "Shallow vs deep copy; aliasing; is vs ==",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S1.A.3.02 · Shallow vs deep copy; aliasing; is vs == · `IMPLIED` · P2 · max L4",
+      "lesson": "1.2",
+      "start_line": 200,
+      "end_line": 286,
+      "source_ids_cited": [
+       "SRC-200",
+       "SRC-216",
+       "SRC-217",
+       "SRC-221"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11069",
+       "set": "PS-M02-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-217"
+       ]
+      },
+      {
+       "item_id": "IT-11081",
+       "set": "PS-M02-U1",
+       "position": 19,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-217",
+        "SRC-221"
+       ]
+      },
+      {
+       "item_id": "IT-11085",
+       "set": "PS-M02-U1",
+       "position": 23,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-217"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-200",
+      "SRC-216",
+      "SRC-217",
+      "SRC-221"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.03",
+     "microtopic": "String methods and f-strings; file I/O and context managers (with)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S1.A.3.03 · String methods and f-strings; file I/O and context managers (with) · `IMPLIED` · P2 · max L2",
+      "lesson": "1.3",
+      "start_line": 287,
+      "end_line": 362,
+      "source_ids_cited": [
+       "SRC-202",
+       "SRC-218",
+       "SRC-221",
+       "SRC-222"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11068",
+       "set": "PS-M02-U1",
+       "position": 6,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-202"
+       ]
+      },
+      {
+       "item_id": "IT-11070",
+       "set": "PS-M02-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-218",
+        "SRC-222"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-202",
+      "SRC-218",
+      "SRC-221",
+      "SRC-222"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.04",
+     "microtopic": "Modules, packages, imports; virtual environments; pip and requirements files",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S1.A.3.04 · Modules, packages, imports; virtual environments; pip and requirements files · `IMPLIED` · P2 · max L2",
+      "lesson": "1.4",
+      "start_line": 363,
+      "end_line": 416,
+      "source_ids_cited": [
+       "SRC-219",
+       "SRC-220"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11063",
+       "set": "PS-M02-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-220"
+       ]
+      },
+      {
+       "item_id": "IT-11077",
+       "set": "PS-M02-U1",
+       "position": 15,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-219"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-219",
+      "SRC-220"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.05",
+     "microtopic": "Library - NumPy: ndarray, shape, dtype, axis, broadcasting, vectorisation, indexing",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S1.A.3.05 · Library - NumPy: ndarray, shape, dtype, axis, broadcasting, vectorisation, indexing · `IMPLIED` · P2 · max L3",
+      "lesson": "1.5",
+      "start_line": 417,
+      "end_line": 487,
+      "source_ids_cited": [
+       "SRC-223",
+       "SRC-224"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11064",
+       "set": "PS-M02-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-224"
+       ]
+      },
+      {
+       "item_id": "IT-11078",
+       "set": "PS-M02-U1",
+       "position": 16,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-224"
+       ]
+      },
+      {
+       "item_id": "IT-11082",
+       "set": "PS-M02-U1",
+       "position": 20,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-223"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-223",
+      "SRC-224"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.06",
+     "microtopic": "Library - pandas: Series, DataFrame, loc/iloc, filtering, groupby, merge/join/concat, pivot, handling NaN, apply",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S1.A.3.06 · Library - pandas: Series, DataFrame, loc/iloc, filtering, groupby, merge/join/concat, pivot, handling NaN, apply · `IMPLIED` · P2 · max L3",
+      "lesson": "1.6",
+      "start_line": 488,
+      "end_line": 571,
+      "source_ids_cited": [
+       "SRC-225",
+       "SRC-226",
+       "SRC-227",
+       "SRC-228"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11071",
+       "set": "PS-M02-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-225"
+       ]
+      },
+      {
+       "item_id": "IT-11083",
+       "set": "PS-M02-U1",
+       "position": 21,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-225"
+       ]
+      },
+      {
+       "item_id": "IT-11084",
+       "set": "PS-M02-U1",
+       "position": 22,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-226"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-225",
+      "SRC-226",
+      "SRC-227",
+      "SRC-228"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.07",
+     "microtopic": "Library - matplotlib/seaborn plotting basics",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S1.A.3.07 · Library - matplotlib/seaborn plotting basics · `IMPLIED` · P2 · max L2",
+      "lesson": "1.7",
+      "start_line": 572,
+      "end_line": 629,
+      "source_ids_cited": [
+       "SRC-233",
+       "SRC-234"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11065",
+       "set": "PS-M02-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-233",
+        "SRC-234"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-233",
+      "SRC-234"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.08",
+     "microtopic": "Library - scikit-learn API: fit/predict/transform, train_test_split, Pipeline, preprocessing, model_selection",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S1.A.3.08 · Library - scikit-learn API: fit/predict/transform, train_test_split, Pipeline, preprocessing, model_selection · `IMPLIED` · P2 · max L4",
+      "lesson": "1.8",
+      "start_line": 630,
+      "end_line": 706,
+      "source_ids_cited": [
+       "SRC-048",
+       "SRC-050",
+       "SRC-229",
+       "SRC-230",
+       "SRC-231",
+       "SRC-232"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11072",
+       "set": "PS-M02-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-229",
+        "SRC-232"
+       ]
+      },
+      {
+       "item_id": "IT-11079",
+       "set": "PS-M02-U1",
+       "position": 17,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-230"
+       ]
+      },
+      {
+       "item_id": "IT-11086",
+       "set": "PS-M02-U1",
+       "position": 24,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-229",
+        "SRC-231",
+        "SRC-232"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-048",
+      "SRC-050",
+      "SRC-229",
+      "SRC-230",
+      "SRC-231",
+      "SRC-232"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.09",
+     "microtopic": "Library - deep learning frameworks awareness (PyTorch, TensorFlow/Keras)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.9 · S1.A.3.09 · Library - deep learning frameworks awareness (PyTorch, TensorFlow/Keras) · `IMPLIED` · P2 · max L2",
+      "lesson": "1.9",
+      "start_line": 707,
+      "end_line": 766,
+      "source_ids_cited": [
+       "SRC-235",
+       "SRC-236",
+       "SRC-237"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11073",
+       "set": "PS-M02-U1",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-236",
+        "SRC-237"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-235",
+      "SRC-236",
+      "SRC-237"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.10",
+     "microtopic": "Library - Hugging Face transformers / datasets awareness",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.10 · S1.A.3.10 · Library - Hugging Face transformers / datasets awareness · `IMPLIED` · P2 · max L2",
+      "lesson": "1.10",
+      "start_line": 767,
+      "end_line": 817,
+      "source_ids_cited": [
+       "SRC-058",
+       "SRC-238",
+       "SRC-239"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11074",
+       "set": "PS-M02-U1",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-238"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-058",
+      "SRC-238",
+      "SRC-239"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.11",
+     "microtopic": "Library - requests / FastAPI / Flask awareness for APIs",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.11 · S1.A.3.11 · Library - requests / FastAPI / Flask awareness for APIs · `IMPLIED` · P2 · max L2",
+      "lesson": "1.11",
+      "start_line": 818,
+      "end_line": 884,
+      "source_ids_cited": [
+       "SRC-240",
+       "SRC-241",
+       "SRC-242",
+       "SRC-243"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11066",
+       "set": "PS-M02-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-240"
+       ]
+      },
+      {
+       "item_id": "IT-11075",
+       "set": "PS-M02-U1",
+       "position": 13,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-240",
+        "SRC-241",
+        "SRC-242",
+        "SRC-243"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-240",
+      "SRC-241",
+      "SRC-242",
+      "SRC-243"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.3.12",
+     "microtopic": "Python async/await and asyncio",
+     "classification": "ENRICHMENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Beyond syllabus · S1.A.3.12 · Python async/await and asyncio** · ENRICHMENT · P4 · recognition only (max L2)",
+      "lesson": "optional box",
+      "start_line": 885,
+      "end_line": 893,
+      "source_ids_cited": [
+       "SRC-244"
+      ],
+      "labels_used": [
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-244"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-045",
+   "title": "Python Tutorial 5: Data Structures",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/tutorial/datastructures.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Tuples immutable; dict keys must be immutable; lists cannot be keys",
+   "cited_in_microtopics": [
+    "S1.A.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-048",
+   "title": "Common pitfalls and recommended practices (data leakage)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Fit transformers on training data only",
+   "cited_in_microtopics": [
+    "S1.A.3.08"
+   ]
+  },
+  {
+   "source_id": "SRC-050",
+   "title": "Cross-validation: evaluating estimator performance",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Overfitting, k-fold, stratified k-fold",
+   "cited_in_microtopics": [
+    "S1.A.3.08"
+   ]
+  },
+  {
+   "source_id": "SRC-058",
+   "title": "Tokenizers summary (Transformers docs)",
+   "publisher": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers/tokenizer_summary",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Subword tokenisation; BPE, WordPiece, SentencePiece",
+   "cited_in_microtopics": [
+    "S1.A.3.10"
+   ]
+  },
+  {
+   "source_id": "SRC-200",
+   "title": "The Python Language Reference, 6. Expressions",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/reference/expressions.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH in two parts (whole page). Power binds tighter than unary minus on its left (-1**2 is -1); floor division; modulo takes the sign of the second operand; identity x == (x//y)*y + (x%y); x and y / x or y return an operand; in = membership; is = identity; chained comparisons evaluate the middle once; precedence table (lowest := ... highest displays); same row groups left to right except ** and conditional expressions; lambda yields a function object. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-202",
+   "title": "The Python Standard Library: Built-in Types",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/stdtypes.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH, first 100,000 characters plus a targeted re-read. int/float/complex; bool subtype of int; unlimited-precision ints; floats usually C double; mixed arithmetic widens the narrower operand; truth-value testing (falsy built-ins); and/or short-circuit table; floor division rounds towards minus infinity; bitwise operators in two's complement, shifts equal multiply/floor-divide by 2**n; slicing s[i:j:k] excludes j; str is an immutable sequence of Unicode code points. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.01",
+    "S1.A.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-216",
+   "title": "Programming FAQ",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/faq/programming.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. UnboundLocalError explanation; implicit globals; variables are names referring to objects (y = x does not copy); mutable vs immutable consequences; arguments passed by assignment; -22 // 10 is -3 so that i % j has the sign of j; overloading via a single function with default arguments; is tests identity, equality preferred; copy.copy / copy.deepcopy. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-217",
+   "title": "copy - Shallow and deep copy operations",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/copy.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH (whole page). Assignment statements do not copy objects, they create bindings; shallow vs deep matters only for compound objects; shallow copy inserts references, deep copy inserts copies recursively; deep copy problems (recursive objects, copying too much) and memo dictionary; __copy__/__deepcopy__; copy.replace added in 3.13. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-218",
+   "title": "The Python Tutorial, 7. Input and Output",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. f-strings (f/F prefix, {expression}, format specifier e.g. :.3f); open(filename, mode) with r, w (erases existing file), a, r+, b; with closes the file even if an exception is raised; read/readline/iterating lines; json dump/load. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-219",
+   "title": "The Python Tutorial, 6. Modules",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/tutorial/modules.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Module = file of definitions (name.py); __name__; import forms; if __name__ == \"__main__\" runs only as a script; sys.path search; packages use dotted module names; __init__.py required for a regular package (otherwise namespace package). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-220",
+   "title": "The Python Tutorial, 12. Virtual Environments and Packages",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/tutorial/venv.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Version conflicts between applications; virtual environment = self-contained directory tree with a Python installation plus packages; python -m venv; activation; pip install name==version; pip freeze > requirements.txt; pip install -r requirements.txt. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-221",
+   "title": "The Python Tutorial, 3. An Informal Introduction to Python",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/tutorial/introduction.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. String indexing from 0, negative indices from -1; slice start included, end excluded; slice defaults; out-of-range slices handled gracefully, out-of-range index IndexError; strings immutable (TypeError on item assignment); lists mutable; every slice returns a new list (x[:] is a shallow copy). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.01",
+    "S1.A.3.02",
+    "S1.A.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-222",
+   "title": "The Python Language Reference, 8. Compound statements (the with statement)",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/reference/compound_stmts.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH, first 100,000 characters (section 8.5 on with read in full). Context manager __enter__/__exit__; __exit__ always called if __enter__ returned without error; exception details passed to __exit__; true return suppresses; encapsulates try/except/finally patterns. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-223",
+   "title": "NumPy user guide: Broadcasting",
+   "publisher": "NumPy Developers",
+   "url": "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Shapes compared element-wise from the trailing dimension; compatible when equal or one is 1; otherwise ValueError (operands could not be broadcast together); (4,3)+(3,) works, (4,3)+(4,) fails; vectorised looping happens in C. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.05"
+   ]
+  },
+  {
+   "source_id": "SRC-224",
+   "title": "NumPy: the absolute basics for beginners",
+   "publisher": "NumPy Developers",
+   "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. ndarray homogeneous vs heterogeneous lists; shape tuple, ndim, size, dtype; axes; [[1,1],[2,2]].sum(axis=0) = [3,3]; slicing; boolean indexing; element-wise arithmetic. Views not quoted (notes flag them as observed behaviour). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.05"
+   ]
+  },
+  {
+   "source_id": "SRC-225",
+   "title": "10 minutes to pandas",
+   "publisher": "pandas development team",
+   "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Series 1-D labelled, DataFrame 2-D; .loc label slicing includes both endpoints; .iloc positional slicing like Python; boolean indexing; np.nan missing and excluded from computations; dropna/fillna/isna; groupby split-apply-combine; merge SQL-style; concat; pivot_table. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.06"
+   ]
+  },
+  {
+   "source_id": "SRC-226",
+   "title": "pandas.DataFrame.merge (API reference, pandas 3.1.2)",
+   "publisher": "pandas development team",
+   "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Database-style join; how default inner; left/right/outer (union, keys sorted)/inner (intersection)/cross meanings; on defaults to shared columns; suffixes (\"_x\", \"_y\"); indicator adds _merge (left_only, right_only, both). VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.06"
+   ]
+  },
+  {
+   "source_id": "SRC-227",
+   "title": "pandas.DataFrame.apply (API reference, pandas 3.1.2)",
+   "publisher": "pandas development team",
+   "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Apply a function along an axis; axis 0/index (default) = each column, axis 1/columns = each row; worked sum example. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.06"
+   ]
+  },
+  {
+   "source_id": "SRC-228",
+   "title": "pandas Migration Guides (pandas 3.0: Copy-on-Write, string dtype)",
+   "publisher": "pandas development team",
+   "url": "https://pandas.pydata.org/docs/user_guide/migration.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Copy-on-Write default with pandas 3.0; chained assignment never works (ChainedAssignmentError warning), use df.loc[mask, col] = value; any derived DataFrame/Series behaves as a copy; new default string dtype inferred instead of object. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.06"
+   ]
+  },
+  {
+   "source_id": "SRC-229",
+   "title": "scikit-learn: Getting Started",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/getting_started.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Estimators and fit; X shape (n_samples, n_features), y target; predict; transformers and StandardScaler example; pipelines chain preprocessors and estimator and prevent data leakage; train_test_split; cross_validate (5-fold default); hyper-parameter search. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.08"
+   ]
+  },
+  {
+   "source_id": "SRC-230",
+   "title": "sklearn.model_selection.train_test_split (API reference, 1.9.1)",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH, first 100,000 of 101,116 characters. Random train/test subsets; test_size float/int/None, 0.25 when train_size also None; random_state reproducible; shuffle default True; stratify; example order X_train, X_test, y_train, y_test. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.08"
+   ]
+  },
+  {
+   "source_id": "SRC-231",
+   "title": "sklearn.pipeline.Pipeline (API reference, 1.9.1)",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH, first 100,000 of 109,526 characters. Sequence of transformers with optional final predictor; intermediate steps implement fit and transform, final only fit; fit behaviour; step__param naming via set_params; make_pipeline. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.08"
+   ]
+  },
+  {
+   "source_id": "SRC-232",
+   "title": "scikit-learn Glossary of Common Terms and API Elements",
+   "publisher": "scikit-learn developers",
+   "url": "https://scikit-learn.org/stable/glossary.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH, first 100,000 of 120,000 characters. Estimator (must provide fit); fit returns fitted estimator; fit_transform (same shape as fit then transform, efficiency); predict; transform; transformer; predictor; data leakage definition. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.08"
+   ]
+  },
+  {
+   "source_id": "SRC-233",
+   "title": "Matplotlib: Quick start guide",
+   "publisher": "Matplotlib development team",
+   "url": "https://matplotlib.org/stable/users/explain/quick_start.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Figure = whole figure; Axes = plotting region containing Axis objects; explicit OO interface (fig, ax = plt.subplots()) vs implicit pyplot interface; plt.show (may be unnecessary in notebooks). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.07"
+   ]
+  },
+  {
+   "source_id": "SRC-234",
+   "title": "seaborn: An introduction to seaborn",
+   "publisher": "Michael Waskom (seaborn)",
+   "url": "https://seaborn.pydata.org/tutorial/introduction.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Library for statistical graphics; builds on matplotlib and integrates closely with pandas; figure-level relplot, displot, catplot. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.07"
+   ]
+  },
+  {
+   "source_id": "SRC-235",
+   "title": "PyTorch Tutorials: Quickstart",
+   "publisher": "PyTorch Foundation",
+   "url": "https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes). Dataset stores samples and labels, DataLoader wraps an iterable; model inherits nn.Module, forward defines the computation; accelerator if available else CPU; loss function and optimizer; loss.backward, optimizer.step, optimizer.zero_grad; save the state dictionary; model.eval before testing. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.09"
+   ]
+  },
+  {
+   "source_id": "SRC-236",
+   "title": "PyTorch Tutorials: Tensors",
+   "publisher": "PyTorch Foundation",
+   "url": "https://docs.pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Tensors similar to arrays and NumPy ndarrays but can run on GPUs/accelerators; optimised for automatic differentiation; attributes shape, dtype, device; CPU tensors and NumPy arrays can share memory. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.09"
+   ]
+  },
+  {
+   "source_id": "SRC-237",
+   "title": "Introduction to Keras for engineers",
+   "publisher": "Keras team",
+   "url": "https://keras.io/getting_started/intro_to_keras_for_engineers/",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Keras 3 works with TensorFlow, JAX and PyTorch interchangeably; backend configured before import; Sequential, Functional (most typical) and subclassing APIs; compile (optimizer, loss, metrics), fit with validation split, evaluate, predict. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.09"
+   ]
+  },
+  {
+   "source_id": "SRC-238",
+   "title": "Pipeline (Transformers docs)",
+   "publisher": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers/main/en/pipeline_tutorial",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Pipeline = simple inference API for many tasks with any Hub model; task parameter; default pretrained model and preprocessor per task, overridable with model; device unset -> first available accelerator, else CPU; device=0 first GPU; batch_size, batching off by default. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.10"
+   ]
+  },
+  {
+   "source_id": "SRC-239",
+   "title": "Load a dataset from the Hub (Datasets docs)",
+   "publisher": "Hugging Face",
+   "url": "https://huggingface.co/docs/datasets/load_hub",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. load_dataset(name, split=\"train\") returns Dataset (features, num_rows); split = subset such as train/test; no split returns DatasetDict; configurations must be named or ValueError. Datasets index page (https://huggingface.co/docs/datasets/index) also read for the Apache Arrow and Hub statements. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.10"
+   ]
+  },
+  {
+   "source_id": "SRC-240",
+   "title": "Requests: Quickstart (Requests 2.34.2)",
+   "publisher": "Python Software Foundation (Requests project)",
+   "url": "https://requests.readthedocs.io/en/latest/user/quickstart/",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. get/post; params dict (None values omitted); status_code; text; json() raises on decode failure and does not indicate success; raise_for_status raises HTTPError for 4XX/5XX; timeout (no timeout -> requests do not time out; production code should set it); json= body; headers. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.11"
+   ]
+  },
+  {
+   "source_id": "SRC-241",
+   "title": "FastAPI documentation home",
+   "publisher": "FastAPI (Sebastian Ramirez)",
+   "url": "https://fastapi.tiangolo.com/",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. Framework for building APIs based on standard Python type hints; Starlette for web parts, Pydantic for data parts; automatic validation with clear errors; automatic interactive docs (Swagger UI, ReDoc); request body via Pydantic BaseModel. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.11"
+   ]
+  },
+  {
+   "source_id": "SRC-242",
+   "title": "FastAPI Tutorial: First Steps",
+   "publisher": "FastAPI (Sebastian Ramirez)",
+   "url": "https://fastapi.tiangolo.com/tutorial/first-steps/",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. app = FastAPI(); @app.get(\"/\") handles GET requests to path /; async def or def; fastapi dev / fastapi run; /docs Swagger UI, /redoc ReDoc; OpenAPI schema at /openapi.json. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.11"
+   ]
+  },
+  {
+   "source_id": "SRC-243",
+   "title": "Flask Quickstart (Flask 3.1.x)",
+   "publisher": "Pallets",
+   "url": "https://flask.palletsprojects.com/en/stable/quickstart/",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH. app = Flask(__name__); route() binds a function to a URL; flask --app hello run; development server not for production; debugger allows arbitrary code execution, never in production; routes answer GET by default, methods argument; dict/list return -> JSON (jsonify shortcut); global request object (method, form). VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.11"
+   ]
+  },
+  {
+   "source_id": "SRC-244",
+   "title": "asyncio - Asynchronous I/O",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/asyncio.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "M02",
+   "access_method_and_notes": "WEBFETCH (landing page). Library to write concurrent code using async/await; often a perfect fit for IO-bound and high-level structured network code; asyncio.run(main()) example. Used only in the optional ENRICHMENT box (no items). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.3.12"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 12,
+  "items": 24,
+  "sources_cited": 36,
+  "new_sources": 28
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 24,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

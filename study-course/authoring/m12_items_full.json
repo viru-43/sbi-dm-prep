@@ -1,0 +1,1487 @@
+{
+ "dataset": "M12 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m12-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic/source/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-10077",
+   "microtopic_id": "S2.D.1.02",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "What is a model card?",
+   "options": [
+    "A hardware accelerator card that speeds up model inference in production",
+    "A customer's consent form for the use of their data in model training",
+    "A short document describing a model's intended use, evaluation results and limitations",
+    "A list of the model's weights printed for auditors to inspect by hand",
+    "A dashboard that shows the live number of requests served by the model"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Mitchell et al. proposed model cards as short documents accompanying trained models, reporting evaluation across conditions and groups and the intended use contexts (SRC-151).",
+   "distractor_rationales": {
+    "0": "A model card is documentation, not hardware.",
+    "1": "A consent form documents data use by a person, not a model.",
+    "3": "Weights are not readable documentation.",
+    "4": "Monitoring dashboards are operational tools, not model cards."
+   },
+   "reference_source_ids": [
+    "SRC-151"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A hardware accelerator card that speeds up model inference in production",
+     "A customer's consent form for the use of their data in model training",
+     "A short document describing a model's intended use, evaluation results and limitations",
+     "A list of the model's weights printed for auditors to inspect by hand"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10077",
+    "shuffle_seed": "IT-10077-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-10077-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10078",
+   "microtopic_id": "S2.D.1.06",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "In an AI-assisted loan decision, who should remain accountable for the outcome?",
+   "options": [
+    "A named, qualified person or role in the organisation",
+    "The customer, who agreed to apply online",
+    "The AI model, since it produced the recommendation",
+    "Nobody, if the model met its accuracy target",
+    "The cloud provider that hosts the model"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "High-risk recommendations need a qualified person who reviews them with authority to change them and who remains responsible (SRC-159); NIST asks organisations to define roles and responsibilities for oversight (SRC-086).",
+   "distractor_rationales": {
+    "2": "A model cannot be held accountable.",
+    "4": "The host does not decide loans.",
+    "1": "Applying does not transfer accountability to the customer.",
+    "3": "Accuracy does not remove accountability."
+   },
+   "reference_source_ids": [
+    "SRC-159",
+    "SRC-086"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The customer, who agreed to apply online",
+     "The cloud provider that hosts the model",
+     "A named, qualified person or role in the organisation",
+     "The AI model, since it produced the recommendation"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10078",
+    "shuffle_seed": "IT-10078-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-10078-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10079",
+   "microtopic_id": "S2.D.1.01",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "A model satisfies demographic parity across two groups. What does this mean?",
+   "options": [
+    "Both groups have identical true labels in the training data",
+    "Both groups receive positive predictions at the same rate",
+    "The model was trained without using any features at all about the applicants",
+    "The model has the same overall accuracy for each group",
+    "Among truly qualified people, both groups are approved at the same rate"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Demographic parity means the chance of a positive prediction does not vary by group (SRC-144); Fairlearn: predictions independent of sensitive group membership (SRC-147). Equal approval among the truly qualified is equal opportunity.",
+   "distractor_rationales": {
+    "0": "Parity is about predictions, not about the true labels in the data.",
+    "2": "Parity says nothing about which features were used.",
+    "4": "That describes equal opportunity (equal TPR), not demographic parity (SRC-145).",
+    "3": "Equal accuracy is a different criterion."
+   },
+   "reference_source_ids": [
+    "SRC-144",
+    "SRC-147"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The model has the same overall accuracy for each group",
+     "Both groups receive positive predictions at the same rate",
+     "Both groups have identical true labels in the training data",
+     "Among truly qualified people, both groups are approved at the same rate"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10079",
+    "shuffle_seed": "IT-10079-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10079-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10080",
+   "microtopic_id": "S2.D.1.02",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "A bank deploys an AI chat assistant for customers. Which practice best meets the transparency principle?",
+   "options": [
+    "Tell customers at the start of each chat that they are talking to an AI system",
+    "Publish the assistant's full source code on the bank's public website",
+    "Give the assistant a human name and photo so customers feel more comfortable",
+    "Hide the AI disclosure in the annual report so the chat stays uncluttered",
+    "Avoid mentioning AI because customers might not trust the answers given"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Transparency means information about the system is available to those interacting with it (SRC-086). Anthropic's Usage Policy, for example, requires consumer-facing chatbots to disclose that users are interacting with AI, at least at the start of each session (SRC-159).",
+   "distractor_rationales": {
+    "2": "Presenting AI as a human is the opposite of disclosure.",
+    "1": "Transparency means relevant information for users, not publishing code.",
+    "3": "A disclosure customers will not see in the chat does not inform them.",
+    "4": "Withholding AI use undermines transparency and trust."
+   },
+   "reference_source_ids": [
+    "SRC-086",
+    "SRC-159"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Avoid mentioning AI because customers might not trust the answers given",
+     "Give the assistant a human name and photo so customers feel more comfortable",
+     "Tell customers at the start of each chat that they are talking to an AI system",
+     "Hide the AI disclosure in the annual report so the chat stays uncluttered"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10080",
+    "shuffle_seed": "IT-10080-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-10080-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10081",
+   "microtopic_id": "S2.D.1.03",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "Which of these is a global explanation of a machine learning model?",
+   "options": [
+    "A note to one customer listing the three inputs that mattered most in their case",
+    "A statement of which factors led to one customer's particular rejection",
+    "The contribution of each feature to a single prediction for one transaction",
+    "A ranking of features by importance measured across the whole dataset",
+    "A counterfactual saying one applicant would have been approved with lower debt"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Global methods describe the average behaviour of a model across a dataset, for example permutation feature importance; local methods explain individual predictions (SRC-152, SRC-083).",
+   "distractor_rationales": {
+    "1": "One customer's decision is a local explanation.",
+    "4": "A counterfactual for one applicant is local (SRC-152).",
+    "2": "Per-prediction feature contributions are local.",
+    "0": "An explanation for one case is local."
+   },
+   "reference_source_ids": [
+    "SRC-152",
+    "SRC-083"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A ranking of features by importance measured across the whole dataset",
+     "The contribution of each feature to a single prediction for one transaction",
+     "A statement of which factors led to one customer's particular rejection",
+     "A counterfactual saying one applicant would have been approved with lower debt"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10081",
+    "shuffle_seed": "IT-10081-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-10081-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10082",
+   "microtopic_id": "S2.D.1.03",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "What does \"post-hoc\" mean for an explanation method?",
+   "options": [
+    "It explains predictions before the model has been trained on any data",
+    "It is built into a model that is interpretable by design from the start",
+    "It is applied to a model after that model has been trained on data",
+    "It works only for linear regression and decision tree models",
+    "It requires the model to be retrained each time an explanation is needed"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Post-hoc interpretability means using an interpretability method after the model is trained; interpretability by design means training inherently interpretable models (SRC-152).",
+   "distractor_rationales": {
+    "1": "Interpretable-by-design (intrinsic) is the opposite category.",
+    "3": "Post-hoc methods can be model-agnostic and apply to any model.",
+    "0": "There is nothing to explain before training.",
+    "4": "Post-hoc methods explain an existing trained model."
+   },
+   "reference_source_ids": [
+    "SRC-152"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It requires the model to be retrained each time an explanation is needed",
+     "It is built into a model that is interpretable by design from the start",
+     "It works only for linear regression and decision tree models",
+     "It is applied to a model after that model has been trained on data"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10082",
+    "shuffle_seed": "IT-10082-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-10082-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10083",
+   "microtopic_id": "S2.D.1.04",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "Which principle is applied when a team removes names, phone numbers and account numbers from chat transcripts before training a complaint classifier that does not need them?",
+   "options": [
+    "Data minimisation",
+    "Post-processing of model scores",
+    "Prompt chaining in the pipeline",
+    "Demographic parity",
+    "Distillation"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Keeping only the personal data needed for the purpose is data minimisation; the DPDP Act ties consent to the data necessary for the specified purpose (SRC-153), and NIST lists de-identification among data-minimising methods (SRC-086).",
+   "distractor_rationales": {
+    "4": "Distillation trains a smaller model from a larger one; unrelated to privacy.",
+    "3": "Demographic parity is a fairness notion.",
+    "2": "Prompt chaining is a workflow pattern.",
+    "1": "Post-processing adjusts outputs, not training data contents."
+   },
+   "reference_source_ids": [
+    "SRC-153",
+    "SRC-086"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Post-processing of model scores",
+     "Data minimisation",
+     "Distillation",
+     "Demographic parity"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10083",
+    "shuffle_seed": "IT-10083-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-10083-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10084",
+   "microtopic_id": "S2.D.1.05",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "What does robustness mean for an AI system?",
+   "options": [
+    "Maintaining a level of performance under a variety of circumstances",
+    "Running the model on a large cluster so that it never goes offline",
+    "Ensuring that predictions are independent of group membership",
+    "Producing the same output for every input, whatever the request",
+    "Explaining each individual prediction to the person it concerns"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Robustness (or generalizability) is the ability of a system to maintain its level of performance under a variety of circumstances; this is the ISO/IEC TS 5723:2022 definition quoted by NIST (SRC-086).",
+   "distractor_rationales": {
+    "3": "Identical outputs for every input would be useless, not robust.",
+    "1": "Availability is an infrastructure property, not robustness.",
+    "4": "That is local explainability.",
+    "2": "That is demographic parity."
+   },
+   "reference_source_ids": [
+    "SRC-086"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Ensuring that predictions are independent of group membership",
+     "Producing the same output for every input, whatever the request",
+     "Explaining each individual prediction to the person it concerns",
+     "Maintaining a level of performance under a variety of circumstances"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10084",
+    "shuffle_seed": "IT-10084-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-10084-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10085",
+   "microtopic_id": "S2.D.1.04",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "A bank keeps raw customer chat transcripts that were used to train a model, with no end date, \"in case they are useful later\". Which privacy principle does this conflict with most directly?",
+   "options": [
+    "Transparency: users should be told when they are talking to an AI system",
+    "Robustness: the model should perform well on noisy or unusual inputs",
+    "Explainability: each prediction should come with a local explanation",
+    "Demographic parity: positive predictions should be equal across groups",
+    "Storage limitation: keep personal data only as long as its purpose needs"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Personal data should not be kept longer than the purpose requires; the DPDP Act, for example, requires erasure once the specified purpose is no longer being served (SRC-153), and NIST lists data minimisation among privacy-enhancing practices (SRC-086).",
+   "distractor_rationales": {
+    "3": "A fairness notion, unrelated to retention.",
+    "1": "A performance property, unrelated to retention.",
+    "2": "Concerns explaining decisions, not keeping data.",
+    "0": "Concerns disclosure of AI use, not retention."
+   },
+   "reference_source_ids": [
+    "SRC-153",
+    "SRC-086"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Demographic parity: positive predictions should be equal across groups",
+     "Storage limitation: keep personal data only as long as its purpose needs",
+     "Explainability: each prediction should come with a local explanation",
+     "Robustness: the model should perform well on noisy or unusual inputs"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10085",
+    "shuffle_seed": "IT-10085-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-10085-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10086",
+   "microtopic_id": "S2.D.1.01",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "A loan model: Group A has 80 applicants who would repay, of whom 60 are approved. Group B has 40 who would repay, of whom 20 are approved. Which statement is correct about equal opportunity?",
+   "options": [
+    "It is satisfied, because each group has some approved applicants who would repay",
+    "It is violated: Group B has fewer applicants overall than Group A in total",
+    "It cannot be judged without each applicant's gender and age recorded in the data",
+    "It is violated: the true positive rates are 75% for Group A and 50% for Group B",
+    "It is satisfied, because 60 and 20 are both less than the number who would repay"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Equal opportunity requires equal true positive rates across groups (SRC-145, SRC-149). TPR A = 60/80 = 75%; TPR B = 20/40 = 50%. They differ, so it is violated.",
+   "distractor_rationales": {
+    "0": "Having some approvals does not make the rates equal.",
+    "1": "Group size does not matter; the rate among those who would repay does.",
+    "4": "Being below the total is true of any model; the rates must be equal.",
+    "2": "The groups are already defined; the counts given are enough."
+   },
+   "reference_source_ids": [
+    "SRC-145",
+    "SRC-149"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It is violated: the true positive rates are 75% for Group A and 50% for Group B",
+     "It is satisfied, because each group has some approved applicants who would repay",
+     "It is violated: Group B has fewer applicants overall than Group A in total",
+     "It is satisfied, because 60 and 20 are both less than the number who would repay"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10086",
+    "shuffle_seed": "IT-10086-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 10,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10086-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10087",
+   "microtopic_id": "S2.D.1.05",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "A bank's customer assistant occasionally produces abusive replies when users provoke it. Which addition most directly prevents such replies from reaching customers?",
+   "options": [
+    "A model card describing the assistant's intended users and use cases",
+    "A moderation classifier that checks each reply before it is shown",
+    "A monthly report counting how many conversations were held with customers",
+    "A larger context window so the model can read more of the conversation history",
+    "A higher temperature so that the model produces more varied wording each time"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Output moderation classifies the reply before display; moderation models return a flagged decision and category scores (SRC-155), and safeguard models such as Llama Guard classify responses as well as prompts (SRC-156).",
+   "distractor_rationales": {
+    "3": "More context does not stop harmful replies.",
+    "4": "Higher temperature makes outputs less predictable, not safer.",
+    "0": "Documentation does not filter outputs.",
+    "2": "A count after the fact does not prevent harm."
+   },
+   "reference_source_ids": [
+    "SRC-155",
+    "SRC-156"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A higher temperature so that the model produces more varied wording each time",
+     "A moderation classifier that checks each reply before it is shown",
+     "A model card describing the assistant's intended users and use cases",
+     "A larger context window so the model can read more of the conversation history"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10087",
+    "shuffle_seed": "IT-10087-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-10087-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10088",
+   "microtopic_id": "S2.D.1.06",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "Credit officers can override a model's recommendation, but records show they accept 99.8% of recommendations, each within seconds. What is the main oversight concern?",
+   "options": [
+    "The model card is out of date and must be rewritten before further use",
+    "The override rate is too high and is slowing down every loan application",
+    "Officers are too slow and should be replaced by fully automatic decisions",
+    "Over-reliance on the model's output means the review may not be meaningful",
+    "The model is clearly perfect, so the override option should be removed"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Overseers must remain aware of the tendency of automatically relying or over-relying on the output and be able to override it (SRC-160). Near-universal, very fast acceptance suggests rubber-stamping.",
+   "distractor_rationales": {
+    "4": "High agreement does not prove the model is perfect.",
+    "2": "Removing humans removes oversight entirely.",
+    "0": "Documentation does not address the review behaviour shown.",
+    "1": "The override rate is very low, not high."
+   },
+   "reference_source_ids": [
+    "SRC-160"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The override rate is too high and is slowing down every loan application",
+     "The model is clearly perfect, so the override option should be removed",
+     "Officers are too slow and should be replaced by fully automatic decisions",
+     "Over-reliance on the model's output means the review may not be meaningful"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10088",
+    "shuffle_seed": "IT-10088-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 12,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-10088-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10089",
+   "microtopic_id": "S2.D.1.03",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "A model-risk team needs a credit model whose decision logic can be read directly by reviewers, and each declined applicant must also get a reason. Which approach best meets both needs?",
+   "options": [
+    "Any model, with the LLM asked to describe its reasoning in a paragraph for each applicant",
+    "A large neural network, with a single global importance chart shared with every applicant",
+    "A complex ensemble with no explanations, because accuracy matters most in credit decisions",
+    "A global partial dependence plot only, since it also explains every individual applicant",
+    "An intrinsically interpretable scorecard, with local reasons generated for each decision"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Logic that reviewers can read directly calls for an intrinsically interpretable model; reasons for one applicant are local explanations (SRC-152). A global chart does not explain an individual decision.",
+   "distractor_rationales": {
+    "1": "A global chart does not give each applicant a reason for their own decision.",
+    "0": "An LLM's self-description is generated text, not a guaranteed account of the computation.",
+    "2": "Ignores both stated requirements.",
+    "3": "Partial dependence is global and does not explain an individual case (SRC-152)."
+   },
+   "reference_source_ids": [
+    "SRC-152"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Any model, with the LLM asked to describe its reasoning in a paragraph for each applicant",
+     "An intrinsically interpretable scorecard, with local reasons generated for each decision",
+     "A global partial dependence plot only, since it also explains every individual applicant",
+     "A large neural network, with a single global importance chart shared with every applicant"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10089",
+    "shuffle_seed": "IT-10089-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 13,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-10089-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10090",
+   "microtopic_id": "S2.D.1.01",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "A bank removes gender from its credit model, but approval rates still differ sharply by gender. Investigation shows the model relies heavily on the type of savings product held, which is strongly associated with gender. What is the best explanation?",
+   "options": [
+    "The model is overfitted, and more training epochs would remove the gender difference",
+    "Approval-rate differences prove the model is unfair under every fairness definition used",
+    "Removing gender guarantees fairness, so the difference must come from a software bug",
+    "Demographic parity applies only to models that use gender directly as an input feature",
+    "The product feature acts as a proxy, so removing the attribute did not remove the bias"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Removing a protected attribute does not guarantee fairness because correlated features can act as proxies (Lesson 1.1). The criterion is about a specified sensitive attribute and the joint statistics of predictor, target and attribute, not whether the attribute is an input (SRC-150).",
+   "distractor_rationales": {
+    "2": "Dropping the attribute does not guarantee fairness; proxies remain.",
+    "1": "Differences in approval rate alone do not show a violation of every notion; equal opportunity looks at TPR.",
+    "0": "More training would not remove a proxy relationship.",
+    "3": "Parity is measured on predictions, whatever the inputs."
+   },
+   "reference_source_ids": [
+    "SRC-150",
+    "SRC-144"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The product feature acts as a proxy, so removing the attribute did not remove the bias",
+     "Approval-rate differences prove the model is unfair under every fairness definition used",
+     "Removing gender guarantees fairness, so the difference must come from a software bug",
+     "The model is overfitted, and more training epochs would remove the gender difference"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10090",
+    "shuffle_seed": "IT-10090-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 14,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10090-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10091",
+   "microtopic_id": "S2.D.1.04",
+   "bullet_id": "S2.D.1",
+   "section_id": "S2",
+   "stem": "Customers gave consent for their uploaded documents to be used to verify their identity (KYC). A team now wants to use the same documents to train a marketing model. What is the main privacy concern?",
+   "options": [
+    "Transparency: the marketing model will need a model card before anyone can train it",
+    "Toxicity: identity documents may contain rude or offensive language from customers",
+    "Model accuracy: identity documents are too small to train any marketing model",
+    "Purpose limitation: the consent covered KYC, not marketing model training",
+    "Robustness: the marketing model may fail on scanned images that have low resolution"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Under the DPDP Act consent must be specific and limited to the data necessary for the specified purpose (SRC-153). Reusing KYC data for a different purpose needs a fresh lawful basis.",
+   "distractor_rationales": {
+    "2": "Data volume is not the main issue; the purpose is.",
+    "4": "Robustness is secondary to whether the use is lawful at all.",
+    "0": "Documentation is good practice but does not address the purpose mismatch.",
+    "1": "Toxicity is unrelated to identity documents."
+   },
+   "reference_source_ids": [
+    "SRC-153"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Purpose limitation: the consent covered KYC, not marketing model training",
+     "Model accuracy: identity documents are too small to train any marketing model",
+     "Transparency: the marketing model will need a model card before anyone can train it",
+     "Robustness: the marketing model may fail on scanned images that have low resolution"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10091",
+    "shuffle_seed": "IT-10091-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U1",
+   "set_position": 15,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m12_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-10091-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10092",
+   "microtopic_id": "S2.D.2.02",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "Which description best matches \"toxic\" content as used by toxicity classifiers?",
+   "options": [
+    "Any text that mentions a religion, a caste or another identity group by name",
+    "Rude, disrespectful or unreasonable content likely to make people leave a discussion",
+    "Content written in a language other than English or with many spelling mistakes",
+    "Any message that contains a factual error or an outdated statement about a product",
+    "Messages longer than the model's context window that must be truncated"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Perspective defines toxic as a rude, disrespectful or unreasonable comment that is likely to make people leave a discussion (SRC-154).",
+   "distractor_rationales": {
+    "3": "Factual errors are hallucination or accuracy issues, not toxicity.",
+    "2": "Language and spelling are not toxicity.",
+    "0": "Mentioning an identity is not toxic; over-flagging such text is a known bias (SRC-154).",
+    "4": "Length is unrelated to toxicity."
+   },
+   "reference_source_ids": [
+    "SRC-154"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Content written in a language other than English or with many spelling mistakes",
+     "Any message that contains a factual error or an outdated statement about a product",
+     "Rude, disrespectful or unreasonable content likely to make people leave a discussion",
+     "Any text that mentions a religion, a caste or another identity group by name"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10092",
+    "shuffle_seed": "IT-10092-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-10092-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10093",
+   "microtopic_id": "S2.D.2.01",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "A churn model is trained only on customers who answered a voluntary app survey, mostly young urban users. Which bias is most clearly present?",
+   "options": [
+    "Sampling (selection) bias",
+    "Automation bias",
+    "Toxicity bias in the outputs",
+    "Confirmation bias of the customers",
+    "Post-processing bias in thresholds"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Selection bias occurs when a dataset's examples are not reflective of the real-world distribution; non-response and sampling bias are sub-types (SRC-143).",
+   "distractor_rationales": {
+    "1": "Automation bias is about people over-trusting outputs.",
+    "2": "Toxicity concerns harmful content, not who is in the data.",
+    "3": "Confirmation bias concerns the model builder's beliefs, not the respondents.",
+    "4": "Post-processing is a mitigation stage, not a bias source."
+   },
+   "reference_source_ids": [
+    "SRC-143"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Post-processing bias in thresholds",
+     "Toxicity bias in the outputs",
+     "Automation bias",
+     "Sampling (selection) bias"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10093",
+    "shuffle_seed": "IT-10093-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10093-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10094",
+   "microtopic_id": "S2.D.2.02",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "A bank wants to use a toxicity classifier on customer complaints posted on its forum. Which use is most consistent with the classifier's documented limitations?",
+   "options": [
+    "Automatically ban any customer whose post scores above 0.5 in any category",
+    "Delete all posts that mention a community or religion, to be safe",
+    "Prioritise high-scoring posts so that human moderators review them first",
+    "Treat every score as a certain fact about the customer who wrote the post",
+    "Skip testing, since moderation scores are calibrated for every forum"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The Perspective model card lists human-assisted moderation as an intended use and says it is not intended for fully automated moderation; it also notes identity-term bias and that models always make some mistakes (SRC-154).",
+   "distractor_rationales": {
+    "0": "Fully automated sanctions are what the model card advises against.",
+    "3": "Scores are estimates with errors, and do not describe the person.",
+    "1": "Deleting identity mentions would silence legitimate complaints.",
+    "4": "Thresholds must be tested for each use."
+   },
+   "reference_source_ids": [
+    "SRC-154"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Delete all posts that mention a community or religion, to be safe",
+     "Automatically ban any customer whose post scores above 0.5 in any category",
+     "Treat every score as a certain fact about the customer who wrote the post",
+     "Prioritise high-scoring posts so that human moderators review them first"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10094",
+    "shuffle_seed": "IT-10094-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-10094-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10095",
+   "microtopic_id": "S2.D.2.03",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "From a security point of view, how should an LLM application's system prompt be treated?",
+   "options": [
+    "As information that may be revealed, never as a place for secrets or security controls",
+    "As encrypted text that only the model provider is able to decrypt",
+    "As the main access-control layer that decides which data each user may view",
+    "As a legal contract that the model is technically unable to disobey",
+    "As a secure vault where API keys can be stored because users cannot see it"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "OWASP LLM07: the system prompt should not be considered a secret, nor used as a security control; keep sensitive data out and enforce controls independently of the LLM (SRC-158).",
+   "distractor_rationales": {
+    "4": "Prompts can be extracted; secrets do not belong there.",
+    "2": "Access control must be enforced outside the model.",
+    "3": "Models can be manipulated into ignoring instructions.",
+    "1": "System prompts are plain instructions sent to the model."
+   },
+   "reference_source_ids": [
+    "SRC-158"
+   ],
+   "four_option_variant": {
+    "options": [
+     "As the main access-control layer that decides which data each user may view",
+     "As a secure vault where API keys can be stored because users cannot see it",
+     "As a legal contract that the model is technically unable to disobey",
+     "As information that may be revealed, never as a place for secrets or security controls"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10095",
+    "shuffle_seed": "IT-10095-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-10095-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10096",
+   "microtopic_id": "S2.D.2.04",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "What is automation bias?",
+   "options": [
+    "A bias caused by collecting data only from customers who answered a survey",
+    "A tendency to favour results from automated systems over non-automated ones",
+    "A tendency of automated systems to slow down when processing more requests",
+    "The extra cost of automating a process compared with doing it by hand",
+    "A model's tendency to give higher scores to texts that mention identity terms"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Google defines automation bias as a tendency to favour results generated by automated systems over those generated by non-automated systems (SRC-143).",
+   "distractor_rationales": {
+    "4": "That is identity-term bias in toxicity classifiers.",
+    "0": "That is sampling or non-response bias.",
+    "3": "Cost is not a bias.",
+    "2": "Latency is not a bias."
+   },
+   "reference_source_ids": [
+    "SRC-143"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The extra cost of automating a process compared with doing it by hand",
+     "A model's tendency to give higher scores to texts that mention identity terms",
+     "A tendency to favour results from automated systems over non-automated ones",
+     "A bias caused by collecting data only from customers who answered a survey"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10096",
+    "shuffle_seed": "IT-10096-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10096-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10097",
+   "microtopic_id": "S2.D.2.01",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "A \"good borrower\" model is trained only on past approved loans, labelled by whether they were repaid. Applicants who were rejected have no repayment outcome. What kind of bias does this create?",
+   "options": [
+    "No bias, because repayment is an objective and reliable outcome to use",
+    "Reporting bias: borrowers exaggerated their incomes in the loan forms",
+    "Toxicity bias: repayment records contain offensive language from staff",
+    "Automation bias: officers trust the old process more than the new model",
+    "Selection bias: outcomes are known only for loans that were approved"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Training only on past approved loans means the data do not reflect all applicants: rejected applicants have no repayment outcome. Selection bias occurs when a dataset's examples are chosen in a way that is not reflective of their real-world distribution (SRC-143); in credit scoring this is often called the reject-inference or selective-labels problem. Past approval decisions can also carry historical bias (SRC-143).",
+   "distractor_rationales": {
+    "2": "Toxicity is unrelated to loan labels.",
+    "3": "Automation bias concerns human over-trust, not the training labels.",
+    "1": "Possible in general, but the scenario describes missing outcomes, not misreported inputs.",
+    "0": "Repayment is objective only for those who were given loans."
+   },
+   "reference_source_ids": [
+    "SRC-143"
+   ],
+   "four_option_variant": {
+    "options": [
+     "No bias, because repayment is an objective and reliable outcome to use",
+     "Selection bias: outcomes are known only for loans that were approved",
+     "Toxicity bias: repayment records contain offensive language from staff",
+     "Reporting bias: borrowers exaggerated their incomes in the loan forms"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10097",
+    "shuffle_seed": "IT-10097-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 6,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10097-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Key relabelled from \"label bias\" to \"selection bias\" (approved-only training data = reject-inference / selective-labels problem); explanation and Lesson 2.1 bias table updated; key position unchanged."
+  },
+  {
+   "item_id": "IT-10098",
+   "microtopic_id": "S2.D.2.03",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "A team plans to fine-tune a model on raw customer emails that include mobile numbers and addresses. What risk does research on training-data extraction highlight?",
+   "options": [
+    "Smaller models are always the most likely to leak training data",
+    "The model will be unable to learn anything from email-style text",
+    "The model may reproduce memorised personal details when prompted",
+    "Extraction is only possible if the attacker has the model's weights",
+    "Fine-tuning automatically deletes all personal data from the emails"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Carlini et al. recovered individual training examples, including names, phone numbers and email addresses, from GPT-2 by querying it, and found larger models more vulnerable (SRC-157). Redact before training.",
+   "distractor_rationales": {
+    "1": "Models learn well from email text; that is not the risk.",
+    "4": "Fine-tuning does not remove personal data.",
+    "0": "The study found larger models more vulnerable (SRC-157).",
+    "3": "The attack used queries to the model."
+   },
+   "reference_source_ids": [
+    "SRC-157"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The model will be unable to learn anything from email-style text",
+     "The model may reproduce memorised personal details when prompted",
+     "Extraction is only possible if the attacker has the model's weights",
+     "Fine-tuning automatically deletes all personal data from the emails"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10098",
+    "shuffle_seed": "IT-10098-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 7,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-10098-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10099",
+   "microtopic_id": "S2.D.2.04",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "Which proposal is the most appropriate use of an LLM in a bank?",
+   "options": [
+    "Rejecting loan applications on its own when the documents appear inconsistent",
+    "Automatically freezing accounts whenever the model judges a message suspicious",
+    "Calculating interest due on a loan by asking the model to estimate it in words",
+    "Drafting replies to customer emails that agents review and edit before sending",
+    "Telling customers their exact account balance from what the model remembers"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Assistive drafting with human review fits; exact balances and calculations need deterministic systems, and high-impact decisions about finances need a qualified human (SRC-159).",
+   "distractor_rationales": {
+    "4": "Exact data must come from the core system, not model memory.",
+    "1": "A high-impact action without human review is inappropriate.",
+    "0": "High-risk financial decisions need a qualified human (SRC-159).",
+    "2": "Calculations belong in deterministic code."
+   },
+   "reference_source_ids": [
+    "SRC-159"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Drafting replies to customer emails that agents review and edit before sending",
+     "Telling customers their exact account balance from what the model remembers",
+     "Automatically freezing accounts whenever the model judges a message suspicious",
+     "Rejecting loan applications on its own when the documents appear inconsistent"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10099",
+    "shuffle_seed": "IT-10099-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 8,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10099-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10100",
+   "microtopic_id": "S2.D.2.01",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "A deployed credit model shows a lower true positive rate for one region. Retraining is not possible for three months. Which mitigation can be applied now, and at which stage?",
+   "options": [
+    "Collect new data from the region and retrain the model: pre-processing",
+    "Add a fairness penalty to the loss function and retrain: in-processing",
+    "Adjust decision thresholds by group on the trained model: post-processing",
+    "Delete the region field from the data and retrain at once: pre-processing",
+    "Rewrite the model card so that it describes the regional gap: in-processing"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Post-processing adjusts a learned predictor after training (SRC-150); Fairlearn's ThresholdOptimizer is such a method (SRC-148). The other options need retraining (SRC-149).",
+   "distractor_rationales": {
+    "0": "This is pre-processing, but it needs retraining, which is not possible now.",
+    "1": "In-processing needs retraining.",
+    "3": "Needs retraining and proxies may remain.",
+    "4": "Documentation is useful but is not a mitigation stage."
+   },
+   "reference_source_ids": [
+    "SRC-150",
+    "SRC-148",
+    "SRC-149"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Add a fairness penalty to the loss function and retrain: in-processing",
+     "Delete the region field from the data and retrain at once: pre-processing",
+     "Adjust decision thresholds by group on the trained model: post-processing",
+     "Collect new data from the region and retrain the model: pre-processing"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10100",
+    "shuffle_seed": "IT-10100-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 9,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10100-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10101",
+   "microtopic_id": "S2.D.2.03",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "An internal assistant's system prompt contains the transfer limit rules and a service password, and the assistant enforces the limits by following the prompt. A tester gets it to print its instructions. Which fix is best?",
+   "options": [
+    "Encrypt the system prompt with a password that is also written in the same prompt",
+    "Move the password and limit checks into backend services that the model cannot alter",
+    "Add a line to the prompt telling the model never to reveal its instructions to anyone",
+    "Lower the temperature so that the model is less likely to repeat its own instructions",
+    "Shorten the prompt so that the password is harder for the tester to find in the text"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "OWASP: separate sensitive data from system prompts and enforce security controls independently of the LLM; do not rely on prompts for strict behaviour control (SRC-158).",
+   "distractor_rationales": {
+    "2": "Prompt instructions can be bypassed; the secret is still exposed.",
+    "0": "A key stored next to the lock protects nothing.",
+    "3": "Temperature does not secure secrets.",
+    "4": "The password is still in the prompt."
+   },
+   "reference_source_ids": [
+    "SRC-158",
+    "SRC-065"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Move the password and limit checks into backend services that the model cannot alter",
+     "Lower the temperature so that the model is less likely to repeat its own instructions",
+     "Add a line to the prompt telling the model never to reveal its instructions to anyone",
+     "Encrypt the system prompt with a password that is also written in the same prompt"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10101",
+    "shuffle_seed": "IT-10101-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 10,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-10101-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10102",
+   "microtopic_id": "S2.D.2.04",
+   "bullet_id": "S2.D.2",
+   "section_id": "S2",
+   "stem": "A bank plans to use an AI system to recommend whether to close customer accounts suspected of misuse. Which design best reflects appropriate-use principles for such a high-risk decision?",
+   "options": [
+    "The AI closes accounts automatically, and customers may complain later if they disagree",
+    "The AI decides, but its accuracy is reported to the board once a year to show it works",
+    "The AI is used only if its average accuracy is above 95%, with no further review needed",
+    "Officers approve recommendations in bulk at the end of each day to keep the queue short and the process fast",
+    "A qualified officer reviews each recommendation, can change it, and the customer is told AI was involved"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "For decisions affecting finances or access to essential services, a qualified person must meaningfully review recommendations with authority to change them and remains responsible, and the affected individual is told AI was used (SRC-159). Bulk approval invites automation bias (SRC-143).",
+   "distractor_rationales": {
+    "0": "Automatic closure skips meaningful human review.",
+    "1": "Annual reporting does not provide case-level oversight.",
+    "3": "Bulk approval is rubber-stamping (automation bias).",
+    "2": "Average accuracy does not remove the need for review in individual high-risk cases."
+   },
+   "reference_source_ids": [
+    "SRC-159",
+    "SRC-143"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A qualified officer reviews each recommendation, can change it, and the customer is told AI was involved",
+     "The AI decides, but its accuracy is reported to the board once a year to show it works",
+     "The AI closes accounts automatically, and customers may complain later if they disagree",
+     "Officers approve recommendations in bulk at the end of each day to keep the queue short and the process fast"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10102",
+    "shuffle_seed": "IT-10102-4opt"
+   },
+   "stage": "PRACTICE-M12",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M12 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M12-U2",
+   "set_position": 11,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m12_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10102-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 26,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

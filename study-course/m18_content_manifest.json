@@ -1,0 +1,1105 @@
+{
+ "manifest": "Module M18 content manifest",
+ "version": "m18-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M18",
+ "module_title": "Web, API and data security: encryption, hashing, certificates, secrets, data handling, injection, XSS, CSRF, access control",
+ "section": {
+  "id": "S4",
+  "questions": 10,
+  "marks": 17,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S4.A",
+ "recommended_sequence_position": 18,
+ "canonical_sequence_position": 18,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m18_learning_notes.md",
+  "questions_learner": "m18_practice_questions.json",
+  "answer_key": "m18_answer_key.md",
+  "item_author_records": "authoring/m18_items_full.json",
+  "validation_report": "m18_content_validation.md",
+  "source_additions": "m18_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv (new rows pending merge from m18_source_additions.csv)",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S4.A.2": [
+    "S3.A.3"
+   ],
+   "S4.A.3": [
+    "S3.A.5",
+    "S1.B.3"
+   ]
+  },
+  "handled_by": "S3.A.3 and S3.A.5 are taught in M13 (Phase 1); S1.B.3 (SQL) in M06. The notes restate every idea used (HTTP and cookies, HTTPS, SQL queries, input validation, browser JavaScript, authentication vs authorisation) in a prerequisites recap.",
+  "recommended_sequence_position": 18,
+  "canonical_sequence_position": 18
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M18-U1",
+   "bullet": "S4.A.2",
+   "item_ids": [
+    "IT-13160",
+    "IT-13161",
+    "IT-13162",
+    "IT-13163",
+    "IT-13164",
+    "IT-13165",
+    "IT-13166",
+    "IT-13167",
+    "IT-13168",
+    "IT-13169",
+    "IT-13170",
+    "IT-13171",
+    "IT-13172"
+   ]
+  },
+  {
+   "set_id": "PS-M18-U2",
+   "bullet": "S4.A.3",
+   "item_ids": [
+    "IT-13173",
+    "IT-13174",
+    "IT-13175",
+    "IT-13176",
+    "IT-13177",
+    "IT-13178",
+    "IT-13179",
+    "IT-13180",
+    "IT-13181",
+    "IT-13182",
+    "IT-13183",
+    "IT-13184",
+    "IT-13185"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S4.A.2",
+   "text_verbatim": "Encryption, hashing, certificates, secrets management and secure data handling",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.A.2.01",
+     "microtopic": "Encryption: symmetric (AES) vs asymmetric (RSA, ECC); key exchange; encryption at rest vs in transit",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S4.A.2.01 · Encryption: symmetric (AES) vs asymmetric (RSA, ECC); key exchange; encryption at rest vs in transit · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.1",
+      "start_line": 102,
+      "end_line": 157,
+      "source_ids_cited": [
+       "SRC-392",
+       "SRC-393",
+       "SRC-396",
+       "SRC-431"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13163",
+       "set": "PS-M18-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-393"
+       ]
+      },
+      {
+       "item_id": "IT-13170",
+       "set": "PS-M18-U1",
+       "position": 11,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-392"
+       ]
+      },
+      {
+       "item_id": "IT-13171",
+       "set": "PS-M18-U1",
+       "position": 12,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-431",
+        "SRC-396"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-392",
+      "SRC-393",
+      "SRC-396",
+      "SRC-431"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.2.02",
+     "microtopic": "Hashing: properties (one-way, collision resistance), SHA-256; salted password hashing (bcrypt, Argon2); hashing vs encryption vs encoding",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S4.A.2.02 · Hashing: properties (one-way, collision resistance), SHA-256; salted password hashing (bcrypt, Argon2); hashing vs encryption vs encoding · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.2",
+      "start_line": 158,
+      "end_line": 200,
+      "source_ids_cited": [
+       "SRC-076",
+       "SRC-394",
+       "SRC-401"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13164",
+       "set": "PS-M18-U1",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-394"
+       ]
+      },
+      {
+       "item_id": "IT-13169",
+       "set": "PS-M18-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-076"
+       ]
+      },
+      {
+       "item_id": "IT-13172",
+       "set": "PS-M18-U1",
+       "position": 13,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-076"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-076",
+      "SRC-394",
+      "SRC-401"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.2.03",
+     "microtopic": "Digital signatures and message authentication (HMAC) (digital signatures named in Manager syllabus)",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S4.A.2.03 · Digital signatures and message authentication (HMAC) (digital signatures named in Manager syllabus) · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.3",
+      "start_line": 201,
+      "end_line": 236,
+      "source_ids_cited": [
+       "SRC-399",
+       "SRC-400"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13165",
+       "set": "PS-M18-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-400",
+        "SRC-399"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-399",
+      "SRC-400"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.2.04",
+     "microtopic": "Certificates: X.509, certificate authorities, PKI, chain of trust, expiry and revocation",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S4.A.2.04 · Certificates: X.509, certificate authorities, PKI, chain of trust, expiry and revocation · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.4",
+      "start_line": 237,
+      "end_line": 265,
+      "source_ids_cited": [
+       "SRC-398"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13160",
+       "set": "PS-M18-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-398"
+       ]
+      },
+      {
+       "item_id": "IT-13166",
+       "set": "PS-M18-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-398"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-398"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.2.05",
+     "microtopic": "Secrets management: vaults/KMS, rotation, no secrets in code or logs",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S4.A.2.05 · Secrets management: vaults/KMS, rotation, no secrets in code or logs · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.5",
+      "start_line": 266,
+      "end_line": 299,
+      "source_ids_cited": [
+       "SRC-402"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13161",
+       "set": "PS-M18-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-402"
+       ]
+      },
+      {
+       "item_id": "IT-13167",
+       "set": "PS-M18-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-402"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-402"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.2.06",
+     "microtopic": "Secure data handling: data classification, masking, tokenisation (e.g., card data), retention and secure deletion",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S4.A.2.06 · Secure data handling: data classification, masking, tokenisation (e.g., card data), retention and secure deletion · `EXPLICIT` · P1 · max L2 · banking context",
+      "lesson": "1.6",
+      "start_line": 300,
+      "end_line": 339,
+      "source_ids_cited": [
+       "SRC-395",
+       "SRC-403",
+       "SRC-404"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13162",
+       "set": "PS-M18-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-403"
+       ]
+      },
+      {
+       "item_id": "IT-13168",
+       "set": "PS-M18-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-403",
+        "SRC-395",
+        "SRC-404"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-395",
+      "SRC-403",
+      "SRC-404"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S4.A.3",
+   "text_verbatim": "Common web and API risks: injection, Cross-Site Scripting, Cross-Site Request Forgery and insecure access control",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.A.3.01",
+     "microtopic": "Injection attacks: SQL injection, command injection; parameterised queries, ORM, input validation",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S4.A.3.01 · Injection attacks: SQL injection, command injection; parameterised queries, ORM, input validation · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.1",
+      "start_line": 409,
+      "end_line": 451,
+      "source_ids_cited": [
+       "SRC-077",
+       "SRC-405"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13173",
+       "set": "PS-M18-U2",
+       "position": 1,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-077"
+       ]
+      },
+      {
+       "item_id": "IT-13178",
+       "set": "PS-M18-U2",
+       "position": 6,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-405"
+       ]
+      },
+      {
+       "item_id": "IT-13183",
+       "set": "PS-M18-U2",
+       "position": 11,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-077"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-077",
+      "SRC-405"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.3.02",
+     "microtopic": "Cross-Site Scripting: stored, reflected, DOM-based; output encoding, Content Security Policy",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S4.A.3.02 · Cross-Site Scripting: stored, reflected, DOM-based; output encoding, Content Security Policy · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.2",
+      "start_line": 452,
+      "end_line": 491,
+      "source_ids_cited": [
+       "SRC-355",
+       "SRC-406",
+       "SRC-407"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13174",
+       "set": "PS-M18-U2",
+       "position": 2,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-406"
+       ]
+      },
+      {
+       "item_id": "IT-13179",
+       "set": "PS-M18-U2",
+       "position": 7,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-355",
+        "SRC-407"
+       ]
+      },
+      {
+       "item_id": "IT-13184",
+       "set": "PS-M18-U2",
+       "position": 12,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-406",
+        "SRC-355"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-355",
+      "SRC-406",
+      "SRC-407"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.3.03",
+     "microtopic": "Cross-Site Request Forgery: mechanism; anti-CSRF tokens, SameSite cookies",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S4.A.3.03 · Cross-Site Request Forgery: mechanism; anti-CSRF tokens, SameSite cookies · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.3",
+      "start_line": 492,
+      "end_line": 528,
+      "source_ids_cited": [
+       "SRC-352"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13175",
+       "set": "PS-M18-U2",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-352"
+       ]
+      },
+      {
+       "item_id": "IT-13180",
+       "set": "PS-M18-U2",
+       "position": 8,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-352"
+       ]
+      },
+      {
+       "item_id": "IT-13182",
+       "set": "PS-M18-U2",
+       "position": 10,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-352"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-352"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.3.04",
+     "microtopic": "Insecure/broken access control: IDOR/BOLA, privilege escalation, missing function-level checks",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S4.A.3.04 · Insecure/broken access control: IDOR/BOLA, privilege escalation, missing function-level checks · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.4",
+      "start_line": 529,
+      "end_line": 582,
+      "source_ids_cited": [
+       "SRC-367",
+       "SRC-408",
+       "SRC-409"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13176",
+       "set": "PS-M18-U2",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-367"
+       ]
+      },
+      {
+       "item_id": "IT-13181",
+       "set": "PS-M18-U2",
+       "position": 9,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-409",
+        "SRC-408"
+       ]
+      },
+      {
+       "item_id": "IT-13185",
+       "set": "PS-M18-U2",
+       "position": 13,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-367",
+        "SRC-409"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-367",
+      "SRC-408",
+      "SRC-409"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.3.05",
+     "microtopic": "OWASP Top 10 (web) and OWASP API Security Top 10 awareness",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.5 · S4.A.3.05 · OWASP Top 10 (web) and OWASP API Security Top 10 awareness · `SUPPORTING` · P3 · max L2",
+      "lesson": "2.5",
+      "start_line": 583,
+      "end_line": 614,
+      "source_ids_cited": [
+       "SRC-620",
+       "SRC-621"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13177",
+       "set": "PS-M18-U2",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-621"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-620",
+      "SRC-621"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.3.06",
+     "microtopic": "SSRF, security misconfiguration, brute force, DDoS",
+     "classification": "ENRICHMENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Beyond syllabus · S4.A.3.06 · SSRF, security misconfiguration, brute force, DDoS** · ENRICHMENT · P4 · recognition only (max L2)",
+      "lesson": "optional box",
+      "start_line": 615,
+      "end_line": 623,
+      "source_ids_cited": [],
+      "labels_used": [
+       "EXPLANATION"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-076",
+   "title": "Password Storage Cheat Sheet",
+   "publisher": "OWASP",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Hash not encrypt; salts; Argon2id/scrypt/bcrypt/PBKDF2",
+   "cited_in_microtopics": [
+    "S4.A.2.02"
+   ]
+  },
+  {
+   "source_id": "SRC-077",
+   "title": "SQL Injection Prevention Cheat Sheet",
+   "publisher": "OWASP",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Parameterized queries primary defence",
+   "cited_in_microtopics": [
+    "S4.A.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-352",
+   "title": "Cross-Site Request Forgery Prevention Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). CSRF definition; synchronizer token unique per session, verified server-side; SameSite Strict/Lax/None, defence in depth only; XSS defeats CSRF mitigations; no state change on GET. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-353",
+   "title": "What is JavaScript?",
+   "publisher": "MDN Web Docs (Mozilla)",
+   "url": "https://developer.mozilla.org/en/docs/Learn_web_development/Core/Scripting/What_is_JavaScript",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). HTML structure, CSS styling, JavaScript dynamic behaviour as layers of a cake. Page does not mention TypeScript. Accessed 2026-12-05.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-355",
+   "title": "Cross Site Scripting Prevention Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Output encoding purpose and context dependence; DOMPurify sanitisation; framework auto-escaping and escape hatches; CSP as additional layer, not primary. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-367",
+   "title": "Authorization Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Authorization definition vs authentication; least privilege; deny by default; validate on every request; RBAC, ABAC, ReBAC; prefers ABAC/ReBAC for application development. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-392",
+   "title": "Glossary: symmetric key algorithm",
+   "publisher": "NIST CSRC",
+   "url": "https://csrc.nist.gov/glossary/term/symmetric_key_algorithm",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Same secret key for an operation and its complement (encryption and decryption). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.01"
+   ]
+  },
+  {
+   "source_id": "SRC-393",
+   "title": "Glossary: asymmetric key algorithm",
+   "publisher": "NIST CSRC",
+   "url": "https://csrc.nist.gov/glossary/term/asymmetric_key_algorithm",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Two related keys, public and private; private key computationally infeasible to derive from public; also called public-key algorithm. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.01"
+   ]
+  },
+  {
+   "source_id": "SRC-394",
+   "title": "Glossary: cryptographic hash function",
+   "publisher": "NIST CSRC",
+   "url": "https://csrc.nist.gov/glossary/term/cryptographic_hash_function",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Arbitrary-length input to fixed-length output; one-way and collision-resistant properties; preimage and second-preimage resistance. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.02"
+   ]
+  },
+  {
+   "source_id": "SRC-395",
+   "title": "Glossary: masking",
+   "publisher": "NIST CSRC",
+   "url": "https://csrc.nist.gov/glossary/term/masking",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Systematically removing a field or replacing it with a value that does not preserve analytic utility, e.g. phone number with asterisks. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-396",
+   "title": "Cryptographic Storage Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). AES preferred, at least 128-bit ideally 256-bit; authenticated modes GCM/CCM; RSA at least 2048 bits; keys stored separately from data; key management processes; no custom algorithms. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.01"
+   ]
+  },
+  {
+   "source_id": "SRC-398",
+   "title": "RFC 5280 Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile",
+   "publisher": "IETF (Cooper, Santesson, Farrell, Boeyen, Housley, Polk)",
+   "url": "https://rfc-editor.org/rfc/rfc5280.html",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). First 100k of 120k characters: certificates bind public keys to subjects; CA signs; certification paths from trust anchors; validity period notBefore/notAfter; CRLs signed by CA. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-399",
+   "title": "RFC 2104 HMAC: Keyed-Hashing for Message Authentication",
+   "publisher": "IETF (Krawczyk, Bellare, Canetti)",
+   "url": "https://rfc-editor.org/rfc/rfc2104",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Message authentication using cryptographic hash functions with a secret shared key; integrity checking. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-400",
+   "title": "FIPS 186-5 Digital Signature Standard (DSS)",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/pubs/fips/186-5/final",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Abstract: signatures detect unauthorized modification, authenticate signatory, non-repudiation. Published 3 Feb 2023. Algorithm names not in the abstract. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-401",
+   "title": "FIPS 180-4 Secure Hash Standard (SHS)",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/publications/detail/fips/180/4/final",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Abstract: hash algorithms generate message digests used to detect whether messages changed. August 2015. Algorithm list not in the abstract. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.02"
+   ]
+  },
+  {
+   "source_id": "SRC-402",
+   "title": "Secrets Management Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Centralise secrets; least privilege; automated rotation, immediately on suspected compromise; no hard-coding; never logged; envelope encryption with KMS; alerting. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.05"
+   ]
+  },
+  {
+   "source_id": "SRC-403",
+   "title": "Tokenization Product Security Guidelines: Irreversible and Reversible Tokens, Version 1.0",
+   "publisher": "PCI Security Standards Council",
+   "url": "https://listings.pcisecuritystandards.org/documents/Tokenization_Product_Security_Guidelines.pdf",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). First 100k of 120k characters: token replaces PAN; stored in lieu of PAN; irreversible vs reversible tokens; de-tokenization access-controlled. April 2015. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-404",
+   "title": "SP 800-88 Rev. 2 Guidelines for Media Sanitization",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/pubs/sp/800/88/r2/final",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Abstract: media sanitization renders access to target data infeasible for a given level of effort. September 2025. Clear/purge/destroy not in the abstract. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-405",
+   "title": "OS Command Injection Defense Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Definition; primary defence avoid calling OS commands; structured separation of data and command; allow-list validation; least privilege. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-406",
+   "title": "Types of XSS",
+   "publisher": "OWASP Community",
+   "url": "https://community.owasp.org/Types_of_Cross-Site_Scripting",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Stored (persistent), reflected (non-persistent) and DOM-based XSS definitions. Reached via redirect from owasp.org/www-community. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-407",
+   "title": "Content Security Policy (CSP)",
+   "publisher": "MDN Web Docs (Mozilla)",
+   "url": "https://developer.mozilla.org/docs/Web/Security/CSP",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Content-Security-Policy response header; controls which resources, especially JavaScript, may load; defence against XSS; defence in depth, not an alternative to sanitising input. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-408",
+   "title": "Insecure Direct Object Reference Prevention Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). IDOR from manipulating identifiers when object-level authorization is missing; per-object access checks; scope lookups to the session user; complex IDs defence in depth only. Does not use the term BOLA. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-409",
+   "title": "Insecure Direct Object Reference (IDOR)",
+   "publisher": "MDN Web Docs (Mozilla)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/IDOR",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). IDOR definition; server-side access checks for each object; UUIDs do not replace access control; authentication alone not enough. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-431",
+   "title": "Transport Layer Security (TLS)",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Transport_Layer_Security",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. Encryption, integrity, authentication; certificate with signed public key bound to domain; certification authorities; handshake agrees version (1.3 current), cipher suite, optional authentication, secret key; HTTPS. Round-trip counts not on this page. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.2.01"
+   ]
+  },
+  {
+   "source_id": "SRC-620",
+   "title": "OWASP Top 10:2025 - Introduction",
+   "publisher": "OWASP Foundation",
+   "url": "https://top10.owasp.org/2025/0x00_2025-Introduction/",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). A01-A10:2025 category names. Release date not on page (copyright 2021-2025). Reached via redirect from owasp.org/Top10/2025. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.3.05"
+   ]
+  },
+  {
+   "source_id": "SRC-621",
+   "title": "OWASP API Security Project (API Security Top 10 2023)",
+   "publisher": "OWASP Foundation",
+   "url": "https://owasp.org/www-project-api-security/",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "M18",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). API1-API10:2023 names; API1 BOLA summary. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.3.05"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 12,
+  "items": 26,
+  "sources_cited": 27,
+  "new_sources": 19
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 25,
+  "draft_items": [],
+  "retired_items": [
+   "IT-13177"
+  ],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

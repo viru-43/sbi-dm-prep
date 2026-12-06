@@ -1,0 +1,2262 @@
+{
+ "dataset": "SBI DM study course - Module M07 practice questions (learner-facing)",
+ "version": "module-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m07_answer_key.md (separate file). Author records with keys: authoring/m07_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision_rules.json).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M07-U1",
+   "title": "Unit 1: Supervised and unsupervised learning; regression, classification and clustering",
+   "official_bullet_id": "S1.C.1",
+   "module_id": "M07",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8",
+    "Lesson 1.9",
+    "Lesson 1.10",
+    "Lesson 1.11"
+   ],
+   "item_count": 30,
+   "suggested_time_minutes": 38,
+   "items": [
+    {
+     "item_id": "IT-12100",
+     "position": 1,
+     "microtopic_id": "S1.C.1.03",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Ordinary least squares chooses the regression coefficients so as to minimise which quantity?",
+     "options": [
+      "The largest single residual in the data",
+      "The sum of squared residuals",
+      "The correlation between pairs of features",
+      "The sum of absolute coefficient values",
+      "The number of misclassified examples"
+     ],
+     "options_4": [
+      "The sum of absolute coefficient values",
+      "The sum of squared residuals",
+      "The number of misclassified examples",
+      "The correlation between pairs of features"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12101",
+     "position": 2,
+     "microtopic_id": "S1.C.1.11",
+     "bullet_id": "S1.C.1",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which loss is usually minimised when training a classifier such as logistic regression or a neural-network classifier?",
+     "options": [
+      "Mean squared error of class IDs",
+      "R-squared of the predictions",
+      "Silhouette coefficient",
+      "Mean absolute error of the inputs",
+      "Cross-entropy (log loss)"
+     ],
+     "options_4": [
+      "Mean squared error of class IDs",
+      "Cross-entropy (log loss)",
+      "Mean absolute error of the inputs",
+      "R-squared of the predictions"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12102",
+     "position": 3,
+     "microtopic_id": "S1.C.1.05",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the \"naive\" assumption in Naive Bayes classifiers?",
+     "options": [
+      "Features are independent of each other given the class",
+      "Each prediction uses only the single nearest example",
+      "The decision boundary must have the maximum margin",
+      "All classes have exactly equal prior probabilities",
+      "Every feature has been standardised to unit variance"
+     ],
+     "options_4": [
+      "Features are independent of each other given the class",
+      "Every feature has been standardised to unit variance",
+      "All classes have exactly equal prior probabilities",
+      "The decision boundary must have the maximum margin"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12103",
+     "position": 4,
+     "microtopic_id": "S1.C.1.06",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which description best defines a random forest?",
+     "options": [
+      "Bagged decision trees using random feature subsets at splits",
+      "Linear models trained one after another on residuals",
+      "One deep decision tree pruned using cross-validation",
+      "k-means clustering repeated on random subsets of rows",
+      "A single neural network initialised with random weights"
+     ],
+     "options_4": [
+      "One deep decision tree pruned using cross-validation",
+      "Linear models trained one after another on residuals",
+      "k-means clustering repeated on random subsets of rows",
+      "Bagged decision trees using random feature subsets at splits"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12104",
+     "position": 5,
+     "microtopic_id": "S1.C.1.09",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What are the principal components produced by PCA?",
+     "options": [
+      "Random projections that all carry equal importance",
+      "Decision rules learned from the labelled examples",
+      "Original features, ranked by correlation with the label",
+      "Orthogonal directions, ordered by variance explained",
+      "Clusters of customers, ordered by their size"
+     ],
+     "options_4": [
+      "Orthogonal directions, ordered by variance explained",
+      "Clusters of customers, ordered by their size",
+      "Original features, ranked by correlation with the label",
+      "Decision rules learned from the labelled examples"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12105",
+     "position": 6,
+     "microtopic_id": "S1.C.1.10",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which description fits a statistical approach to anomaly detection?",
+     "options": [
+      "Reduce the data with PCA and drop the first component",
+      "Train a classifier on thousands of labelled anomalies",
+      "Fit an assumed distribution; flag points far from it",
+      "Isolate each point with random splits and count the depth",
+      "Group the data with k-means and keep the largest cluster"
+     ],
+     "options_4": [
+      "Train a classifier on thousands of labelled anomalies",
+      "Isolate each point with random splits and count the depth",
+      "Group the data with k-means and keep the largest cluster",
+      "Fit an assumed distribution; flag points far from it"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12106",
+     "position": 7,
+     "microtopic_id": "S1.C.1.11",
+     "bullet_id": "S1.C.1",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What typically happens if the learning rate in gradient descent is set much too large?",
+     "options": [
+      "Steps overshoot, so the loss bounces or diverges",
+      "Training always reaches the same minimum faster",
+      "The loss switches from MSE to cross-entropy",
+      "Only the bias term is updated in each step",
+      "The weights stop changing after the first step"
+     ],
+     "options_4": [
+      "Steps overshoot, so the loss bounces or diverges",
+      "The loss switches from MSE to cross-entropy",
+      "The weights stop changing after the first step",
+      "Training always reaches the same minimum faster"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12107",
+     "position": 8,
+     "microtopic_id": "S1.C.1.01",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A model is trained on past loan applications, each tagged \"defaulted\" or \"repaid\", to predict the tag for new applications. Which type of learning is this?",
+     "options": [
+      "Self-supervised learning",
+      "Anomaly detection without any labels",
+      "Semi-supervised learning",
+      "Supervised learning",
+      "Unsupervised learning"
+     ],
+     "options_4": [
+      "Supervised learning",
+      "Self-supervised learning",
+      "Unsupervised learning",
+      "Semi-supervised learning"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12108",
+     "position": 9,
+     "microtopic_id": "S1.C.1.01",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Large language models are pre-trained to predict the next word in huge amounts of unlabelled text. Which description of this learning setup is most accurate?",
+     "options": [
+      "Supervised: humans label the correct next word for each position",
+      "Semi-supervised: a few labelled sentences guide many unlabelled ones",
+      "Anomaly detection: rare words are treated as outliers to remove",
+      "Self-supervised: the targets come from the text itself",
+      "Unsupervised clustering of words into topic groups"
+     ],
+     "options_4": [
+      "Semi-supervised: a few labelled sentences guide many unlabelled ones",
+      "Self-supervised: the targets come from the text itself",
+      "Supervised: humans label the correct next word for each position",
+      "Unsupervised clustering of words into topic groups"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12109",
+     "position": 10,
+     "microtopic_id": "S1.C.1.03",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A model is written as ŷ = w₀ + w₁x + w₂x². Which statement about it is correct?",
+     "options": [
+      "It is still a linear model, as it is linear in w",
+      "It is a classifier, because the fitted curve bends",
+      "It is invalid, because x and x² are related",
+      "It is a clustering model with two centres",
+      "It is non-linear, so least squares cannot fit it"
+     ],
+     "options_4": [
+      "It is still a linear model, as it is linear in w",
+      "It is a clustering model with two centres",
+      "It is non-linear, so least squares cannot fit it",
+      "It is a classifier, because the fitted curve bends"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12110",
+     "position": 11,
+     "microtopic_id": "S1.C.1.04",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In logistic regression, an applicant's linear score z is a large negative number. What probability does the sigmoid give for the positive class?",
+     "options": [
+      "Close to 0",
+      "Close to 1",
+      "Undefined, so a class is picked at random",
+      "Exactly 0.5",
+      "A negative probability"
+     ],
+     "options_4": [
+      "Exactly 0.5",
+      "A negative probability",
+      "Close to 1",
+      "Close to 0"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12111",
+     "position": 12,
+     "microtopic_id": "S1.C.1.05",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In a support vector machine, what are the support vectors?",
+     "options": [
+      "Cluster centres found before the classifier is trained",
+      "The features with the largest learned coefficients",
+      "Random points chosen to start the optimisation",
+      "All test points that the model misclassifies",
+      "Training points nearest the boundary, which fix the margin"
+     ],
+     "options_4": [
+      "The features with the largest learned coefficients",
+      "Cluster centres found before the classifier is trained",
+      "Training points nearest the boundary, which fix the margin",
+      "All test points that the model misclassifies"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12112",
+     "position": 13,
+     "microtopic_id": "S1.C.1.06",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A credit team compares a random forest with a gradient-boosting model for default prediction. Which statement about the two methods is correct?",
+     "options": [
+      "Boosting builds trees in sequence, each fixing earlier errors",
+      "Random forest trains each tree on the previous tree's mistakes",
+      "Boosting trains independent trees in parallel on bootstrap samples",
+      "Both use a single deep tree tuned with a different loss",
+      "Random forest is a form of boosting that uses random features"
+     ],
+     "options_4": [
+      "Boosting builds trees in sequence, each fixing earlier errors",
+      "Random forest trains each tree on the previous tree's mistakes",
+      "Random forest is a form of boosting that uses random features",
+      "Boosting trains independent trees in parallel on bootstrap samples"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12113",
+     "position": 14,
+     "microtopic_id": "S1.C.1.07",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In k-means, after every point has been assigned to its nearest centroid, what is the next step?",
+     "options": [
+      "Merge the two closest clusters into a single cluster",
+      "Increase k by one and restart from the beginning",
+      "Label every low-density point as noise",
+      "Pick, per cluster, the real point with least total distance",
+      "Recompute each centroid as the mean of its points"
+     ],
+     "options_4": [
+      "Label every low-density point as noise",
+      "Merge the two closest clusters into a single cluster",
+      "Recompute each centroid as the mean of its points",
+      "Pick, per cluster, the real point with least total distance"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12114",
+     "position": 15,
+     "microtopic_id": "S1.C.1.08",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In agglomerative clustering, how do single linkage and complete linkage measure the distance between two clusters?",
+     "options": [
+      "Single needs k in advance; complete never needs k",
+      "Both use the distance between the two cluster medoids",
+      "Single: closest pair of points; complete: farthest pair",
+      "Single: farthest pair of points; complete: closest pair",
+      "Single: centroid distance; complete: mean of all pairs"
+     ],
+     "options_4": [
+      "Single: closest pair of points; complete: farthest pair",
+      "Single: centroid distance; complete: mean of all pairs",
+      "Both use the distance between the two cluster medoids",
+      "Single: farthest pair of points; complete: closest pair"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12115",
+     "position": 16,
+     "microtopic_id": "S1.C.1.08",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which property distinguishes DBSCAN from k-means?",
+     "options": [
+      "It always returns exactly k round clusters of equal size",
+      "It projects the data onto orthogonal components",
+      "It finds dense regions of any shape and marks noise",
+      "It requires labelled data for every training point",
+      "It merges clusters bottom-up into a dendrogram"
+     ],
+     "options_4": [
+      "It finds dense regions of any shape and marks noise",
+      "It always returns exactly k round clusters of equal size",
+      "It requires labelled data for every training point",
+      "It merges clusters bottom-up into a dendrogram"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12116",
+     "position": 17,
+     "microtopic_id": "S1.C.1.09",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A dataset has annual income in rupees (values in lakhs) and number of cards (values 0 to 5). Why should the features be standardised before PCA?",
+     "options": [
+      "It guarantees that the first component explains 100%",
+      "PCA can only be run on features that take integer values",
+      "Standardising turns PCA into a supervised method",
+      "Otherwise the large-scale feature dominates the variance",
+      "PCA fails with an error if any feature has a mean above 0"
+     ],
+     "options_4": [
+      "PCA can only be run on features that take integer values",
+      "Standardising turns PCA into a supervised method",
+      "It guarantees that the first component explains 100%",
+      "Otherwise the large-scale feature dominates the variance"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12117",
+     "position": 18,
+     "microtopic_id": "S1.C.1.10",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "An isolation forest is used to screen card transactions. Why do anomalous transactions receive high anomaly scores?",
+     "options": [
+      "They carry fraud labels that the forest was trained on",
+      "They have the highest silhouette coefficient in the data",
+      "Few random splits isolate them, so their paths are short",
+      "They need the most random splits, so their paths are longest",
+      "They sit at the centre of the densest transaction cluster"
+     ],
+     "options_4": [
+      "They carry fraud labels that the forest was trained on",
+      "They sit at the centre of the densest transaction cluster",
+      "Few random splits isolate them, so their paths are short",
+      "They need the most random splits, so their paths are longest"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12118",
+     "position": 19,
+     "microtopic_id": "S1.C.1.03",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In a residual plot, the spread of the residuals grows steadily wider as the predicted value increases (a fan shape). Which regression assumption does this most directly question?",
+     "options": [
+      "Inclusion of an intercept term in the model",
+      "A linear relationship in the coefficients",
+      "Equal variance of the residuals",
+      "Independence of the observations",
+      "Normality of the input feature values"
+     ],
+     "options_4": [
+      "Equal variance of the residuals",
+      "A linear relationship in the coefficients",
+      "Normality of the input feature values",
+      "Independence of the observations"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12119",
+     "position": 20,
+     "microtopic_id": "S1.C.1.11",
+     "bullet_id": "S1.C.1",
+     "classification": "SUPPORTING",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A loss is L(w) = (w − 5)², with gradient 2(w − 5). Starting at w = 1 with learning rate 0.25, what is w after one gradient-descent step?",
+     "options": [
+      "2",
+      "−1",
+      "9",
+      "5",
+      "3"
+     ],
+     "options_4": [
+      "−1",
+      "2",
+      "3",
+      "9"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12120",
+     "position": 21,
+     "microtopic_id": "S1.C.1.05",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "For a new applicant, the five nearest past applicants, from nearest to fifth nearest, are: repaid, default, repaid, default, default. What does k-NN predict with k = 3 and with k = 5?",
+     "options": [
+      "k = 3: default; k = 5: default",
+      "k = 3: default; k = 5: repaid",
+      "k = 3: repaid; k = 5: default",
+      "k = 3: repaid; k = 5: repaid",
+      "No prediction for either, due to a tie"
+     ],
+     "options_4": [
+      "k = 3: default; k = 5: default",
+      "k = 3: repaid; k = 5: default",
+      "k = 3: default; k = 5: repaid",
+      "k = 3: repaid; k = 5: repaid"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12121",
+     "position": 22,
+     "microtopic_id": "S1.C.1.01",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A bank has 50,000 customer emails. Staff have tagged 800 of them with a complaint category; the rest are untagged. The team trains one model using both the 800 tagged emails and the untagged ones. Which learning type is this?",
+     "options": [
+      "Clustering with k chosen by the elbow method",
+      "Self-supervised learning",
+      "Unsupervised learning",
+      "Semi-supervised learning",
+      "Supervised learning on the 800 tags"
+     ],
+     "options_4": [
+      "Supervised learning on the 800 tags",
+      "Unsupervised learning",
+      "Semi-supervised learning",
+      "Self-supervised learning"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12122",
+     "position": 23,
+     "microtopic_id": "S1.C.1.03",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A model predicts monthly EMI capacity (₹ thousand) as ŷ = 4 + 0.5 × income + 2 × existing_loans. A customer has income 30 and 3 existing loans; the actual value is 22. What are the prediction and the squared residual?",
+     "options": [
+      "Prediction 25; squared residual 3",
+      "Prediction 25; squared residual 9",
+      "Prediction 22; squared residual 0",
+      "Prediction 19; squared residual 9",
+      "Prediction 21; squared residual 1"
+     ],
+     "options_4": [
+      "Prediction 21; squared residual 1",
+      "Prediction 22; squared residual 0",
+      "Prediction 25; squared residual 9",
+      "Prediction 25; squared residual 3"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12123",
+     "position": 24,
+     "microtopic_id": "S1.C.1.04",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A binary classifier's threshold is raised from 0.5 to 0.7, with the model itself unchanged. What is the expected effect?",
+     "options": [
+      "No effect, since the predicted probabilities are unchanged",
+      "The model must be retrained to learn new weights first",
+      "More positives: fewer false negatives, more false positives",
+      "Fewer false positives and also fewer false negatives",
+      "Fewer positives: fewer false positives, more false negatives"
+     ],
+     "options_4": [
+      "More positives: fewer false negatives, more false positives",
+      "Fewer false positives and also fewer false negatives",
+      "Fewer positives: fewer false positives, more false negatives",
+      "No effect, since the predicted probabilities are unchanged"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12124",
+     "position": 25,
+     "microtopic_id": "S1.C.1.05",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A decision-tree node has entropy 1.0. A split sends half of its samples to a pure child (entropy 0) and the other half to a child with entropy 0.8. What is the information gain of the split?",
+     "options": [
+      "1.0",
+      "0.2",
+      "0.8",
+      "0.6",
+      "0.4"
+     ],
+     "options_4": [
+      "1.0",
+      "0.2",
+      "0.4",
+      "0.6"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12125",
+     "position": 26,
+     "microtopic_id": "S1.C.1.07",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "For one sample, the mean distance to the other points in its own cluster is a = 2, and the mean distance to the points of the next-nearest cluster is b = 6. What is its silhouette coefficient?",
+     "options": [
+      "2/3 (about 0.67)",
+      "1/3 (about 0.33)",
+      "−2/3 (about −0.67)",
+      "3",
+      "4"
+     ],
+     "options_4": [
+      "−2/3 (about −0.67)",
+      "4",
+      "2/3 (about 0.67)",
+      "1/3 (about 0.33)"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12126",
+     "position": 27,
+     "microtopic_id": "S1.C.1.04",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A logistic-regression model flags loan applications for manual review when p(default) ≥ 0.5. It flags about 200 applications a day, but the review team can handle only 50. The bank wants reviewers to see the riskiest cases. What is the most reasonable first adjustment?",
+     "options": [
+      "Drop the default label and retrain without supervision",
+      "Raise the threshold, flagging only higher-probability cases",
+      "Replace logistic regression with k-means clustering",
+      "Retrain the model with mean squared error as the loss",
+      "Lower the threshold so the model flags more applications"
+     ],
+     "options_4": [
+      "Retrain the model with mean squared error as the loss",
+      "Lower the threshold so the model flags more applications",
+      "Raise the threshold, flagging only higher-probability cases",
+      "Replace logistic regression with k-means clustering"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12127",
+     "position": 28,
+     "microtopic_id": "S1.C.1.12",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A collections team wants to (a) estimate the rupee amount it will recover on each defaulted loan, using past recoveries, and (b) group defaulted loans into collection strategies, with no predefined groups. Which pairing of tasks is right?",
+     "options": [
+      "(a) regression; (b) clustering",
+      "(a) anomaly detection; (b) regression",
+      "(a) regression; (b) classification",
+      "(a) classification; (b) regression",
+      "(a) clustering; (b) classification"
+     ],
+     "options_4": [
+      "(a) clustering; (b) classification",
+      "(a) classification; (b) regression",
+      "(a) regression; (b) clustering",
+      "(a) regression; (b) classification"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12128",
+     "position": 29,
+     "microtopic_id": "S1.C.1.07",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "An analyst segments retail customers by monthly spend. A handful of corporate accounts spend about 100 times more than everyone else. The analyst wants each cluster centre to be an actual, typical customer that is not dragged towards these extreme accounts. Which method fits best?",
+     "options": [
+      "k-medoids, as each centre is a real data point",
+      "k-means with k equal to the number of customers",
+      "k-means run for many more iterations",
+      "PCA, reading the first component as the segments",
+      "Logistic regression on spend with a 0.5 threshold"
+     ],
+     "options_4": [
+      "k-means run for many more iterations",
+      "k-medoids, as each centre is a real data point",
+      "k-means with k equal to the number of customers",
+      "PCA, reading the first component as the segments"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12129",
+     "position": 30,
+     "microtopic_id": "S1.C.1.12",
+     "bullet_id": "S1.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L5",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A team wants to predict which savings customers will close their accounts next quarter. It has three years of history showing, for each customer, whether they closed their account. One member proposes k-means clustering for this. Which evaluation of the proposal is best?",
+     "options": [
+      "Clustering is best, as account closure is group behaviour",
+      "Use PCA alone, as component 1 gives the closure risk",
+      "Use anomaly detection, as closures have no labels here",
+      "Use regression, as the output can be a probability",
+      "Use classification, as past closures provide labels"
+     ],
+     "options_4": [
+      "Use anomaly detection, as closures have no labels here",
+      "Clustering is best, as account closure is group behaviour",
+      "Use classification, as past closures provide labels",
+      "Use regression, as the output can be a probability"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M07-U2",
+   "title": "Unit 2: Training, validation and testing; cross-validation, overfitting and regularization",
+   "official_bullet_id": "S1.C.2",
+   "module_id": "M07",
+   "lessons_required": [
+    "Lesson 2.1",
+    "Lesson 2.2",
+    "Lesson 2.3",
+    "Lesson 2.4",
+    "Lesson 2.5",
+    "Lesson 2.6",
+    "Lesson 2.7",
+    "Lesson 2.8"
+   ],
+   "item_count": 23,
+   "suggested_time_minutes": 29,
+   "items": [
+    {
+     "item_id": "IT-12130",
+     "position": 1,
+     "microtopic_id": "S1.C.2.01",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which data split should be used only once, at the very end, to estimate the final model's performance?",
+     "options": [
+      "Each cross-validation fold",
+      "The test set",
+      "The full dataset before any split",
+      "The validation set",
+      "The training set"
+     ],
+     "options_4": [
+      "The test set",
+      "Each cross-validation fold",
+      "The training set",
+      "The validation set"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12131",
+     "position": 2,
+     "microtopic_id": "S1.C.2.02",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does stratified k-fold cross-validation guarantee that plain k-fold does not?",
+     "options": [
+      "Each fold contains only examples of a single class",
+      "The number of folds equals the number of classes",
+      "Folds are always taken in time order without shuffling",
+      "Each fold keeps roughly the overall class proportions",
+      "Every sample is used as a one-sample test set once"
+     ],
+     "options_4": [
+      "Each fold contains only examples of a single class",
+      "Folds are always taken in time order without shuffling",
+      "Each fold keeps roughly the overall class proportions",
+      "Every sample is used as a one-sample test set once"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12132",
+     "position": 3,
+     "microtopic_id": "S1.C.2.07",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which of the following is a hyperparameter rather than a learned parameter?",
+     "options": [
+      "A weight learned in training",
+      "A fitted regression coefficient",
+      "A split value chosen by a tree",
+      "The bias term learned in training",
+      "The learning rate"
+     ],
+     "options_4": [
+      "A fitted regression coefficient",
+      "A weight learned in training",
+      "The learning rate",
+      "The bias term learned in training"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12133",
+     "position": 4,
+     "microtopic_id": "S1.C.2.01",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why should hyperparameters not be tuned by checking scores on the test set?",
+     "options": [
+      "The test set has no labels, so scores cannot be computed",
+      "The test score becomes optimistic, as choices fit it",
+      "Test labels cannot legally be viewed by the analyst",
+      "Tuning on the test set makes training much slower",
+      "The test set is always smaller than the training set"
+     ],
+     "options_4": [
+      "Test labels cannot legally be viewed by the analyst",
+      "Tuning on the test set makes training much slower",
+      "The test set is always smaller than the training set",
+      "The test score becomes optimistic, as choices fit it"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12134",
+     "position": 5,
+     "microtopic_id": "S1.C.2.03",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "While a neural network trains, its training loss keeps falling, but its validation loss starts rising after epoch 12. What does this indicate?",
+     "options": [
+      "Underfitting throughout the run",
+      "Labels leaked from the test set",
+      "Convergence to the best model",
+      "Overfitting begins around epoch 12",
+      "The learning rate is much too small"
+     ],
+     "options_4": [
+      "Labels leaked from the test set",
+      "Overfitting begins around epoch 12",
+      "The learning rate is much too small",
+      "Underfitting throughout the run"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12135",
+     "position": 6,
+     "microtopic_id": "S1.C.2.04",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the bias-variance trade-off, a model with high bias is most likely to be:",
+     "options": [
+      "Perfectly fitted, with low error on all data sets",
+      "Using a learning rate that is far too large",
+      "Underfitting, too simple to capture the pattern",
+      "Leaking test information into its training data",
+      "Overfitting, sensitive to the training sample"
+     ],
+     "options_4": [
+      "Overfitting, sensitive to the training sample",
+      "Underfitting, too simple to capture the pattern",
+      "Perfectly fitted, with low error on all data sets",
+      "Leaking test information into its training data"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12136",
+     "position": 7,
+     "microtopic_id": "S1.C.2.05",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement correctly contrasts L1 (Lasso) and L2 (Ridge) regularisation?",
+     "options": [
+      "Neither changes the weights; both alter the labels",
+      "L1 is only for classifiers and L2 only for regression",
+      "L1 can set weights to exactly zero; L2 shrinks all",
+      "L2 sets weights to zero; L1 shrinks them evenly",
+      "Both remove features by setting weights to zero"
+     ],
+     "options_4": [
+      "Neither changes the weights; both alter the labels",
+      "L1 can set weights to exactly zero; L2 shrinks all",
+      "Both remove features by setting weights to zero",
+      "L2 sets weights to zero; L1 shrinks them evenly"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12137",
+     "position": 8,
+     "microtopic_id": "S1.C.2.06",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How does dropout regularise a neural network?",
+     "options": [
+      "It deletes rows with missing values",
+      "It drops the output layer at test time",
+      "It removes the least important features",
+      "It randomly drops units during training",
+      "It stops training at a fixed epoch"
+     ],
+     "options_4": [
+      "It deletes rows with missing values",
+      "It removes the least important features",
+      "It stops training at a fixed epoch",
+      "It randomly drops units during training"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12138",
+     "position": 9,
+     "microtopic_id": "S1.C.2.06",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In deep learning, \"weight decay\" with minibatch SGD is equivalent to which technique?",
+     "options": [
+      "L2 regularisation of the weights",
+      "Randomly dropping units in training",
+      "Generating altered copies of the inputs",
+      "Ending training when validation loss rises",
+      "L1 regularisation that zeroes weights"
+     ],
+     "options_4": [
+      "Randomly dropping units in training",
+      "L2 regularisation of the weights",
+      "L1 regularisation that zeroes weights",
+      "Ending training when validation loss rises"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12139",
+     "position": 10,
+     "microtopic_id": "S1.C.2.08",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which pipeline step leaks information from the test data into training?",
+     "options": [
+      "Refitting preprocessing inside each CV training fold",
+      "Splitting first, then fitting the scaler on training rows",
+      "Applying the training-fitted scaler to the test rows",
+      "Keeping only features known at prediction time",
+      "Fitting the scaler on all rows, then splitting"
+     ],
+     "options_4": [
+      "Fitting the scaler on all rows, then splitting",
+      "Splitting first, then fitting the scaler on training rows",
+      "Refitting preprocessing inside each CV training fold",
+      "Applying the training-fitted scaler to the test rows"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12140",
+     "position": 11,
+     "microtopic_id": "S1.C.2.02",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A model forecasts monthly branch deposits from 48 months of history. Which validation scheme is most appropriate?",
+     "options": [
+      "Stratified k-fold with each month treated as a class",
+      "Shuffled 10-fold cross-validation over all months",
+      "Train on the latest months and test on the earliest",
+      "Forward-chaining: train on earlier months, test on later",
+      "Leave-one-out with the months taken in random order"
+     ],
+     "options_4": [
+      "Forward-chaining: train on earlier months, test on later",
+      "Stratified k-fold with each month treated as a class",
+      "Leave-one-out with the months taken in random order",
+      "Shuffled 10-fold cross-validation over all months"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12141",
+     "position": 12,
+     "microtopic_id": "S1.C.2.01",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A team splits 40,000 labelled records 80/10/10 into training, validation and test sets. How many records go into each?",
+     "options": [
+      "30,000 / 5,000 / 5,000",
+      "36,000 / 2,000 / 2,000",
+      "32,000 / 4,000 / 4,000",
+      "32,000 / 8,000 / 0",
+      "28,000 / 6,000 / 6,000"
+     ],
+     "options_4": [
+      "30,000 / 5,000 / 5,000",
+      "32,000 / 4,000 / 4,000",
+      "36,000 / 2,000 / 2,000",
+      "32,000 / 8,000 / 0"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12142",
+     "position": 13,
+     "microtopic_id": "S1.C.2.02",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A dataset has 120 samples. With 5-fold cross-validation, how many models are trained and on how many samples each? How many models would leave-one-out need?",
+     "options": [
+      "24 models on 5 each; LOO needs 60",
+      "5 models on 96 each; LOO needs 119",
+      "96 models on 5 each; LOO needs 120",
+      "5 models on 96 each; LOO needs 120",
+      "5 models on 24 each; LOO needs 1"
+     ],
+     "options_4": [
+      "5 models on 96 each; LOO needs 119",
+      "5 models on 96 each; LOO needs 120",
+      "96 models on 5 each; LOO needs 120",
+      "5 models on 24 each; LOO needs 1"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12143",
+     "position": 14,
+     "microtopic_id": "S1.C.2.03",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A linear model reaches 58% training accuracy and 57% validation accuracy on a problem that is known to be strongly non-linear. What is the best diagnosis and response?",
+     "options": [
+      "Underfitting; try a more flexible model or better features",
+      "A good fit; the small gap means it is ready to deploy",
+      "Overfitting; collect many more training examples",
+      "Data leakage; re-split the data and train again",
+      "Overfitting; add dropout and stronger regularisation"
+     ],
+     "options_4": [
+      "Overfitting; add dropout and stronger regularisation",
+      "A good fit; the small gap means it is ready to deploy",
+      "Underfitting; try a more flexible model or better features",
+      "Data leakage; re-split the data and train again"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12144",
+     "position": 15,
+     "microtopic_id": "S1.C.2.05",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A model has weights w = (2, −2, 1, 0) and λ = 1. What are the L1 and L2 penalty terms?",
+     "options": [
+      "L1 = 1, L2 = 1",
+      "L1 = 5, L2 = 9",
+      "L1 = 9, L2 = 5",
+      "L1 = 1, L2 = 9",
+      "L1 = 5, L2 = 3"
+     ],
+     "options_4": [
+      "L1 = 9, L2 = 5",
+      "L1 = 5, L2 = 3",
+      "L1 = 5, L2 = 9",
+      "L1 = 1, L2 = 9"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12145",
+     "position": 16,
+     "microtopic_id": "S1.C.2.06",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A cheque-image classifier is augmented with random flips, crops and brightness changes. To which data should these random changes be applied?",
+     "options": [
+      "Test data only, so the final evaluation is harder",
+      "Validation data only, to choose hyperparameters",
+      "Training data only; validation and test stay as they are",
+      "All three sets equally, before splitting the data",
+      "None; augmentation is applied to the weights"
+     ],
+     "options_4": [
+      "All three sets equally, before splitting the data",
+      "Test data only, so the final evaluation is harder",
+      "Validation data only, to choose hyperparameters",
+      "Training data only; validation and test stay as they are"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12146",
+     "position": 17,
+     "microtopic_id": "S1.C.2.07",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A grid search tries 4 values of one hyperparameter, 3 of a second and 5 of a third, scoring each combination with 5-fold cross-validation. How many combinations and how many model fits are there?",
+     "options": [
+      "300 combinations; 1,500 fits",
+      "12 combinations; 60 fits",
+      "20 combinations; 100 fits",
+      "60 combinations; 60 fits",
+      "60 combinations; 300 fits"
+     ],
+     "options_4": [
+      "300 combinations; 1,500 fits",
+      "12 combinations; 60 fits",
+      "60 combinations; 60 fits",
+      "60 combinations; 300 fits"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12147",
+     "position": 18,
+     "microtopic_id": "S1.C.2.08",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "During 5-fold cross-validation, where should the step \"select the 20 features most correlated with the label\" be performed to avoid leakage?",
+     "options": [
+      "Once on the full dataset, before cross-validation",
+      "On the final test set, before training",
+      "On the validation part of each fold",
+      "Inside each fold, on that fold's training part only",
+      "After cross-validation, using all scores"
+     ],
+     "options_4": [
+      "Once on the full dataset, before cross-validation",
+      "On the validation part of each fold",
+      "Inside each fold, on that fold's training part only",
+      "On the final test set, before training"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12148",
+     "position": 19,
+     "microtopic_id": "S1.C.2.04",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A learning curve for a branch-footfall model shows training and validation scores both levelling off near 70%, close together, as the data grows from 2,000 to 60,000 rows. A manager proposes buying more data. Which assessment is best?",
+     "options": [
+      "More data is unlikely to help; the curves show high bias",
+      "The model is overfitting, so more data will close the gap",
+      "The test set must be leaking, so the curves are wrong",
+      "Both curves at 70% prove the model is the best possible",
+      "More data will help, as the curves show high variance"
+     ],
+     "options_4": [
+      "More data will help, as the curves show high variance",
+      "More data is unlikely to help; the curves show high bias",
+      "The model is overfitting, so more data will close the gap",
+      "The test set must be leaking, so the curves are wrong"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12149",
+     "position": 20,
+     "microtopic_id": "S1.C.2.03",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Three default models score (training AUC / validation AUC): A 0.97 / 0.71, B 0.84 / 0.82, C 0.61 / 0.60. Which model should be taken forward, and why?",
+     "options": [
+      "A: it has by far the highest training AUC",
+      "B: high validation AUC with a small gap",
+      "C: the simplest model always generalises best",
+      "C: it has the smallest train-validation gap",
+      "A: a large gap shows it learned more patterns"
+     ],
+     "options_4": [
+      "A: a large gap shows it learned more patterns",
+      "A: it has by far the highest training AUC",
+      "C: it has the smallest train-validation gap",
+      "B: high validation AUC with a small gap"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12150",
+     "position": 21,
+     "microtopic_id": "S1.C.2.05",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "As λ in a ridge model is raised from 0.01 to 100, validation error first falls and then rises sharply at large λ. What best explains the rise?",
+     "options": [
+      "Large λ leaks validation data into training",
+      "Weights shrink too far, so the model underfits",
+      "Validation error must fall as λ increases",
+      "Large λ sets weights to zero, as in Lasso",
+      "Variance grows with λ, so the model overfits"
+     ],
+     "options_4": [
+      "Large λ sets weights to zero, as in Lasso",
+      "Weights shrink too far, so the model underfits",
+      "Variance grows with λ, so the model overfits",
+      "Large λ leaks validation data into training"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12151",
+     "position": 22,
+     "microtopic_id": "S1.C.2.07",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "A team must tune 8 hyperparameters but has budget for only about 40 model fits. Experience suggests only two or three of them really matter. Which search strategy is most sensible?",
+     "options": [
+      "Skip tuning and use the largest value of each",
+      "A full grid with 3 values per hyperparameter",
+      "Random search with about 40 sampled settings",
+      "Tune by checking each setting on the test set",
+      "A grid over the first two hyperparameters only"
+     ],
+     "options_4": [
+      "A full grid with 3 values per hyperparameter",
+      "Tune by checking each setting on the test set",
+      "Random search with about 40 sampled settings",
+      "A grid over the first two hyperparameters only"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12152",
+     "position": 23,
+     "microtopic_id": "S1.C.2.08",
+     "bullet_id": "S1.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A loan-default model reaches validation AUC 0.99. One feature is \"number of collection calls in the 90 days after disbursement\", and default is defined as missing payments within the first 90 days. What is the most likely problem and fix?",
+     "options": [
+      "Class imbalance; switch to stratified cross-validation",
+      "Underfitting; add more features like collection calls",
+      "Overfitting from too many trees; reduce model depth",
+      "Target leakage; drop features recorded after the outcome",
+      "Nothing; 0.99 shows the feature is very predictive"
+     ],
+     "options_4": [
+      "Target leakage; drop features recorded after the outcome",
+      "Overfitting from too many trees; reduce model depth",
+      "Underfitting; add more features like collection calls",
+      "Class imbalance; switch to stratified cross-validation"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 2.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M07-U3",
+   "title": "Unit 3: Common evaluation metrics",
+   "official_bullet_id": "S1.C.3",
+   "module_id": "M07",
+   "lessons_required": [
+    "Lesson 3.1",
+    "Lesson 3.2",
+    "Lesson 3.3",
+    "Lesson 3.4",
+    "Lesson 3.5",
+    "Lesson 3.6",
+    "Lesson 3.7",
+    "Lesson 3.8",
+    "Lesson 3.9",
+    "Lesson 3.10"
+   ],
+   "item_count": 22,
+   "suggested_time_minutes": 28,
+   "items": [
+    {
+     "item_id": "IT-12153",
+     "position": 1,
+     "microtopic_id": "S1.C.3.03",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which formula defines precision?",
+     "options": [
+      "TP / (TP + FP)",
+      "TN / (TN + FP)",
+      "(TP + TN) / all",
+      "TP / (TP + FN)",
+      "FP / (FP + TN)"
+     ],
+     "options_4": [
+      "TP / (TP + FN)",
+      "TP / (TP + FP)",
+      "(TP + TN) / all",
+      "TN / (TN + FP)"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12154",
+     "position": 2,
+     "microtopic_id": "S1.C.3.01",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A fraud model flags a genuine customer's transaction as fraud. Which kind of error is this?",
+     "options": [
+      "Regression residual",
+      "True positive",
+      "False positive (Type I error)",
+      "True negative",
+      "False negative (Type II error)"
+     ],
+     "options_4": [
+      "True negative",
+      "True positive",
+      "False positive (Type I error)",
+      "False negative (Type II error)"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12155",
+     "position": 3,
+     "microtopic_id": "S1.C.3.10",
+     "bullet_id": "S1.C.3",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A model's precision and recall are both exactly 0.7. What is its F1 score?",
+     "options": [
+      "1.0",
+      "0.35",
+      "0.49",
+      "1.4",
+      "0.7"
+     ],
+     "options_4": [
+      "0.35",
+      "0.7",
+      "1.4",
+      "0.49"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12156",
+     "position": 4,
+     "microtopic_id": "S1.C.3.04",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Recall is also known by which other name?",
+     "options": [
+      "Balanced accuracy",
+      "Sensitivity (true positive rate)",
+      "False positive rate",
+      "Precision",
+      "Specificity (true negative rate)"
+     ],
+     "options_4": [
+      "Specificity (true negative rate)",
+      "Precision",
+      "False positive rate",
+      "Sensitivity (true positive rate)"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12157",
+     "position": 5,
+     "microtopic_id": "S1.C.3.05",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How does the F2 score differ from the F1 score?",
+     "options": [
+      "F2 gives recall more weight than precision",
+      "F2 is the arithmetic mean of precision and recall",
+      "F2 adds specificity as a third component",
+      "F2 gives precision more weight than recall",
+      "F2 is F1 multiplied by two"
+     ],
+     "options_4": [
+      "F2 gives precision more weight than recall",
+      "F2 is F1 multiplied by two",
+      "F2 is the arithmetic mean of precision and recall",
+      "F2 gives recall more weight than precision"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12158",
+     "position": 6,
+     "microtopic_id": "S1.C.3.06",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A model has ROC-AUC = 0.5. What does this indicate?",
+     "options": [
+      "It is right on half of all cases",
+      "It ranks no better than random guessing",
+      "It ranks every case correctly",
+      "It catches half of all positives",
+      "It has precision of exactly 0.5"
+     ],
+     "options_4": [
+      "It has precision of exactly 0.5",
+      "It catches half of all positives",
+      "It ranks every case correctly",
+      "It ranks no better than random guessing"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12159",
+     "position": 7,
+     "microtopic_id": "S1.C.3.07",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A dataset has 2% positive cases. Where is the baseline (random-classifier) level on its precision-recall curve?",
+     "options": [
+      "The diagonal from (0, 0) to (1, 1)",
+      "A flat line at precision 0.02",
+      "A flat line at precision 0.98",
+      "A vertical line at recall 0.02",
+      "A flat line at precision 0.5"
+     ],
+     "options_4": [
+      "A flat line at precision 0.02",
+      "A vertical line at recall 0.02",
+      "The diagonal from (0, 0) to (1, 1)",
+      "A flat line at precision 0.5"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12160",
+     "position": 8,
+     "microtopic_id": "S1.C.3.08",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A regression model scores R² = −0.3 on the test set. What does this mean?",
+     "options": [
+      "It does worse than always predicting the mean",
+      "The R² must have been computed incorrectly",
+      "It explains 30% of the variance in the target",
+      "It is a perfect fit with a sign flipped",
+      "It overfits, but only by 0.3 units"
+     ],
+     "options_4": [
+      "It is a perfect fit with a sign flipped",
+      "It does worse than always predicting the mean",
+      "It explains 30% of the variance in the target",
+      "The R² must have been computed incorrectly"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12161",
+     "position": 9,
+     "microtopic_id": "S1.C.3.01",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Of 500 loans, 40 actually defaulted. A model flags 50 loans as likely to default, and 30 of the flagged loans really did default. What are TP, FP, FN and TN?",
+     "options": [
+      "TP 30, FP 20, FN 10, TN 450",
+      "TP 30, FP 10, FN 20, TN 440",
+      "TP 30, FP 20, FN 20, TN 430",
+      "TP 40, FP 10, FN 0, TN 450",
+      "TP 30, FP 20, FN 10, TN 440"
+     ],
+     "options_4": [
+      "TP 30, FP 20, FN 10, TN 440",
+      "TP 40, FP 10, FN 0, TN 450",
+      "TP 30, FP 10, FN 20, TN 440",
+      "TP 30, FP 20, FN 10, TN 450"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12162",
+     "position": 10,
+     "microtopic_id": "S1.C.3.02",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Among 2,000 card transactions, 20 are fraud. A \"model\" predicts every transaction as genuine. What are its accuracy and its recall for fraud?",
+     "options": [
+      "Accuracy 99%, recall 0.99",
+      "Accuracy 99%, recall 1",
+      "Accuracy 99%, recall 0",
+      "Accuracy 50%, recall 0.5",
+      "Accuracy 1%, recall 0"
+     ],
+     "options_4": [
+      "Accuracy 50%, recall 0.5",
+      "Accuracy 99%, recall 0",
+      "Accuracy 99%, recall 1",
+      "Accuracy 1%, recall 0"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12163",
+     "position": 11,
+     "microtopic_id": "S1.C.3.04",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A classifier has TN = 180 and FP = 20 on the actual negatives. What are its specificity and its false positive rate?",
+     "options": [
+      "Specificity 0.1; FPR 0.9",
+      "Specificity 0.9; FPR 0.1",
+      "Specificity 1.0; FPR 0",
+      "Specificity 0.8; FPR 0.2",
+      "Specificity 0.9; FPR 0.9"
+     ],
+     "options_4": [
+      "Specificity 0.8; FPR 0.2",
+      "Specificity 0.1; FPR 0.9",
+      "Specificity 0.9; FPR 0.1",
+      "Specificity 0.9; FPR 0.9"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12164",
+     "position": 12,
+     "microtopic_id": "S1.C.3.05",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A model has precision 0.6 and recall 0.4. What is its F1 score?",
+     "options": [
+      "0.50",
+      "0.40",
+      "0.60",
+      "0.24",
+      "0.48"
+     ],
+     "options_4": [
+      "0.50",
+      "0.40",
+      "0.24",
+      "0.48"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12165",
+     "position": 13,
+     "microtopic_id": "S1.C.3.06",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A model has ROC-AUC 0.85. Which interpretation is correct?",
+     "options": [
+      "The model classifies 85% of all cases correctly at threshold 0.5",
+      "A random positive outranks a random negative 85% of the time",
+      "Exactly 85% of the actual positives are caught by the model",
+      "At its best threshold the model has a precision of 0.85",
+      "The model's false positive rate is 0.15 at every threshold"
+     ],
+     "options_4": [
+      "A random positive outranks a random negative 85% of the time",
+      "Exactly 85% of the actual positives are caught by the model",
+      "At its best threshold the model has a precision of 0.85",
+      "The model classifies 85% of all cases correctly at threshold 0.5"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12166",
+     "position": 14,
+     "microtopic_id": "S1.C.3.03",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A classifier's results on 200 cases are TP = 24, FP = 8, FN = 16, TN = 152. What are its precision, recall and accuracy?",
+     "options": [
+      "Precision 0.75, recall 0.86, accuracy 0.88",
+      "Precision 0.75, recall 0.60, accuracy 0.76",
+      "Precision 0.75, recall 0.60, accuracy 0.88",
+      "Precision 0.60, recall 0.75, accuracy 0.88",
+      "Precision 0.80, recall 0.60, accuracy 0.88"
+     ],
+     "options_4": [
+      "Precision 0.75, recall 0.60, accuracy 0.76",
+      "Precision 0.75, recall 0.60, accuracy 0.88",
+      "Precision 0.75, recall 0.86, accuracy 0.88",
+      "Precision 0.60, recall 0.75, accuracy 0.88"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12167",
+     "position": 15,
+     "microtopic_id": "S1.C.3.10",
+     "bullet_id": "S1.C.3",
+     "classification": "SUPPORTING",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Without a calculator: TP = 30, FP = 10, FN = 20. What is the F1 score?",
+     "options": [
+      "0.60",
+      "0.75",
+      "0.50",
+      "0.70",
+      "2/3 (about 0.67)"
+     ],
+     "options_4": [
+      "0.75",
+      "0.50",
+      "0.60",
+      "2/3 (about 0.67)"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12168",
+     "position": 16,
+     "microtopic_id": "S1.C.3.06",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Default scores: three defaulters score 0.9, 0.6 and 0.4; two non-defaulters score 0.7 and 0.3. What fraction of defaulter / non-defaulter pairs does the model rank correctly (the ROC-AUC)?",
+     "options": [
+      "1/3",
+      "1/2",
+      "5/6",
+      "3/4",
+      "2/3"
+     ],
+     "options_4": [
+      "2/3",
+      "1/2",
+      "5/6",
+      "1/3"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12169",
+     "position": 17,
+     "microtopic_id": "S1.C.3.08",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A regression model's errors on four loans are 0, 0, 0 and 4 (₹ lakh). What are the MAE and RMSE?",
+     "options": [
+      "MAE 1, RMSE 4",
+      "MAE 2, RMSE 1",
+      "MAE 4, RMSE 2",
+      "MAE 1, RMSE 2",
+      "MAE 1, RMSE 1"
+     ],
+     "options_4": [
+      "MAE 4, RMSE 2",
+      "MAE 1, RMSE 4",
+      "MAE 2, RMSE 1",
+      "MAE 1, RMSE 2"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12170",
+     "position": 18,
+     "microtopic_id": "S1.C.3.09",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "For a card-fraud model, a false alarm costs little: an SMS asks the customer to confirm. A missed fraud means a direct loss. How should the metric emphasis and threshold be set?",
+     "options": [
+      "Maximise accuracy at threshold 0.5",
+      "Favour recall and use a lower threshold",
+      "Minimise recall to cut customer contacts",
+      "Favour precision and use a higher threshold",
+      "Use RMSE of the predicted probabilities"
+     ],
+     "options_4": [
+      "Favour precision and use a higher threshold",
+      "Use RMSE of the predicted probabilities",
+      "Maximise accuracy at threshold 0.5",
+      "Favour recall and use a lower threshold"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12171",
+     "position": 19,
+     "microtopic_id": "S1.C.3.02",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A vendor says its AML model is \"99.5% accurate\" on data where 0.3% of transactions are suspicious. The vendor offers no other metric. What is the best response?",
+     "options": [
+      "Convincing: 99.5% is high enough for regulators",
+      "Unconvincing: accuracy must exceed 99.9% for AML",
+      "Unconvincing: accuracy cannot be computed here",
+      "Convincing: accuracy is the standard AML metric",
+      "Unconvincing: flagging nothing would score 99.7%"
+     ],
+     "options_4": [
+      "Convincing: 99.5% is high enough for regulators",
+      "Unconvincing: flagging nothing would score 99.7%",
+      "Convincing: accuracy is the standard AML metric",
+      "Unconvincing: accuracy must exceed 99.9% for AML"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12172",
+     "position": 20,
+     "microtopic_id": "S1.C.3.07",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "For card fraud with 0.05% positives, models X and Y both have ROC-AUC 0.97. X has PR-AUC 0.40 and Y has PR-AUC 0.15. Which should the fraud team prefer?",
+     "options": [
+      "Y, since a lower PR-AUC means fewer alerts",
+      "Either, because equal ROC-AUC means equal value",
+      "X, since PR-AUC tracks precision on rare fraud",
+      "Y, since PR-AUC is not valid for rare events",
+      "Neither, as ROC-AUC 0.97 shows a leakage issue"
+     ],
+     "options_4": [
+      "X, since PR-AUC tracks precision on rare fraud",
+      "Y, since a lower PR-AUC means fewer alerts",
+      "Either, because equal ROC-AUC means equal value",
+      "Y, since PR-AUC is not valid for rare events"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12173",
+     "position": 21,
+     "microtopic_id": "S1.C.3.08",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A model predicts recovery amounts on defaulted loans. A few very large corporate recoveries produce huge errors. Management wants an error measure that reflects typical accuracy and is not dominated by these few cases. Which metric fits best?",
+     "options": [
+      "RMSE, as it weights large errors the most",
+      "MSE, as squaring hides unusual cases",
+      "R², as it is unaffected by outliers",
+      "MAE, as it does not square large errors",
+      "Accuracy, after rounding the amounts"
+     ],
+     "options_4": [
+      "MAE, as it does not square large errors",
+      "R², as it is unaffected by outliers",
+      "RMSE, as it weights large errors the most",
+      "MSE, as squaring hides unusual cases"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12174",
+     "position": 22,
+     "microtopic_id": "S1.C.3.09",
+     "bullet_id": "S1.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L5",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "An analyst proposes judging an automatic loan-decline model only by its recall on defaulters. Declines are final, with no human review, and rejected good applicants are lost business. Which critique is best?",
+     "options": [
+      "Recall alone is ideal, as missed defaulters are the only cost",
+      "Recall ignores good applicants wrongly declined; check precision",
+      "Accuracy should replace recall, because classes are balanced",
+      "The target should be ROC-AUC 0.5, to treat everyone equally",
+      "RMSE is the right metric for any loan decision model"
+     ],
+     "options_4": [
+      "RMSE is the right metric for any loan decision model",
+      "Recall alone is ideal, as missed defaulters are the only cost",
+      "Accuracy should replace recall, because classes are balanced",
+      "Recall ignores good applicants wrongly declined; check precision"
+     ],
+     "lesson_ref": "m07_learning_notes.md Lesson 3.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 75,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

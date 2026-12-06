@@ -1,0 +1,2049 @@
+{
+ "manifest": "Module M21 content manifest",
+ "version": "m21-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M21",
+ "module_title": "Cloud, containers, CI/CD and production operations: cloud models, VMs, containers, Kubernetes, CI/CD, availability, observability, backup, recovery, production support",
+ "section": {
+  "id": "S4",
+  "questions": 10,
+  "marks": 17,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S4.C",
+ "recommended_sequence_position": 21,
+ "canonical_sequence_position": 21,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m21_learning_notes.md",
+  "questions_learner": "m21_practice_questions.json",
+  "answer_key": "m21_answer_key.md",
+  "item_author_records": "authoring/m21_items_full.json",
+  "validation_report": "m21_content_validation.md",
+  "source_additions": "m21_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv (new rows pending merge from m21_source_additions.csv)",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S4.C.1": [],
+   "S4.C.2": [],
+   "S4.C.3": [],
+   "S4.C.4": []
+  },
+  "handled_by": "The package lists no prerequisite bullets for S4.C. The notes restate the ideas used (servers, OS and kernel, client-server, trunk-based development, automated and smoke tests, stateless services and load balancers, SLI/SLO/SLA) in a prerequisites recap.",
+  "recommended_sequence_position": 21,
+  "canonical_sequence_position": 21
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M21-U1",
+   "bullet": "S4.C.1",
+   "item_ids": [
+    "IT-13310",
+    "IT-13311",
+    "IT-13312",
+    "IT-13313",
+    "IT-13314",
+    "IT-13315",
+    "IT-13316",
+    "IT-13317",
+    "IT-13318",
+    "IT-13319",
+    "IT-13320",
+    "IT-13321"
+   ]
+  },
+  {
+   "set_id": "PS-M21-U2",
+   "bullet": "S4.C.2",
+   "item_ids": [
+    "IT-13322",
+    "IT-13323",
+    "IT-13324",
+    "IT-13325",
+    "IT-13326",
+    "IT-13327",
+    "IT-13328",
+    "IT-13329",
+    "IT-13330",
+    "IT-13331",
+    "IT-13332",
+    "IT-13333",
+    "IT-13334",
+    "IT-13335",
+    "IT-13336",
+    "IT-13337",
+    "IT-13338"
+   ]
+  },
+  {
+   "set_id": "PS-M21-U3",
+   "bullet": "S4.C.3",
+   "item_ids": [
+    "IT-13339",
+    "IT-13340",
+    "IT-13341",
+    "IT-13342",
+    "IT-13343",
+    "IT-13344",
+    "IT-13345",
+    "IT-13346",
+    "IT-13347",
+    "IT-13348"
+   ]
+  },
+  {
+   "set_id": "PS-M21-U4",
+   "bullet": "S4.C.4",
+   "item_ids": [
+    "IT-13349",
+    "IT-13350",
+    "IT-13351",
+    "IT-13352",
+    "IT-13353",
+    "IT-13354",
+    "IT-13355",
+    "IT-13356",
+    "IT-13357",
+    "IT-13358",
+    "IT-13359",
+    "IT-13360",
+    "IT-13361",
+    "IT-13362",
+    "IT-13363",
+    "IT-13364",
+    "IT-13365",
+    "IT-13366",
+    "IT-13367"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S4.C.1",
+   "text_verbatim": "Cloud-computing characteristics; public, private and hybrid cloud; IaaS, PaaS and SaaS",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.C.1.01",
+     "microtopic": "Cloud characteristics (NIST): on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S4.C.1.01 · Cloud characteristics (NIST): on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.1",
+      "start_line": 107,
+      "end_line": 143,
+      "source_ids_cited": [
+       "SRC-022"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13310",
+       "set": "PS-M21-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-022"
+       ]
+      },
+      {
+       "item_id": "IT-13316",
+       "set": "PS-M21-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-022"
+       ]
+      },
+      {
+       "item_id": "IT-13317",
+       "set": "PS-M21-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-022"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-022"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.1.02",
+     "microtopic": "Deployment models: public, private, hybrid (and community) cloud",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S4.C.1.02 · Deployment models: public, private, hybrid (and community) cloud · `EXPLICIT` · P1 · max L5 · banking context",
+      "lesson": "1.2",
+      "start_line": 144,
+      "end_line": 182,
+      "source_ids_cited": [
+       "SRC-022"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13313",
+       "set": "PS-M21-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-022"
+       ]
+      },
+      {
+       "item_id": "IT-13314",
+       "set": "PS-M21-U1",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-022"
+       ]
+      },
+      {
+       "item_id": "IT-13320",
+       "set": "PS-M21-U1",
+       "position": 11,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-022"
+       ]
+      },
+      {
+       "item_id": "IT-13321",
+       "set": "PS-M21-U1",
+       "position": 12,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-022"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-022"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.1.03",
+     "microtopic": "Service models: IaaS, PaaS, SaaS with examples; shared-responsibility model",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S4.C.1.03 · Service models: IaaS, PaaS, SaaS with examples; shared-responsibility model · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.3",
+      "start_line": 183,
+      "end_line": 222,
+      "source_ids_cited": [
+       "SRC-022",
+       "SRC-637"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13311",
+       "set": "PS-M21-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-022",
+        "SRC-637"
+       ]
+      },
+      {
+       "item_id": "IT-13315",
+       "set": "PS-M21-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-637",
+        "SRC-022"
+       ]
+      },
+      {
+       "item_id": "IT-13318",
+       "set": "PS-M21-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-022"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-022",
+      "SRC-637"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.1.04",
+     "microtopic": "Serverless / FaaS",
+     "classification": "ENRICHMENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Beyond syllabus · S4.C.1.04 · Serverless / FaaS** · ENRICHMENT · P4 · recognition only (max L2)",
+      "lesson": "optional box",
+      "start_line": 262,
+      "end_line": 270,
+      "source_ids_cited": [
+       "SRC-671"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-671"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.1.05",
+     "microtopic": "Data localisation and regulatory considerations for banks using cloud",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S4.C.1.05 · Data localisation and regulatory considerations for banks using cloud · `IMPLIED` · P2 · max L2 · banking context",
+      "lesson": "1.4",
+      "start_line": 223,
+      "end_line": 261,
+      "source_ids_cited": [
+       "SRC-120",
+       "SRC-670"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13312",
+       "set": "PS-M21-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-670"
+       ]
+      },
+      {
+       "item_id": "IT-13319",
+       "set": "PS-M21-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-120",
+        "SRC-670"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-120",
+      "SRC-670"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S4.C.2",
+   "text_verbatim": "Virtual machines, containers and Kubernetes basics",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.C.2.01",
+     "microtopic": "Virtual machines: hypervisor, guest OS, VM images",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S4.C.2.01 · Virtual machines: hypervisor, guest OS, VM images · `EXPLICIT` · P1 · max L2",
+      "lesson": "2.1",
+      "start_line": 342,
+      "end_line": 369,
+      "source_ids_cited": [
+       "SRC-646"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13322",
+       "set": "PS-M21-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-646"
+       ]
+      },
+      {
+       "item_id": "IT-13324",
+       "set": "PS-M21-U2",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-646"
+       ]
+      },
+      {
+       "item_id": "IT-13325",
+       "set": "PS-M21-U2",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-646"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-646"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.2.02",
+     "microtopic": "Containers: OS-level virtualisation, images, layers, registries; Docker basics (Dockerfile, build, run)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S4.C.2.02 · Containers: OS-level virtualisation, images, layers, registries; Docker basics (Dockerfile, build, run) · `EXPLICIT` · P1 · max L3",
+      "lesson": "2.2",
+      "start_line": 370,
+      "end_line": 414,
+      "source_ids_cited": [
+       "SRC-647",
+       "SRC-648",
+       "SRC-649"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13323",
+       "set": "PS-M21-U2",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-647"
+       ]
+      },
+      {
+       "item_id": "IT-13326",
+       "set": "PS-M21-U2",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-648",
+        "SRC-647"
+       ]
+      },
+      {
+       "item_id": "IT-13327",
+       "set": "PS-M21-U2",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-649"
+       ]
+      },
+      {
+       "item_id": "IT-13337",
+       "set": "PS-M21-U2",
+       "position": 16,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-648"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-647",
+      "SRC-648",
+      "SRC-649"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.2.03",
+     "microtopic": "VM vs container comparison (isolation, size, start-up time)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S4.C.2.03 · VM vs container comparison (isolation, size, start-up time) · `IMPLIED` · P2 · max L5",
+      "lesson": "2.3",
+      "start_line": 415,
+      "end_line": 454,
+      "source_ids_cited": [
+       "SRC-647",
+       "SRC-650"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13334",
+       "set": "PS-M21-U2",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-647",
+        "SRC-650"
+       ]
+      },
+      {
+       "item_id": "IT-13338",
+       "set": "PS-M21-U2",
+       "position": 17,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-647"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-647",
+      "SRC-650"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.2.04",
+     "microtopic": "Kubernetes basics: cluster, node, pod, deployment, ReplicaSet, service, namespace, ConfigMap/Secret, ingress",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S4.C.2.04 · Kubernetes basics: cluster, node, pod, deployment, ReplicaSet, service, namespace, ConfigMap/Secret, ingress · `EXPLICIT` · P1 · max L3",
+      "lesson": "2.4",
+      "start_line": 455,
+      "end_line": 503,
+      "source_ids_cited": [
+       "SRC-080",
+       "SRC-650",
+       "SRC-651",
+       "SRC-652",
+       "SRC-653"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13328",
+       "set": "PS-M21-U2",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-652"
+       ]
+      },
+      {
+       "item_id": "IT-13332",
+       "set": "PS-M21-U2",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-080"
+       ]
+      },
+      {
+       "item_id": "IT-13333",
+       "set": "PS-M21-U2",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-653"
+       ]
+      },
+      {
+       "item_id": "IT-13335",
+       "set": "PS-M21-U2",
+       "position": 14,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-650"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-080",
+      "SRC-650",
+      "SRC-651",
+      "SRC-652",
+      "SRC-653"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.2.05",
+     "microtopic": "Kubernetes capabilities: self-healing, rolling updates, horizontal pod autoscaling",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.5 · S4.C.2.05 · Kubernetes capabilities: self-healing, rolling updates, horizontal pod autoscaling · `IMPLIED` · P2 · max L3",
+      "lesson": "2.5",
+      "start_line": 504,
+      "end_line": 531,
+      "source_ids_cited": [
+       "SRC-650",
+       "SRC-652",
+       "SRC-654"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13329",
+       "set": "PS-M21-U2",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-654"
+       ]
+      },
+      {
+       "item_id": "IT-13336",
+       "set": "PS-M21-U2",
+       "position": 15,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-650"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-650",
+      "SRC-652",
+      "SRC-654"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.2.06",
+     "microtopic": "Hypervisor types: Type 1 (bare-metal) vs Type 2 (hosted); paravirtualisation (Type 1/2 named in Manager syllabus)",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.6 · S4.C.2.06 · Hypervisor types: Type 1 (bare-metal) vs Type 2 (hosted); paravirtualisation (Type 1/2 named in Manager syllabus) · `SUPPORTING` · P3 · max L4",
+      "lesson": "2.6",
+      "start_line": 532,
+      "end_line": 566,
+      "source_ids_cited": [
+       "SRC-646",
+       "SRC-673"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13330",
+       "set": "PS-M21-U2",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-646"
+       ]
+      },
+      {
+       "item_id": "IT-13331",
+       "set": "PS-M21-U2",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-673"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-646",
+      "SRC-673"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S4.C.3",
+   "text_verbatim": "Continuous Integration and Continuous Delivery/Deployment concepts",
+   "unit": "Unit 3",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.C.3.01",
+     "microtopic": "Continuous Integration: frequent merges, automated build and test",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.1 · S4.C.3.01 · Continuous Integration: frequent merges, automated build and test · `EXPLICIT` · P1 · max L2",
+      "lesson": "3.1",
+      "start_line": 638,
+      "end_line": 661,
+      "source_ids_cited": [
+       "SRC-264",
+       "SRC-655"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13339",
+       "set": "PS-M21-U3",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-655"
+       ]
+      },
+      {
+       "item_id": "IT-13345",
+       "set": "PS-M21-U3",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-655"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-264",
+      "SRC-655"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.3.02",
+     "microtopic": "Continuous Delivery vs Continuous Deployment (manual approval gate vs fully automatic release)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.2 · S4.C.3.02 · Continuous Delivery vs Continuous Deployment (manual approval gate vs fully automatic release) · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.2",
+      "start_line": 662,
+      "end_line": 694,
+      "source_ids_cited": [
+       "SRC-081"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13341",
+       "set": "PS-M21-U3",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-081"
+       ]
+      },
+      {
+       "item_id": "IT-13347",
+       "set": "PS-M21-U3",
+       "position": 9,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-081"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-081"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.3.03",
+     "microtopic": "CI/CD pipeline stages and tool awareness (Jenkins, GitHub Actions, GitLab CI)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.3 · S4.C.3.03 · CI/CD pipeline stages and tool awareness (Jenkins, GitHub Actions, GitLab CI) · `IMPLIED` · P2 · max L2",
+      "lesson": "3.3",
+      "start_line": 695,
+      "end_line": 730,
+      "source_ids_cited": [
+       "SRC-658",
+       "SRC-659"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13340",
+       "set": "PS-M21-U3",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-658"
+       ]
+      },
+      {
+       "item_id": "IT-13342",
+       "set": "PS-M21-U3",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-659"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-658",
+      "SRC-659"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.3.04",
+     "microtopic": "Deployment strategies: rolling, blue-green, canary; rollback (named in Manager syllabus)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.4 · S4.C.3.04 · Deployment strategies: rolling, blue-green, canary; rollback (named in Manager syllabus) · `IMPLIED` · P2 · max L4",
+      "lesson": "3.4",
+      "start_line": 731,
+      "end_line": 767,
+      "source_ids_cited": [
+       "SRC-652",
+       "SRC-656",
+       "SRC-657"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13343",
+       "set": "PS-M21-U3",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-656"
+       ]
+      },
+      {
+       "item_id": "IT-13344",
+       "set": "PS-M21-U3",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-652"
+       ]
+      },
+      {
+       "item_id": "IT-13346",
+       "set": "PS-M21-U3",
+       "position": 8,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-656"
+       ]
+      },
+      {
+       "item_id": "IT-13348",
+       "set": "PS-M21-U3",
+       "position": 10,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-657"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-652",
+      "SRC-656",
+      "SRC-657"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.3.05",
+     "microtopic": "Shift-left security in pipelines (SAST, DAST, dependency scanning) - named only in Manager syllabus",
+     "classification": "MANAGER_ADJACENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Manager syllabus · S4.C.3.05 · Shift-left security in pipelines (SAST, DAST, dependency scanning) - named only in Manager syllabus** · `OPTIONAL · MANAGER SYLLABUS` · P4 · recognition only (max L2)",
+      "lesson": "optional box",
+      "start_line": 768,
+      "end_line": 775,
+      "source_ids_cited": [],
+      "labels_used": [
+       "EXPLANATION"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": []
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S4.C.4",
+   "text_verbatim": "Availability, scalability, observability, backup, recovery and production-support fundamentals",
+   "unit": "Unit 4",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.C.4.01",
+     "microtopic": "Availability: SLA/SLO, 'nines', redundancy, failover, load balancing, single point of failure",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 4.1 · S4.C.4.01 · Availability: SLA/SLO, 'nines', redundancy, failover, load balancing, single point of failure · `EXPLICIT` · P1 · max L3",
+      "lesson": "4.1",
+      "start_line": 830,
+      "end_line": 873,
+      "source_ids_cited": [
+       "SRC-462",
+       "SRC-662"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13349",
+       "set": "PS-M21-U4",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-462"
+       ]
+      },
+      {
+       "item_id": "IT-13361",
+       "set": "PS-M21-U4",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-662"
+       ]
+      },
+      {
+       "item_id": "IT-13364",
+       "set": "PS-M21-U4",
+       "position": 16,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-462"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-462",
+      "SRC-662"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.4.02",
+     "microtopic": "Scalability: vertical vs horizontal, auto-scaling, stateless services",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 4.2 · S4.C.4.02 · Scalability: vertical vs horizontal, auto-scaling, stateless services · `EXPLICIT` · P1 · max L4",
+      "lesson": "4.2",
+      "start_line": 874,
+      "end_line": 911,
+      "source_ids_cited": [
+       "SRC-654",
+       "SRC-672"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13352",
+       "set": "PS-M21-U4",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-672"
+       ]
+      },
+      {
+       "item_id": "IT-13365",
+       "set": "PS-M21-U4",
+       "position": 17,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-672"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-654",
+      "SRC-672"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.4.03",
+     "microtopic": "Observability: metrics, logs, traces; OpenTelemetry; LLM observability (tokens, latency, cost)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 4.3 · S4.C.4.03 · Observability: metrics, logs, traces; OpenTelemetry; LLM observability (tokens, latency, cost) · `EXPLICIT` · P1 · max L4",
+      "lesson": "4.3",
+      "start_line": 912,
+      "end_line": 961,
+      "source_ids_cited": [
+       "SRC-107",
+       "SRC-112",
+       "SRC-344",
+       "SRC-660",
+       "SRC-661"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13353",
+       "set": "PS-M21-U4",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-660"
+       ]
+      },
+      {
+       "item_id": "IT-13360",
+       "set": "PS-M21-U4",
+       "position": 12,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-344"
+       ]
+      },
+      {
+       "item_id": "IT-13366",
+       "set": "PS-M21-U4",
+       "position": 18,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-660"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-107",
+      "SRC-112",
+      "SRC-344",
+      "SRC-660",
+      "SRC-661"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.4.04",
+     "microtopic": "Backup: full, incremental, differential; 3-2-1 rule",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 4.4 · S4.C.4.04 · Backup: full, incremental, differential; 3-2-1 rule · `EXPLICIT` · P1 · max L3",
+      "lesson": "4.4",
+      "start_line": 962,
+      "end_line": 1003,
+      "source_ids_cited": [
+       "SRC-664",
+       "SRC-665",
+       "SRC-666"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13350",
+       "set": "PS-M21-U4",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-664"
+       ]
+      },
+      {
+       "item_id": "IT-13354",
+       "set": "PS-M21-U4",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-665"
+       ]
+      },
+      {
+       "item_id": "IT-13362",
+       "set": "PS-M21-U4",
+       "position": 14,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-666"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-664",
+      "SRC-665",
+      "SRC-666"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.4.05",
+     "microtopic": "Recovery: RPO vs RTO, disaster recovery sites (hot/warm/cold), DR drills",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 4.5 · S4.C.4.05 · Recovery: RPO vs RTO, disaster recovery sites (hot/warm/cold), DR drills · `EXPLICIT` · P1 · max L4 · banking context",
+      "lesson": "4.5",
+      "start_line": 1004,
+      "end_line": 1046,
+      "source_ids_cited": [
+       "SRC-082",
+       "SRC-663",
+       "SRC-669"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13355",
+       "set": "PS-M21-U4",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-669"
+       ]
+      },
+      {
+       "item_id": "IT-13356",
+       "set": "PS-M21-U4",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-669"
+       ]
+      },
+      {
+       "item_id": "IT-13363",
+       "set": "PS-M21-U4",
+       "position": 15,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-669"
+       ]
+      },
+      {
+       "item_id": "IT-13367",
+       "set": "PS-M21-U4",
+       "position": 19,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-669",
+        "SRC-663"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-082",
+      "SRC-663",
+      "SRC-669"
+     ]
+    },
+    {
+     "microtopic_id": "S4.C.4.06",
+     "microtopic": "Production support: incident management, severity levels, root-cause analysis, runbooks, change management",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 4.6 · S4.C.4.06 · Production support: incident management, severity levels, root-cause analysis, runbooks, change management · `EXPLICIT` · P1 · max L2 · banking context",
+      "lesson": "4.6",
+      "start_line": 1047,
+      "end_line": 1090,
+      "source_ids_cited": [
+       "SRC-667",
+       "SRC-668",
+       "SRC-674",
+       "SRC-675",
+       "SRC-676",
+       "SRC-677"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13351",
+       "set": "PS-M21-U4",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-677"
+       ]
+      },
+      {
+       "item_id": "IT-13357",
+       "set": "PS-M21-U4",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-668"
+       ]
+      },
+      {
+       "item_id": "IT-13358",
+       "set": "PS-M21-U4",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-675"
+       ]
+      },
+      {
+       "item_id": "IT-13359",
+       "set": "PS-M21-U4",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-676"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-667",
+      "SRC-668",
+      "SRC-674",
+      "SRC-675",
+      "SRC-676",
+      "SRC-677"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-022",
+   "title": "SP 800-145 The NIST Definition of Cloud Computing",
+   "publisher": "NIST",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Verified: 5 essential characteristics, 3 service models, 4 deployment models (private, community, public, hybrid). Landing page https://csrc.nist.gov/pubs/sp/800/145/final",
+   "cited_in_microtopics": [
+    "S4.C.1.01",
+    "S4.C.1.02",
+    "S4.C.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-080",
+   "title": "Pods",
+   "publisher": "Kubernetes (CNCF)",
+   "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Smallest deployable unit; one or more containers",
+   "cited_in_microtopics": [
+    "S4.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-081",
+   "title": "What is Continuous Delivery?",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/devops/continuous-delivery/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Delivery has manual approval; deployment automatic",
+   "cited_in_microtopics": [
+    "S4.C.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-082",
+   "title": "Disaster Recovery of Workloads on AWS: Business continuity plan (RTO/RPO)",
+   "publisher": "Amazon Web Services",
+   "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/business-continuity-plan-bcp.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "RTO and RPO definitions",
+   "cited_in_microtopics": [
+    "S4.C.4.05"
+   ]
+  },
+  {
+   "source_id": "SRC-107",
+   "title": "Glossary (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/about-claude/glossary",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. Definitions of context window, pretraining (next-word prediction on unlabeled corpus; not inherently instruction-following), RLHF, temperature, tokens (chars per token vary by model and language), latency, TTFT. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-112",
+   "title": "Chat Completions: create (API reference)",
+   "publisher": "OpenAI",
+   "url": "https://developers.openai.com/api/reference/python/resources/chat/subresources/completions/methods/create",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (two passes). temperature 0-2, alter temperature or top_p not both; top_p mass example; frequency/presence penalty -2 to 2 definitions; seed best effort, determinism not guaranteed, system_fingerprint; stop up to 4; usage field names; finish_reason example \"stop\". VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-120",
+   "title": "Storage of Payment System Data (RBI/2017-18/153, DPSS.CO.OD No.2785/06.08.005/2017-2018), 6 Apr 2018",
+   "publisher": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11244",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. System providers must store entire payment-system data (full end-to-end transaction details) only in India. Used only as one example of a data-residency rule; not claimed to govern all GenAI use. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.1.05"
+   ]
+  },
+  {
+   "source_id": "SRC-264",
+   "title": "Trunk Based Development: Introduction",
+   "publisher": "Paul Hammant and contributors (trunkbaseddevelopment.com)",
+   "url": "https://trunkbaseddevelopment.com/",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (summary-level). Developers collaborate in a single branch called trunk and resist long-lived development branches; short-lived feature branches for code review and CI; release branches cut just in time and deleted after release; key enabler of continuous integration. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-344",
+   "title": "Site Reliability Engineering, Chapter 6: Monitoring Distributed Systems",
+   "publisher": "Google (Beyer et al., eds.)",
+   "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Every page actionable; robotic response should not be a page; frequent pages are ignored; pages vs tickets vs email alerts; four golden signals latency, traffic, errors, saturation. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-462",
+   "title": "Site Reliability Engineering, Chapter 4: Service Level Objectives",
+   "publisher": "Google (Beyer et al., eds.)",
+   "url": "https://sre.google/sre-book/service-level-objectives/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. SLI quantitative measure of service level; SLO target value measured by an SLI; SLA contract with consequences; SLI examples latency, error rate, availability. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.01"
+   ]
+  },
+  {
+   "source_id": "SRC-637",
+   "title": "Shared Responsibility Model",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Security of the cloud vs in the cloud; EC2 customer manages guest OS, software, security group; abstracted services: provider operates infrastructure, OS, platform; customer manages data, encryption, IAM. Provider-specific. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-646",
+   "title": "What is a hypervisor?",
+   "publisher": "Red Hat",
+   "url": "https://www.redhat.com/en/topics/virtualization/what-is-a-hypervisor",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Hypervisor pools resources, also VMM; VMs have own OS; host and guests; Type 1 runs on hardware (KVM, Hyper-V, vSphere); Type 2 runs on an OS (VMware Workstation, VirtualBox). No paravirtualisation content. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.2.01",
+    "S4.C.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-647",
+   "title": "What is a container? (Docker docs, Docker concepts)",
+   "publisher": "Docker Inc.",
+   "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Container = isolated ordinary process; own files, processes, network, hostname; shares host kernel; lighter and faster than VMs; VMs stronger isolation. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.2.02",
+    "S4.C.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-648",
+   "title": "Understanding the image layers (Docker docs)",
+   "publisher": "Docker Inc.",
+   "url": "https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Layers = filesystem changes; immutable; each file-changing Dockerfile instruction makes a layer; build cache reuse rules. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.2.02"
+   ]
+  },
+  {
+   "source_id": "SRC-649",
+   "title": "What is a registry? (Docker docs)",
+   "publisher": "Docker Inc.",
+   "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-registry/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Registry stores and shares images; Docker Hub default public registry; repository = related images within a registry; docker push example. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.2.02"
+   ]
+  },
+  {
+   "source_id": "SRC-650",
+   "title": "Overview (Kubernetes documentation)",
+   "publisher": "Kubernetes (CNCF)",
+   "url": "https://kubernetes.io/docs/concepts/overview/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Read in two passes. Definition; deployment eras (traditional, virtualised, container); features: service discovery and load balancing, automated rollouts and rollbacks, self-healing, horizontal scaling, secret and configuration management. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.2.03",
+    "S4.C.2.04",
+    "S4.C.2.05"
+   ]
+  },
+  {
+   "source_id": "SRC-651",
+   "title": "Kubernetes Components (Kubernetes documentation)",
+   "publisher": "Kubernetes (CNCF)",
+   "url": "https://kubernetes.io/docs/concepts/overview/components/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Cluster = control plane + one or more worker nodes; control plane manages cluster state; node components maintain running pods; kubelet ensures Pods are running. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-652",
+   "title": "Deployments (Kubernetes documentation)",
+   "publisher": "Kubernetes (CNCF)",
+   "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Declarative updates for Pods and ReplicaSets; ReplicaSet keeps N replicas; rolling update via new ReplicaSet at controlled rate; rollback to earlier revision. maxSurge/maxUnavailable section not reached. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.2.04",
+    "S4.C.2.05",
+    "S4.C.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-653",
+   "title": "Service (Kubernetes documentation)",
+   "publisher": "Kubernetes (CNCF)",
+   "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Service exposes an application running as Pods; Pods ephemeral; default ClusterIP; Ingress is not a Service type but an entry point consolidating HTTP routing. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-654",
+   "title": "Horizontal Pod Autoscaling (Kubernetes documentation)",
+   "publisher": "Kubernetes (CNCF)",
+   "url": "https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). HPA updates a workload resource to scale capacity to demand; horizontal = more Pods; vertical = more resources to running Pods. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.2.05",
+    "S4.C.4.02"
+   ]
+  },
+  {
+   "source_id": "SRC-655",
+   "title": "Continuous Integration (revised 18 January 2024)",
+   "publisher": "Martin Fowler",
+   "url": "https://martinfowler.com/articles/continuousIntegration.html",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Definition (merge at least daily, automated build with tests); practices: push to mainline daily, self-testing build, fix broken builds immediately, keep build fast (~10 min). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-656",
+   "title": "BlueGreenDeployment (bliki, 1 March 2010)",
+   "publisher": "Martin Fowler",
+   "url": "https://martinfowler.com/bliki/BlueGreenDeployment.html",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Two identical production environments; switch router; switch back to roll back. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-657",
+   "title": "CanaryRelease (bliki, 25 June 2014)",
+   "publisher": "Danilo Sato (martinfowler.com)",
+   "url": "https://martinfowler.com/bliki/CanaryRelease.html",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Deploy to part of infrastructure; route a subset (random sample); ramp up while monitoring; roll back by rerouting users. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-658",
+   "title": "Understanding GitHub Actions (GitHub Docs)",
+   "publisher": "GitHub",
+   "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). CI/CD platform; workflow, event, job, step, runner definitions. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-659",
+   "title": "Pipeline (Jenkins User Handbook)",
+   "publisher": "Jenkins project",
+   "url": "https://www.jenkins.io/doc/book/pipeline/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Suite of plugins for CD pipelines; Jenkinsfile; stages such as Build, Test, Deploy. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-660",
+   "title": "Signals (OpenTelemetry documentation)",
+   "publisher": "OpenTelemetry (CNCF)",
+   "url": "https://opentelemetry.io/docs/concepts/signals/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Purpose: collect, process, export signals; traces, metrics, logs, baggage definitions. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-661",
+   "title": "Semantic Conventions for Generative AI (GitHub repository)",
+   "publisher": "OpenTelemetry (CNCF)",
+   "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). README: spans, metrics and events for GenAI clients, MCP and provider-specific conventions; no stable maturity stated (schema URL TODO). Old semconv page says GenAI conventions moved here. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-662",
+   "title": "Site Reliability Engineering, Chapter 3: Embracing Risk",
+   "publisher": "Google (Beyer et al., eds.)",
+   "url": "https://sre.google/sre-book/embracing-risk/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Time-based and request-based availability; 99.99% allows 52.56 minutes per year; error budget. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.01"
+   ]
+  },
+  {
+   "source_id": "SRC-663",
+   "title": "Disaster Recovery of Workloads on AWS: Disaster recovery options in the cloud",
+   "publisher": "Amazon Web Services",
+   "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Backup and restore, pilot light, warm standby, multi-site active/active; qualitative RTO/RPO/cost trade-offs. Provider-specific. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.05"
+   ]
+  },
+  {
+   "source_id": "SRC-664",
+   "title": "What is the 3-2-1 backup rule?",
+   "publisher": "Veeam",
+   "url": "https://www.veeam.com/blog/what-is-3-2-1-backup-rule.html",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Three copies, two media types, one off-site; vendor extension 3-2-1-1-0 (immutable copy, zero errors). CISA PDF was not retrievable. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.04"
+   ]
+  },
+  {
+   "source_id": "SRC-665",
+   "title": "Differential backups (SQL Server)",
+   "publisher": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/differential-backups-sql-server",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Differential based on most recent full; captures changes since that full; restore base then most recent differential. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.04"
+   ]
+  },
+  {
+   "source_id": "SRC-666",
+   "title": "Introduction to System Administration (RHEL 4): Incremental Backups",
+   "publisher": "Red Hat",
+   "url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/4/html/introduction_to_system_administration/s3-disaster-backups-types-incremental",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Incremental backs up files modified since last backup; used with regular full backups; restore last full plus every subsequent incremental. Old but stable concept. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.04"
+   ]
+  },
+  {
+   "source_id": "SRC-667",
+   "title": "Site Reliability Engineering, Chapter 14: Managing Incidents",
+   "publisher": "Google (Beyer et al., eds.)",
+   "url": "https://sre.google/sre-book/managing-incidents/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Roles: incident commander, operations, communication, planning; declare early; living incident document; clear handoff. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.06"
+   ]
+  },
+  {
+   "source_id": "SRC-668",
+   "title": "Site Reliability Engineering, Chapter 15: Postmortem Culture",
+   "publisher": "Google (Beyer et al., eds.)",
+   "url": "https://sre.google/sre-book/postmortem-culture/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Postmortem = written record of incident, impact, actions, root causes, follow-ups; blameless. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.06"
+   ]
+  },
+  {
+   "source_id": "SRC-669",
+   "title": "SP 800-34 Rev. 1, Contingency Planning Guide for Federal Information Systems",
+   "publisher": "NIST",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Processed to 100,000 of about 120,000 characters. MTD, RTO, RPO definitions (3.2.1); cold, warm, hot, mirrored sites (3.4.3). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.05"
+   ]
+  },
+  {
+   "source_id": "SRC-670",
+   "title": "Master Direction on Outsourcing of Information Technology Services (10 April 2023)",
+   "publisher": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12486",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Applicability (commercial banks incl. SBI etc.); RE accountability; data storage only in India as applicable; regulator inspection and audit rights; concentration risk; exit strategy; Appendix I cloud computing, shared responsibility. Effective 1 Oct 2023. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.1.05"
+   ]
+  },
+  {
+   "source_id": "SRC-671",
+   "title": "What is AWS Lambda? (Lambda Developer Guide)",
+   "publisher": "Amazon Web Services",
+   "url": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Serverless compute; run code without provisioning servers; event triggers; pay-per-use; automatic scaling. Provider-specific; enrichment box only. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.1.04"
+   ]
+  },
+  {
+   "source_id": "SRC-672",
+   "title": "Recommendations for designing a reliable scaling strategy / design for scaling",
+   "publisher": "Microsoft Learn (Azure Well-Architected Framework)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/framework/scalability/design-scale",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Vertical vs horizontal scaling definitions; autoscale; eliminate server-side session state; external state store. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.02"
+   ]
+  },
+  {
+   "source_id": "SRC-673",
+   "title": "Xen and the Art of Virtualization",
+   "publisher": "Barham et al. (SOSP 2003)",
+   "url": "https://www.cl.cam.ac.uk/research/srg/netos/papers/2003-xensosp.pdf",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Paravirtualization: VM abstraction similar but not identical to hardware; requires guest OS modifications; improved performance near native. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-674",
+   "title": "Understanding incident severity levels",
+   "publisher": "Atlassian",
+   "url": "https://www.atlassian.com/incident-management/kpis/severity-levels",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Severity = impact on the business; SEV1-SEV3 example; organisations define their own. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.06"
+   ]
+  },
+  {
+   "source_id": "SRC-675",
+   "title": "Types of change management (ITSM)",
+   "publisher": "Atlassian",
+   "url": "https://www.atlassian.com/itsm/change-management/types",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Standard (low-risk, pre-approved), normal (may need CAB approval), emergency (immediate) changes. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.06"
+   ]
+  },
+  {
+   "source_id": "SRC-676",
+   "title": "What is a runbook?",
+   "publisher": "PagerDuty",
+   "url": "https://www.pagerduty.com/de/resources/automation/learn/what-is-a-runbook/",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Runbook = detailed how-to guide for a commonly repeated task; manual, semi-automated, fully automated; playbook vs runbook. Page served under a /de/ path in English. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.06"
+   ]
+  },
+  {
+   "source_id": "SRC-677",
+   "title": "IT incident management (ITSM)",
+   "publisher": "Atlassian",
+   "url": "https://www.atlassian.com/itsm/incident-management",
+   "access_status": "ACCESSED_STUDY_M21",
+   "added_in": "M21",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Incident management responds to unplanned events to restore service; detect/log, categorise/prioritise, respond, close. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.C.4.06"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 22,
+  "items": 58,
+  "sources_cited": 44,
+  "new_sources": 33
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 58,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

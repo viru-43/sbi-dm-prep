@@ -12,9 +12,14 @@ export function ProgressPage() {
     const [progress, revision] = await Promise.all([api.progress(), api.revision()]);
     return { progress, revision };
   }, [api]);
+  const [moduleFilter, setModuleFilter] = useState("");
   if (loading && !data) return <Loading what="Loading progress" />;
   if (error || !data) return <ErrorBox message={error ?? "No data"} onRetry={reload} />;
   const { progress, revision } = data;
+  const inFilter = (moduleId: string) => moduleFilter === "" || moduleId === moduleFilter;
+  const microtopics = progress.microtopics.filter((m) => inFilter(m.moduleId));
+  const practiceSets = progress.practiceSets.filter((s) => inFilter(s.moduleId));
+  const byState = Object.fromEntries(STATES.map((state) => [state, microtopics.filter((m) => m.state === state).length]));
 
   return (
     <div className="progress-page">
@@ -27,16 +32,47 @@ export function ProgressPage() {
           </span>
           <ProgressBar value={progress.lessons.studied} total={progress.lessons.total} label="Lessons studied" />
         </Card>
-        {progress.lessons.perUnit.map((u) => (
-          <Card key={u.unit}>
-            <span className="eyebrow">Unit {u.unit}</span>
-            <span className="stat">
-              {u.studied} / {u.total}
-            </span>
-            <ProgressBar value={u.studied} total={u.total} label={`Unit ${u.unit} lessons studied`} />
-          </Card>
-        ))}
       </div>
+
+      <h2>Lessons by module</h2>
+      <div className="table-wrap">
+        <table className="module-progress">
+          <thead>
+            <tr>
+              <th scope="col">Module</th>
+              <th scope="col">Studied</th>
+              <th scope="col">Progress</th>
+            </tr>
+          </thead>
+          <tbody>
+            {progress.lessons.perModule.map((m) => (
+              <tr key={m.moduleId}>
+                <td>
+                  <span className="mono">{m.moduleId}</span> {m.title}
+                </td>
+                <td>
+                  {m.studied} / {m.total}
+                </td>
+                <td>
+                  <ProgressBar value={m.studied} total={m.total} label={`${m.moduleId} lessons studied`} />
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <label className="module-filter">
+        Show module{" "}
+        <select value={moduleFilter} onChange={(e) => setModuleFilter(e.target.value)}>
+          <option value="">All modules</option>
+          {progress.lessons.perModule.map((m) => (
+            <option key={m.moduleId} value={m.moduleId}>
+              {m.moduleId} {m.title}
+            </option>
+          ))}
+        </select>
+      </label>
 
       <h2>Practice sets</h2>
       <div className="table-wrap">
@@ -50,7 +86,7 @@ export function ProgressPage() {
             </tr>
           </thead>
           <tbody>
-            {progress.practiceSets.map((s) => (
+            {practiceSets.map((s) => (
               <tr key={s.setId}>
                 <td className="mono">{s.setId}</td>
                 <td>
@@ -68,7 +104,7 @@ export function ProgressPage() {
       <ul className="state-summary" aria-label="Microtopics by state">
         {STATES.map((state) => (
           <li key={state}>
-            <StateChip state={state} /> <strong>{progress.byState[state] ?? 0}</strong>
+            <StateChip state={state} /> <strong>{byState[state] ?? 0}</strong>
           </li>
         ))}
       </ul>
@@ -83,7 +119,7 @@ export function ProgressPage() {
             </tr>
           </thead>
           <tbody>
-            {progress.microtopics.map((m) => (
+            {microtopics.map((m) => (
               <tr key={m.microtopicId}>
                 <td>
                   <span className="mono">{m.microtopicId}</span> {m.title}

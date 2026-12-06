@@ -1,0 +1,593 @@
+{
+ "dataset": "SBI DM study course - Module M16 practice questions (learner-facing)",
+ "version": "m16-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m16_answer_key.md (separate file). Author records with keys: authoring/m16_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision rules).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M16-U1",
+   "title": "Unit 1: Authentication and authorisation; IAM, OAuth 2.0, tokens and Single Sign-On",
+   "official_bullet_id": "S4.A.1",
+   "module_id": "M16",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8"
+   ],
+   "item_count": 19,
+   "suggested_time_minutes": 24,
+   "items": [
+    {
+     "item_id": "IT-13050",
+     "position": 1,
+     "microtopic_id": "S4.A.1.02",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A fingerprint used to unlock a device belongs to which authentication factor category?",
+     "options": [
+      "Something you know (knowledge)",
+      "Somewhere you are (location)",
+      "Something you have (possession)",
+      "Something you are (inherence)",
+      "Something you do (behaviour)"
+     ],
+     "options_4": [
+      "Something you know (knowledge)",
+      "Somewhere you are (location)",
+      "Something you are (inherence)",
+      "Something you have (possession)"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13051",
+     "position": 2,
+     "microtopic_id": "S4.A.1.04",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which OAuth 2.0 role hosts the protected data and accepts access tokens on incoming API calls?",
+     "options": [
+      "The resource server",
+      "The resource owner",
+      "The authorization server",
+      "The client application",
+      "The user agent"
+     ],
+     "options_4": [
+      "The resource owner",
+      "The resource server",
+      "The authorization server",
+      "The client application"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13052",
+     "position": 3,
+     "microtopic_id": "S4.A.1.05",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which OAuth 2.0 grant type suits a back-end service calling another service with no user involved?",
+     "options": [
+      "Authorization code",
+      "Client credentials",
+      "Password grant",
+      "Implicit grant",
+      "Device authorization"
+     ],
+     "options_4": [
+      "Authorization code",
+      "Device authorization",
+      "Client credentials",
+      "Password grant"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13053",
+     "position": 4,
+     "microtopic_id": "S4.A.1.01",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement correctly distinguishes authentication from authorisation?",
+     "options": [
+      "Authentication and authorisation are two names for the same login check in practice",
+      "Authentication confirms who the user is; authorisation decides what that user may do",
+      "Authentication protects data at rest; authorisation protects data in transit over a network",
+      "Authentication decides what the user may do; authorisation confirms who the user is",
+      "Authentication applies to staff users only; authorisation applies to customers only"
+     ],
+     "options_4": [
+      "Authentication decides what the user may do; authorisation confirms who the user is",
+      "Authentication protects data at rest; authorisation protects data in transit over a network",
+      "Authentication applies to staff users only; authorisation applies to customers only",
+      "Authentication confirms who the user is; authorisation decides what that user may do"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13054",
+     "position": 5,
+     "microtopic_id": "S4.A.1.03",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the defining feature of attribute-based access control (ABAC)?",
+     "options": [
+      "All users receive the same permissions, which are then reduced after any misuse is found",
+      "Access is granted only from a fixed list of approved IP addresses kept by the network team",
+      "Each resource owner personally decides who may access their files by editing a list",
+      "Permissions are attached to job roles, and each user is assigned one or more of those roles",
+      "Decisions evaluate attributes of the user, resource, action and environment against policy"
+     ],
+     "options_4": [
+      "Each resource owner personally decides who may access their files by editing a list",
+      "All users receive the same permissions, which are then reduced after any misuse is found",
+      "Decisions evaluate attributes of the user, resource, action and environment against policy",
+      "Permissions are attached to job roles, and each user is assigned one or more of those roles"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13055",
+     "position": 6,
+     "microtopic_id": "S4.A.1.06",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What are the three parts of a signed JSON Web Token (JWT), in order?",
+     "options": [
+      "Header, payload, signature",
+      "Header, key, payload",
+      "Issuer, subject, audience",
+      "Payload, header and then checksum",
+      "Signature, body, footer"
+     ],
+     "options_4": [
+      "Header, key, payload",
+      "Header, payload, signature",
+      "Issuer, subject, audience",
+      "Payload, header and then checksum"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13056",
+     "position": 7,
+     "microtopic_id": "S4.A.1.07",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does OpenID Connect add to OAuth 2.0?",
+     "options": [
+      "A replacement for scopes, so that APIs no longer need to check what a token allows",
+      "A rate-limiting scheme that stops clients from requesting too many tokens per minute",
+      "An identity layer, including an ID token (a JWT) that tells the client who logged in",
+      "A way to send refresh tokens to resource servers so that APIs can renew them directly",
+      "A new encryption standard that replaces TLS for all API calls made with access tokens"
+     ],
+     "options_4": [
+      "A way to send refresh tokens to resource servers so that APIs can renew them directly",
+      "A new encryption standard that replaces TLS for all API calls made with access tokens",
+      "A rate-limiting scheme that stops clients from requesting too many tokens per minute",
+      "An identity layer, including an ID token (a JWT) that tells the client who logged in"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13057",
+     "position": 8,
+     "microtopic_id": "S4.A.1.08",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In SAML single sign-on, what is the role of the identity provider (IdP)?",
+     "options": [
+      "It hosts the business application that the user is trying to open after login",
+      "It encrypts all traffic between the user's browser and each business application",
+      "It decides the HTML layout of the login page shown by each service provider",
+      "It stores the user's password inside every service provider's own database",
+      "It authenticates the user and issues assertions that service providers rely on"
+     ],
+     "options_4": [
+      "It authenticates the user and issues assertions that service providers rely on",
+      "It stores the user's password inside every service provider's own database",
+      "It encrypts all traffic between the user's browser and each business application",
+      "It hosts the business application that the user is trying to open after login"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13058",
+     "position": 9,
+     "microtopic_id": "S4.A.1.02",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Which login is genuinely multi-factor?",
+     "options": [
+      "A password plus a one-time code from the customer's registered phone",
+      "A password typed twice to confirm that it has been entered correctly",
+      "A four-digit PIN plus a second, different four-digit PIN set by the user",
+      "A username plus a password that must be changed every thirty days",
+      "A password plus the answer to a stored security question about a school"
+     ],
+     "options_4": [
+      "A four-digit PIN plus a second, different four-digit PIN set by the user",
+      "A password plus the answer to a stored security question about a school",
+      "A password typed twice to confirm that it has been entered correctly",
+      "A password plus a one-time code from the customer's registered phone"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13059",
+     "position": 10,
+     "microtopic_id": "S4.A.1.04",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A budgeting app reads a customer's balance from a bank API after the customer approves access on the bank's consent page. In OAuth 2.0 terms, what is the budgeting app?",
+     "options": [
+      "The resource server",
+      "The identity token",
+      "The authorization server",
+      "The client",
+      "The resource owner"
+     ],
+     "options_4": [
+      "The client",
+      "The authorization server",
+      "The resource server",
+      "The resource owner"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13060",
+     "position": 11,
+     "microtopic_id": "S4.A.1.05",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "According to RFC 9700 (OAuth 2.0 Security Best Current Practice), what should a new mobile banking app use to obtain tokens for a signed-in user?",
+     "options": [
+      "The password grant over a TLS connection",
+      "The client credentials grant with an app secret",
+      "The implicit grant with a short token life",
+      "The device grant with a code shown on screen",
+      "The authorization code grant with PKCE"
+     ],
+     "options_4": [
+      "The implicit grant with a short token life",
+      "The client credentials grant with an app secret",
+      "The authorization code grant with PKCE",
+      "The password grant over a TLS connection"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13061",
+     "position": 12,
+     "microtopic_id": "S4.A.1.01",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A loan officer logs in successfully with password and OTP, then tries to open a loan file from another region and is refused by policy. Which HTTP status code best fits the refusal?",
+     "options": [
+      "401 Unauthorized, because her password must be re-entered before any further request",
+      "429 Too Many Requests, because she has exceeded her daily quota of file openings",
+      "403 Forbidden, because her identity is known but the action is not permitted",
+      "404 Not Found, because files of other regions do not exist on this server at all",
+      "500 Internal Server Error, because the access policy has failed to load correctly"
+     ],
+     "options_4": [
+      "403 Forbidden, because her identity is known but the action is not permitted",
+      "401 Unauthorized, because her password must be re-entered before any further request",
+      "429 Too Many Requests, because she has exceeded her daily quota of file openings",
+      "404 Not Found, because files of other regions do not exist on this server at all"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13062",
+     "position": 13,
+     "microtopic_id": "S4.A.1.03",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Which practice best applies the principle of least privilege to bank staff accounts?",
+     "options": [
+      "Let users keep all rights from previous postings so that transfers between branches are smoother",
+      "Give new joiners broad access at first and remove rights once their actual duties become clear",
+      "Give each user only the access their job needs and review it periodically for privilege creep",
+      "Allow access by default and deny only the specific actions that have been misused before",
+      "Give every officer administrator rights on their own machine so that support calls are fewer"
+     ],
+     "options_4": [
+      "Give every officer administrator rights on their own machine so that support calls are fewer",
+      "Let users keep all rights from previous postings so that transfers between branches are smoother",
+      "Give new joiners broad access at first and remove rights once their actual duties become clear",
+      "Give each user only the access their job needs and review it periodically for privilege creep"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13063",
+     "position": 14,
+     "microtopic_id": "S4.A.1.06",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A developer stores a customer's PAN number inside the payload of a signed (JWS) JWT, believing it is hidden. What is wrong?",
+     "options": [
+      "The payload is hashed, so the PAN can never be read back by the API when it needs it",
+      "JWT payloads are encrypted by default, but PAN numbers must be stored in the header instead",
+      "The signature encrypts the payload, but only for tokens whose expiry has not yet passed",
+      "A signed JWT is integrity-protected, not encrypted, so any holder can read the claims",
+      "Only the issuer can decode the payload, so the problem is that the token is too long"
+     ],
+     "options_4": [
+      "Only the issuer can decode the payload, so the problem is that the token is too long",
+      "A signed JWT is integrity-protected, not encrypted, so any holder can read the claims",
+      "JWT payloads are encrypted by default, but PAN numbers must be stored in the header instead",
+      "The signature encrypts the payload, but only for tokens whose expiry has not yet passed"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13064",
+     "position": 15,
+     "microtopic_id": "S4.A.1.01",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank strengthens customer login with MFA. A developer then proposes removing per-request permission checks from the account API \"because only strongly authenticated users can reach it\". What is the main flaw in this reasoning?",
+     "options": [
+      "MFA is weaker than single-factor login, so the permission checks are needed to compensate for it",
+      "Strong authentication proves identity only; each request must still be checked against that user's permissions",
+      "Permission checks are needed only for staff users, so removing them for customers is acceptable",
+      "MFA already encrypts every request, so permission checks must be kept only for audit purposes",
+      "Permission checks slow the API, so they should move to the mobile app to keep the server fast"
+     ],
+     "options_4": [
+      "MFA is weaker than single-factor login, so the permission checks are needed to compensate for it",
+      "Strong authentication proves identity only; each request must still be checked against that user's permissions",
+      "Permission checks are needed only for staff users, so removing them for customers is acceptable",
+      "Permission checks slow the API, so they should move to the mobile app to keep the server fast"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13065",
+     "position": 16,
+     "microtopic_id": "S4.A.1.03",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank needs these rules: officers see only customers of their own branch; approval limits depend on grade; no approvals outside business hours. With pure RBAC this needs hundreds of roles. Which approach fits best?",
+     "options": [
+      "Give all officers the same broad role and review the audit log monthly to find any misuse",
+      "Remove the rules and rely on staff training so that officers act only within their limits",
+      "Create one role for every combination of branch, grade and shift and assign users to them",
+      "Add attribute-based rules (branch, grade limit, time) on top of a small set of roles",
+      "Replace authorisation checks with stronger multi-factor authentication at every login"
+     ],
+     "options_4": [
+      "Give all officers the same broad role and review the audit log monthly to find any misuse",
+      "Create one role for every combination of branch, grade and shift and assign users to them",
+      "Add attribute-based rules (branch, grade limit, time) on top of a small set of roles",
+      "Remove the rules and rely on staff training so that officers act only within their limits"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13066",
+     "position": 17,
+     "microtopic_id": "S4.A.1.06",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "An API gateway logs full request headers, including \"Authorization: Bearer ...\" values, to a log that many teams can read. Which assessment is most accurate?",
+     "options": [
+      "Harmless: bearer tokens are bound to the original device, so a copied token is rejected automatically",
+      "Serious: log readers can replay unexpired tokens; stop logging them and keep tokens short-lived",
+      "Serious only after the tokens expire, because expired tokens can then be renewed by anyone",
+      "Harmless: tokens in logs are useless without the user's password, which is never logged by the gateway",
+      "Serious only if the tokens are JWTs; opaque tokens cannot be replayed by someone who copies them"
+     ],
+     "options_4": [
+      "Serious only if the tokens are JWTs; opaque tokens cannot be replayed by someone who copies them",
+      "Serious: log readers can replay unexpired tokens; stop logging them and keep tokens short-lived",
+      "Harmless: bearer tokens are bound to the original device, so a copied token is rejected automatically",
+      "Harmless: tokens in logs are useless without the user's password, which is never logged by the gateway"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13067",
+     "position": 18,
+     "microtopic_id": "S4.A.1.07",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "A staff portal requests the scopes \"openid profile leave:read\". It must greet the user by name and call the HR API for leave balances. Which token use is correct?",
+     "options": [
+      "Send both tokens to the HR API, so that the API can choose whichever one it prefers to validate",
+      "Send the ID token to the HR API, because it proves who the user is and so authorises the call",
+      "Use the ID token in the portal to identify the user; send only the access token to the HR API",
+      "Use the access token to read the user's name, and keep the ID token as a backup API credential",
+      "Use neither token, and pass the user's password to the HR API over an internal network"
+     ],
+     "options_4": [
+      "Use the ID token in the portal to identify the user; send only the access token to the HR API",
+      "Send the ID token to the HR API, because it proves who the user is and so authorises the call",
+      "Send both tokens to the HR API, so that the API can choose whichever one it prefers to validate",
+      "Use the access token to read the user's name, and keep the ID token as a backup API credential"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13068",
+     "position": 19,
+     "microtopic_id": "S4.A.1.08",
+     "bullet_id": "S4.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank wants one staff login for an older vendor HR portal that supports only SAML, and for a new mobile app that also calls internal APIs. Which design is most appropriate?",
+     "options": [
+      "One corporate IdP: SAML for the HR portal, OIDC with OAuth 2.0 access tokens for the app",
+      "Copy the staff password database into the HR portal and the app so both can check it",
+      "OIDC for both, after rewriting the vendor HR portal's login code inside the bank",
+      "SAML for both, because SAML assertions also act as API access tokens for the mobile app's calls",
+      "A separate username and password for each system, because SSO cannot mix two protocols"
+     ],
+     "options_4": [
+      "One corporate IdP: SAML for the HR portal, OIDC with OAuth 2.0 access tokens for the app",
+      "SAML for both, because SAML assertions also act as API access tokens for the mobile app's calls",
+      "A separate username and password for each system, because SSO cannot mix two protocols",
+      "OIDC for both, after rewriting the vendor HR portal's login code inside the bank"
+     ],
+     "lesson_ref": "m16_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 19,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

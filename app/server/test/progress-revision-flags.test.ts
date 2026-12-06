@@ -6,39 +6,48 @@ import { FEEDBACK_COLUMNS, FEEDBACK_FILE } from "../src/app.ts";
 import { answerNext, makeApp } from "./helpers.ts";
 
 describe("GET /api/progress", () => {
-  it("starts with nothing studied and every pilot microtopic NOT_STARTED", async () => {
+  it("starts with nothing studied and every microtopic of every module NOT_STARTED", async () => {
     const t = await makeApp({ mode: "production" });
     const { body } = await t.get("/api/progress");
     expect(body.mode).toBe("production");
-    expect(body.lessons).toMatchObject({ studied: 0, total: 37 });
-    expect(body.lessons.perUnit).toEqual([
-      { unit: 0, studied: 0, total: 9 },
-      { unit: 1, studied: 0, total: 8 },
-      { unit: 2, studied: 0, total: 7 },
-      { unit: 3, studied: 0, total: 7 },
-      { unit: 4, studied: 0, total: 6 },
-    ]);
-    expect(body.practiceSets.map((s: any) => [s.setId, s.totalItems, s.answeredItems])).toEqual([
+    expect(body.lessons).toMatchObject({ studied: 0, total: 377 });
+    expect(body.lessons.perModule).toHaveLength(21);
+    expect(body.lessons.perModule.find((m: any) => m.moduleId === "M09")).toEqual({
+      moduleId: "M09",
+      title: "Generative AI and LLM fundamentals",
+      studied: 0,
+      total: 37,
+    });
+    expect(body.practiceSets).toHaveLength(50);
+    expect(body.practiceSets.filter((s: any) => s.moduleId === "M09").map((s: any) => [s.setId, s.totalItems, s.answeredItems])).toEqual([
       ["PS-M09-U1", 15, 0],
       ["PS-M09-U2", 10, 0],
       ["PS-M09-U3", 15, 0],
       ["PS-M09-U4", 11, 0],
     ]);
-    expect(body.microtopics).toHaveLength(29);
-    expect(body.byState).toEqual({ NOT_STARTED: 29, LEARNING: 0, DEVELOPING: 0, MASTERED: 0, AUTOMATIC: 0 });
+    expect(body.microtopics).toHaveLength(391);
+    expect(body.microtopics.filter((m: any) => m.moduleId === "M06")).toHaveLength(9);
+    expect(body.byState).toEqual({ NOT_STARTED: 391, LEARNING: 0, DEVELOPING: 0, MASTERED: 0, AUTOMATIC: 0 });
   });
 
   it("reflects studied lessons and answers", async () => {
     const t = await makeApp();
-    await t.post("/api/lessons/1.1/studied");
-    await t.post("/api/lessons/1.2/studied");
+    await t.post("/api/lessons/M09-1.1/studied");
+    await t.post("/api/lessons/M09-1.2/studied");
     await answerNext(t, "PS-M09-U1", { correct: true });
     await answerNext(t, "PS-M09-U1", { correct: false });
     const { body } = await t.get("/api/progress");
     expect(body.lessons.studied).toBe(2);
-    expect(body.lessons.perUnit[1]).toEqual({ unit: 1, studied: 2, total: 8 });
-    expect(body.practiceSets[0]).toEqual({ setId: "PS-M09-U1", totalItems: 15, answeredItems: 2, attempts: 2, correctAttempts: 1 });
-    expect(body.byState.NOT_STARTED).toBeLessThan(29);
+    expect(body.lessons.perModule.find((m: any) => m.moduleId === "M09")).toMatchObject({ studied: 2, total: 37 });
+    expect(body.practiceSets.find((s: any) => s.setId === "PS-M09-U1")).toEqual({
+      setId: "PS-M09-U1",
+      moduleId: "M09",
+      totalItems: 15,
+      answeredItems: 2,
+      attempts: 2,
+      correctAttempts: 1,
+    });
+    expect(body.byState.NOT_STARTED).toBeLessThan(391);
   });
 });
 
@@ -56,7 +65,7 @@ describe("GET /api/revision", () => {
     const today = (await t.get("/api/revision")).body;
     expect(today.items.map((i: any) => i.microtopicId)).toEqual(["S2.A.1.04", "S2.A.1.02"]);
     expect(today.items.every((i: any) => i.dueItems.length === 0)).toBe(true);
-    expect(today.items[0]).toMatchObject({ state: "LEARNING", lessonLink: { id: "1.2" } });
+    expect(today.items[0]).toMatchObject({ state: "LEARNING", lessonLink: { id: "M09-1.2", moduleId: "M09" } });
 
     t.advanceDays(1);
     const tomorrow = (await t.get("/api/revision")).body;

@@ -1,7 +1,6 @@
 import { z } from "zod";
 import { type ContentIssue, throwIfIssues, zodIssues } from "./errors.ts";
 import { ITEM_SCHEMA_SPEC as S } from "./item-schema-spec.ts";
-import { CONTENT_PATHS, EXPECTED_PILOT_ITEMS } from "./paths.ts";
 import { describeJsonSchema, diffDescriptions } from "./schema-describe.ts";
 import { parseJson } from "./text.ts";
 
@@ -124,15 +123,18 @@ function refineItem(item: ItemBase, ctx: z.RefinementCtx): void {
 export const itemSchema = itemObject.superRefine(refineItem);
 export type Item = z.output<typeof itemSchema>;
 
-/** Pilot author records carry practice-set and lesson placement on top of item_schema. */
-export const pilotItemSchema = itemObject
+/** Lesson references in author records: "<notes file> Lesson 1.2", e.g. "m06_learning_notes.md Lesson 1.3". */
+export const LESSON_REF = /^([a-z0-9_]+_learning_notes\.md) ((?:Bridge|Lesson) \d+\.\d+)$/;
+
+/** Author records (authoring/*_items_full.json) carry practice-set and lesson placement on top of item_schema. */
+export const studyItemSchema = itemObject
   .extend({
-    practice_set_id: z.string().regex(/^PS-[A-Z0-9]+-U\d+$/, "must look like PS-M09-U1"),
+    practice_set_id: z.string().regex(/^PS-M\d{2}-U\d+$/, "must look like PS-M09-U1"),
     set_position: z.int().positive(),
-    lesson_ref: z.string().regex(/^pilot_learning_notes\.md (Bridge|Lesson) \d+\.\d+$/, "must look like \"pilot_learning_notes.md Lesson 1.2\""),
+    lesson_ref: z.string().regex(LESSON_REF, 'must look like "m06_learning_notes.md Lesson 1.3"'),
   })
   .superRefine(refineItem);
-export type PilotItem = z.output<typeof pilotItemSchema>;
+export type StudyItem = z.output<typeof studyItemSchema>;
 
 /**
  * Compares the item_schema found in the content with the reviewed copy the Zod schema was
@@ -142,32 +144,30 @@ export function checkItemSchemaDrift(itemSchemaJson: unknown): string[] {
   return diffDescriptions(S as unknown as Record<string, Record<string, unknown>>, describeJsonSchema(itemSchemaJson));
 }
 
-const pilotItemsFileSchema = z.looseObject({
-  status: z.string(),
+const itemRecordsFileSchema = z.looseObject({
   items: z.array(z.unknown()),
 });
 
-/** Parses the pilot author records: exactly `expected` items, unique item_ids, each valid. */
-export function parsePilotItems(
-  text: string,
-  path: string = CONTENT_PATHS.pilotItems,
-  expected: number = EXPECTED_PILOT_ITEMS,
-): PilotItem[] {
-  const file = pilotItemsFileSchema.safeParse(parseJson(text, path));
+/**
+ * Parses an author-records file: exactly `expected` items (the module manifest's counts.items),
+ * unique item_ids, each valid. Each item's status is its own; the file's top-level status is ignored.
+ */
+export function parseItemRecords(text: string, path: string, expected: number): StudyItem[] {
+  const file = itemRecordsFileSchema.safeParse(parseJson(text, path));
   if (!file.success) throwIfIssues(zodIssues(file.error, path));
-  const rawItems = (file.data as z.output<typeof pilotItemsFileSchema>).items;
+  const rawItems = (file.data as z.output<typeof itemRecordsFileSchema>).items;
 
   const issues: ContentIssue[] = [];
   if (rawItems.length !== expected) {
     issues.push({ code: "SCHEMA_ERROR", path, message: `has ${rawItems.length} items, expected ${expected}` });
   }
-  const items: PilotItem[] = [];
+  const items: StudyItem[] = [];
   const seen = new Set<string>();
   rawItems.forEach((raw, index) => {
     const id = raw && typeof raw === "object" && typeof (raw as { item_id?: unknown }).item_id === "string"
       ? (raw as { item_id: string }).item_id
       : `items[${index}]`;
-    const parsed = pilotItemSchema.safeParse(raw);
+    const parsed = studyItemSchema.safeParse(raw);
     if (!parsed.success) {
       issues.push(...zodIssues(parsed.error, path, "SCHEMA_ERROR", id));
       return;
@@ -178,4 +178,21 @@ export function parsePilotItems(
   });
   throwIfIssues(issues);
   return items;
+}
+
+const learnerFileSchema = z.looseObject({
+  sets: z.array(z.looseObject({ set_id: z.string(), items: z.array(z.looseObject({ item_id: z.string() })) })).min(1),
+});
+
+/**
+ * Reads only the item_ids of a learner-facing questions file (mXX_practice_questions.json). Its
+ * per-item status is not used: an item's status comes from its author record.
+ */
+export function parseLearnerItemIds(text: string, path: string): string[] {
+  const parsed = learnerFileSchema.safeParse(parseJson(text, path));
+  if (!parsed.success) throwIfIssues(zodIssues(parsed.error, path));
+  const ids = (parsed.data as z.output<typeof learnerFileSchema>).sets.flatMap((s) => s.items.map((i) => i.item_id));
+  const duplicates = ids.filter((id, i) => ids.indexOf(id) !== i);
+  if (duplicates.length > 0) throwIfIssues([{ code: "SCHEMA_ERROR", path, message: `duplicate item_id ${duplicates[0]}` }]);
+  return ids;
 }

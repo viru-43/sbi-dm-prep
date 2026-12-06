@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router";
-import { lessonPath } from "../api.ts";
+import { lessonPath, unitPath } from "../api.ts";
 import { Card, ErrorBox, Loading } from "../components/common.tsx";
 import { errorMessage, useApp, useLoad } from "../context.tsx";
 import { outlineHeadings } from "../markdown/labels.ts";
@@ -11,7 +11,7 @@ export function LessonPage() {
   const id = useParams().id ?? "";
   const { data, error, loading, reload, setData } = useLoad(async () => {
     const lesson = await api.lesson(id);
-    const unit = await api.unit(lesson.unit);
+    const unit = await api.unit(lesson.moduleId, lesson.unit);
     return { lesson, unit };
   }, [api, id]);
   const [marking, setMarking] = useState(false);
@@ -47,8 +47,8 @@ export function LessonPage() {
     <div className="lesson-layout">
       <aside className="outline" aria-label="Outline">
         <p className="outline-title">
-          <Link to={`/units/${unit.unit}`}>
-            Unit {unit.unit}. {unit.title}
+          <Link to={unitPath(unit.moduleId, unit.unit)}>
+            {unit.moduleId} · Unit {unit.unit}. {unit.title}
           </Link>
         </p>
         <ol>
@@ -65,7 +65,7 @@ export function LessonPage() {
         </ol>
         {unit.closing.length > 0 && (
           <p>
-            <Link to={`/units/${unit.unit}#wrap-up`}>Unit wrap-up</Link>
+            <Link to={`${unitPath(unit.moduleId, unit.unit)}#wrap-up`}>Unit wrap-up</Link>
           </p>
         )}
         {outline.length > 0 && (
@@ -84,11 +84,12 @@ export function LessonPage() {
 
       <article className="lesson reading">
         <nav className="crumbs" aria-label="Breadcrumb">
-          <Link to="/">Modules</Link> / <Link to={`/units/${unit.unit}`}>Unit {unit.unit}</Link> / {lesson.ref}
+          <Link to="/">Modules</Link> / <Link to={`/#module-${unit.moduleId}`}>{unit.moduleId}</Link> /{" "}
+          <Link to={unitPath(unit.moduleId, unit.unit)}>Unit {unit.unit}</Link> / {lesson.ref}
         </nav>
         <header className="lesson-head">
           <p className="eyebrow">
-            {lesson.ref} · <span className="mono">{lesson.microtopicIds.join(" with ")}</span>
+            {lesson.moduleId} · {lesson.ref} · <span className="mono">{lesson.microtopicIds.join(" with ")}</span>
           </p>
           <h1>
             <InlineMarkdown>{lesson.title}</InlineMarkdown>
@@ -128,7 +129,7 @@ export function LessonPage() {
           <Card className="after-lesson">
             {lastInUnit && unit.closing.length > 0 && (
               <p>
-                Last lesson of the unit. Next: <Link to={`/units/${unit.unit}#wrap-up`}>Unit {unit.unit} wrap-up</Link> (comparisons, misconceptions, summary).
+                Last lesson of the unit. Next: <Link to={`${unitPath(unit.moduleId, unit.unit)}#wrap-up`}>Unit {unit.unit} wrap-up</Link> (comparisons, misconceptions, summary).
               </p>
             )}
             {lesson.practiceSet && (

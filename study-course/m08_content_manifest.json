@@ -1,0 +1,1155 @@
+{
+ "manifest": "Module M08 content manifest",
+ "version": "module-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "module_id": "M08",
+ "module_title": "Neural networks, transformers, tokenisation and embeddings",
+ "section": {
+  "id": "S1",
+  "questions": 15,
+  "marks": 25,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": [
+  "S1.C"
+ ],
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m08_learning_notes.md",
+  "questions_learner": "m08_practice_questions.json",
+  "answer_key": "m08_answer_key.md",
+  "item_author_records": "authoring/m08_items_full.json",
+  "validation_report": "m08_content_validation.md",
+  "source_additions": "m08_source_additions.csv (SRC IDs to be merged into academic-handoff/source_register.csv by the register thread; not appended here)",
+  "build_scripts": "_build_modules/build_module.py, items_m08.py, sources_m08.py, validate_module.py"
+ },
+ "prerequisites": {
+  "bullets_D03": [
+   "S1.C.1"
+  ],
+  "transitive_D03": [
+   "S1.B.1"
+  ],
+  "handled_by": "S1.C.4 depends on S1.C.1 (M07). Only supervised vs self-supervised learning, a loss function and one gradient-descent step are used; each is re-explained in Lessons 1.3 and 1.10.",
+  "recommended_sequence_position": "Phase 2 (course_structure.md §5.2)",
+  "canonical_sequence_position": 8,
+  "forward_pointers_only": [
+   "M07 (loss, gradient descent, overfitting)",
+   "M09 (Bridge 0.2-0.9 previews; LLM concepts)",
+   "M10 (RAG uses embeddings)"
+  ]
+ },
+ "notes_line_count": 733,
+ "practice_sets": [
+  {
+   "set_id": "PS-M08-U1",
+   "bullet": "S1.C.4",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8",
+    "Lesson 1.9",
+    "Lesson 1.10"
+   ],
+   "item_ids": [
+    "IT-12200",
+    "IT-12201",
+    "IT-12202",
+    "IT-12203",
+    "IT-12204",
+    "IT-12205",
+    "IT-12206",
+    "IT-12207",
+    "IT-12208",
+    "IT-12209",
+    "IT-12210",
+    "IT-12211",
+    "IT-12212",
+    "IT-12213",
+    "IT-12214",
+    "IT-12215",
+    "IT-12216",
+    "IT-12217",
+    "IT-12218",
+    "IT-12219",
+    "IT-12220",
+    "IT-12221",
+    "IT-12222",
+    "IT-12223",
+    "IT-12224",
+    "IT-12225",
+    "IT-12226",
+    "IT-12227",
+    "IT-12228",
+    "IT-12229",
+    "IT-12230"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S1.C.4",
+   "text_verbatim": "Neural networks, deep learning, transformers, tokenisation and embeddings - overview",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.C.4.01",
+     "microtopic": "Neural network basics: perceptron, neuron, weights, bias, layers",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S1.C.4.01 · Neural network basics: perceptron, neuron, weights, bias, layers · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.1",
+      "start_line": 111,
+      "end_line": 166,
+      "source_ids_cited": [
+       "SRC-123",
+       "SRC-320"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12200",
+       "set": "PS-M08-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-123"
+       ]
+      },
+      {
+       "item_id": "IT-12207",
+       "set": "PS-M08-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-320"
+       ]
+      },
+      {
+       "item_id": "IT-12217",
+       "set": "PS-M08-U1",
+       "position": 18,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-123"
+       ]
+      }
+     ],
+     "bridge_preview_in": "M09 BR-M09",
+     "source_ids": [
+      "SRC-123",
+      "SRC-320"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.4.02",
+     "microtopic": "Activation functions: sigmoid, tanh, ReLU, Leaky ReLU, softmax; vanishing gradient",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S1.C.4.02 · Activation functions: sigmoid, tanh, ReLU, Leaky ReLU, softmax; vanishing gradient · `IMPLIED` · P2 · max L3",
+      "lesson": "1.2",
+      "start_line": 167,
+      "end_line": 229,
+      "source_ids_cited": [
+       "SRC-123",
+       "SRC-319",
+       "SRC-320",
+       "SRC-321"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12201",
+       "set": "PS-M08-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-320"
+       ]
+      },
+      {
+       "item_id": "IT-12208",
+       "set": "PS-M08-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-320"
+       ]
+      },
+      {
+       "item_id": "IT-12219",
+       "set": "PS-M08-U1",
+       "position": 20,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-123"
+       ]
+      },
+      {
+       "item_id": "IT-12220",
+       "set": "PS-M08-U1",
+       "position": 21,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-321"
+       ]
+      }
+     ],
+     "bridge_preview_in": "M09 BR-M09",
+     "source_ids": [
+      "SRC-123",
+      "SRC-319",
+      "SRC-320",
+      "SRC-321"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.4.03",
+     "microtopic": "Forward pass, loss, backpropagation and gradient descent variants (SGD, mini-batch, Adam) - overview",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S1.C.4.03 · Forward pass, loss, backpropagation and gradient descent variants (SGD, mini-batch, Adam) - overview · `IMPLIED` · P2 · max L2",
+      "lesson": "1.3",
+      "start_line": 230,
+      "end_line": 286,
+      "source_ids_cited": [
+       "SRC-123",
+       "SRC-303",
+       "SRC-318"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12202",
+       "set": "PS-M08-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-123"
+       ]
+      },
+      {
+       "item_id": "IT-12209",
+       "set": "PS-M08-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-318"
+       ]
+      },
+      {
+       "item_id": "IT-12218",
+       "set": "PS-M08-U1",
+       "position": 19,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-303"
+       ]
+      }
+     ],
+     "bridge_preview_in": "M09 BR-M09",
+     "source_ids": [
+      "SRC-123",
+      "SRC-303",
+      "SRC-318"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.4.04",
+     "microtopic": "Parameter counting in fully connected networks",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S1.C.4.04 · Parameter counting in fully connected networks · `IMPLIED` · P2 · max L3",
+      "lesson": "1.4",
+      "start_line": 287,
+      "end_line": 329,
+      "source_ids_cited": [
+       "SRC-123"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12203",
+       "set": "PS-M08-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-123"
+       ]
+      },
+      {
+       "item_id": "IT-12221",
+       "set": "PS-M08-U1",
+       "position": 22,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-123"
+       ]
+      },
+      {
+       "item_id": "IT-12222",
+       "set": "PS-M08-U1",
+       "position": 23,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-123"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-123"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.4.05",
+     "microtopic": "Deep learning overview: CNN (convolution, pooling) and RNN/LSTM (sequence modelling) at concept level",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S1.C.4.05 · Deep learning overview: CNN (convolution, pooling) and RNN/LSTM (sequence modelling) at concept level · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.5",
+      "start_line": 330,
+      "end_line": 377,
+      "source_ids_cited": [
+       "SRC-322",
+       "SRC-323"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12204",
+       "set": "PS-M08-U1",
+       "position": 5,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-323"
+       ]
+      },
+      {
+       "item_id": "IT-12210",
+       "set": "PS-M08-U1",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-323"
+       ]
+      },
+      {
+       "item_id": "IT-12211",
+       "set": "PS-M08-U1",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-322"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-322",
+      "SRC-323"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.4.06",
+     "microtopic": "Transformers overview: self-attention, multi-head attention, positional encoding, encoder/decoder",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S1.C.4.06 · Transformers overview: self-attention, multi-head attention, positional encoding, encoder/decoder · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.6",
+      "start_line": 378,
+      "end_line": 428,
+      "source_ids_cited": [
+       "SRC-057"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12205",
+       "set": "PS-M08-U1",
+       "position": 6,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-057"
+       ]
+      },
+      {
+       "item_id": "IT-12212",
+       "set": "PS-M08-U1",
+       "position": 13,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-057"
+       ]
+      },
+      {
+       "item_id": "IT-12223",
+       "set": "PS-M08-U1",
+       "position": 24,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-057"
+       ]
+      }
+     ],
+     "bridge_preview_in": "M09 BR-M09",
+     "source_ids": [
+      "SRC-057"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.4.07",
+     "microtopic": "Encoder-only (BERT) vs decoder-only (GPT-style) vs encoder-decoder (T5) models",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S1.C.4.07 · Encoder-only (BERT) vs decoder-only (GPT-style) vs encoder-decoder (T5) models · `IMPLIED` · P2 · max L4",
+      "lesson": "1.7",
+      "start_line": 429,
+      "end_line": 482,
+      "source_ids_cited": [
+       "SRC-057",
+       "SRC-060",
+       "SRC-127",
+       "SRC-317"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12213",
+       "set": "PS-M08-U1",
+       "position": 14,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-127",
+        "SRC-060",
+        "SRC-317"
+       ]
+      },
+      {
+       "item_id": "IT-12227",
+       "set": "PS-M08-U1",
+       "position": 28,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-127"
+       ]
+      },
+      {
+       "item_id": "IT-12228",
+       "set": "PS-M08-U1",
+       "position": 29,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-317",
+        "SRC-127"
+       ]
+      }
+     ],
+     "bridge_preview_in": "M09 BR-M09",
+     "source_ids": [
+      "SRC-057",
+      "SRC-060",
+      "SRC-127",
+      "SRC-317"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.4.08",
+     "microtopic": "Tokenisation: word vs subword (BPE, WordPiece, SentencePiece); tokens vs words; vocabulary",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S1.C.4.08 · Tokenisation: word vs subword (BPE, WordPiece, SentencePiece); tokens vs words; vocabulary · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.8",
+      "start_line": 483,
+      "end_line": 532,
+      "source_ids_cited": [
+       "SRC-058",
+       "SRC-107",
+       "SRC-312",
+       "SRC-313"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12214",
+       "set": "PS-M08-U1",
+       "position": 15,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-058",
+        "SRC-312"
+       ]
+      },
+      {
+       "item_id": "IT-12224",
+       "set": "PS-M08-U1",
+       "position": 25,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-312"
+       ]
+      },
+      {
+       "item_id": "IT-12229",
+       "set": "PS-M08-U1",
+       "position": 30,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-107"
+       ]
+      }
+     ],
+     "bridge_preview_in": "M09 BR-M09;M10 BR-M09 (reused)",
+     "source_ids": [
+      "SRC-058",
+      "SRC-107",
+      "SRC-312",
+      "SRC-313"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.4.09",
+     "microtopic": "Embeddings: word embeddings (Word2Vec, GloVe), contextual embeddings, sentence embeddings, dimensionality, cosine similarity",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.9 · S1.C.4.09 · Embeddings: word embeddings (Word2Vec, GloVe), contextual embeddings, sentence embeddings, dimensionality, cosine similarity · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.9",
+      "start_line": 533,
+      "end_line": 590,
+      "source_ids_cited": [
+       "SRC-124",
+       "SRC-125",
+       "SRC-128",
+       "SRC-314",
+       "SRC-315"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12206",
+       "set": "PS-M08-U1",
+       "position": 7,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-314"
+       ]
+      },
+      {
+       "item_id": "IT-12215",
+       "set": "PS-M08-U1",
+       "position": 16,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-128",
+        "SRC-127"
+       ]
+      },
+      {
+       "item_id": "IT-12225",
+       "set": "PS-M08-U1",
+       "position": 26,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-124"
+       ]
+      }
+     ],
+     "bridge_preview_in": "M09 BR-M09;M10 BR-M09 (reused)",
+     "source_ids": [
+      "SRC-124",
+      "SRC-125",
+      "SRC-127",
+      "SRC-128",
+      "SRC-314",
+      "SRC-315"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.4.10",
+     "microtopic": "Transfer learning; pre-training vs fine-tuning - overview",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.10 · S1.C.4.10 · Transfer learning; pre-training vs fine-tuning - overview · `IMPLIED` · P2 · max L4",
+      "lesson": "1.10",
+      "start_line": 591,
+      "end_line": 651,
+      "source_ids_cited": [
+       "SRC-107",
+       "SRC-117",
+       "SRC-127",
+       "SRC-316",
+       "SRC-317"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12216",
+       "set": "PS-M08-U1",
+       "position": 17,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-316"
+       ]
+      },
+      {
+       "item_id": "IT-12226",
+       "set": "PS-M08-U1",
+       "position": 27,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-316"
+       ]
+      },
+      {
+       "item_id": "IT-12230",
+       "set": "PS-M08-U1",
+       "position": 31,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-316"
+       ]
+      }
+     ],
+     "bridge_preview_in": "M09 BR-M09",
+     "source_ids": [
+      "SRC-107",
+      "SRC-117",
+      "SRC-127",
+      "SRC-316",
+      "SRC-317"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.4.11",
+     "microtopic": "LoRA/QLoRA, RLHF, quantization - named only in Manager syllabus",
+     "classification": "MANAGER_ADJACENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Manager syllabus · S1.C.4.11 · LoRA/QLoRA, RLHF and quantization** · `MANAGER_ADJACENT` · P4 · recognition only (max L2)",
+      "lesson": "optional box (Manager syllabus)",
+      "start_line": 641,
+      "end_line": 648,
+      "source_ids_cited": [
+       "SRC-117"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-117"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "Existing ACCESSED register entry (official advertisement); exam facts reused from the package, not re-fetched."
+  },
+  {
+   "source_id": "SRC-057",
+   "title": "Attention Is All You Need",
+   "publisher": "Vaswani et al. (arXiv 1706.03762)",
+   "url": "https://arxiv.org/abs/1706.03762",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.06",
+    "S1.C.4.07"
+   ],
+   "access_method_and_notes": "Existing register entry; cited for sections recorded in its register notes (3, 3.1, 3.2.2, 3.2.3, 3.5). The scaling factor (3.2.1) is mentioned as EXPLANATION with a FLAG; no item depends on it. Not re-fetched for M08 (fetch quota reached)."
+  },
+  {
+   "source_id": "SRC-058",
+   "title": "Tokenizers summary (Transformers docs)",
+   "publisher": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers/tokenizer_summary",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.08"
+   ],
+   "access_method_and_notes": "Existing register entry (subword tokenisation; BPE, WordPiece, SentencePiece); cited only for the principle that frequent words stay whole and rare words split. Not re-fetched for M08."
+  },
+  {
+   "source_id": "SRC-060",
+   "title": "Language Models are Few-Shot Learners (GPT-3)",
+   "publisher": "Brown et al. (arXiv 2005.14165)",
+   "url": "https://arxiv.org/abs/2005.14165",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.07"
+   ],
+   "access_method_and_notes": "Existing register entry; cited only for GPT-3 as an autoregressive language model."
+  },
+  {
+   "source_id": "SRC-107",
+   "title": "Glossary (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/about-claude/glossary",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.08",
+    "S1.C.4.10"
+   ],
+   "access_method_and_notes": "Existing register entry; cited for token definition and pre-training as next-word prediction."
+  },
+  {
+   "source_id": "SRC-117",
+   "title": "Optimizing LLMs for speed and memory (Transformers docs)",
+   "publisher": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers/llm_tutorial_optimization",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.10",
+    "S1.C.4.11"
+   ],
+   "access_method_and_notes": "Existing register entry; cited only in the optional Manager box (memory for float32/bf16 and quantization trade-off)."
+  },
+  {
+   "source_id": "SRC-123",
+   "title": "Neural network models (supervised), user guide section 1.17",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/neural_networks_supervised.html",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.01",
+    "S1.C.4.02",
+    "S1.C.4.03",
+    "S1.C.4.04"
+   ],
+   "access_method_and_notes": "Existing register entry; cited for MLP structure, coefs_/intercepts_, backpropagation with gradient descent, cross-entropy and softmax."
+  },
+  {
+   "source_id": "SRC-124",
+   "title": "Pairwise metrics, affinities and kernels, user guide section 8.8 (cosine similarity)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/metrics.html",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.09"
+   ],
+   "access_method_and_notes": "Existing register entry; cited for the cosine similarity formula."
+  },
+  {
+   "source_id": "SRC-125",
+   "title": "Embeddings (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/embeddings",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.09"
+   ],
+   "access_method_and_notes": "Existing register entry; cited only for the embedding definition."
+  },
+  {
+   "source_id": "SRC-127",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "publisher": "Devlin et al. (arXiv 1810.04805; NAACL 2019)",
+   "url": "https://arxiv.org/abs/1810.04805",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.07",
+    "S1.C.4.09",
+    "S1.C.4.10"
+   ],
+   "access_method_and_notes": "Existing register entry; cited for BERT as bidirectional encoder, pre-trained then fine-tuned with one output layer."
+  },
+  {
+   "source_id": "SRC-128",
+   "title": "Efficient Estimation of Word Representations in Vector Space (Word2Vec)",
+   "publisher": "Mikolov et al. (arXiv 1301.3781)",
+   "url": "https://arxiv.org/abs/1301.3781",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.09"
+   ],
+   "access_method_and_notes": "Existing register entry; cited for Word2Vec continuous word vectors."
+  },
+  {
+   "source_id": "SRC-303",
+   "title": "Linear regression: Hyperparameters (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.4.03"
+   ],
+   "access_method_and_notes": "M07 addition (merged into the register on 5 Dec): batch size, SGD, mini-batch, epochs."
+  },
+  {
+   "source_id": "SRC-312",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "publisher": "Sennrich, Haddow, Birch (arXiv 1508.07909)",
+   "url": "https://arxiv.org/abs/1508.07909",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.08"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: abstract page only (v2): translation as an open-vocabulary problem; encoding rare and unknown words as sequences of subword units; segmentation based on the byte pair encoding compression algorithm. The BPE merge procedure in the notes is labelled EXPLANATION."
+  },
+  {
+   "source_id": "SRC-313",
+   "title": "SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
+   "publisher": "Kudo and Richardson (arXiv 1808.06226)",
+   "url": "https://arxiv.org/abs/1808.06226",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.08"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: abstract page only: language-independent subword tokenizer and detokenizer; trains subword models directly from raw sentences (existing tools assume pre-tokenised words). BPE/unigram support not in the abstract and not cited."
+  },
+  {
+   "source_id": "SRC-314",
+   "title": "GloVe: Global Vectors for Word Representation (project page)",
+   "publisher": "Pennington, Socher, Manning (Stanford NLP Group)",
+   "url": "https://nlp.stanford.edu/projects/glove/",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.09"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: GloVe is an unsupervised learning algorithm for word vectors; trained on aggregated global word-word co-occurrence statistics; Euclidean distance or cosine similarity measures word similarity; linear substructures; released vectors in 50/100/200/300 dimensions (6B release; 2024 releases also listed)."
+  },
+  {
+   "source_id": "SRC-315",
+   "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+   "publisher": "Reimers and Gurevych (arXiv 1908.10084)",
+   "url": "https://arxiv.org/abs/1908.10084",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.09"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: abstract page only: BERT sentence-pair comparison needs both sentences fed together; 10,000 sentences need about 50 million inference computations (~65 hours); SBERT sentence embeddings compared with cosine similarity reduce this to about 5 seconds."
+  },
+  {
+   "source_id": "SRC-316",
+   "title": "Fine-Tuning (d2l.ai classic edition, section 13.2)",
+   "publisher": "Zhang, Lipton, Li, Smola (Dive into Deep Learning)",
+   "url": "https://classic.d2l.ai/chapter_computer-vision/fine-tuning.html",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.10"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: transfer learning definition (source to target dataset); four fine-tuning steps (pretrain source model, copy all layers except output layer, new randomly initialised output layer, train: output layer from scratch, others fine-tuned); small learning rate for pre-trained layers (output layer 10x in the example); freezing via not updating parameters (exercise)."
+  },
+  {
+   "source_id": "SRC-317",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5)",
+   "publisher": "Raffel, Shazeer, Roberts, Lee, Narang, Matena, Zhou, Li, Liu (arXiv 1910.10683)",
+   "url": "https://arxiv.org/abs/1910.10683",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.07",
+    "S1.C.4.10"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: abstract page only: transfer learning = model first pre-trained on a data-rich task before being fine-tuned on a downstream task; unified framework converting all text-based language problems into a text-to-text format."
+  },
+  {
+   "source_id": "SRC-318",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "publisher": "Kingma and Ba (arXiv 1412.6980)",
+   "url": "https://arxiv.org/abs/1412.6980",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.03"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: abstract page only (v5): first-order gradient-based optimisation of stochastic objectives; adaptive estimates of lower-order moments of the gradients; little memory; suited to large data/parameters; hyper-parameters intuitive and need little tuning. The plain-language description of moment estimates in the notes is EXPLANATION."
+  },
+  {
+   "source_id": "SRC-319",
+   "title": "torch.nn.LeakyReLU (PyTorch documentation, main branch)",
+   "publisher": "PyTorch Foundation",
+   "url": "https://docs.pytorch.org/docs/main/generated/torch.nn.LeakyReLU.html",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.02"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: LeakyReLU(x) = max(0, x) + negative_slope * min(0, x); default negative_slope 1e-2. Page version main (2.17.0a0); default is VERSIONED."
+  },
+  {
+   "source_id": "SRC-320",
+   "title": "Multilayer Perceptrons (d2l.ai classic edition, section 4.1)",
+   "publisher": "Zhang, Lipton, Li, Smola (Dive into Deep Learning)",
+   "url": "https://classic.d2l.ai/chapter_multilayer-perceptrons/mlp.html",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.01",
+    "S1.C.4.02"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: sections 4.1.1-4.1.2: without activations an MLP collapses to a linear (affine) model; ReLU = max(x, 0), well-behaved derivatives, mitigated vanishing gradients; sigmoid outputs (0, 1); tanh outputs (-1, 1), point-symmetric about the origin; MLPs are universal approximators but learning is the hard part."
+  },
+  {
+   "source_id": "SRC-321",
+   "title": "Numerical Stability and Initialization (d2l.ai, section 4.4)",
+   "publisher": "Zhang, Lipton, Li, Smola (Dive into Deep Learning)",
+   "url": "https://d2l.ai/chapter_multilayer-perceptrons/numerical-stability-and-init.html",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.02"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: 4.4 intro and 4.4.1: forward activations and backward gradients pass through a product over K layers; signals vanish or explode exponentially; sigmoid derivative at most 1/4 so each layer shrinks the gradient mean square by at least a factor of 16; He initialization default for ReLU networks. The page does not attribute vanishing to saturation in the passage read; the saturation explanation in the notes is EXPLANATION."
+  },
+  {
+   "source_id": "SRC-322",
+   "title": "Long Short-Term Memory (LSTM) (d2l.ai, section 10.1)",
+   "publisher": "Zhang, Lipton, Li, Smola (Dive into Deep Learning)",
+   "url": "https://d2l.ai/chapter_recurrent-modern/lstm.html",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: first 100,000 of 104,170 characters: plain RNN signal and gradient decay over tens of steps; gradients explode (clipping caps) or vanish; LSTM memory cell evolved by gating and addition; input gate (new content written), forget gate (near 1 preserves, near 0 flushes), output gate (what the network sees); computed one time step at a time, sequential training."
+  },
+  {
+   "source_id": "SRC-323",
+   "title": "Convolutional Neural Networks (CNNs), course notes, Spring 2026",
+   "publisher": "Cornell University CS 4782 Deep Learning (notes by J. Wu and H. Tang)",
+   "url": "https://courses.cis.cornell.edu/courses/cs4782/2026sp/notes/rawnotes/03_CNNs/03_CNNs.md.html",
+   "access_status": "ACCESSED_STUDY_M08",
+   "new_in_module": true,
+   "added_in": "M08 v1 (m08_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.4.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read (stored copy retrieved 2026-11-19 by the fetch tool): filters/kernels slide across input to produce feature maps; local connectivity; parameter sharing (same weights at every spatial position) so fewer weights; stride reduces output size; padding keeps size; pooling downsamples; max pooling selects the maximum in the window. Used because the CS231n page was not reachable in this pass."
+  }
+ ],
+ "counts": {
+  "microtopics": 11,
+  "lessons_with_heading": 10,
+  "optional_boxes": 1,
+  "items": 31,
+  "sources_cited": 24,
+  "new_sources": 12
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 31,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

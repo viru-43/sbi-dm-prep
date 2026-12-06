@@ -1,0 +1,2721 @@
+{
+ "dataset": "M10 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m10-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic/source/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-10148",
+   "microtopic_id": "S2.B.1.02",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "Which sequence shows the RAG steps in the correct order?",
+   "options": [
+    "Embed, generate, chunk, retrieve, augment the prompt, index",
+    "Chunk, embed, index, retrieve, augment the prompt, generate",
+    "Index, generate, augment the prompt, chunk, embed, retrieve",
+    "Retrieve, chunk, generate, embed, index, augment the prompt",
+    "Generate, retrieve, embed, chunk, index, augment the prompt"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Documents are chunked, embedded and indexed; at question time chunks are retrieved, added to the prompt and the model generates (SRC-188).",
+   "distractor_rationales": {
+    "3": "Retrieval needs an index built from chunks first.",
+    "0": "Generation comes last, after retrieval and augmentation.",
+    "4": "Generation cannot come before retrieval.",
+    "2": "Indexing needs embedded chunks first."
+   },
+   "reference_source_ids": [
+    "SRC-188"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Generate, retrieve, embed, chunk, index, augment the prompt",
+     "Retrieve, chunk, generate, embed, index, augment the prompt",
+     "Embed, generate, chunk, retrieve, augment the prompt, index",
+     "Chunk, embed, index, retrieve, augment the prompt, generate"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10148",
+    "shuffle_seed": "IT-10148-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-10148-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10149",
+   "microtopic_id": "S2.B.1.01",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "What does retrieval-augmented generation change in an LLM application?",
+   "options": [
+    "It replaces the language model with a search engine that returns whole documents",
+    "It raises the temperature so the model explores more possible answers before replying",
+    "It retrains the model on the documents each night so that new facts enter its weights",
+    "It adds retrieved passages to the prompt at answer time; the weights stay unchanged",
+    "It enlarges the context window of the model so that it can read longer questions"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "RAG combines the model's parametric memory (weights) with a non-parametric memory, a searchable index (SRC-059). Retrieved passages are placed in the prompt; nothing is retrained.",
+   "distractor_rationales": {
+    "2": "That is training or fine-tuning, which RAG avoids.",
+    "0": "A model still generates the answer; retrieval only supplies context.",
+    "1": "Temperature controls randomness, not knowledge.",
+    "4": "The window size is a model property; RAG fills it with relevant text."
+   },
+   "reference_source_ids": [
+    "SRC-059"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It adds retrieved passages to the prompt at answer time; the weights stay unchanged",
+     "It replaces the language model with a search engine that returns whole documents",
+     "It enlarges the context window of the model so that it can read longer questions",
+     "It retrains the model on the documents each night so that new facts enter its weights"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10149",
+    "shuffle_seed": "IT-10149-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10149-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10150",
+   "microtopic_id": "S2.B.1.02",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "A RAG prompt says: \"If the answer is not in the context, reply Not found in the provided documents.\" What is the main purpose of this instruction?",
+   "options": [
+    "To reduce the number of tokens the embedding model must process",
+    "To force the model to search the internet when the context is empty",
+    "To stop users from asking questions outside the banking domain",
+    "To make the retriever return more chunks on the next request",
+    "To let the model abstain rather than invent facts that are missing"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Answer-only-from-context plus an explicit \"not found\" path reduces unsupported (hallucinated) answers; it is one of the core augmentation instructions (Lesson 1.2; SRC-188 on adding retrieved chunks to the prompt).",
+   "distractor_rationales": {
+    "3": "The instruction does not change retrieval.",
+    "0": "Embedding happens before generation and is unaffected.",
+    "1": "No search tool is involved.",
+    "2": "It handles missing evidence, not topic restriction."
+   },
+   "reference_source_ids": [
+    "SRC-188"
+   ],
+   "four_option_variant": {
+    "options": [
+     "To reduce the number of tokens the embedding model must process",
+     "To force the model to search the internet when the context is empty",
+     "To let the model abstain rather than invent facts that are missing",
+     "To make the retriever return more chunks on the next request"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10150",
+    "shuffle_seed": "IT-10150-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-10150-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10151",
+   "microtopic_id": "S2.B.1.03",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "Which RAG step runs in the online query phase rather than in the offline indexing phase?",
+   "options": [
+    "Building the approximate nearest-neighbour index",
+    "Embedding the user's question with the embedding model",
+    "Parsing newly added PDF circulars into plain text",
+    "Embedding every document chunk and storing the vectors",
+    "Splitting long documents into chunks with overlap"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Parsing, chunking, embedding chunks and building the index happen offline (SRC-412). Only the question, which arrives at run time, is embedded online.",
+   "distractor_rationales": {
+    "2": "Parsing documents is indexing work.",
+    "4": "Chunking is done when documents are indexed.",
+    "3": "Chunk embeddings are computed in advance.",
+    "0": "The index is built before queries arrive."
+   },
+   "reference_source_ids": [
+    "SRC-412"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Embedding the user's question with the embedding model",
+     "Embedding every document chunk and storing the vectors",
+     "Parsing newly added PDF circulars into plain text",
+     "Building the approximate nearest-neighbour index"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10151",
+    "shuffle_seed": "IT-10151-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-10151-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10152",
+   "microtopic_id": "S2.B.1.04",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "In the naive, advanced and modular classification of RAG, what does \"advanced RAG\" add to naive RAG?",
+   "options": [
+    "Removal of the vector index so that the model answers from its own weights",
+    "A rule that every answer must be reviewed by a human before it is released",
+    "A larger language model, while the retrieval steps remain exactly the same as before",
+    "Fine-tuning of the model on the indexed documents in place of any retrieval",
+    "Steps around retrieval such as query rewriting, hybrid search and reranking"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The survey by Gao et al. names naive, advanced and modular RAG (SRC-198). Advanced RAG keeps the pipeline but adds pre-retrieval (rewriting), retrieval (hybrid) and post-retrieval (reranking) improvements.",
+   "distractor_rationales": {
+    "2": "Model size is not what defines the paradigm.",
+    "3": "Advanced RAG still retrieves.",
+    "0": "That would not be RAG at all.",
+    "1": "Human review is a governance control, not the RAG paradigm."
+   },
+   "reference_source_ids": [
+    "SRC-198"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Fine-tuning of the model on the indexed documents in place of any retrieval",
+     "Removal of the vector index so that the model answers from its own weights",
+     "Steps around retrieval such as query rewriting, hybrid search and reranking",
+     "A larger language model, while the retrieval steps remain exactly the same as before"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10152",
+    "shuffle_seed": "IT-10152-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-10152-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10153",
+   "microtopic_id": "S2.B.1.01",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "A bank wants a staff assistant that answers from about 40,000 pages of circulars, updated every week, and shows the circular behind each answer. Which approach fits best?",
+   "options": [
+    "RAG over an index of the circulars, refreshed whenever they change",
+    "Pasting all 40,000 pages into the prompt of every single request",
+    "Relying on the base model, which already knows the bank's internal circulars",
+    "Fine-tuning the model on all the circulars once and repeating it every year",
+    "Training a new language model from scratch on the circulars alone"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The corpus is large, changes often and answers need sources: these are the cases RAG is built for (SRC-188, SRC-412). Re-indexing changed circulars keeps answers current without retraining.",
+   "distractor_rationales": {
+    "3": "Fine-tuning is poor at adding changing facts (SRC-417) and gives no citations.",
+    "1": "Far beyond a context window, and costly on every request.",
+    "2": "Internal circulars are not in a public model's training data.",
+    "4": "Enormous cost and still no freshness or citations."
+   },
+   "reference_source_ids": [
+    "SRC-188",
+    "SRC-412",
+    "SRC-417"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Pasting all 40,000 pages into the prompt of every single request",
+     "Fine-tuning the model on all the circulars once and repeating it every year",
+     "RAG over an index of the circulars, refreshed whenever they change",
+     "Relying on the base model, which already knows the bank's internal circulars"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10153",
+    "shuffle_seed": "IT-10153-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 6,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10153-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10154",
+   "microtopic_id": "S2.B.1.01",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "A help tool must answer questions about one 30-page product brochure that changes twice a year. The whole brochure fits comfortably in the model's context window. What is the simplest suitable design?",
+   "options": [
+    "Build a full RAG pipeline with chunking, a vector index and a reranker",
+    "Ask users to paste the relevant page of the brochure into each question",
+    "Use an autonomous agent that searches the internet for the brochure",
+    "Put the full brochure in the prompt and update it whenever it changes",
+    "Fine-tune the model on the brochure and retrain it after each revision"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "When the knowledge base is small enough for the window, including it in the prompt is the simplest option; RAG becomes necessary as the knowledge base grows (SRC-188).",
+   "distractor_rationales": {
+    "0": "Works, but adds parts that a small, stable corpus does not need.",
+    "4": "Retraining for twice-yearly edits is costly and unnecessary.",
+    "2": "Adds risk and cost; the document is already available.",
+    "1": "Pushes the work onto users and fails when they pick the wrong page."
+   },
+   "reference_source_ids": [
+    "SRC-188"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Put the full brochure in the prompt and update it whenever it changes",
+     "Build a full RAG pipeline with chunking, a vector index and a reranker",
+     "Use an autonomous agent that searches the internet for the brochure",
+     "Fine-tune the model on the brochure and retrain it after each revision"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10154",
+    "shuffle_seed": "IT-10154-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 7,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10154-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10155",
+   "microtopic_id": "S2.B.1.02",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "The circular that answers a question is in the index, but it never appears among the chunks passed to the model, so the answer is \"not found\". In which part of the pipeline does the failure lie?",
+   "options": [
+    "Ingestion: the circular was never parsed into the index at all",
+    "Citation: the model forgot to add a reference to the source circular",
+    "Generation: the model ignored a chunk that was in its prompt context",
+    "Augmentation: the prompt template placed the chunks in the wrong order",
+    "Retrieval: the circular never reaches the top-k results for the query"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The document is indexed (so ingestion worked) but not retrieved, so the chunk never reached the prompt: a retrieval failure (embed, search, top-k). Generation and citation come later (Lesson 1.2; SRC-188).",
+   "distractor_rationales": {
+    "2": "The chunk was never in the prompt, so the model could not ignore it.",
+    "1": "Citation cannot fix missing evidence.",
+    "0": "The stem says the circular is in the index.",
+    "3": "Order matters little when the chunk is absent."
+   },
+   "reference_source_ids": [
+    "SRC-188"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Generation: the model ignored a chunk that was in its prompt context",
+     "Retrieval: the circular never reaches the top-k results for the query",
+     "Citation: the model forgot to add a reference to the source circular",
+     "Augmentation: the prompt template placed the chunks in the wrong order"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10155",
+    "shuffle_seed": "IT-10155-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 8,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-10155-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10156",
+   "microtopic_id": "S2.B.1.04",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "A loan assistant lets the model decide which index to search first, read the results, and search again with a new query when a required figure is still missing. Which RAG variant is this?",
+   "options": [
+    "Fine-tuned RAG, because the model learned the loan rules in training",
+    "Agentic RAG, where the model controls when and what to retrieve",
+    "Long-context prompting, because all loan documents are in the prompt",
+    "GraphRAG, because it builds community summaries of the documents",
+    "Naive RAG, because it uses a single vector search per question"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "When retrieval becomes a tool that the model calls in a loop, deciding whether, what and how often to retrieve, the design is agentic RAG; Azure AI Search, for example, describes agentic retrieval that generates multiple subqueries (SRC-412).",
+   "distractor_rationales": {
+    "4": "Naive RAG retrieves once with a fixed query.",
+    "2": "Nothing is pasted wholesale; the model searches.",
+    "0": "No training step is described.",
+    "3": "No knowledge graph or community summaries are described."
+   },
+   "reference_source_ids": [
+    "SRC-412"
+   ],
+   "four_option_variant": {
+    "options": [
+     "GraphRAG, because it builds community summaries of the documents",
+     "Fine-tuned RAG, because the model learned the loan rules in training",
+     "Agentic RAG, where the model controls when and what to retrieve",
+     "Naive RAG, because it uses a single vector search per question"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10156",
+    "shuffle_seed": "IT-10156-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 9,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-10156-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10157",
+   "microtopic_id": "S2.B.1.01",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "A bank already runs RAG over its policies. Answers are factually right, but they do not follow the bank's fixed complaint-reply structure and tone. Which change addresses this need most directly?",
+   "options": [
+    "Re-embed the whole corpus with a larger embedding model to improve retrieval",
+    "Add more policy documents to the index so that more passages are retrieved per question",
+    "Switch from vector search to keyword search so that exact policy words are matched",
+    "Change behaviour through instructions or fine-tuning; the gap is style, not facts",
+    "Raise top-k from 5 to 50 so that the model sees every policy on each question"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "RAG supplies facts through the prompt; fine-tuning and instructions change behaviour such as format and tone. The facts are already right, so retrieval changes do not help (SRC-417 on fine-tuning being weak for new facts, which is not the need here).",
+   "distractor_rationales": {
+    "1": "More documents add facts, not a reply structure.",
+    "4": "More chunks add noise and cost; format is unaffected.",
+    "0": "Retrieval quality is not the problem.",
+    "2": "Retrieval method does not control the reply style."
+   },
+   "reference_source_ids": [
+    "SRC-417"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Re-embed the whole corpus with a larger embedding model to improve retrieval",
+     "Switch from vector search to keyword search so that exact policy words are matched",
+     "Add more policy documents to the index so that more passages are retrieved per question",
+     "Change behaviour through instructions or fine-tuning; the gap is style, not facts"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10157",
+    "shuffle_seed": "IT-10157-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 10,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10157-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10158",
+   "microtopic_id": "S2.B.1.03",
+   "bullet_id": "S2.B.1",
+   "section_id": "S2",
+   "stem": "Answers from a RAG system are slow. A developer proposes re-embedding all 2 million stored chunks for every question \"so the vectors are always fresh\". The documents change only weekly. What is the best assessment?",
+   "options": [
+    "Reject it, because embeddings can only be computed once and never refreshed",
+    "Accept it: re-embedding per question is the standard way to keep answers fresh",
+    "Reject it: it moves offline work into every single query, with no real gain",
+    "Accept it, but only for questions that mention a date or a recent event",
+    "Accept it, as long as the embedding model is switched to a smaller one"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Chunk vectors change only when documents change, so they are computed offline and refreshed on document updates (SRC-412). Re-embedding per question multiplies latency without changing any vector.",
+   "distractor_rationales": {
+    "1": "Freshness comes from re-indexing changed documents, not per-query embedding.",
+    "3": "Still re-embeds unchanged chunks on the online path.",
+    "0": "Embeddings can be recomputed when documents change.",
+    "4": "A smaller model still repeats unnecessary work per query and breaks consistency with stored vectors."
+   },
+   "reference_source_ids": [
+    "SRC-412"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Reject it, because embeddings can only be computed once and never refreshed",
+     "Accept it, but only for questions that mention a date or a recent event",
+     "Accept it: re-embedding per question is the standard way to keep answers fresh",
+     "Reject it: it moves offline work into every single query, with no real gain"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10158",
+    "shuffle_seed": "IT-10158-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U1",
+   "set_position": 11,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-10158-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10159",
+   "microtopic_id": "S2.B.2.01",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "During ingestion, when is optical character recognition (OCR) needed?",
+   "options": [
+    "For every PDF, because PDF text cannot be read directly",
+    "When a PDF is a scanned image with no embedded text layer",
+    "For HTML pages, to remove menus and navigation links",
+    "For Word files, to convert tracked changes into text",
+    "Only after chunking, to check each chunk for typing errors"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "OCR converts images of text into text. Unstructured, for example, applies OCR \"only if the text is not already available in the PDF document\" (SRC-414).",
+   "distractor_rationales": {
+    "0": "Digital PDFs have a text layer that can be extracted without OCR.",
+    "2": "HTML cleaning is parsing, not OCR.",
+    "3": "Word files contain text already.",
+    "4": "OCR is part of ingestion, before chunking."
+   },
+   "reference_source_ids": [
+    "SRC-414"
+   ],
+   "four_option_variant": {
+    "options": [
+     "For every PDF, because PDF text cannot be read directly",
+     "When a PDF is a scanned image with no embedded text layer",
+     "For HTML pages, to remove menus and navigation links",
+     "Only after chunking, to check each chunk for typing errors"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10159",
+    "shuffle_seed": "IT-10159-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10159-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10160",
+   "microtopic_id": "S2.B.2.07",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "In HyDE (Hypothetical Document Embeddings), what is embedded and used for the vector search?",
+   "options": [
+    "A hypothetical answer document written by an LLM for the query",
+    "The reranker's relevance scores for the top candidates",
+    "Every document in the corpus, embedded again per query",
+    "The final answer after it has been shown to the user",
+    "The list of keywords extracted from the original query"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "HyDE asks an instruction-following model to write a hypothetical document for the query, embeds it, and retrieves real documents near that vector (SRC-199).",
+   "distractor_rationales": {
+    "4": "Keywords are not the HyDE input.",
+    "3": "Retrieval happens before any answer is shown.",
+    "2": "Corpus vectors are computed offline.",
+    "1": "Scores are not embedded."
+   },
+   "reference_source_ids": [
+    "SRC-199"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The final answer after it has been shown to the user",
+     "The list of keywords extracted from the original query",
+     "Every document in the corpus, embedded again per query",
+     "A hypothetical answer document written by an LLM for the query"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10160",
+    "shuffle_seed": "IT-10160-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.7",
+   "shuffle_seed_5opt": "IT-10160-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10161",
+   "microtopic_id": "S2.B.2.01",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "Why should ingestion capture metadata such as circular number, effective date, page number and department for each chunk?",
+   "options": [
+    "To replace the chunk text, so that only metadata is sent to the model",
+    "Because the language model cannot generate text without page numbers",
+    "To support filtering, citations and freshness checks further on",
+    "To make each chunk's embedding vector longer and therefore more accurate",
+    "Because metadata removes the need for chunking long documents"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Metadata drives metadata filters (SRC-186), lets answers cite a specific location, and supports keeping only current versions (Lesson 2.1). It does not change the embedding length.",
+   "distractor_rationales": {
+    "3": "Vector length is fixed by the embedding model.",
+    "1": "Generation does not require page numbers.",
+    "0": "The model still needs the chunk text to answer.",
+    "4": "Long documents still need splitting."
+   },
+   "reference_source_ids": [
+    "SRC-186",
+    "SRC-414"
+   ],
+   "four_option_variant": {
+    "options": [
+     "To replace the chunk text, so that only metadata is sent to the model",
+     "To make each chunk's embedding vector longer and therefore more accurate",
+     "To support filtering, citations and freshness checks further on",
+     "Because the language model cannot generate text without page numbers"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10161",
+    "shuffle_seed": "IT-10161-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10161-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10162",
+   "microtopic_id": "S2.B.2.02",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "What is the main purpose of overlap between neighbouring chunks?",
+   "options": [
+    "It reduces the total number of chunks that must be embedded",
+    "It guarantees that every chunk has exactly the same token count",
+    "A sentence near a boundary appears whole in at least one chunk",
+    "It lets the retriever skip chunks that share text with others",
+    "It removes the need to choose a chunk size for each document"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Overlap repeats some text across boundaries so that facts cut at a boundary survive intact in one chunk; Microsoft's guidance gives example overlaps of 10-15% and 25% (SRC-411). The cost is more chunks.",
+   "distractor_rationales": {
+    "0": "Overlap increases the number of chunks.",
+    "1": "Overlap does not set chunk length.",
+    "4": "Chunk size still has to be chosen.",
+    "3": "Retrievers do not skip overlapping chunks."
+   },
+   "reference_source_ids": [
+    "SRC-411"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It removes the need to choose a chunk size for each document",
+     "A sentence near a boundary appears whole in at least one chunk",
+     "It guarantees that every chunk has exactly the same token count",
+     "It reduces the total number of chunks that must be embedded"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10162",
+    "shuffle_seed": "IT-10162-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-10162-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10163",
+   "microtopic_id": "S2.B.2.03",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "Which rule must a RAG system follow when embedding the user's query?",
+   "options": [
+    "Use the chat model's output tokens as the query vector for the search",
+    "Use random vectors of the same length to protect the privacy of the query",
+    "Use the same embedding model that produced the stored document vectors",
+    "Use the largest embedding model available, whatever embedded the documents",
+    "Use a different model from the documents so that the vectors stay diverse"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Each embedding model defines its own vector space; distances are only meaningful within one space. Anthropic's Voyage example embeds documents and queries with the same model (SRC-189).",
+   "distractor_rationales": {
+    "3": "A different model, even a better one, gives incomparable vectors.",
+    "0": "Output tokens are not an embedding.",
+    "4": "Mixing models breaks similarity.",
+    "1": "Random vectors carry no meaning."
+   },
+   "reference_source_ids": [
+    "SRC-189",
+    "SRC-125"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Use a different model from the documents so that the vectors stay diverse",
+     "Use the same embedding model that produced the stored document vectors",
+     "Use the chat model's output tokens as the query vector for the search",
+     "Use the largest embedding model available, whatever embedded the documents"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10163",
+    "shuffle_seed": "IT-10163-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-10163-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10164",
+   "microtopic_id": "S2.B.2.05",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "Staff often search for exact identifiers such as \"RBI/2026-27/41\" or an IFSC code. Why does adding BM25 keyword search help?",
+   "options": [
+    "BM25 reranks chunks by reading the query and chunk together",
+    "BM25 matches exact terms, which dense embeddings can miss",
+    "BM25 converts identifiers into vectors with more dimensions",
+    "BM25 needs no index, so it searches the documents directly",
+    "BM25 understands synonyms better than any embedding model"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Embeddings capture meaning but \"can miss crucial exact matches\"; BM25 uses lexical matching and is effective for unique identifiers (SRC-188; BM25 weighting in SRC-192).",
+   "distractor_rationales": {
+    "4": "Synonyms are a strength of dense retrieval, not BM25.",
+    "3": "BM25 uses an inverted index.",
+    "2": "BM25 is sparse, not dense.",
+    "0": "That describes a cross-encoder."
+   },
+   "reference_source_ids": [
+    "SRC-188",
+    "SRC-192"
+   ],
+   "four_option_variant": {
+    "options": [
+     "BM25 matches exact terms, which dense embeddings can miss",
+     "BM25 needs no index, so it searches the documents directly",
+     "BM25 understands synonyms better than any embedding model",
+     "BM25 converts identifiers into vectors with more dimensions"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10164",
+    "shuffle_seed": "IT-10164-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-10164-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10165",
+   "microtopic_id": "S2.B.2.06",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "How does a cross-encoder reranker differ from the bi-encoder used for first-stage retrieval?",
+   "options": [
+    "It embeds documents in advance so that search over millions is fast",
+    "It reads the query and a candidate together and scores the pair",
+    "It generates a hypothetical answer and searches with its embedding",
+    "It matches exact keywords only, using term frequency and length",
+    "It splits documents into chunks before they are stored in the index"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A bi-encoder embeds queries and documents independently (pre-computable); a cross-encoder passes the query and document together through the transformer and is more accurate but slower (SRC-193).",
+   "distractor_rationales": {
+    "0": "That describes the bi-encoder.",
+    "3": "That describes BM25.",
+    "2": "That describes HyDE.",
+    "4": "That is chunking."
+   },
+   "reference_source_ids": [
+    "SRC-193"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It generates a hypothetical answer and searches with its embedding",
+     "It embeds documents in advance so that search over millions is fast",
+     "It matches exact keywords only, using term frequency and length",
+     "It reads the query and a candidate together and scores the pair"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10165",
+    "shuffle_seed": "IT-10165-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-10165-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10166",
+   "microtopic_id": "S2.B.2.08",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "What does nDCG@k take into account that precision@k does not?",
+   "options": [
+    "Graded relevance and position, scaled so a perfect ranking scores 1",
+    "The number of relevant documents in the whole index that were never retrieved at all",
+    "The share of answer claims that are supported by the retrieved context passages",
+    "Only whether at least one relevant result appears anywhere among the first k results",
+    "The time taken by the search engine to return the first k results for the query"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "DCG uses both rank and rating, and the normalised version divides by the ideal DCG so a perfect ranking is 1 (SRC-418, SRC-191). Precision@k only counts relevant results in the top k.",
+   "distractor_rationales": {
+    "3": "That is closer to a hit rate.",
+    "1": "That relates to recall.",
+    "4": "Latency is not a ranking metric.",
+    "2": "That is faithfulness, a generation measure."
+   },
+   "reference_source_ids": [
+    "SRC-418",
+    "SRC-191"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Graded relevance and position, scaled so a perfect ranking scores 1",
+     "The time taken by the search engine to return the first k results for the query",
+     "Only whether at least one relevant result appears anywhere among the first k results",
+     "The number of relevant documents in the whole index that were never retrieved at all"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10166",
+    "shuffle_seed": "IT-10166-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.8",
+   "shuffle_seed_5opt": "IT-10166-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10167",
+   "microtopic_id": "S2.B.2.04",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "A vector search uses Euclidean (L2) distance. Three chunks are at distances 0.35, 0.12 and 0.64 from the query. Which chunk is the top-1 result?",
+   "options": [
+    "The chunk at 0.12",
+    "All three tie at top-1",
+    "The chunk at 0.35",
+    "It cannot be decided",
+    "The chunk at 0.64"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "L2 is a distance: smaller means closer. 0.12 is the nearest (Lesson 2.4; pgvector lists L2 distance as one of its operators, SRC-182).",
+   "distractor_rationales": {
+    "4": "Largest distance means least similar.",
+    "2": "Middle distance.",
+    "1": "The distances differ.",
+    "3": "Distance alone decides the ranking."
+   },
+   "reference_source_ids": [
+    "SRC-182"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The chunk at 0.12",
+     "The chunk at 0.64",
+     "The chunk at 0.35",
+     "It cannot be decided"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10167",
+    "shuffle_seed": "IT-10167-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10167-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10168",
+   "microtopic_id": "S2.B.2.07",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "After asking about fixed-deposit rates, a customer types \"What about for seniors?\". Which query transformation helps retrieval most?",
+   "options": [
+    "Lower top-k so that fewer chunks are retrieved",
+    "Embed it exactly as typed, since shorter queries retrieve better",
+    "Apply MMR so that the results become more diverse",
+    "Rewrite it as \"fixed deposit interest rates for senior citizens\"",
+    "Expand it with the word \"seniors\" repeated several times"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Query rewriting turns a follow-up that depends on the conversation into a self-contained search query (Lesson 2.7). Azure AI Search's agentic mode similarly rewrites questions into targeted subqueries (SRC-412).",
+   "distractor_rationales": {
+    "1": "The bare follow-up lacks the topic.",
+    "4": "Repetition adds no missing context.",
+    "2": "Diversity does not supply the topic.",
+    "0": "Fewer results do not fix a vague query."
+   },
+   "reference_source_ids": [
+    "SRC-412"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Expand it with the word \"seniors\" repeated several times",
+     "Embed it exactly as typed, since shorter queries retrieve better",
+     "Apply MMR so that the results become more diverse",
+     "Rewrite it as \"fixed deposit interest rates for senior citizens\""
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10168",
+    "shuffle_seed": "IT-10168-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 10,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.7",
+   "shuffle_seed_5opt": "IT-10168-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10169",
+   "microtopic_id": "S2.B.2.01",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "A fee schedule table is ingested as one flat line of text: \"Service Charge Metro Rural NEFT 2 1 RTGS 25 20\". What is the main risk for retrieval and answering?",
+   "options": [
+    "The model will refuse to read any text that contains numbers",
+    "The table will be embedded with more dimensions than plain text",
+    "The chunk will automatically be removed from the vector index",
+    "The link between each number and its row and column is lost",
+    "OCR will be needed later because the table has become an image"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Flattening loses table structure, so the model may pair the wrong number with the wrong service or area. Keeping tables as structured elements, for example HTML in Unstructured's table metadata, preserves it (SRC-414).",
+   "distractor_rationales": {
+    "1": "Dimensions are fixed by the embedding model.",
+    "4": "It is already text, not an image.",
+    "0": "Models read numbers in text.",
+    "2": "Nothing removes it automatically."
+   },
+   "reference_source_ids": [
+    "SRC-414"
+   ],
+   "four_option_variant": {
+    "options": [
+     "OCR will be needed later because the table has become an image",
+     "The link between each number and its row and column is lost",
+     "The model will refuse to read any text that contains numbers",
+     "The table will be embedded with more dimensions than plain text"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10169",
+    "shuffle_seed": "IT-10169-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 11,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10169-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10170",
+   "microtopic_id": "S2.B.2.02",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "A team makes each chunk a whole 40-page chapter so that \"no context is lost\". What problem is this most likely to cause?",
+   "options": [
+    "Chunks become too short to carry meaning, so retrieval returns isolated sentence fragments",
+    "The model can no longer cite sources, because chapters have no page numbers",
+    "Each vector blurs many topics, and retrieved chunks fill the prompt with irrelevant text",
+    "The embedding model returns vectors of different lengths for each of the chapters",
+    "Overlap between chapters becomes impossible, so the index can no longer be built"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Very large chunks average many topics into one vector and waste tokens; inputs may also exceed embedding limits. Chunking exists partly because content is \"poorly represented as a single vector\" (SRC-411).",
+   "distractor_rationales": {
+    "0": "That is the small-chunk problem, the opposite case.",
+    "3": "One model always gives the same vector length.",
+    "4": "Overlap is optional and does not block indexing.",
+    "1": "Page metadata can still be stored."
+   },
+   "reference_source_ids": [
+    "SRC-411"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Chunks become too short to carry meaning, so retrieval returns isolated sentence fragments",
+     "Each vector blurs many topics, and retrieved chunks fill the prompt with irrelevant text",
+     "The embedding model returns vectors of different lengths for each of the chapters",
+     "Overlap between chapters becomes impossible, so the index can no longer be built"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10170",
+    "shuffle_seed": "IT-10170-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 12,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-10170-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10171",
+   "microtopic_id": "S2.B.2.04",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "A RAG index holds 50 million chunks and must answer within a second. What is the usual trade-off when an approximate nearest-neighbour (ANN) index replaces exact k-NN search?",
+   "options": [
+    "Exact keyword matching, at the cost of losing semantic similarity",
+    "Perfect recall, at the cost of much slower search on every query",
+    "Stronger security, at the cost of exposing chunk text to every user",
+    "Much faster search, but some true nearest neighbours may be missed",
+    "Smaller vectors, at the cost of having to retrain the embedding model"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Exact search compares the query with every vector; ANN indexes such as HNSW or IVF search a subset, trading some recall for speed (SRC-182, SRC-184).",
+   "distractor_rationales": {
+    "1": "That describes exact search.",
+    "0": "ANN is still vector (semantic) search.",
+    "4": "ANN does not change the embedding model.",
+    "2": "Security is unrelated to the index type."
+   },
+   "reference_source_ids": [
+    "SRC-182",
+    "SRC-184"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Exact keyword matching, at the cost of losing semantic similarity",
+     "Much faster search, but some true nearest neighbours may be missed",
+     "Smaller vectors, at the cost of having to retrain the embedding model",
+     "Perfect recall, at the cost of much slower search on every query"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10171",
+    "shuffle_seed": "IT-10171-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 13,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10171-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10172",
+   "microtopic_id": "S2.B.2.03",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "Two embeddings are normalised to length 1: a = (0.28, 0.96) and b = (0.6, 0.8). What is their cosine similarity?",
+   "options": [
+    "0.880",
+    "0.168",
+    "0.768",
+    "1.000",
+    "0.936"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "For unit vectors, cosine similarity equals the dot product (SRC-124; SRC-189): 0.28 × 0.6 + 0.96 × 0.8 = 0.168 + 0.768 = 0.936.",
+   "distractor_rationales": {
+    "0": "Arithmetic slip in the sum.",
+    "3": "Only identical directions give 1.",
+    "2": "Only the second product.",
+    "1": "Only the first product."
+   },
+   "reference_source_ids": [
+    "SRC-124",
+    "SRC-189"
+   ],
+   "four_option_variant": {
+    "options": [
+     "0.168",
+     "0.936",
+     "0.880",
+     "0.768"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10172",
+    "shuffle_seed": "IT-10172-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 14,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-10172-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10173",
+   "microtopic_id": "S2.B.2.05",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "Hybrid search fuses two ranked lists with reciprocal rank fusion, score = sum of 1/(60 + rank). Chunk X is rank 1 in the keyword list only. Chunk Y is rank 2 in both lists. Chunk Z is rank 3 in the vector list only. Which chunk ranks first after fusion?",
+   "options": [
+    "Y",
+    "X and Y tie for first place",
+    "X and Z tie for first place",
+    "Z",
+    "X"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Y = 2/62 ≈ 0.0323; X = 1/61 ≈ 0.0164; Z = 1/63 ≈ 0.0159. Appearing in both lists wins (RRF formula and default constant 60, SRC-415).",
+   "distractor_rationales": {
+    "4": "Rank 1 in one list scores only about half of Y.",
+    "3": "Lowest score.",
+    "1": "Y scores almost twice X.",
+    "2": "X and Z differ slightly, and both are below Y."
+   },
+   "reference_source_ids": [
+    "SRC-415",
+    "SRC-188"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Z",
+     "X",
+     "Y",
+     "X and Y tie for first place"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10173",
+    "shuffle_seed": "IT-10173-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 15,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-10173-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10174",
+   "microtopic_id": "S2.B.2.08",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "For one query the index holds 6 relevant chunks. The top 5 results are, in order: not relevant, relevant, relevant, not relevant, relevant. What are precision@5 and recall@5?",
+   "options": [
+    "0.6 and 0.6",
+    "0.5 and 0.6",
+    "0.6 and 0.5",
+    "0.4 and 0.5",
+    "0.5 and 0.5"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "3 relevant in the top 5: precision@5 = 3/5 = 0.6; recall@5 = 3/6 = 0.5 (definitions, SRC-418).",
+   "distractor_rationales": {
+    "1": "Precision and recall swapped.",
+    "0": "Recall divides by all 6 relevant chunks.",
+    "4": "Precision divides by k = 5.",
+    "3": "Counts the non-relevant results instead."
+   },
+   "reference_source_ids": [
+    "SRC-418"
+   ],
+   "four_option_variant": {
+    "options": [
+     "0.5 and 0.6",
+     "0.6 and 0.6",
+     "0.5 and 0.5",
+     "0.6 and 0.5"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10174",
+    "shuffle_seed": "IT-10174-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 16,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.8",
+   "shuffle_seed_5opt": "IT-10174-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10175",
+   "microtopic_id": "S2.B.2.08",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "Over three test queries, the first relevant result appears at rank 2, rank 1, and not at all in the returned list. What is the mean reciprocal rank (MRR)?",
+   "options": [
+    "0.50",
+    "1.50",
+    "0.75",
+    "0.67",
+    "0.33"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Reciprocal ranks are 1/2, 1/1 and 0; mean = 1.5 / 3 = 0.50 (SRC-418).",
+   "distractor_rationales": {
+    "2": "Averages over two queries only, ignoring the miss.",
+    "1": "The sum, not the mean.",
+    "4": "Counts only the query at rank 1.",
+    "3": "Treats the miss as rank 2."
+   },
+   "reference_source_ids": [
+    "SRC-418"
+   ],
+   "four_option_variant": {
+    "options": [
+     "0.33",
+     "0.67",
+     "0.50",
+     "0.75"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10175",
+    "shuffle_seed": "IT-10175-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 17,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.8",
+   "shuffle_seed_5opt": "IT-10175-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10176",
+   "microtopic_id": "S2.B.2.05",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "A staff assistant keeps returning paragraphs from withdrawn circulars alongside current ones. Each chunk carries a status field in its metadata. Which retrieval change fixes this most directly?",
+   "options": [
+    "Use a larger embedding model so that withdrawn text gets lower scores",
+    "Apply a metadata filter such as status = current to every search",
+    "Switch to a cross-encoder so that withdrawn chunks are never retrieved",
+    "Increase the chunk overlap from 10% to 25% in the ingestion step",
+    "Add the word \"current\" to every user question before it is embedded"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Vector databases combine metadata conditions with similarity search (Qdrant must/must_not clauses, SRC-186; pre- vs post-filtering, SRC-187). A status filter excludes withdrawn documents regardless of similarity.",
+   "distractor_rationales": {
+    "3": "Overlap affects boundaries, not document status.",
+    "0": "Similarity does not encode whether a circular is withdrawn.",
+    "2": "Rerankers score relevance, not status.",
+    "4": "One word in the query does not exclude documents."
+   },
+   "reference_source_ids": [
+    "SRC-186",
+    "SRC-187"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Apply a metadata filter such as status = current to every search",
+     "Switch to a cross-encoder so that withdrawn chunks are never retrieved",
+     "Increase the chunk overlap from 10% to 25% in the ingestion step",
+     "Add the word \"current\" to every user question before it is embedded"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10176",
+    "shuffle_seed": "IT-10176-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 18,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-10176-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10177",
+   "microtopic_id": "S2.B.2.04",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "A policy assistant retrieves only the top 3 chunks. Testing shows the needed chunk is often ranked 10th to 40th. Prompts must stay small. Which change fits best?",
+   "options": [
+    "Switch from ANN to exact search, which always ranks the needed chunk first",
+    "Shorten each user question so that its embedding matches more chunks",
+    "Put all 50 retrieved chunks straight into the prompt for every question",
+    "Lower top-k to 1 so that only the most similar chunk ever reaches the model",
+    "Retrieve a larger top-k, such as 50, then rerank and keep the best 5"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A larger first-stage k raises recall; a reranker then keeps a few strong chunks so the prompt stays small. Anthropic's experiments retrieved 150 and kept 20 after reranking (SRC-188).",
+   "distractor_rationales": {
+    "2": "Recall rises but the prompt becomes large and noisy.",
+    "3": "Recall falls further.",
+    "0": "Exact search finds the true nearest vectors, but the needed chunk may still not be the nearest.",
+    "1": "Shorter questions usually lose information."
+   },
+   "reference_source_ids": [
+    "SRC-188"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Put all 50 retrieved chunks straight into the prompt for every question",
+     "Retrieve a larger top-k, such as 50, then rerank and keep the best 5",
+     "Switch from ANN to exact search, which always ranks the needed chunk first",
+     "Lower top-k to 1 so that only the most similar chunk ever reaches the model"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10177",
+    "shuffle_seed": "IT-10177-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 19,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10177-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10178",
+   "microtopic_id": "S2.B.2.02",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "A loan policy is split into fixed 100-token chunks with no overlap. The clause \"Maximum tenure 30 years, subject to age not exceeding 70 at maturity\" is split after \"30 years,\". Questions about the age condition get wrong answers. Which fix addresses the cause?",
+   "options": [
+    "Raise the temperature of the model so it infers the missing part of the clause",
+    "Remove the metadata from each chunk so that more text fits into the vector",
+    "Split by clause or section, or add overlap, so that each clause stays whole",
+    "Switch from cosine similarity to Euclidean distance for the vector search",
+    "Reduce the chunk size to 50 tokens so that more chunks are retrieved per query"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The cause is a chunk boundary cutting a clause. Structure-aware chunking (split on sentence or section boundaries) or overlap keeps it together (SRC-411; SRC-188 on boundaries and overlap affecting retrieval).",
+   "distractor_rationales": {
+    "0": "Temperature cannot restore text that is not in the context.",
+    "3": "The metric does not join split text.",
+    "4": "Smaller chunks cut clauses more often.",
+    "1": "Metadata is not the cause."
+   },
+   "reference_source_ids": [
+    "SRC-411",
+    "SRC-188"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Remove the metadata from each chunk so that more text fits into the vector",
+     "Raise the temperature of the model so it infers the missing part of the clause",
+     "Switch from cosine similarity to Euclidean distance for the vector search",
+     "Split by clause or section, or add overlap, so that each clause stays whole"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10178",
+    "shuffle_seed": "IT-10178-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 20,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-10178-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10179",
+   "microtopic_id": "S2.B.2.03",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "A team switches its query embedding to a newer model but keeps 5 lakh document chunks that were embedded with the old model. Retrieval quality collapses. What should they do?",
+   "options": [
+    "Increase top-k so that the correct chunks appear somewhere in the longer result list",
+    "Add a reranker, which will correct for the mismatch between the two embedding models",
+    "Lower the temperature of the generator so that answers become more deterministic",
+    "Switch the similarity measure from cosine to dot product for the new query vectors",
+    "Re-embed every stored chunk with the new model before using it"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Vectors from different models are not comparable, so similarity scores are meaningless. All stored vectors must come from the query model (SRC-189); this needs a full re-embedding.",
+   "distractor_rationales": {
+    "0": "Larger k does not make incomparable scores meaningful.",
+    "3": "Changing the metric does not align two vector spaces.",
+    "1": "A reranker only sees the poor candidates retrieval found.",
+    "2": "Generation cannot fix retrieval."
+   },
+   "reference_source_ids": [
+    "SRC-189"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Re-embed every stored chunk with the new model before using it",
+     "Add a reranker, which will correct for the mismatch between the two embedding models",
+     "Switch the similarity measure from cosine to dot product for the new query vectors",
+     "Increase top-k so that the correct chunks appear somewhere in the longer result list"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10179",
+    "shuffle_seed": "IT-10179-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 21,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-10179-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10180",
+   "microtopic_id": "S2.B.2.05",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "The top 5 chunks for a question are near-identical copies of the same KYC clause from five yearly versions of a circular, crowding out other useful passages. Which retrieval technique targets this problem?",
+   "options": [
+    "Raising top-k to 5,000 so that other passages eventually appear in the list",
+    "Exact k-NN search, because ANN indexes create duplicate chunks during search",
+    "A larger embedding dimension, so the five copies receive more distinct vectors",
+    "Maximal marginal relevance, penalising similarity to chunks already chosen",
+    "Pure keyword search, because duplicates only appear with vector retrieval"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "MMR selects each next document by balancing relevance to the query against similarity to documents already chosen; λ = 1 is plain relevance ranking (SRC-416). A metadata filter on current versions would also help.",
+   "distractor_rationales": {
+    "2": "Near-identical text still gets near-identical vectors.",
+    "4": "Keyword search returns duplicates too.",
+    "0": "Floods the pipeline without fixing the ranking.",
+    "1": "ANN does not create duplicates; the corpus contains them."
+   },
+   "reference_source_ids": [
+    "SRC-416"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Pure keyword search, because duplicates only appear with vector retrieval",
+     "Maximal marginal relevance, penalising similarity to chunks already chosen",
+     "Raising top-k to 5,000 so that other passages eventually appear in the list",
+     "A larger embedding dimension, so the five copies receive more distinct vectors"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10180",
+    "shuffle_seed": "IT-10180-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 22,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-10180-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10181",
+   "microtopic_id": "S2.B.2.06",
+   "bullet_id": "S2.B.2",
+   "section_id": "S2",
+   "stem": "Because a cross-encoder is more accurate, a developer proposes scoring all 3 million chunks with it for every question and dropping the vector index. What is the best response?",
+   "options": [
+    "Keep the index as a fast first stage, and rerank only its top 100 or so hits",
+    "Agree, but run the cross-encoder only once a day for all expected questions",
+    "Disagree, because a cross-encoder is less accurate than a bi-encoder retriever",
+    "Agree, because accuracy matters more than latency in every banking application",
+    "Disagree, because a cross-encoder cannot score text that comes from PDF files"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Scoring millions of query-document pairs with a cross-encoder \"would be rather slow\"; the standard design retrieves about 100 candidates quickly and reranks them (SRC-193; SRC-188 notes reranking adds latency).",
+   "distractor_rationales": {
+    "3": "Millions of model runs per question are impractical.",
+    "1": "Questions are unknown in advance; pairs cannot be pre-scored.",
+    "2": "Cross-encoders are more accurate, not less.",
+    "4": "Ingested PDF text is plain text."
+   },
+   "reference_source_ids": [
+    "SRC-193",
+    "SRC-188"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Agree, because accuracy matters more than latency in every banking application",
+     "Keep the index as a fast first stage, and rerank only its top 100 or so hits",
+     "Agree, but run the cross-encoder only once a day for all expected questions",
+     "Disagree, because a cross-encoder is less accurate than a bi-encoder retriever"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10181",
+    "shuffle_seed": "IT-10181-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U2",
+   "set_position": 23,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-10181-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10182",
+   "microtopic_id": "S2.B.3.05",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "Why should a RAG answer cite the passages it used?",
+   "options": [
+    "So that the retriever returns the same chunks next time",
+    "So that the answer uses fewer output tokens than usual",
+    "So that a person can check each claim against its source",
+    "So that the model no longer needs any retrieved context",
+    "So that the embedding model can re-index the source later"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Citations let users verify claims and surface sources; one provider describes citations as returning the exact passages that support each claim (SRC-190).",
+   "distractor_rationales": {
+    "1": "Token use is not the purpose.",
+    "4": "Indexing does not depend on citations.",
+    "0": "Retrieval is not changed by citing.",
+    "3": "Citations depend on retrieved context."
+   },
+   "reference_source_ids": [
+    "SRC-190"
+   ],
+   "four_option_variant": {
+    "options": [
+     "So that the answer uses fewer output tokens than usual",
+     "So that the embedding model can re-index the source later",
+     "So that the retriever returns the same chunks next time",
+     "So that a person can check each claim against its source"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10182",
+    "shuffle_seed": "IT-10182-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-10182-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10183",
+   "microtopic_id": "S2.B.3.01",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "In a RAG system, when is an answer called grounded?",
+   "options": [
+    "When it is written in a confident tone with no hedging words",
+    "When its content is supported by the retrieved context given to the model",
+    "When the user rates the answer as helpful in a feedback survey",
+    "When it matches what the model learned during its original training",
+    "When it is shorter than the retrieved context it was based on"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Groundedness is judged against the supplied context, not the model's memory. Content that cannot be verified from the source is an extrinsic hallucination, even if it happens to be true (SRC-084).",
+   "distractor_rationales": {
+    "3": "Memory is exactly what grounding avoids relying on.",
+    "0": "Tone says nothing about support.",
+    "2": "Helpfulness is a different quality.",
+    "4": "Length is irrelevant."
+   },
+   "reference_source_ids": [
+    "SRC-084"
+   ],
+   "four_option_variant": {
+    "options": [
+     "When it is written in a confident tone with no hedging words",
+     "When it matches what the model learned during its original training",
+     "When its content is supported by the retrieved context given to the model",
+     "When the user rates the answer as helpful in a feedback survey"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10183",
+    "shuffle_seed": "IT-10183-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-10183-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10184",
+   "microtopic_id": "S2.B.3.02",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "How is faithfulness usually checked at claim level?",
+   "options": [
+    "Compare the answer's length with the total length of the retrieved context",
+    "Split the answer into claims and check each against the retrieved context",
+    "Check whether the answer repeats the user's question word for word",
+    "Count how many chunks were retrieved before the answer was generated",
+    "Ask the user whether the answer sounded confident and well written"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Faithfulness means staying consistent with the provided source (SRC-084). Claim-level checks split the answer into claims and test each against the context; Ragas is one library that scores it this way (SRC-063).",
+   "distractor_rationales": {
+    "0": "Length ratio says nothing about support.",
+    "4": "Confidence is not evidence.",
+    "2": "Repeating the question is unrelated.",
+    "3": "Retrieval count is not a faithfulness check."
+   },
+   "reference_source_ids": [
+    "SRC-084",
+    "SRC-063"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Split the answer into claims and check each against the retrieved context",
+     "Check whether the answer repeats the user's question word for word",
+     "Compare the answer's length with the total length of the retrieved context",
+     "Ask the user whether the answer sounded confident and well written"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10184",
+    "shuffle_seed": "IT-10184-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-10184-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10185",
+   "microtopic_id": "S2.B.3.03",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "What does answer relevance measure in a RAG evaluation?",
+   "options": [
+    "Whether the retrieved context contains everything a correct answer needs",
+    "Whether the documents in the index are the latest versions available",
+    "Whether the retriever ranked relevant chunks at the top of its results",
+    "Whether every claim in the answer is supported by the retrieved context",
+    "Whether the answer addresses the question, not whether it is factually correct"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Answer relevance is about matching the question's intent; one library notes its measure works \"without evaluating factual accuracy\" (SRC-196). Support in context is faithfulness; ranking is context precision; completeness is context recall.",
+   "distractor_rationales": {
+    "3": "That is faithfulness.",
+    "2": "That is context precision.",
+    "0": "That is context recall.",
+    "1": "That is freshness."
+   },
+   "reference_source_ids": [
+    "SRC-196"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Whether every claim in the answer is supported by the retrieved context",
+     "Whether the retriever ranked relevant chunks at the top of its results",
+     "Whether the answer addresses the question, not whether it is factually correct",
+     "Whether the retrieved context contains everything a correct answer needs"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10185",
+    "shuffle_seed": "IT-10185-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-10185-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10186",
+   "microtopic_id": "S2.B.3.05",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "Which citation best supports verification of the claim \"the minimum balance for a basic savings account is zero\"?",
+   "options": [
+    "Circular 2026/12, paragraph 4, page 2, with the quoted sentence",
+    "\"Source: retrieved context\" with no document named",
+    "\"Source: internal bank policy documents and related material\"",
+    "A link to the bank's home page for further reading",
+    "\"Source: the language model's general banking knowledge\""
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A verifiable citation points to a specific location and ideally the quoted text; page-level citations with the cited text are one provider's example (SRC-190).",
+   "distractor_rationales": {
+    "2": "Too vague to check.",
+    "4": "Model memory is not a citable source.",
+    "1": "Does not say which passage.",
+    "3": "Does not locate the claim."
+   },
+   "reference_source_ids": [
+    "SRC-190"
+   ],
+   "four_option_variant": {
+    "options": [
+     "\"Source: the language model's general banking knowledge\"",
+     "\"Source: retrieved context\" with no document named",
+     "Circular 2026/12, paragraph 4, page 2, with the quoted sentence",
+     "\"Source: internal bank policy documents and related material\""
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10186",
+    "shuffle_seed": "IT-10186-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-10186-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10187",
+   "microtopic_id": "S2.B.3.04",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "In keeping a RAG knowledge base fresh, what does a TTL (time to live) on an indexed item or cached answer mean?",
+   "options": [
+    "The time the model takes to generate the first answer token",
+    "The maximum length of a chunk measured in tokens or words",
+    "An expiry time after which it must be refreshed or dropped",
+    "The delay before a newly written chunk receives its embedding",
+    "The number of times a chunk may be retrieved before deletion"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "TTL sets how long an item stays valid before it must be refreshed or removed; useful for fast-changing data such as rates (Lesson 3.5). Index updates and deletes are explicit operations in search services (SRC-413).",
+   "distractor_rationales": {
+    "0": "That is time to first token, a latency measure.",
+    "4": "TTL is time-based, not count-based.",
+    "1": "That is chunk size.",
+    "3": "That is indexing lag."
+   },
+   "reference_source_ids": [
+    "SRC-413"
+   ],
+   "four_option_variant": {
+    "options": [
+     "An expiry time after which it must be refreshed or dropped",
+     "The maximum length of a chunk measured in tokens or words",
+     "The time the model takes to generate the first answer token",
+     "The number of times a chunk may be retrieved before deletion"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10187",
+    "shuffle_seed": "IT-10187-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-10187-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10188",
+   "microtopic_id": "S2.B.3.02",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "A generated reply contains six factual statements. Four are backed by the passages supplied to the model, one contradicts a passage, and one concerns something the passages never mention. Using supported ÷ total, what is the faithfulness score?",
+   "options": [
+    "About 0.83",
+    "About 0.50",
+    "Exactly 1.00",
+    "About 0.67",
+    "About 0.80"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Supported claims ÷ total claims = 4/6 ≈ 0.67 (SRC-063 as one implementation; general concept SRC-084). Both the contradicting and the unmentioned claim count as unsupported.",
+   "distractor_rationales": {
+    "0": "Counts the unmentioned claim as supported.",
+    "2": "Two claims are unsupported.",
+    "4": "Divides by 5, dropping one claim.",
+    "1": "Counts only three supported claims."
+   },
+   "reference_source_ids": [
+    "SRC-063",
+    "SRC-084"
+   ],
+   "four_option_variant": {
+    "options": [
+     "About 0.83",
+     "Exactly 1.00",
+     "About 0.67",
+     "About 0.80"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10188",
+    "shuffle_seed": "IT-10188-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 7,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-10188-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10189",
+   "microtopic_id": "S2.B.3.01",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "The retrieved context does not mention a scheme's maximum loan amount, but the answer states the correct figure from the model's own training. How should the answer be judged?",
+   "options": [
+    "Grounded but incorrect, because the model used its own training data",
+    "Correct but not grounded, because the context does not support the figure",
+    "Irrelevant, because the question was about a loan scheme figure",
+    "Grounded and correct, because the figure matches the official scheme",
+    "Neither correct nor grounded, because any figure from memory is wrong"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Groundedness is about support in the given context; truth is about the world. Content not verifiable from the source is extrinsic and not always wrong (SRC-084). Here the figure is true but unsupported.",
+   "distractor_rationales": {
+    "3": "Matching reality does not make it grounded.",
+    "0": "The figure is correct, so it is not \"incorrect\".",
+    "4": "Memory can be right; the issue is lack of support.",
+    "2": "It addresses the question, so it is relevant."
+   },
+   "reference_source_ids": [
+    "SRC-084"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Correct but not grounded, because the context does not support the figure",
+     "Grounded but incorrect, because the model used its own training data",
+     "Neither correct nor grounded, because any figure from memory is wrong",
+     "Grounded and correct, because the figure matches the official scheme"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10189",
+    "shuffle_seed": "IT-10189-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 8,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-10189-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10190",
+   "microtopic_id": "S2.B.3.03",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "Evaluation shows that the retrieved context usually contains all the information needed, but the useful chunks sit at positions 17 to 20 out of 20. Which measure is weak, and what usually helps?",
+   "options": [
+    "Context precision; add a reranker so useful chunks move to the top",
+    "Faithfulness; lower the temperature so the model adds fewer claims",
+    "Context recall; retrieve fewer chunks so that the useful ones stand out",
+    "Freshness; re-index the corpus so that the chunk order is refreshed",
+    "Answer relevance; rewrite every answer in shorter, simpler sentences"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Needed information is present (recall is fine) but ranked low, so context precision is weak; reranking improves ranking (SRC-194 on precision as ranking relevant chunks higher; reranking in Unit 2).",
+   "distractor_rationales": {
+    "2": "Recall is fine; the information is there.",
+    "1": "The problem is ranking, not the generator.",
+    "4": "Answer style is not the issue.",
+    "3": "Re-indexing does not change query-time ranking."
+   },
+   "reference_source_ids": [
+    "SRC-194",
+    "SRC-195"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Context precision; add a reranker so useful chunks move to the top",
+     "Faithfulness; lower the temperature so the model adds fewer claims",
+     "Context recall; retrieve fewer chunks so that the useful ones stand out",
+     "Answer relevance; rewrite every answer in shorter, simpler sentences"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10190",
+    "shuffle_seed": "IT-10190-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 9,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-10190-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10191",
+   "microtopic_id": "S2.B.3.04",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "A new circular supersedes an old one. The pipeline indexes the new circular but leaves the old one, so both are retrieved and answers sometimes quote the old rule. What fixes the cause?",
+   "options": [
+    "Add more overlap between chunks of the two circulars during ingestion",
+    "Raise top-k so that the new circular is always among the retrieved chunks",
+    "Lower the temperature so that the model picks the same circular each time",
+    "Fine-tune the model so that it learns to prefer newer circular numbers",
+    "Delete or deactivate the old chunks and filter on a current status field"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Superseded documents must be removed or excluded. In Azure AI Search a document is removed only by an explicit delete action (SRC-413); status metadata plus a filter keeps old versions out of retrieval.",
+   "distractor_rationales": {
+    "1": "Both versions would still be retrieved.",
+    "3": "Training cannot reliably resolve conflicting context.",
+    "2": "Determinism does not remove the wrong source.",
+    "0": "Overlap does not affect versions."
+   },
+   "reference_source_ids": [
+    "SRC-413"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Raise top-k so that the new circular is always among the retrieved chunks",
+     "Lower the temperature so that the model picks the same circular each time",
+     "Fine-tune the model so that it learns to prefer newer circular numbers",
+     "Delete or deactivate the old chunks and filter on a current status field"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10191",
+    "shuffle_seed": "IT-10191-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 10,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-10191-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10192",
+   "microtopic_id": "S2.B.3.01",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "The index still holds a withdrawn circular with an old limit of ₹1 lakh. It is retrieved, and the answer quotes ₹1 lakh exactly as written. The current limit is ₹2 lakh. Which description is accurate?",
+   "options": [
+    "The answer is grounded in its context but incorrect, which points to a freshness problem",
+    "The answer is ungrounded, because grounded answers are by definition always correct",
+    "The answer is irrelevant, because it addresses a different question from the one asked",
+    "The answer is a hallucination by the model, which a lower temperature would have fixed",
+    "The answer is correct, because the model faithfully reproduced the retrieved circular"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The answer is supported by its context (grounded and faithful) but wrong in the world, because the context is outdated. Groundedness is judged against the source, which is not always the world (SRC-084). The fix is in the index (Lesson 3.5).",
+   "distractor_rationales": {
+    "1": "Grounded does not mean correct.",
+    "3": "The model copied its context accurately; temperature is not the cause.",
+    "2": "It answers the question asked.",
+    "4": "Faithful to the context is not the same as correct."
+   },
+   "reference_source_ids": [
+    "SRC-084"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The answer is ungrounded, because grounded answers are by definition always correct",
+     "The answer is irrelevant, because it addresses a different question from the one asked",
+     "The answer is a hallucination by the model, which a lower temperature would have fixed",
+     "The answer is grounded in its context but incorrect, which points to a freshness problem"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10192",
+    "shuffle_seed": "IT-10192-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 11,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-10192-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10193",
+   "microtopic_id": "S2.B.3.02",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "Audits show that the right passages are retrieved, but answers often add details not found in them. Which change most directly improves faithfulness?",
+   "options": [
+    "Replace hybrid search with pure vector search to reduce keyword noise in results",
+    "Increase top-k so that the model has more passages to draw additional details from",
+    "Answer from context only and verify each claim before release",
+    "Switch the embedding model to one with more dimensions for better semantic search",
+    "Shorten the chunks so that each retrieved passage contains fewer sentences overall"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Retrieval is fine; the generator adds unsupported claims. Context-only instructions, citations and a claim-by-claim verification step target faithfulness directly (SRC-084 on faithfulness to the source).",
+   "distractor_rationales": {
+    "1": "More passages do not stop invented details.",
+    "3": "Retrieval is already working.",
+    "0": "Retrieval method is not the cause.",
+    "4": "Chunk size does not address added claims."
+   },
+   "reference_source_ids": [
+    "SRC-084"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Switch the embedding model to one with more dimensions for better semantic search",
+     "Replace hybrid search with pure vector search to reduce keyword noise in results",
+     "Answer from context only and verify each claim before release",
+     "Increase top-k so that the model has more passages to draw additional details from"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10193",
+    "shuffle_seed": "IT-10193-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 12,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-10193-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10194",
+   "microtopic_id": "S2.B.3.03",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "A loan-policy assistant scores high on faithfulness but low on context recall: answers match the retrieved text, yet often miss conditions that exist in the policy. Where should the team look first?",
+   "options": [
+    "The citation format: page numbers so users can find the missing conditions",
+    "The generator: tighter instructions so the model stops adding unsupported claims",
+    "The user interface: ask staff to rephrase their questions more politely",
+    "The temperature setting: lower it so that answers become more complete",
+    "The retriever: hybrid search, a larger top-k or better chunking of policies"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "High faithfulness means the generator sticks to its context; low context recall means the context lacks needed information (recall as share of reference claims supported by the context, SRC-195). Fix retrieval.",
+   "distractor_rationales": {
+    "1": "Faithfulness is already high.",
+    "0": "Citations cannot add missing passages.",
+    "3": "Temperature does not change what was retrieved.",
+    "2": "Politeness does not affect retrieval."
+   },
+   "reference_source_ids": [
+    "SRC-195"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The temperature setting: lower it so that answers become more complete",
+     "The retriever: hybrid search, a larger top-k or better chunking of policies",
+     "The citation format: page numbers so users can find the missing conditions",
+     "The generator: tighter instructions so the model stops adding unsupported claims"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10194",
+    "shuffle_seed": "IT-10194-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 13,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-10194-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10195",
+   "microtopic_id": "S2.B.3.04",
+   "bullet_id": "S2.B.3",
+   "section_id": "S2",
+   "stem": "A team changes its embedding model. Its nightly job normally re-processes only documents modified that day. What should it do about freshness of the index?",
+   "options": [
+    "Re-embed only the user queries, since stored document vectors never need updating",
+    "Delete all documents older than one year, since only recent vectors matter for search",
+    "Keep the nightly incremental job, which will gradually update every document anyway",
+    "Run a full re-index, since unchanged documents still hold old-model vectors",
+    "Raise the TTL on every chunk so that old vectors stay valid for a longer period"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Incremental updates touch only changed documents, so most vectors would stay in the old model's space. A model change needs a full re-index (Lessons 2.3 and 3.5; incremental sync vs rebuild, SRC-413).",
+   "distractor_rationales": {
+    "2": "Unchanged documents would never be re-embedded.",
+    "0": "Query and document vectors must come from one model.",
+    "1": "Age is not the problem; the vector space is.",
+    "4": "TTL does not make old-model vectors comparable."
+   },
+   "reference_source_ids": [
+    "SRC-413"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Delete all documents older than one year, since only recent vectors matter for search",
+     "Keep the nightly incremental job, which will gradually update every document anyway",
+     "Re-embed only the user queries, since stored document vectors never need updating",
+     "Run a full re-index, since unchanged documents still hold old-model vectors"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10195",
+    "shuffle_seed": "IT-10195-4opt"
+   },
+   "stage": "PRACTICE-M10",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M10 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M10-U3",
+   "set_position": 14,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m10_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-10195-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 48,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

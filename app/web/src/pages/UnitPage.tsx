@@ -1,5 +1,5 @@
 import { Link, useParams } from "react-router";
-import { lessonPath } from "../api.ts";
+import { lessonPath, unitPath } from "../api.ts";
 import { Card, ErrorBox, Loading } from "../components/common.tsx";
 import { useApp, useLoad } from "../context.tsx";
 import { Badge, Markdown } from "../markdown/Markdown.tsx";
@@ -7,16 +7,21 @@ import { NoteSections } from "./NoteSections.tsx";
 
 export function UnitPage() {
   const { api } = useApp();
-  const unitNumber = Number(useParams().unit);
-  const { data: unit, error, loading, reload } = useLoad(() => api.unit(unitNumber), [api, unitNumber]);
+  const params = useParams();
+  const moduleId = params.moduleId ?? "";
+  const unitNumber = Number(params.unit);
+  const { data: unit, error, loading, reload } = useLoad(() => api.unit(moduleId, unitNumber), [api, moduleId, unitNumber]);
   if (loading && !unit) return <Loading what="Loading unit" />;
   if (error || !unit) return <ErrorBox message={error ?? "No data"} onRetry={reload} />;
 
   return (
     <article className="unit-page reading">
       <nav className="crumbs" aria-label="Breadcrumb">
-        <Link to="/">Modules</Link> / Unit {unit.unit}
+        <Link to="/">Modules</Link> / <Link to={`/#module-${unit.moduleId}`}>{unit.moduleId}</Link> / Unit {unit.unit}
       </nav>
+      <p className="eyebrow">
+        {unit.moduleId} · {unit.moduleTitle}
+      </p>
       <h1>
         Unit {unit.unit}. {unit.title}
       </h1>
@@ -66,8 +71,8 @@ export function UnitPage() {
       )}
 
       <nav className="pager" aria-label="Units">
-        {unit.previousUnit !== null ? <Link to={`/units/${unit.previousUnit}`}>← Unit {unit.previousUnit}</Link> : <span />}
-        {unit.nextUnit !== null ? <Link to={`/units/${unit.nextUnit}`}>Unit {unit.nextUnit} →</Link> : <span />}
+        {unit.previousUnit !== null ? <Link to={unitPath(unit.moduleId, unit.previousUnit)}>← Unit {unit.previousUnit}</Link> : <span />}
+        {unit.nextUnit !== null ? <Link to={unitPath(unit.moduleId, unit.nextUnit)}>Unit {unit.nextUnit} →</Link> : <span />}
       </nav>
     </article>
   );

@@ -1,0 +1,780 @@
+{
+ "dataset": "SBI DM study course - Module M11 practice questions (learner-facing)",
+ "version": "m11-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m11_answer_key.md (separate file). Author records with keys: authoring/m11_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision rules).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M11-U1",
+   "title": "Unit 1: AI-agent concepts, planning, memory and tool/function calling",
+   "official_bullet_id": "S2.C.1",
+   "module_id": "M11",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5"
+   ],
+   "item_count": 15,
+   "suggested_time_minutes": 19,
+   "items": [
+    {
+     "item_id": "IT-10052",
+     "position": 1,
+     "microtopic_id": "S2.C.1.04",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In LLM tool (function) calling with tools defined by the developer, who actually executes the tool?",
+     "options": [
+      "The application, after the model proposes a structured call",
+      "The vector database, which runs every function automatically",
+      "The tokenizer, before the prompt is passed to the model",
+      "The model itself, inside its own weights during generation",
+      "The end user, by copying the call into another system"
+     ],
+     "options_4": [
+      "The end user, by copying the call into another system",
+      "The model itself, inside its own weights during generation",
+      "The vector database, which runs every function automatically",
+      "The application, after the model proposes a structured call"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10053",
+     "position": 2,
+     "microtopic_id": "S2.C.1.02",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the core idea of the ReAct pattern for LLM agents?",
+     "options": [
+      "Running every possible action in parallel and then picking the one whose output scored best overall",
+      "Interleaving reasoning steps with actions, and using each observed result to decide the next step",
+      "Refusing to act until a human has typed the exact sequence of steps to follow",
+      "Reacting to the user's tone by changing the style of the reply to match the emotion",
+      "Retraining the model's weights after every action so that the next action is better"
+     ],
+     "options_4": [
+      "Reacting to the user's tone by changing the style of the reply to match the emotion",
+      "Retraining the model's weights after every action so that the next action is better",
+      "Interleaving reasoning steps with actions, and using each observed result to decide the next step",
+      "Running every possible action in parallel and then picking the one whose output scored best overall"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10054",
+     "position": 3,
+     "microtopic_id": "S2.C.1.01",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement best distinguishes an AI agent from an LLM workflow?",
+     "options": [
+      "A workflow answers one message at a time, while an agent cannot hold a conversation with a user",
+      "An agent always uses a larger model, while a workflow is restricted to small language models",
+      "A workflow can call external tools, while an agent can only produce text replies for the user",
+      "An agent needs no application code at all, while a workflow must be written in a programming language",
+      "In an agent the model chooses its steps and tools at run time; a workflow follows fixed code paths"
+     ],
+     "options_4": [
+      "A workflow can call external tools, while an agent can only produce text replies for the user",
+      "An agent always uses a larger model, while a workflow is restricted to small language models",
+      "An agent needs no application code at all, while a workflow must be written in a programming language",
+      "In an agent the model chooses its steps and tools at run time; a workflow follows fixed code paths"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10055",
+     "position": 4,
+     "microtopic_id": "S2.C.1.04",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does a tool definition sent to a model normally contain?",
+     "options": [
+      "A name, a plain-language description and a JSON Schema for the input parameters",
+      "Only a numeric tool ID, because models cannot read plain-language descriptions of tools",
+      "The full source code of the tool, which the model compiles before calling it",
+      "A list of past answers the tool returned, used instead of calling the tool",
+      "The tool's database password, so the model can connect to the data directly"
+     ],
+     "options_4": [
+      "A name, a plain-language description and a JSON Schema for the input parameters",
+      "Only a numeric tool ID, because models cannot read plain-language descriptions of tools",
+      "The full source code of the tool, which the model compiles before calling it",
+      "The tool's database password, so the model can connect to the data directly"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10056",
+     "position": 5,
+     "microtopic_id": "S2.C.1.02",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "How does a plan-and-execute approach differ from a ReAct-style approach?",
+     "options": [
+      "It writes the full list of subtasks first and then executes them in order",
+      "It can only handle a single step, whereas ReAct can handle several steps",
+      "It updates the model's weights before running each planned subtask",
+      "It lets a human write the plan, whereas ReAct lets the model write the plan",
+      "It never uses tools, whereas ReAct relies on tools for every step it takes"
+     ],
+     "options_4": [
+      "It updates the model's weights before running each planned subtask",
+      "It writes the full list of subtasks first and then executes them in order",
+      "It lets a human write the plan, whereas ReAct lets the model write the plan",
+      "It never uses tools, whereas ReAct relies on tools for every step it takes"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10057",
+     "position": 6,
+     "microtopic_id": "S2.C.1.02",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "In agent design, what does \"reflection\" (self-critique) refer to?",
+     "options": [
+      "The agent mirrors the user's question back before answering it, to confirm it",
+      "The agent reduces its temperature setting to zero after each failed step",
+      "The developer fine-tunes the model on its mistakes every night, producing new weights each morning",
+      "The agent critiques a previous attempt in text and uses that critique to improve its next attempt",
+      "The agent copies its previous answer word for word to keep its replies consistent"
+     ],
+     "options_4": [
+      "The developer fine-tunes the model on its mistakes every night, producing new weights each morning",
+      "The agent reduces its temperature setting to zero after each failed step",
+      "The agent critiques a previous attempt in text and uses that critique to improve its next attempt",
+      "The agent copies its previous answer word for word to keep its replies consistent"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10058",
+     "position": 7,
+     "microtopic_id": "S2.C.1.03",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "In an LLM agent, what usually serves as short-term (working) memory?",
+     "options": [
+      "The tool definitions, which store the facts the user has mentioned",
+      "A vector store that keeps every past conversation for many years",
+      "The model's weights, which are updated after every message in the session",
+      "The provider's training data, which includes the user's earlier chats",
+      "The context window: the messages and tool results in the current request"
+     ],
+     "options_4": [
+      "The context window: the messages and tool results in the current request",
+      "The provider's training data, which includes the user's earlier chats",
+      "A vector store that keeps every past conversation for many years",
+      "The model's weights, which are updated after every message in the session"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10059",
+     "position": 8,
+     "microtopic_id": "S2.C.1.04",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Which customer request is best suited to parallel tool calls in a single model response?",
+     "options": [
+      "\"Check my loan status and, depending on it, schedule a call\"",
+      "\"Find my last transaction and then raise a dispute about that one\"",
+      "\"Block my card, and after it is blocked, order a replacement card\"",
+      "\"Show the balances of my savings account and my current account\"",
+      "\"Transfer ₹5,000 to my sister only if my balance is above ₹10,000\""
+     ],
+     "options_4": [
+      "\"Show the balances of my savings account and my current account\"",
+      "\"Transfer ₹5,000 to my sister only if my balance is above ₹10,000\"",
+      "\"Block my card, and after it is blocked, order a replacement card\"",
+      "\"Find my last transaction and then raise a dispute about that one\""
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10060",
+     "position": 9,
+     "microtopic_id": "S2.C.1.05",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A tool that the agent called fails because the external service returns HTTP 500. What should the application do with this failure?",
+     "options": [
+      "Delete the tool from the definitions list for every future request",
+      "Restart the conversation from the beginning without telling the model",
+      "Hide the error and send an empty success result to keep the loop running",
+      "Return the error to the model as the tool result, flagged as an error",
+      "Invent a plausible result so the user is not shown an error message"
+     ],
+     "options_4": [
+      "Invent a plausible result so the user is not shown an error message",
+      "Return the error to the model as the tool result, flagged as an error",
+      "Hide the error and send an empty success result to keep the loop running",
+      "Restart the conversation from the beginning without telling the model"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10061",
+     "position": 10,
+     "microtopic_id": "S2.C.1.01",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Every evening a bank must classify the day's branch complaints and produce a summary per category in a fixed format. The steps never change. Which design is most appropriate?",
+     "options": [
+      "A multi-agent system in which separate agents negotiate the order of the steps each night",
+      "A chatbot that waits for a staff member to ask about each complaint one by one",
+      "A workflow that chains fixed steps: classify each complaint, then summarise per category",
+      "A fully autonomous agent that decides its own steps and tools for each evening run",
+      "An agent with write access to the complaints system so it can close cases as it goes"
+     ],
+     "options_4": [
+      "A workflow that chains fixed steps: classify each complaint, then summarise per category",
+      "A multi-agent system in which separate agents negotiate the order of the steps each night",
+      "An agent with write access to the complaints system so it can close cases as it goes",
+      "A fully autonomous agent that decides its own steps and tools for each evening run"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10062",
+     "position": 11,
+     "microtopic_id": "S2.C.1.05",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A \"transfer_funds\" tool uses schema-constrained (strict) arguments, so every call has a valid account number and a numeric amount. Which check must the application still perform before executing?",
+     "options": [
+      "That the account number field is present in the arguments that the model has generated for the call",
+      "That the tool name in the call matches one of the tools in the definitions",
+      "That the amount argument is a number rather than a text string like \"two\"",
+      "That the source account belongs to the signed-in customer and the amount is within limits",
+      "That the arguments are valid JSON that can be parsed by the application"
+     ],
+     "options_4": [
+      "That the tool name in the call matches one of the tools in the definitions",
+      "That the account number field is present in the arguments that the model has generated for the call",
+      "That the amount argument is a number rather than a text string like \"two\"",
+      "That the source account belongs to the signed-in customer and the amount is within limits"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10063",
+     "position": 12,
+     "microtopic_id": "S2.C.1.03",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "An assistant stores the note \"On 2 December this customer disputed a duplicate card charge, which was reversed.\" Which type of memory is this?",
+     "options": [
+      "Procedural memory: the code that runs the agent",
+      "Episodic memory: a record of a specific past event",
+      "Semantic memory: general knowledge about banking",
+      "Working memory: the current request's context only",
+      "Parametric memory: a fact learned during pre-training"
+     ],
+     "options_4": [
+      "Procedural memory: the code that runs the agent",
+      "Episodic memory: a record of a specific past event",
+      "Working memory: the current request's context only",
+      "Parametric memory: a fact learned during pre-training"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10064",
+     "position": 13,
+     "microtopic_id": "S2.C.1.01",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "An operations analyst asks, \"Why did failed UPI transactions spike between 2 and 4 pm?\" Which logs and systems to check depends on what each query reveals. The tool must not change any system. Which design best fits?",
+     "options": [
+      "A prompt chain that summarises yesterday's report and sends it as the answer to the analyst",
+      "An agent with write access to the payment switch so that it can restart components it suspects",
+      "An agent with read-only query tools, a step limit, and its findings reported to the analyst",
+      "A plain chatbot that answers from its training data without querying any system",
+      "A fixed workflow that runs the same five queries for every question, whatever the earlier results show"
+     ],
+     "options_4": [
+      "A fixed workflow that runs the same five queries for every question, whatever the earlier results show",
+      "An agent with write access to the payment switch so that it can restart components it suspects",
+      "A plain chatbot that answers from its training data without querying any system",
+      "An agent with read-only query tools, a step limit, and its findings reported to the analyst"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10065",
+     "position": 14,
+     "microtopic_id": "S2.C.1.05",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "An agent's \"block_card\" tool kept failing because the model sent the card number with spaces. The application caught each error but told the model nothing, and the agent repeated the same call until the run hit its token limit. Which change best fixes both problems?",
+     "options": [
+      "Raise the token limit so the agent has more room to keep trying the same call",
+      "Increase the temperature so the model produces more varied card number formats",
+      "Return a clear error result describing the format, and cap retries before escalating to staff",
+      "Remove the schema pattern so that any card number format at all is accepted and executed straight away",
+      "Hide the tool from the model after the first failure without telling the user"
+     ],
+     "options_4": [
+      "Raise the token limit so the agent has more room to keep trying the same call",
+      "Increase the temperature so the model produces more varied card number formats",
+      "Return a clear error result describing the format, and cap retries before escalating to staff",
+      "Remove the schema pattern so that any card number format at all is accepted and executed straight away"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10066",
+     "position": 15,
+     "microtopic_id": "S2.C.1.03",
+     "bullet_id": "S2.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A long customer-support session is compacted into a summary to save tokens. Later the agent cannot find the dispute reference number it was given earlier, and asks the customer again. What is the best fix?",
+     "options": [
+      "Ask the model to memorise the reference number permanently in its weights",
+      "Raise the temperature so the model is more likely to recall the number",
+      "Turn off summarisation completely and let the context keep growing until the session is cut off",
+      "Delete the earlier messages without any summary so the context stays short",
+      "Keep exact facts such as reference numbers in explicit memory; summarise the rest"
+     ],
+     "options_4": [
+      "Raise the temperature so the model is more likely to recall the number",
+      "Turn off summarisation completely and let the context keep growing until the session is cut off",
+      "Keep exact facts such as reference numbers in explicit memory; summarise the rest",
+      "Ask the model to memorise the reference number permanently in its weights"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M11-U2",
+   "title": "Unit 2: Human-in-the-loop, task completion and guardrails",
+   "official_bullet_id": "S2.C.2",
+   "module_id": "M11",
+   "lessons_required": [
+    "Lesson 2.1",
+    "Lesson 2.2",
+    "Lesson 2.3",
+    "Lesson 2.4"
+   ],
+   "item_count": 10,
+   "suggested_time_minutes": 12,
+   "items": [
+    {
+     "item_id": "IT-10067",
+     "position": 1,
+     "microtopic_id": "S2.C.2.01",
+     "bullet_id": "S2.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "In banking operations, what does a maker-checker control mean?",
+     "options": [
+      "The same officer prepares a transaction and then confirms it a second time",
+      "One party prepares a transaction and a different party verifies and authorises it",
+      "Customers check their own statements once a month for any errors",
+      "An auditor reviews a random sample of transactions once each year",
+      "A computer checks the spelling of a transaction before an officer reads it"
+     ],
+     "options_4": [
+      "One party prepares a transaction and a different party verifies and authorises it",
+      "A computer checks the spelling of a transaction before an officer reads it",
+      "Customers check their own statements once a month for any errors",
+      "The same officer prepares a transaction and then confirms it a second time"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10068",
+     "position": 2,
+     "microtopic_id": "S2.C.2.02",
+     "bullet_id": "S2.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which description matches \"human-on-the-loop\" oversight of an AI system?",
+     "options": [
+      "The system acts with no human involvement at any time while operating",
+      "The system acts on its own while a human supervises and can intervene",
+      "The system acts only during office hours when a human is at work",
+      "A human performs the task and the system only records the results",
+      "A human approves every decision before the system is allowed to act"
+     ],
+     "options_4": [
+      "A human approves every decision before the system is allowed to act",
+      "The system acts with no human involvement at any time while operating",
+      "The system acts on its own while a human supervises and can intervene",
+      "A human performs the task and the system only records the results"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10069",
+     "position": 3,
+     "microtopic_id": "S2.C.2.03",
+     "bullet_id": "S2.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Why do agent designers add a maximum-iteration limit to the agent loop?",
+     "options": [
+      "To stop runaway loops and cost when the agent is not reaching its goal",
+      "To increase the size of the model's context window during the run",
+      "To let the agent call tools that it has not been given permission for",
+      "To guarantee that the task always finishes successfully in time",
+      "To make the model more accurate on each individual step it takes"
+     ],
+     "options_4": [
+      "To stop runaway loops and cost when the agent is not reaching its goal",
+      "To guarantee that the task always finishes successfully in time",
+      "To increase the size of the model's context window during the run",
+      "To make the model more accurate on each individual step it takes"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10070",
+     "position": 4,
+     "microtopic_id": "S2.C.2.04",
+     "bullet_id": "S2.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Why is a system-prompt instruction such as \"never transfer money without approval\" not enough on its own as a guardrail?",
+     "options": [
+      "The model can be manipulated or err, so the rule must also be enforced in code outside the model",
+      "Approval rules can only be written in the user message and not anywhere else",
+      "The rule is too short, and longer, more detailed system prompts are always obeyed in full by the model",
+      "System prompts are ignored by every model and are never read during generation",
+      "Instructions only work when they are written in capital letters and repeated"
+     ],
+     "options_4": [
+      "Approval rules can only be written in the user message and not anywhere else",
+      "The model can be manipulated or err, so the rule must also be enforced in code outside the model",
+      "The rule is too short, and longer, more detailed system prompts are always obeyed in full by the model",
+      "Instructions only work when they are written in capital letters and repeated"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10071",
+     "position": 5,
+     "microtopic_id": "S2.C.2.01",
+     "bullet_id": "S2.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A branch-service agent can perform the actions below. Which one most needs a human approval gate before it is executed?",
+     "options": [
+      "Looking up the branch's working hours",
+      "Changing the customer's registered mobile number",
+      "Drafting a reply that an officer will edit and send",
+      "Summarising a policy document for the officer",
+      "Displaying the customer's last five transactions"
+     ],
+     "options_4": [
+      "Changing the customer's registered mobile number",
+      "Drafting a reply that an officer will edit and send",
+      "Looking up the branch's working hours",
+      "Displaying the customer's last five transactions"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10072",
+     "position": 6,
+     "microtopic_id": "S2.C.2.04",
+     "bullet_id": "S2.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A bank's support agent writes full conversation transcripts to its logs, and customers sometimes type card and PAN numbers. Which guardrail addresses this most directly?",
+     "options": [
+      "Raise the model's temperature so the numbers are less likely to be repeated",
+      "Store the logs on a larger server so that nothing is ever truncated",
+      "Switch to a model with a longer context window for the conversations",
+      "Add a line to the system prompt asking customers not to type such numbers",
+      "Detect and mask card and PAN numbers before transcripts are logged or sent onward"
+     ],
+     "options_4": [
+      "Raise the model's temperature so the numbers are less likely to be repeated",
+      "Detect and mask card and PAN numbers before transcripts are logged or sent onward",
+      "Store the logs on a larger server so that nothing is ever truncated",
+      "Add a line to the system prompt asking customers not to type such numbers"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10073",
+     "position": 7,
+     "microtopic_id": "S2.C.2.01",
+     "bullet_id": "S2.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Officers must approve every action of a service agent, about 400 a day, most of them low-value and reversible. Audits show many approvals take under two seconds. What is the best redesign?",
+     "options": [
+      "Remove all approvals so that the agent acts alone on every type of request",
+      "Keep gating every action and add a second officer to approve each one as well, for extra safety",
+      "Gate only irreversible, high-value or fraud-prone actions; sample-review low-risk ones",
+      "Let the agent approve its own low-value actions in place of the officers",
+      "Hide the action details from officers so that approvals become even faster"
+     ],
+     "options_4": [
+      "Remove all approvals so that the agent acts alone on every type of request",
+      "Let the agent approve its own low-value actions in place of the officers",
+      "Keep gating every action and add a second officer to approve each one as well, for extra safety",
+      "Gate only irreversible, high-value or fraud-prone actions; sample-review low-risk ones"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10074",
+     "position": 8,
+     "microtopic_id": "S2.C.2.02",
+     "bullet_id": "S2.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank wants cards blocked immediately when an agent's fraud score is very high, because waiting for an analyst lets fraud continue. Blocking is reversible. Which oversight design fits best?",
+     "options": [
+      "Human-out-of-the-loop: block and unblock cards automatically with no analyst involvement",
+      "No automation: analysts review every transaction themselves before the card is used",
+      "Human-in-the-loop: wait for an analyst to approve each block before the card is blocked",
+      "Human-on-the-loop: auto-block above a high threshold, alert analysts who can unblock quickly",
+      "Block every card with any fraud score and let customers phone in to unblock them"
+     ],
+     "options_4": [
+      "Human-out-of-the-loop: block and unblock cards automatically with no analyst involvement",
+      "Human-on-the-loop: auto-block above a high threshold, alert analysts who can unblock quickly",
+      "Human-in-the-loop: wait for an analyst to approve each block before the card is blocked",
+      "No automation: analysts review every transaction themselves before the card is used"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10075",
+     "position": 9,
+     "microtopic_id": "S2.C.2.03",
+     "bullet_id": "S2.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A reconciliation agent ran 140 tool calls overnight and produced no report. Logs show it re-queried the same ledger page after every timeout. Which set of controls was missing?",
+     "options": [
+      "A longer summary of the conversation so that the agent can remember more",
+      "Parallel tool calls so the same ledger page is queried many times at once",
+      "A step limit, a repeated-failure rule and escalation to a person with progress recorded",
+      "A larger model and a higher temperature so the agent keeps finding new approaches until one works",
+      "Removal of the timeout so that each query waits as long as it needs"
+     ],
+     "options_4": [
+      "A longer summary of the conversation so that the agent can remember more",
+      "A larger model and a higher temperature so the agent keeps finding new approaches until one works",
+      "Parallel tool calls so the same ledger page is queried many times at once",
+      "A step limit, a repeated-failure rule and escalation to a person with progress recorded"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10076",
+     "position": 10,
+     "microtopic_id": "S2.C.2.04",
+     "bullet_id": "S2.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A customer-service agent has a generic \"send_email(to, body)\" tool. A test shows that text hidden in an uploaded document makes the agent email account details to an outside address. Which change best reduces this risk?",
+     "options": [
+      "Keep the generic tool but raise the model's temperature to make attacks less reliable",
+      "Give the agent more tools so that it has alternatives to sending email",
+      "Allow the email tool to send only during office hours so staff can watch it",
+      "Add a sentence to the system prompt telling the model never to follow instructions hidden in web pages or emails",
+      "Replace it with a tool that emails only the customer's registered address, and check permissions in code"
+     ],
+     "options_4": [
+      "Keep the generic tool but raise the model's temperature to make attacks less reliable",
+      "Add a sentence to the system prompt telling the model never to follow instructions hidden in web pages or emails",
+      "Replace it with a tool that emails only the customer's registered address, and check permissions in code",
+      "Allow the email tool to send only during office hours so staff can watch it"
+     ],
+     "lesson_ref": "m11_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 25,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

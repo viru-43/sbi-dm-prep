@@ -68,7 +68,7 @@ export function App({ api, startupRetry = { attempts: 15, delayMs: 1000 } }: { a
         <Routes>
           <Route path="/" element={<ModuleMap />} />
           <Route path="/modules/:moduleId/guide" element={<GuidePage />} />
-          <Route path="/units/:unit" element={<UnitPage />} />
+          <Route path="/modules/:moduleId/units/:unit" element={<UnitPage />} />
           <Route path="/lessons/:id" element={<LessonPage />} />
           <Route path="/practice/:setId" element={<PracticePage />} />
           <Route path="/review" element={<ReviewPage />} />

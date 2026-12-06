@@ -25,7 +25,14 @@ export function makeMeta(mode: Mode = "pilot_review"): Meta {
   };
 }
 
-const link = (id: string, title: string) => ({ id, ref: id.startsWith("0.") ? `Bridge ${id}` : `Lesson ${id}`, title, href: `/api/lessons/${id}` });
+/** A lesson link as the API sends it: keyed "M09-1.2", with the module. */
+export const link = (number: string, title: string, moduleId = "M09") => ({
+  id: `${moduleId}-${number}`,
+  moduleId,
+  ref: number.startsWith("0.") ? `Bridge ${number}` : `Lesson ${number}`,
+  title,
+  href: `/api/lessons/${moduleId}-${number}`,
+});
 
 export const OPTIONS = ["Alpha", "Beta", "Gamma", "Delta", "Epsilon"];
 
@@ -67,7 +74,8 @@ export function answerFor(body: AnswerRequest, attemptId = 1): AnswerResult {
   };
 }
 
-export function makeUnit(unit: number): UnitDetail {
+export function makeUnit(unit: number, moduleId = "M09"): UnitDetail {
+  if (moduleId === "M07") return makeM07Unit();
   const lessons =
     unit === 0
       ? [
@@ -79,6 +87,8 @@ export function makeUnit(unit: number): UnitDetail {
           { ...link("1.2", "Model size"), microtopicIds: ["S2.A.1.04"], badge: "IMPLIED", studied: false, locked: false as const },
         ];
   return {
+    moduleId: "M09",
+    moduleTitle: "Generative AI and LLM fundamentals",
     unit,
     title: unit === 0 ? "Foundations bridge" : "Large Language Model concepts (S2.A.1)",
     officialBulletId: unit === 0 ? null : "S2.A.1",
@@ -93,13 +103,42 @@ export function makeUnit(unit: number): UnitDetail {
   };
 }
 
-export function makeLesson(id: string): LessonDetail {
-  const unit = Number(id.split(".")[0]);
-  const lessons = makeUnit(unit).lessons;
-  const index = lessons.findIndex((l) => l.id === id);
+/** M07 unit 1: one lesson, whose body holds an optional box with the badge left out. */
+export function makeM07Unit(): UnitDetail {
+  const lessons = [{ ...link("1.1", "Learning from data", "M07"), microtopicIds: ["S1.C.1.01"], badge: "EXPLICIT", studied: false, locked: false as const }];
   return {
-    ...link(id, lessons[index]!.title),
+    moduleId: "M07",
+    moduleTitle: "Machine learning",
+    unit: 1,
+    title: "Machine learning concepts (S1.C.1)",
+    officialBulletId: "S1.C.1",
+    preamble: "",
+    intro: [],
+    closing: [],
+    lessons,
+    studiedLessons: 0,
+    practiceSet: { setId: "PS-M07-U1", itemCount: 30, locked: false },
+    previousUnit: null,
+    nextUnit: null,
+  };
+}
+
+export const ENRICHMENT_BOX = [
+  "> **Optional · Beyond syllabus · S1.C.1.12 · Graph learning** · P4 · recognition only (max L2)",
+  ">",
+  "> Box body text.",
+].join("\n");
+
+export function makeLesson(key: string): LessonDetail {
+  const [moduleId, id] = key.split("-") as [string, string];
+  const unit = Number(id.split(".")[0]);
+  const lessons = makeUnit(unit, moduleId).lessons;
+  const index = lessons.findIndex((l) => l.id === key);
+  if (index < 0) throw new Error(`no lesson ${key}`);
+  return {
+    ...link(id, lessons[index]!.title, moduleId),
     kind: unit === 0 ? "bridge" : "lesson",
+    number: id,
     unit,
     microtopicId: lessons[index]!.microtopicIds[0]!,
     microtopicIds: lessons[index]!.microtopicIds,
@@ -119,13 +158,14 @@ export function makeLesson(id: string): LessonDetail {
       "```python",
       "print('hi')",
       "```",
+      ...(moduleId === "M07" ? ["", ENRICHMENT_BOX] : []),
     ].join("\n"),
     studied: lessons[index]!.studied,
     studiedAt: lessons[index]!.studied ? "2026-12-04T09:00:00.000Z" : null,
     locked: false,
-    previous: index > 0 ? link(lessons[index - 1]!.id, lessons[index - 1]!.title) : null,
-    next: index < lessons.length - 1 ? link(lessons[index + 1]!.id, lessons[index + 1]!.title) : null,
-    practiceSet: unit === 0 ? null : { setId: "PS-M09-U1", itemCount: 15 },
+    previous: index > 0 ? link(lessons[index - 1]!.id.split("-")[1]!, lessons[index - 1]!.title, moduleId) : null,
+    next: index < lessons.length - 1 ? link(lessons[index + 1]!.id.split("-")[1]!, lessons[index + 1]!.title, moduleId) : null,
+    practiceSet: unit === 0 ? null : moduleId === "M07" ? { setId: "PS-M07-U1", itemCount: 30 } : { setId: "PS-M09-U1", itemCount: 15 },
   };
 }
 
@@ -140,7 +180,18 @@ export function fakeApi(mode: Mode = "pilot_review", overrides: Partial<Api> = {
     modules: async () => ({
       mode,
       modules: [
-        { moduleId: "M07", title: "Machine learning", canonicalSeq: 7, recommendedSeq: 1, microtopicCount: 20, contentStatus: ["PLANNED"], hasLessons: false, locked: false, units: [] },
+        {
+          moduleId: "M07",
+          title: "Machine learning",
+          canonicalSeq: 7,
+          recommendedSeq: 1,
+          microtopicCount: 30,
+          contentStatus: ["MODULE_DRAFT_v1"],
+          pilot: false,
+          hasLessons: true,
+          locked: false,
+          units: [makeM07Unit()].map((unit) => ({ unit: 1, title: unit.title, officialBulletId: unit.officialBulletId, lessons: unit.lessons, practiceSet: unit.practiceSet })),
+        },
         {
           moduleId: "M09",
           title: "Generative AI and LLM Fundamentals",
@@ -148,6 +199,7 @@ export function fakeApi(mode: Mode = "pilot_review", overrides: Partial<Api> = {
           recommendedSeq: 2,
           microtopicCount: 29,
           contentStatus: ["PILOT"],
+          pilot: true,
           hasLessons: true,
           locked: false,
           units: [0, 1].map((u) => {
@@ -168,8 +220,8 @@ export function fakeApi(mode: Mode = "pilot_review", overrides: Partial<Api> = {
         { unit: 1, title: "Concepts" },
       ],
     }),
-    unit: async (unit) => makeUnit(unit),
-    lesson: async (id) => makeLesson(id),
+    unit: async (moduleId, unit) => makeUnit(unit, moduleId),
+    lesson: async (key) => makeLesson(key),
     markStudied: async (id) => ({ lessonId: id, studiedAt: "2026-12-05T10:00:00.000Z", alreadyStudied: false }),
     nextQuestion: async (_setId, options): Promise<NextQuestion> => {
       const itemId = queue[served];
@@ -186,14 +238,25 @@ export function fakeApi(mode: Mode = "pilot_review", overrides: Partial<Api> = {
     progress: async () => ({
       mode,
       today: "2026-12-05",
-      lessons: { studied: 1, total: 4, perUnit: [{ unit: 0, studied: 0, total: 2 }, { unit: 1, studied: 1, total: 2 }] },
-      practiceSets: [{ setId: "PS-M09-U1", totalItems: 15, answeredItems: 2, attempts: 2, correctAttempts: 1 }],
-      microtopics: [
-        { microtopicId: "S2.A.1.04", title: "Model size", state: "LEARNING", pMastery: 0.2, attempts: 1 },
-        { microtopicId: "S2.A.1.02", title: "Prompts", state: "DEVELOPING", pMastery: 0.7, attempts: 1 },
-        { microtopicId: "S2.A.1.03", title: "Context windows", state: "NOT_STARTED", pMastery: 0.25, attempts: 0 },
+      lessons: {
+        studied: 1,
+        total: 5,
+        perModule: [
+          { moduleId: "M07", title: "Machine learning", studied: 0, total: 1 },
+          { moduleId: "M09", title: "Generative AI and LLM fundamentals", studied: 1, total: 4 },
+        ],
+      },
+      practiceSets: [
+        { setId: "PS-M07-U1", moduleId: "M07", totalItems: 30, answeredItems: 0, attempts: 0, correctAttempts: 0 },
+        { setId: "PS-M09-U1", moduleId: "M09", totalItems: 15, answeredItems: 2, attempts: 2, correctAttempts: 1 },
       ],
-      byState: { NOT_STARTED: 1, LEARNING: 1, DEVELOPING: 1, MASTERED: 0, AUTOMATIC: 0 },
+      microtopics: [
+        { moduleId: "M07", microtopicId: "S1.C.1.01", title: "Learning from data", state: "NOT_STARTED", pMastery: 0.25, attempts: 0 },
+        { moduleId: "M09", microtopicId: "S2.A.1.04", title: "Model size", state: "LEARNING", pMastery: 0.2, attempts: 1 },
+        { moduleId: "M09", microtopicId: "S2.A.1.02", title: "Prompts", state: "DEVELOPING", pMastery: 0.7, attempts: 1 },
+        { moduleId: "M09", microtopicId: "S2.A.1.03", title: "Context windows", state: "NOT_STARTED", pMastery: 0.25, attempts: 0 },
+      ],
+      byState: { NOT_STARTED: 2, LEARNING: 1, DEVELOPING: 1, MASTERED: 0, AUTOMATIC: 0 },
     }),
     revision: async () => ({
       mode,

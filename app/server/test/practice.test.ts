@@ -18,7 +18,7 @@ describe("GET /api/practice-sets/:setId/next", () => {
   it("serves the first item in set order in pilot_review, labelled, without the answer key", async () => {
     const t = await makeApp({ mode: "pilot_review" });
     const { body } = await t.get("/api/practice-sets/PS-M09-U1/next");
-    const item = t.content.pilotItems.find((i) => i.item_id === "IT-10001")!;
+    const item = t.content.items.find((i) => i.item_id === "IT-10001")!;
     expect(body).toMatchObject({
       done: false,
       mode: "pilot_review",
@@ -29,7 +29,7 @@ describe("GET /api/practice-sets/:setId/next", () => {
       options: item.options,
       optionCount: 5,
       label: "DRAFT_FOR_REVIEW",
-      lessonLink: { id: "1.2", ref: "Lesson 1.2" },
+      lessonLink: { id: "M09-1.2", ref: "Lesson 1.2" },
     });
     const text = JSON.stringify(body);
     expect(text).not.toContain("answer_index");
@@ -41,7 +41,7 @@ describe("GET /api/practice-sets/:setId/next", () => {
   it("serves 4 options from four_option_variant", async () => {
     const t = await makeApp();
     const { body } = await t.get("/api/practice-sets/PS-M09-U1/next?options=4");
-    const item = t.content.pilotItems.find((i) => i.item_id === "IT-10001")!;
+    const item = t.content.items.find((i) => i.item_id === "IT-10001")!;
     expect(body.options).toEqual(item.four_option_variant!.options);
     expect(body.optionCount).toBe(4);
   });
@@ -73,7 +73,7 @@ describe("POST /api/answers", () => {
   it("returns the key, explanation and lesson link for a correct answer, and stores the attempt", async () => {
     const t = await makeApp();
     const { result } = await answerNext(t, "PS-M09-U1", { correct: true, seconds: 30, confidence: "sure" });
-    const item = t.content.pilotItems.find((i) => i.item_id === "IT-10001")!;
+    const item = t.content.items.find((i) => i.item_id === "IT-10001")!;
     expect(result).toMatchObject({
       itemId: "IT-10001",
       correct: true,
@@ -81,7 +81,7 @@ describe("POST /api/answers", () => {
       correctOption: item.options[item.answer_index],
       explanation: item.explanation,
       chosenRationale: null,
-      lessonLink: { id: "1.2", ref: "Lesson 1.2", href: "/api/lessons/1.2" },
+      lessonLink: { id: "M09-1.2", ref: "Lesson 1.2", href: "/api/lessons/M09-1.2" },
       label: "DRAFT_FOR_REVIEW",
       grade: 4,
       needsErrorTag: false,
@@ -118,7 +118,7 @@ describe("POST /api/answers", () => {
   it("returns the rationale for the chosen wrong option and asks for an error tag", async () => {
     const t = await makeApp();
     const { question, result } = await answerNext(t, "PS-M09-U1", { correct: false });
-    const item = t.content.pilotItems.find((i) => i.item_id === "IT-10001")!;
+    const item = t.content.items.find((i) => i.item_id === "IT-10001")!;
     const original = item.options.indexOf(question.options[result.chosen]);
     expect(result.correct).toBe(false);
     expect(result.chosenRationale).toBe(item.distractor_rationales![String(original)]);
@@ -128,7 +128,7 @@ describe("POST /api/answers", () => {
   it("maps a 4-option choice back to the authored option for the rationale", async () => {
     const t = await makeApp();
     const { question, result } = await answerNext(t, "PS-M09-U1", { correct: false, options: 4 });
-    const item = t.content.pilotItems.find((i) => i.item_id === "IT-10001")!;
+    const item = t.content.items.find((i) => i.item_id === "IT-10001")!;
     expect(question.optionCount).toBe(4);
     expect(result.answerIndex).toBe(item.four_option_variant!.answer_index);
     expect(result.correctOption).toBe(item.options[item.answer_index]);
@@ -144,7 +144,7 @@ describe("POST /api/answers", () => {
     for (let i = 0; i < 6; i++) await answerNext(t, "PS-M09-U1", { correct: true });
     const progress = (await t.get("/api/progress")).body;
     expect(progress.microtopics.filter((m: any) => m.attempts > 0).length).toBeGreaterThan(0);
-    expect(progress.byState.NOT_STARTED).toBeLessThan(29);
+    expect(progress.byState.NOT_STARTED).toBeLessThan(391);
   });
 
   it("refuses a draft item in production with 409", async () => {

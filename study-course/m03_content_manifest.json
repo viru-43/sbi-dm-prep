@@ -1,0 +1,920 @@
+{
+ "manifest": "Module M03 content manifest",
+ "version": "m03-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M03",
+ "module_title": "Version control and source-code management with Git",
+ "section": {
+  "id": "S1",
+  "questions": 15,
+  "marks": 25,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S1.A",
+ "recommended_sequence_position": 10,
+ "canonical_sequence_position": 3,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m03_learning_notes.md",
+  "questions_learner": "m03_practice_questions.json",
+  "answer_key": "m03_answer_key.md",
+  "item_author_records": "authoring/m03_items_full.json",
+  "validation_report": "m03_content_validation.md",
+  "source_additions": "m03_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv (new rows pending merge from m03_source_additions.csv)",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S1.A.4": []
+  },
+  "handled_by": "M03 needs no earlier module: Git concepts are taught from zero. M01 and M02 precede it in the recommended order but are not used. Semantic versioning (supporting) is taught inside the module after tags.",
+  "bridge": null
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M03-U1",
+   "bullet": "S1.A.4",
+   "item_ids": [
+    "IT-11087",
+    "IT-11088",
+    "IT-11089",
+    "IT-11090",
+    "IT-11091",
+    "IT-11092",
+    "IT-11093",
+    "IT-11094",
+    "IT-11095",
+    "IT-11096",
+    "IT-11097",
+    "IT-11098",
+    "IT-11099",
+    "IT-11100",
+    "IT-11101",
+    "IT-11102",
+    "IT-11103",
+    "IT-11104",
+    "IT-11105",
+    "IT-11106"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S1.A.4",
+   "text_verbatim": "Version control and source-code management using Git",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.A.4.01",
+     "microtopic": "Version control concepts: why VCS, centralised vs distributed",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S1.A.4.01 · Version control concepts: why VCS, centralised vs distributed · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.1",
+      "start_line": 95,
+      "end_line": 144,
+      "source_ids_cited": [
+       "SRC-245",
+       "SRC-246"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11092",
+       "set": "PS-M03-U1",
+       "position": 6,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-245"
+       ]
+      },
+      {
+       "item_id": "IT-11103",
+       "set": "PS-M03-U1",
+       "position": 17,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-245",
+        "SRC-246"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-245",
+      "SRC-246"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.4.02",
+     "microtopic": "Git basics: init, clone, add, commit, status, log, diff; working directory, staging area, repository",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S1.A.4.02 · Git basics: init, clone, add, commit, status, log, diff; working directory, staging area, repository · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.2",
+      "start_line": 145,
+      "end_line": 195,
+      "source_ids_cited": [
+       "SRC-246",
+       "SRC-247"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11087",
+       "set": "PS-M03-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-246",
+        "SRC-247"
+       ]
+      },
+      {
+       "item_id": "IT-11098",
+       "set": "PS-M03-U1",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-247",
+        "SRC-248"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-246",
+      "SRC-247",
+      "SRC-248"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.4.03",
+     "microtopic": "Branching and merging; merge conflicts; fast-forward vs three-way merge",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S1.A.4.03 · Branching and merging; merge conflicts; fast-forward vs three-way merge · `IMPLIED` · P2 · max L4",
+      "lesson": "1.3",
+      "start_line": 196,
+      "end_line": 255,
+      "source_ids_cited": [
+       "SRC-250",
+       "SRC-251"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11093",
+       "set": "PS-M03-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-251"
+       ]
+      },
+      {
+       "item_id": "IT-11102",
+       "set": "PS-M03-U1",
+       "position": 16,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-251"
+       ]
+      },
+      {
+       "item_id": "IT-11104",
+       "set": "PS-M03-U1",
+       "position": 18,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-251"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-250",
+      "SRC-251"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.4.04",
+     "microtopic": "Rebase vs merge; cherry-pick",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S1.A.4.04 · Rebase vs merge; cherry-pick · `IMPLIED` · P2 · max L4",
+      "lesson": "1.4",
+      "start_line": 256,
+      "end_line": 306,
+      "source_ids_cited": [
+       "SRC-252",
+       "SRC-256"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11094",
+       "set": "PS-M03-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-249",
+        "SRC-252",
+        "SRC-256"
+       ]
+      },
+      {
+       "item_id": "IT-11105",
+       "set": "PS-M03-U1",
+       "position": 19,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-252",
+        "SRC-254"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-249",
+      "SRC-252",
+      "SRC-254",
+      "SRC-256"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.4.05",
+     "microtopic": "Remotes: fetch, pull, push, origin/upstream",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S1.A.4.05 · Remotes: fetch, pull, push, origin/upstream · `IMPLIED` · P2 · max L2",
+      "lesson": "1.5",
+      "start_line": 307,
+      "end_line": 348,
+      "source_ids_cited": [
+       "SRC-248"
+      ],
+      "labels_used": [
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11088",
+       "set": "PS-M03-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-248"
+       ]
+      },
+      {
+       "item_id": "IT-11099",
+       "set": "PS-M03-U1",
+       "position": 13,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-248",
+        "SRC-253"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-248",
+      "SRC-253"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.4.06",
+     "microtopic": "revert vs reset (soft/mixed/hard); stash; tags",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S1.A.4.06 · revert vs reset (soft/mixed/hard); stash; tags · `IMPLIED` · P2 · max L4",
+      "lesson": "1.6",
+      "start_line": 349,
+      "end_line": 419,
+      "source_ids_cited": [
+       "SRC-249",
+       "SRC-253",
+       "SRC-254",
+       "SRC-255"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11095",
+       "set": "PS-M03-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-254",
+        "SRC-255"
+       ]
+      },
+      {
+       "item_id": "IT-11101",
+       "set": "PS-M03-U1",
+       "position": 15,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-253",
+        "SRC-254",
+        "SRC-255"
+       ]
+      },
+      {
+       "item_id": "IT-11106",
+       "set": "PS-M03-U1",
+       "position": 20,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-253",
+        "SRC-254",
+        "SRC-255"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-249",
+      "SRC-253",
+      "SRC-254",
+      "SRC-255"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.4.07",
+     "microtopic": ".gitignore and what not to commit (secrets, large binaries)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S1.A.4.07 · .gitignore and what not to commit (secrets, large binaries) · `IMPLIED` · P2 · max L2",
+      "lesson": "1.7",
+      "start_line": 420,
+      "end_line": 469,
+      "source_ids_cited": [
+       "SRC-247",
+       "SRC-257",
+       "SRC-261",
+       "SRC-262"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11089",
+       "set": "PS-M03-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-257",
+        "SRC-261"
+       ]
+      },
+      {
+       "item_id": "IT-11096",
+       "set": "PS-M03-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-257"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-247",
+      "SRC-257",
+      "SRC-261",
+      "SRC-262"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.4.08",
+     "microtopic": "Pull/merge requests and code review",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S1.A.4.08 · Pull/merge requests and code review · `IMPLIED` · P2 · max L2",
+      "lesson": "1.8",
+      "start_line": 470,
+      "end_line": 505,
+      "source_ids_cited": [
+       "SRC-258",
+       "SRC-259",
+       "SRC-260"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11090",
+       "set": "PS-M03-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-258",
+        "SRC-259"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-258",
+      "SRC-259",
+      "SRC-260"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.4.09",
+     "microtopic": "Branching strategies: GitFlow, trunk-based development, feature branches",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.9 · S1.A.4.09 · Branching strategies: GitFlow, trunk-based development, feature branches · `IMPLIED` · P2 · max L2",
+      "lesson": "1.9",
+      "start_line": 506,
+      "end_line": 552,
+      "source_ids_cited": [
+       "SRC-263",
+       "SRC-264"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11091",
+       "set": "PS-M03-U1",
+       "position": 5,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-263"
+       ]
+      },
+      {
+       "item_id": "IT-11097",
+       "set": "PS-M03-U1",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-263",
+        "SRC-264"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-263",
+      "SRC-264"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.4.10",
+     "microtopic": "Semantic versioning (MAJOR.MINOR.PATCH)",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.10 · S1.A.4.10 · Semantic versioning (MAJOR.MINOR.PATCH) · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.10",
+      "start_line": 553,
+      "end_line": 598,
+      "source_ids_cited": [
+       "SRC-265"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11100",
+       "set": "PS-M03-U1",
+       "position": 14,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-265"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-265"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-245",
+   "title": "Pro Git 1.1 Getting Started: About Version Control",
+   "publisher": "Scott Chacon and Ben Straub (Pro Git, 2nd ed., git-scm.com)",
+   "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes of the section). Definition of version control; local VCS (RCS patch sets); centralised VCS (CVS, Subversion, Perforce) single server, single point of failure; distributed VCS (Git, Mercurial, Darcs) clients fully mirror the repository with full history; every clone is a full backup. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.01"
+   ]
+  },
+  {
+   "source_id": "SRC-246",
+   "title": "Pro Git 1.3 Getting Started: What is Git?",
+   "publisher": "Scott Chacon and Ben Straub (Pro Git, 2nd ed., git-scm.com)",
+   "url": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes of the section). Snapshots not differences; nearly every operation local; SHA-1 checksum 40 hex characters; Git generally only adds data; three states modified/staged/committed; working tree, staging area, Git directory; basic workflow. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.01",
+    "S1.A.4.02"
+   ]
+  },
+  {
+   "source_id": "SRC-247",
+   "title": "Pro Git 2.2 Git Basics: Recording Changes to the Repository",
+   "publisher": "Scott Chacon and Ben Straub (Pro Git, 2nd ed., git-scm.com)",
+   "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes of the section). Tracked vs untracked; git status; git add stages content and must be rerun after further edits; .gitignore pattern rules (#, globs recursive, leading / non-recursive, trailing / directory, ! negation, **); git diff unstaged vs --staged; commit -a stages tracked files; git rm, rm --cached; git mv. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.02",
+    "S1.A.4.07"
+   ]
+  },
+  {
+   "source_id": "SRC-248",
+   "title": "Pro Git 2.5 Git Basics: Working with Remotes",
+   "publisher": "Scott Chacon and Ben Straub (Pro Git, 2nd ed., git-scm.com)",
+   "url": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes of the section). Remotes; origin default name after clone; fetch downloads without merging or modifying work; pull fetches and merges (pull.rebase option); push <remote> <branch>; push rejected if someone pushed first, fetch and incorporate first. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.02",
+    "S1.A.4.05"
+   ]
+  },
+  {
+   "source_id": "SRC-249",
+   "title": "Pro Git 2.6 Git Basics: Tagging",
+   "publisher": "Scott Chacon and Ben Straub (Pro Git, 2nd ed., git-scm.com)",
+   "url": "https://git-scm.com/book/en/v2/Git-Basics-Tagging",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes of the section). Tags mark release points; lightweight tag = pointer to a commit; annotated tag (-a) = full object with tagger, email, date, message, signable; git push does not transfer tags by default, push origin <tag> or --tags. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.04",
+    "S1.A.4.06"
+   ]
+  },
+  {
+   "source_id": "SRC-250",
+   "title": "Pro Git 3.1 Git Branching: Branches in a Nutshell",
+   "publisher": "Scott Chacon and Ben Straub (Pro Git, 2nd ed., git-scm.com)",
+   "url": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes of the section). Branch = lightweight movable pointer to a commit; default name master; git branch creates without switching; HEAD points to current local branch; checkout / switch (Git 2.23+); checkout -b / switch -c; branch creation writes 41 bytes. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-251",
+   "title": "Pro Git 3.2 Git Branching: Basic Branching and Merging",
+   "publisher": "Scott Chacon and Ben Straub (Pro Git, 2nd ed., git-scm.com)",
+   "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes of the section). Fast-forward when no divergent work; three-way merge using the two tips and the common ancestor; merge commit has more than one parent; conflicts when same part of same file changed differently; conflict markers; resolve, git add marks resolved, git commit finalises; git branch -d. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-252",
+   "title": "Pro Git 3.6 Git Branching: Rebasing",
+   "publisher": "Scott Chacon and Ben Straub (Pro Git, 2nd ed., git-scm.com)",
+   "url": "https://git-scm.com/book/en/v2/Git-Branching-Rebasing",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes of the section). Rebase replays changes from one branch onto another; linear history; no difference in end product, cleaner history; rule: do not rebase commits that exist outside your repository that people may have based work on; record-of-what-happened vs story views; rebase local changes before pushing, never rebase pushed work. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.04"
+   ]
+  },
+  {
+   "source_id": "SRC-253",
+   "title": "Pro Git 7.3 Git Tools: Stashing and Cleaning",
+   "publisher": "Scott Chacon and Ben Straub (Pro Git, 2nd ed., git-scm.com)",
+   "url": "https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes of the section). Stash saves modified tracked files and staged changes on a stack, reapply any time even on another branch; git stash / stash push; stash list; apply keeps the stash, pop applies and drops; untracked files only with -u / --include-untracked; apply --index. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.05",
+    "S1.A.4.06"
+   ]
+  },
+  {
+   "source_id": "SRC-254",
+   "title": "Pro Git 7.7 Git Tools: Reset Demystified",
+   "publisher": "Scott Chacon and Ben Straub (Pro Git, 2nd ed., git-scm.com)",
+   "url": "https://git-scm.com/book/en/v2/Git-Tools-Reset-Demystified",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level quotes of the section). Three trees HEAD, Index, Working Directory; reset step 1 moves the branch HEAD points to (--soft stops), step 2 updates index (--mixed, the default), step 3 updates working directory (--hard); --hard is the only dangerous form and one of the few cases Git destroys data. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.04",
+    "S1.A.4.06"
+   ]
+  },
+  {
+   "source_id": "SRC-255",
+   "title": "git-revert documentation",
+   "publisher": "Git project (git-scm.com)",
+   "url": "https://git-scm.com/docs/git-revert",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH. Revert some existing commits: reverse the changes they introduced and record new commits; requires a clean working tree; used to undo earlier (often faulty) commits; contrasts with reset --hard and restore --source, which can discard uncommitted changes. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.06"
+   ]
+  },
+  {
+   "source_id": "SRC-256",
+   "title": "git-cherry-pick documentation",
+   "publisher": "Git project (git-scm.com)",
+   "url": "https://git-scm.com/docs/git-cherry-pick",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (NAME and DESCRIPTION). Apply the change introduced by existing commits, recording a new commit for each; requires a clean working tree. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.04"
+   ]
+  },
+  {
+   "source_id": "SRC-257",
+   "title": "gitignore documentation",
+   "publisher": "Git project (git-scm.com)",
+   "url": "https://git-scm.com/docs/gitignore",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH. gitignore specifies intentionally untracked files to ignore; files already tracked are not affected; stop tracking with git rm --cached then add to .gitignore; precedence of pattern sources (command line, .gitignore files, info/exclude, core.excludesFile). VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.07"
+   ]
+  },
+  {
+   "source_id": "SRC-258",
+   "title": "About pull requests (GitHub Docs)",
+   "publisher": "GitHub",
+   "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level). Pull requests are proposals to merge code changes into a project; discuss and review before merging; draft pull requests cannot be merged and code owners are not auto-requested; merge box shows blockers and missing approvals. GitHub-specific. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.08"
+   ]
+  },
+  {
+   "source_id": "SRC-259",
+   "title": "About pull request reviews (GitHub Docs)",
+   "publisher": "GitHub",
+   "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level). Anyone with read access can review; review states Comment, Approve, Request changes with definitions; admins can require approvals before merging (protected branches). GitHub-specific. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.08"
+   ]
+  },
+  {
+   "source_id": "SRC-260",
+   "title": "GitHub flow (GitHub Docs)",
+   "publisher": "GitHub",
+   "url": "https://docs.github.com/en/get-started/using-github/github-flow",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH. Lightweight branch-based workflow: create a branch, make changes, create a pull request, address review comments, merge, delete the branch; changes reach the default branch only when merged. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.08"
+   ]
+  },
+  {
+   "source_id": "SRC-261",
+   "title": "Removing sensitive data from a repository (GitHub Docs)",
+   "publisher": "GitHub",
+   "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level). Committed secret: first revoke and/or rotate it; rewriting history needs careful coordination and has side effects; prevention: .gitignore, avoid hardcoding secrets, environment variables or secret managers, pre-commit hooks, push protection. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.07"
+   ]
+  },
+  {
+   "source_id": "SRC-262",
+   "title": "About large files on GitHub (GitHub Docs)",
+   "publisher": "GitHub",
+   "url": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH. Git warns above 50 MiB; GitHub blocks files above 100 MiB; repositories ideally under 1 GB, under 5 GB strongly recommended; Git LFS for larger files; releases for distributing large files; large databases via file sharing. GitHub-specific. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.07"
+   ]
+  },
+  {
+   "source_id": "SRC-263",
+   "title": "A successful Git branching model",
+   "publisher": "Vincent Driessen (nvie.com)",
+   "url": "https://nvie.com/posts/a-successful-git-branching-model/",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level). Main branches master and develop with infinite lifetime; feature (from develop, into develop), release (from develop, into develop and master), hotfix (from master, into master and develop); --no-ff always creates a merge commit; 2020 note: designed for explicitly versioned software, suggests simpler workflow such as GitHub flow for continuous delivery. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.09"
+   ]
+  },
+  {
+   "source_id": "SRC-264",
+   "title": "Trunk Based Development: Introduction",
+   "publisher": "Paul Hammant and contributors (trunkbaseddevelopment.com)",
+   "url": "https://trunkbaseddevelopment.com/",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level). Developers collaborate in a single branch called trunk and resist long-lived development branches; short-lived feature branches for code review and CI; release branches cut just in time and deleted after release; key enabler of continuous integration. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.09"
+   ]
+  },
+  {
+   "source_id": "SRC-265",
+   "title": "Semantic Versioning 2.0.0",
+   "publisher": "Tom Preston-Werner (semver.org)",
+   "url": "https://semver.org/",
+   "access_status": "ACCESSED_STUDY_M03",
+   "added_in": "M03",
+   "access_method_and_notes": "WEBFETCH (summary-level). MAJOR for incompatible API changes, MINOR for backward-compatible functionality, PATCH for backward-compatible bug fixes; pre-release and build metadata extensions; 0.y.z initial development; patch resets to 0 when minor increments; 1.0.0-alpha < 1.0.0. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.4.10"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 10,
+  "items": 20,
+  "sources_cited": 22,
+  "new_sources": 21
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 20,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

@@ -1,0 +1,1137 @@
+{
+ "manifest": "Module M15 content manifest",
+ "version": "m15-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M15",
+ "module_title": "User interaction for AI applications",
+ "section": {
+  "id": "S3",
+  "questions": 15,
+  "marks": 25,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S3.C",
+ "recommended_sequence_position": 15,
+ "canonical_sequence_position": 15,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m15_learning_notes.md",
+  "questions_learner": "m15_practice_questions.json",
+  "answer_key": "m15_answer_key.md",
+  "item_author_records": "authoring/m15_items_full.json",
+  "validation_report": "m15_content_validation.md",
+  "source_additions": "m15_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv (new rows pending merge from m15_source_additions.csv)",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S3.C.2": [
+    "S3.C.1"
+   ],
+   "S3.C.3": [
+    "S3.C.1",
+    "S2.B.3",
+    "S2.C.2"
+   ]
+  },
+  "handled_by": "S3.C.1 is Unit 1 of this module. S2.B.3 (M10) and S2.C.2 (M11) precede M15 in the recommended sequence (Phase 1); the notes also restate the four ideas used (hallucination, RAG, streaming, human-in-the-loop) in a prerequisites recap so the module stands alone.",
+  "recommended_sequence_position": 15,
+  "canonical_sequence_position": 15
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M15-U1",
+   "bullet": "S3.C.1",
+   "item_ids": [
+    "IT-13000",
+    "IT-13001",
+    "IT-13002",
+    "IT-13003",
+    "IT-13004",
+    "IT-13005",
+    "IT-13006",
+    "IT-13007"
+   ]
+  },
+  {
+   "set_id": "PS-M15-U2",
+   "bullet": "S3.C.2",
+   "item_ids": [
+    "IT-13008",
+    "IT-13009",
+    "IT-13010",
+    "IT-13011",
+    "IT-13012",
+    "IT-13013",
+    "IT-13014"
+   ]
+  },
+  {
+   "set_id": "PS-M15-U3",
+   "bullet": "S3.C.3",
+   "item_ids": [
+    "IT-13015",
+    "IT-13016",
+    "IT-13017",
+    "IT-13018",
+    "IT-13019",
+    "IT-13020",
+    "IT-13021"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S3.C.1",
+   "text_verbatim": "Basic user-interface and user-experience concepts",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S3.C.1.01",
+     "microtopic": "User interface vs user experience",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S3.C.1.01 · User interface vs user experience · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.1",
+      "start_line": 99,
+      "end_line": 143,
+      "source_ids_cited": [
+       "SRC-075"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13002",
+       "set": "PS-M15-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-075"
+       ]
+      },
+      {
+       "item_id": "IT-13007",
+       "set": "PS-M15-U1",
+       "position": 8,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-075"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-075"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.1.02",
+     "microtopic": "UX principles and usability heuristics (feedback, consistency, error prevention, recognition over recall)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S3.C.1.02 · UX principles and usability heuristics (feedback, consistency, error prevention, recognition over recall) · `IMPLIED` · P2 · max L3",
+      "lesson": "1.2",
+      "start_line": 144,
+      "end_line": 187,
+      "source_ids_cited": [
+       "SRC-340"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13004",
+       "set": "PS-M15-U1",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-340"
+       ]
+      },
+      {
+       "item_id": "IT-13006",
+       "set": "PS-M15-U1",
+       "position": 7,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-340"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-340"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.1.03",
+     "microtopic": "User flows, wireframes, prototypes, design systems and reusable components",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S3.C.1.03 · User flows, wireframes, prototypes, design systems and reusable components · `IMPLIED` · P2 · max L2",
+      "lesson": "1.3",
+      "start_line": 188,
+      "end_line": 222,
+      "source_ids_cited": [
+       "SRC-354",
+       "SRC-356"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13003",
+       "set": "PS-M15-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-354",
+        "SRC-356"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-354",
+      "SRC-356"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.1.04",
+     "microtopic": "Loading states, empty states and error messages",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S3.C.1.04 · Loading states, empty states and error messages · `IMPLIED` · P2 · max L2",
+      "lesson": "1.4",
+      "start_line": 223,
+      "end_line": 258,
+      "source_ids_cited": [
+       "SRC-348",
+       "SRC-349",
+       "SRC-350"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13000",
+       "set": "PS-M15-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-350"
+       ]
+      },
+      {
+       "item_id": "IT-13005",
+       "set": "PS-M15-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-348"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-348",
+      "SRC-349",
+      "SRC-350"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.1.05",
+     "microtopic": "Front-end basics: HTML5, CSS3, JavaScript/TypeScript, component frameworks (React/Angular) - from DM job profile",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S3.C.1.05 · Front-end basics: HTML5, CSS3, JavaScript/TypeScript, component frameworks (React/Angular) · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.5",
+      "start_line": 259,
+      "end_line": 290,
+      "source_ids_cited": [
+       "SRC-353"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13001",
+       "set": "PS-M15-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-353"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-353"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S3.C.2",
+   "text_verbatim": "Responsive design, accessibility and secure handling of user inputs",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S3.C.2.01",
+     "microtopic": "Responsive design: mobile-first, fluid grids, flexible images, media queries, breakpoints, viewport meta tag",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S3.C.2.01 · Responsive design: mobile-first, fluid grids, flexible images, media queries, breakpoints, viewport meta tag · `EXPLICIT` · P1 · max L2",
+      "lesson": "2.1",
+      "start_line": 355,
+      "end_line": 400,
+      "source_ids_cited": [
+       "SRC-345"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13008",
+       "set": "PS-M15-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-345"
+       ]
+      },
+      {
+       "item_id": "IT-13011",
+       "set": "PS-M15-U2",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-345"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-345"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.2.02",
+     "microtopic": "Accessibility: WCAG principles (perceivable, operable, understandable, robust), conformance levels A/AA/AAA",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S3.C.2.02 · Accessibility: WCAG principles (perceivable, operable, understandable, robust), conformance levels A/AA/AAA · `EXPLICIT` · P1 · max L2",
+      "lesson": "2.2",
+      "start_line": 401,
+      "end_line": 439,
+      "source_ids_cited": [
+       "SRC-025"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13009",
+       "set": "PS-M15-U2",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-025"
+       ]
+      },
+      {
+       "item_id": "IT-13012",
+       "set": "PS-M15-U2",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-025"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-025"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.2.03",
+     "microtopic": "Accessibility techniques: semantic HTML, ARIA, keyboard navigation, alt text, colour contrast, screen readers",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S3.C.2.03 · Accessibility techniques: semantic HTML, ARIA, keyboard navigation, alt text, colour contrast, screen readers · `IMPLIED` · P2 · max L2",
+      "lesson": "2.3",
+      "start_line": 440,
+      "end_line": 473,
+      "source_ids_cited": [
+       "SRC-347"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13013",
+       "set": "PS-M15-U2",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-347",
+        "SRC-025"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-025",
+      "SRC-347"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.2.04",
+     "microtopic": "Secure handling of user inputs: server-side validation, output encoding, sanitisation, file-upload checks, CSRF tokens",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S3.C.2.04 · Secure handling of user inputs: server-side validation, output encoding, sanitisation, file-upload checks, CSRF tokens · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.4",
+      "start_line": 474,
+      "end_line": 525,
+      "source_ids_cited": [
+       "SRC-342",
+       "SRC-351",
+       "SRC-352",
+       "SRC-355"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13010",
+       "set": "PS-M15-U2",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-351"
+       ]
+      },
+      {
+       "item_id": "IT-13014",
+       "set": "PS-M15-U2",
+       "position": 7,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-342",
+        "SRC-351"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-342",
+      "SRC-351",
+      "SRC-352",
+      "SRC-355"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S3.C.3",
+   "text_verbatim": "Presentation of AI-generated responses, citations, alerts and human-approval steps",
+   "unit": "Unit 3",
+   "microtopics": [
+    {
+     "microtopic_id": "S3.C.3.01",
+     "microtopic": "Presenting AI-generated responses: streaming display, clear AI labelling, disclaimers, uncertainty indication",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.1 · S3.C.3.01 · Presenting AI-generated responses: streaming display, clear AI labelling, disclaimers, uncertainty indication · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.1",
+      "start_line": 592,
+      "end_line": 639,
+      "source_ids_cited": [
+       "SRC-103",
+       "SRC-341",
+       "SRC-357"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13015",
+       "set": "PS-M15-U3",
+       "position": 1,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-103",
+        "SRC-341"
+       ]
+      },
+      {
+       "item_id": "IT-13020",
+       "set": "PS-M15-U3",
+       "position": 6,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-341",
+        "SRC-357"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-103",
+      "SRC-341",
+      "SRC-357"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.3.02",
+     "microtopic": "Citations: linking answers to source documents and passages",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.2 · S3.C.3.02 · Citations: linking answers to source documents and passages · `EXPLICIT` · P1 · max L2",
+      "lesson": "3.2",
+      "start_line": 640,
+      "end_line": 673,
+      "source_ids_cited": [
+       "SRC-059",
+       "SRC-346"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13016",
+       "set": "PS-M15-U3",
+       "position": 2,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-346"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-059",
+      "SRC-346"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.3.03",
+     "microtopic": "Alerts: severity levels, actionable notifications, alert fatigue",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.4 · S3.C.3.03 · Alerts: severity levels, actionable notifications, alert fatigue · `EXPLICIT` · P1 · max L2",
+      "lesson": "3.4",
+      "start_line": 703,
+      "end_line": 736,
+      "source_ids_cited": [
+       "SRC-344"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13018",
+       "set": "PS-M15-U3",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-344"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-344"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.3.04",
+     "microtopic": "Human-approval steps: approve/reject/edit flows, maker-checker, audit trail",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.5 · S3.C.3.04 · Human-approval steps: approve/reject/edit flows, maker-checker, audit trail · `EXPLICIT` · P1 · max L4 · banking context",
+      "lesson": "3.5",
+      "start_line": 737,
+      "end_line": 792,
+      "source_ids_cited": [
+       "SRC-041",
+       "SRC-085",
+       "SRC-142",
+       "SRC-341",
+       "SRC-343"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13019",
+       "set": "PS-M15-U3",
+       "position": 5,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-142",
+        "SRC-343",
+        "SRC-041"
+       ]
+      },
+      {
+       "item_id": "IT-13021",
+       "set": "PS-M15-U3",
+       "position": 7,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-041",
+        "SRC-341"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-041",
+      "SRC-085",
+      "SRC-142",
+      "SRC-341",
+      "SRC-343"
+     ]
+    },
+    {
+     "microtopic_id": "S3.C.3.05",
+     "microtopic": "User feedback capture (thumbs up/down, corrections) for evaluation",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.3 · S3.C.3.05 · User feedback capture (thumbs up/down, corrections) for evaluation · `IMPLIED` · P2 · max L2",
+      "lesson": "3.3",
+      "start_line": 674,
+      "end_line": 702,
+      "source_ids_cited": [
+       "SRC-341"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13017",
+       "set": "PS-M15-U3",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-341"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-341"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-025",
+   "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+   "publisher": "W3C",
+   "url": "https://www.w3.org/TR/WCAG22/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Verified: POUR principles, levels A/AA/AAA, SC 1.1.1, SC 1.4.3 (4.5:1; large text 3:1), SC 2.1.1. SC 3.3.8 text not read.",
+   "cited_in_microtopics": [
+    "S3.C.2.02",
+    "S3.C.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-041",
+   "title": "LLM06:2025 Excessive Agency",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Root causes: excessive functionality, excessive permissions, excessive autonomy; mitigations incl. minimise extensions and permissions, require user approval, complete mediation",
+   "cited_in_microtopics": [
+    "S3.C.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-059",
+   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "publisher": "Lewis et al. (arXiv 2005.11401)",
+   "url": "https://arxiv.org/abs/2005.11401",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "RAG: parametric + non-parametric memory, provenance, updating knowledge",
+   "cited_in_microtopics": [
+    "S3.C.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-075",
+   "title": "The Definition of User Experience (UX)",
+   "publisher": "Nielsen Norman Group",
+   "url": "https://www.nngroup.com/articles/definition-user-experience/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "UX encompasses all interaction; UI is part",
+   "cited_in_microtopics": [
+    "S3.C.1.01"
+   ]
+  },
+  {
+   "source_id": "SRC-085",
+   "title": "Building effective AI agents (engineering article, 19 Dec 2024)",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "access_status": "ACCESSED_DIAG_V1.2_DRAFT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Agents are LLMs using tools based on environmental feedback in a loop; plan, get ground truth from tool results at each step, decide next action. Used for the general concept only",
+   "cited_in_microtopics": [
+    "S3.C.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-103",
+   "title": "Streaming messages (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. stream=true sends the response incrementally using server-sent events. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-108",
+   "title": "Reduce hallucinations (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. Allow \"I don't know\"; direct quotes; cite and verify; best-of-N; restrict to provided documents; techniques reduce but do not eliminate hallucinations. Accessed 2026-12-05.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-142",
+   "title": "Master Circular on Customer Service - UCBs (RBI/2015-16/61, DCBR.CO.BPD.(PCB).MC.No.15/12.05.001/2015-16), 1 Jul 2015",
+   "publisher": "Reserve Bank of India",
+   "url": "https://rbi.org.in/commonman/english/scripts/Notification.aspx?Id=1588",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (first 100k characters). Annex VI: banks may put in place a maker-checker system for account-number information; branch-requested transactions use a maker-checker process (one employee inputs, another checks). Used only as an example that maker-checker is an established banking control. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-340",
+   "title": "10 Usability Heuristics for User Interface Design",
+   "publisher": "Nielsen Norman Group (J. Nielsen)",
+   "url": "https://nngroup.com/articles/ten-usability-heuristics/",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). All ten heuristic names and one-line definitions; developed with Molich 1990; last reviewed 30 Jan 2024. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.1.02"
+   ]
+  },
+  {
+   "source_id": "SRC-341",
+   "title": "Guidelines for Human-AI Interaction",
+   "publisher": "Amershi et al., Microsoft Research (CHI 2019)",
+   "url": "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Publication page: citation, abstract (18 guidelines, evaluated with 49 practitioners on 20 products). Guideline names G1-G18 read from the HAX Toolkit library page https://www.microsoft.com/en-us/haxtoolkit/library/pattern/ (stored copy). Full paper PDF not read (redirected). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.3.01",
+    "S3.C.3.04",
+    "S3.C.3.05"
+   ]
+  },
+  {
+   "source_id": "SRC-342",
+   "title": "File Upload Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Extension allow-list; Content-Type spoofable; signature check not alone; rename; size limit; store outside webroot; AV/sandbox; authorised users only. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-343",
+   "title": "Maker - Checker (Oracle Banking Treasury Management 14.7.4 security guide)",
+   "publisher": "Oracle",
+   "url": "https://docs.oracle.com/en/industries/financial-services/banking-treasury-management/14.7.4.0.0/trsei/maker_checker-1.html",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). One sentence: dual control methodology, every operation authorised by another user with requisite rights. Page does not define maker/checker roles separately; those are EXPLANATION in notes. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-344",
+   "title": "Site Reliability Engineering, Chapter 6: Monitoring Distributed Systems",
+   "publisher": "Google (Beyer et al., eds.)",
+   "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Every page actionable; robotic response should not be a page; frequent pages are ignored; pages vs tickets vs email alerts; four golden signals latency, traffic, errors, saturation. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-345",
+   "title": "Responsive web design basics",
+   "publisher": "Google web.dev",
+   "url": "https://web.dev/articles/responsive-web-design-basics",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Viewport meta markup and purpose; media queries; content-based breakpoints; max-width:100% images; start small then work up (term mobile-first not used on page). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.2.01"
+   ]
+  },
+  {
+   "source_id": "SRC-346",
+   "title": "Citations (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Exact passages per claim; char_location / page_location / content_block_location; document_index; cited_text not counted as output tokens; cannot combine with structured outputs. One provider; VERSIONED. Accessed 2026-12-05. | DUPLICATE (noted 2026-12-05): same URL as earlier SRC-190; both IDs kept, no renumbering.",
+   "cited_in_microtopics": [
+    "S3.C.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-347",
+   "title": "Notes on ARIA Use in HTML",
+   "publisher": "W3C",
+   "url": "https://w3c.github.io/using-aria/",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). First to fourth rules of ARIA use; marked discontinued draft, readers pointed to ARIA Authoring Practices Guide. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-348",
+   "title": "Error-Message Guidelines",
+   "publisher": "Nielsen Norman Group (Neusesser, Sunwall)",
+   "url": "https://www.nngroup.com/articles/error-message-guidelines/",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Near the source; plain language; precise; constructive remedies; preserve input; do not blame users. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.1.04"
+   ]
+  },
+  {
+   "source_id": "SRC-349",
+   "title": "Designing Empty States in Complex Applications: 3 Guidelines",
+   "publisher": "Nielsen Norman Group (K. Kaplan)",
+   "url": "https://nngroup.com/articles/empty-state-interface-design",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Definition of empty states; three guidelines (system status, learnability, direct pathways). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.1.04"
+   ]
+  },
+  {
+   "source_id": "SRC-350",
+   "title": "Progress Indicators Make a Slow System Less Insufferable",
+   "publisher": "Nielsen Norman Group (K. Sherwin)",
+   "url": "https://nngroup.com/articles/progress-indicators",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Indicator for actions over about 1 s; looped 2-10 s; percent-done 10 s or more. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.1.04"
+   ]
+  },
+  {
+   "source_id": "SRC-351",
+   "title": "Input Validation Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Fetched via URL with a ref query parameter (same page). Syntax and semantics; allow-list; server-side even when browser checks; client-side bypassable; parameterised queries and output encoding for SQLi/XSS. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-352",
+   "title": "Cross-Site Request Forgery Prevention Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). CSRF definition; synchronizer token unique per session, verified server-side; SameSite Strict/Lax/None, defence in depth only; XSS defeats CSRF mitigations; no state change on GET. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-353",
+   "title": "What is JavaScript?",
+   "publisher": "MDN Web Docs (Mozilla)",
+   "url": "https://developer.mozilla.org/en/docs/Learn_web_development/Core/Scripting/What_is_JavaScript",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). HTML structure, CSS styling, JavaScript dynamic behaviour as layers of a cake. Page does not mention TypeScript. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.1.05"
+   ]
+  },
+  {
+   "source_id": "SRC-354",
+   "title": "Design Systems 101",
+   "publisher": "Nielsen Norman Group (T. Fessenden)",
+   "url": "https://www.nngroup.com/articles/design-systems-101/",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Definition; style guide, component library, pattern library; consistency and efficiency. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-355",
+   "title": "Cross Site Scripting Prevention Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Output encoding purpose and context dependence; DOMPurify sanitisation; framework auto-escaping and escape hatches; CSP as additional layer, not primary. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-356",
+   "title": "Wireflows: A UX Deliverable for Workflows and Apps",
+   "publisher": "Nielsen Norman Group (P. Laubheimer)",
+   "url": "https://www.nngroup.com/articles/wireflows/",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Wireframes show page-level layout; flowcharts document workflows and tasks; wireflows combine both. Prototypes not defined on page (prototype definition in notes is EXPLANATION). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-357",
+   "title": "People + AI Guidebook: Explainability + Trust",
+   "publisher": "Google PAIR",
+   "url": "https://pair.withgoogle.com/chapter/explainability-trust/",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "M15",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Numeric confidence risky; categorical cut-offs with actions; calibrate trust; communicate capabilities and limitations early. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.C.3.01"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 14,
+  "items": 22,
+  "sources_cited": 27,
+  "new_sources": 18
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 22,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

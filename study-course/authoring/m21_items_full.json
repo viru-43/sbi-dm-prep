@@ -1,0 +1,3272 @@
+{
+ "dataset": "M21 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m21-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic/source/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-13310",
+   "microtopic_id": "S4.C.1.01",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "Which of these is one of the five essential characteristics of cloud computing in the NIST definition?",
+   "options": [
+    "Fixed annual pricing",
+    "Single-tenant hardware",
+    "Guaranteed zero downtime",
+    "Resource pooling",
+    "Provisioning by provider staff"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "NIST lists on-demand self-service, broad network access, resource pooling, rapid elasticity and measured service (SRC-022; Lesson 1.1).",
+   "distractor_rationales": {
+    "0": "Measured service implies paying for use, not fixed pricing.",
+    "1": "Resource pooling is multi-tenant.",
+    "4": "Self-service means no human interaction with the provider.",
+    "2": "No characteristic promises zero downtime."
+   },
+   "reference_source_ids": [
+    "SRC-022"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Single-tenant hardware",
+     "Fixed annual pricing",
+     "Provisioning by provider staff",
+     "Resource pooling"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13310",
+    "shuffle_seed": "IT-13310-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13310-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13311",
+   "microtopic_id": "S4.C.1.03",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "In which service model does the customer manage the guest operating system?",
+   "options": [
+    "All three equally",
+    "SaaS",
+    "None of the service models",
+    "PaaS",
+    "IaaS"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In IaaS the consumer controls operating systems, storage and deployed applications (SRC-022); AWS notes EC2 customers manage the guest OS (SRC-637; Lesson 1.3).",
+   "distractor_rationales": {
+    "3": "In PaaS the provider manages the OS.",
+    "1": "In SaaS the provider manages everything but data and settings.",
+    "0": "Responsibility differs by model.",
+    "2": "IaaS customers do manage the OS."
+   },
+   "reference_source_ids": [
+    "SRC-022",
+    "SRC-637"
+   ],
+   "four_option_variant": {
+    "options": [
+     "IaaS",
+     "PaaS",
+     "SaaS",
+     "All three equally"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13311",
+    "shuffle_seed": "IT-13311-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-13311-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13312",
+   "microtopic_id": "S4.C.1.05",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "Under RBI's 2023 directions on outsourcing of IT services, who remains ultimately responsible for an outsourced IT activity?",
+   "options": [
+    "The bank's Board and senior management",
+    "The RBI as the supervising regulator",
+    "The cloud service provider alone",
+    "The bank's external statutory auditors",
+    "The software vendor that built the system"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Outsourcing does not reduce the regulated entity's obligations; its Board and senior management are ultimately responsible (SRC-670; Lesson 1.4).",
+   "distractor_rationales": {
+    "2": "Responsibility is not transferred to the provider.",
+    "1": "RBI supervises; it does not take responsibility.",
+    "3": "Auditors review; they are not accountable for the activity.",
+    "4": "Vendors are service providers."
+   },
+   "reference_source_ids": [
+    "SRC-670"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The bank's external statutory auditors",
+     "The RBI as the supervising regulator",
+     "The bank's Board and senior management",
+     "The cloud service provider alone"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13312",
+    "shuffle_seed": "IT-13312-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-13312-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13313",
+   "microtopic_id": "S4.C.1.02",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "Cloud infrastructure provisioned for the exclusive use of a single organisation is which deployment model?",
+   "options": [
+    "Public cloud",
+    "Multi-tenant public cloud",
+    "Hybrid cloud",
+    "Community cloud",
+    "Private cloud"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "NIST: a private cloud is provisioned for exclusive use by a single organisation; it may be on or off premises (SRC-022; Lesson 1.2).",
+   "distractor_rationales": {
+    "0": "Public cloud is for open use by the general public.",
+    "3": "Community cloud serves several organisations with shared concerns.",
+    "2": "Hybrid combines two or more distinct infrastructures.",
+    "1": "Multi-tenant public is shared by many customers."
+   },
+   "reference_source_ids": [
+    "SRC-022"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Private cloud",
+     "Public cloud",
+     "Hybrid cloud",
+     "Community cloud"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13313",
+    "shuffle_seed": "IT-13313-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13313-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13314",
+   "microtopic_id": "S4.C.1.02",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "Which statement about a private cloud is correct?",
+   "options": [
+    "It can be hosted off premises by a third party",
+    "It must combine two distinct infrastructures",
+    "It must be located inside the bank's own building",
+    "It is open for use by the general public",
+    "It is shared by organisations with common concerns"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A private cloud may be owned, managed and operated by the organisation, a third party or both, and may exist on or off premises (SRC-022; Lesson 1.2).",
+   "distractor_rationales": {
+    "2": "Exclusivity, not location, defines it.",
+    "3": "That is public cloud.",
+    "1": "That is hybrid cloud.",
+    "4": "That is community cloud."
+   },
+   "reference_source_ids": [
+    "SRC-022"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It can be hosted off premises by a third party",
+     "It must combine two distinct infrastructures",
+     "It must be located inside the bank's own building",
+     "It is open for use by the general public"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13314",
+    "shuffle_seed": "IT-13314-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13314-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13315",
+   "microtopic_id": "S4.C.1.03",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "Under the shared-responsibility model, what remains the customer's responsibility even for a SaaS application?",
+   "options": [
+    "Its own data, user access and settings",
+    "Maintaining the provider's network hardware",
+    "Physical security of the provider's data centres",
+    "Patching the provider's operating systems and servers",
+    "Writing the application's source code"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Customers always manage their data, classification and access permissions; providers secure the underlying infrastructure (SRC-637, provider example; SRC-022; Lesson 1.3).",
+   "distractor_rationales": {
+    "3": "SaaS providers patch their own systems.",
+    "2": "Physical security is the provider's.",
+    "1": "Network hardware is the provider's.",
+    "4": "In SaaS the provider writes the application."
+   },
+   "reference_source_ids": [
+    "SRC-637",
+    "SRC-022"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Its own data, user access and settings",
+     "Physical security of the provider's data centres",
+     "Patching the provider's operating systems and servers",
+     "Maintaining the provider's network hardware"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13315",
+    "shuffle_seed": "IT-13315-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-13315-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13316",
+   "microtopic_id": "S4.C.1.01",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "A bank rents extra servers for a few hours on salary day and releases them afterwards, paying only for those hours of extra capacity. Which characteristic does this mainly show?",
+   "options": [
+    "Rapid elasticity",
+    "Resource pooling",
+    "Broad network access",
+    "On-demand self-service",
+    "Location independence"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Rapid elasticity: capabilities can be provisioned and released to scale outward and inward with demand (SRC-022; Lesson 1.1).",
+   "distractor_rationales": {
+    "1": "Pooling is about many tenants sharing resources.",
+    "2": "Network access is about reaching services from many clients.",
+    "4": "Location independence is part of resource pooling.",
+    "3": "Self-service is about provisioning without human interaction; the scaling with demand is elasticity."
+   },
+   "reference_source_ids": [
+    "SRC-022"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Location independence",
+     "Resource pooling",
+     "Broad network access",
+     "Rapid elasticity"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13316",
+    "shuffle_seed": "IT-13316-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 7,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13316-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13317",
+   "microtopic_id": "S4.C.1.01",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "A data scientist starts a GPU server from a web console within minutes, without raising any request with the provider. Which characteristic is this?",
+   "options": [
+    "Rapid elasticity",
+    "Resource pooling",
+    "On-demand self-service",
+    "Measured service",
+    "Broad network access"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "On-demand self-service: a consumer provisions capabilities automatically without human interaction with the provider (SRC-022; Lesson 1.1).",
+   "distractor_rationales": {
+    "3": "Metering is about billing and usage reports.",
+    "1": "Pooling concerns sharing among tenants.",
+    "4": "Network access concerns the clients used to reach the service.",
+    "0": "Elasticity concerns scaling with demand, not self-provisioning."
+   },
+   "reference_source_ids": [
+    "SRC-022"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Resource pooling",
+     "Broad network access",
+     "Measured service",
+     "On-demand self-service"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13317",
+    "shuffle_seed": "IT-13317-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 8,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13317-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13318",
+   "microtopic_id": "S4.C.1.03",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "A team deploys its own Python application to a managed platform; the provider patches servers and the OS, and the team controls only the app and its settings. Which model is this?",
+   "options": [
+    "On-premises hosting",
+    "PaaS",
+    "SaaS",
+    "Community cloud",
+    "IaaS"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "PaaS: the consumer deploys its own applications on the provider's platform without managing servers or OS (SRC-022; Lesson 1.3).",
+   "distractor_rationales": {
+    "4": "In IaaS the team would patch the OS.",
+    "2": "In SaaS the team would use the provider's application.",
+    "0": "On-premises means the team runs everything.",
+    "3": "Community is a deployment model."
+   },
+   "reference_source_ids": [
+    "SRC-022"
+   ],
+   "four_option_variant": {
+    "options": [
+     "On-premises hosting",
+     "PaaS",
+     "SaaS",
+     "IaaS"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13318",
+    "shuffle_seed": "IT-13318-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-13318-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13319",
+   "microtopic_id": "S4.C.1.05",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "A payment system provider's cloud setup replicates full payment transaction data to a disaster-recovery region outside India. What is the main regulatory concern?",
+   "options": [
+    "Replication is banned for every kind of bank data",
+    "DR copies must always be kept on tape media",
+    "Only SaaS providers may hold payment data",
+    "DR regions must be more than 1,000 km apart",
+    "Payment-system data must be stored only in India"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "RBI requires the entire payment-system data to be stored only in India (SRC-120); the 2023 directions also require storage in India as applicable (SRC-670; Lesson 1.4).",
+   "distractor_rationales": {
+    "1": "No such media rule is involved.",
+    "0": "Replication within India is allowed and common.",
+    "3": "No such distance rule is cited.",
+    "2": "There is no such restriction."
+   },
+   "reference_source_ids": [
+    "SRC-120",
+    "SRC-670"
+   ],
+   "four_option_variant": {
+    "options": [
+     "DR regions must be more than 1,000 km apart",
+     "Replication is banned for every kind of bank data",
+     "Payment-system data must be stored only in India",
+     "DR copies must always be kept on tape media"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13319",
+    "shuffle_seed": "IT-13319-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 10,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-13319-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13320",
+   "microtopic_id": "S4.C.1.02",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "A bank runs core banking on its private cloud and, at month-end, moves risk analytics jobs to a public cloud using tools that let workloads move between the two. Which deployment model is this?",
+   "options": [
+    "Public cloud only",
+    "Hybrid cloud",
+    "Community cloud",
+    "Private cloud only",
+    "Multi-tenant SaaS"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Hybrid cloud composes distinct infrastructures bound together with data and application portability, e.g. cloud bursting (SRC-022; Lesson 1.2).",
+   "distractor_rationales": {
+    "2": "Community cloud serves several organisations.",
+    "0": "Core banking stays private.",
+    "3": "Analytics bursts to public.",
+    "4": "SaaS is a service model, not a deployment model."
+   },
+   "reference_source_ids": [
+    "SRC-022"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Public cloud only",
+     "Private cloud only",
+     "Hybrid cloud",
+     "Community cloud"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13320",
+    "shuffle_seed": "IT-13320-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13320-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13321",
+   "microtopic_id": "S4.C.1.02",
+   "bullet_id": "S4.C.1",
+   "section_id": "S4",
+   "stem": "A bank needs tight control of core and payment data, a few days of hundreds of GPUs each month for training on anonymised data, and an email suite. Which overall approach is best justified?",
+   "options": [
+    "All workloads on private cloud, buying GPUs for the monthly peak",
+    "Hybrid: core private, GPU bursts on a public India region, SaaS for email",
+    "Keep everything on premises and avoid all cloud services entirely",
+    "Community cloud for everything, shared with other lenders and fintechs",
+    "All workloads on public cloud, since it is always the cheapest option overall"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L5",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Private suits workloads needing tight control; public suits short elastic bursts; SaaS suits commodity applications. Combining them bound together is hybrid (SRC-022; Lesson 1.2 worked example).",
+   "distractor_rationales": {
+    "4": "Public-only needs strong extra controls for core data and is not always cheapest.",
+    "0": "Buying GPUs for a few days a month wastes capacity.",
+    "3": "Community cloud does not fit core data or the email need.",
+    "2": "This forgoes elasticity and managed services."
+   },
+   "reference_source_ids": [
+    "SRC-022"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Community cloud for everything, shared with other lenders and fintechs",
+     "Hybrid: core private, GPU bursts on a public India region, SaaS for email",
+     "All workloads on public cloud, since it is always the cheapest option overall",
+     "All workloads on private cloud, buying GPUs for the monthly peak"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13321",
+    "shuffle_seed": "IT-13321-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U1",
+   "set_position": 12,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m21_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13321-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13322",
+   "microtopic_id": "S4.C.2.01",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "What is the software layer that creates virtual machines and shares physical resources among them?",
+   "options": [
+    "Compiler",
+    "Load balancer",
+    "Hypervisor",
+    "Container runtime",
+    "Image registry"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A hypervisor (virtual machine monitor) pools computing resources and allocates them to VMs (SRC-646; Lesson 2.1).",
+   "distractor_rationales": {
+    "3": "A container runtime runs containers on a shared kernel.",
+    "1": "A load balancer distributes requests.",
+    "0": "A compiler translates code.",
+    "4": "A registry stores images."
+   },
+   "reference_source_ids": [
+    "SRC-646"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Container runtime",
+     "Hypervisor",
+     "Compiler",
+     "Load balancer"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13322",
+    "shuffle_seed": "IT-13322-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13322-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13323",
+   "microtopic_id": "S4.C.2.02",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "What do containers on the same host share?",
+   "options": [
+    "A separate guest OS for each one",
+    "One process ID for all of them",
+    "A single filesystem with no separation",
+    "The host operating system kernel",
+    "The same hostname and network interface"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Every container on a machine shares that machine's kernel, while seeing its own files, processes, network interfaces and hostname (SRC-647; Lesson 2.2).",
+   "distractor_rationales": {
+    "0": "A guest OS per instance describes VMs.",
+    "1": "Each container has its own process view.",
+    "2": "Each sees only its own files.",
+    "4": "Each has its own hostname and network interfaces."
+   },
+   "reference_source_ids": [
+    "SRC-647"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The host operating system kernel",
+     "A single filesystem with no separation",
+     "A separate guest OS for each one",
+     "One process ID for all of them"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13323",
+    "shuffle_seed": "IT-13323-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13323-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13324",
+   "microtopic_id": "S4.C.2.01",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "How does virtualisation differ from dual-booting two operating systems on one PC?",
+   "options": [
+    "There is no practical difference between them",
+    "Virtualisation runs both OSs at the same time",
+    "Dual boot runs both OSs at the same time",
+    "Virtualisation needs two separate physical disks",
+    "Dual boot isolates each OS more cheaply in a cloud"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "With virtualisation each VM runs its own OS simultaneously on one host; dual boot runs one OS at a time after a restart (SRC-646; Lesson 2.1).",
+   "distractor_rationales": {
+    "2": "Dual boot runs only one at a time.",
+    "3": "VMs use virtual disks.",
+    "4": "Dual boot is not a cloud technique.",
+    "0": "Simultaneity is the key difference."
+   },
+   "reference_source_ids": [
+    "SRC-646"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Dual boot isolates each OS more cheaply in a cloud",
+     "Dual boot runs both OSs at the same time",
+     "Virtualisation runs both OSs at the same time",
+     "Virtualisation needs two separate physical disks"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13324",
+    "shuffle_seed": "IT-13324-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13324-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13325",
+   "microtopic_id": "S4.C.2.01",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "What is a VM image?",
+   "options": [
+    "The hypervisor's own installation file set",
+    "A saved template used to create identical VMs",
+    "A container layer that adds metadata only",
+    "A list of the physical servers in a cluster and their IP addresses",
+    "A screenshot of a running virtual machine"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A VM image captures the OS, software and configuration so new identical VMs can be created quickly (Lesson 2.1; VMs contain their own OS, SRC-646).",
+   "distractor_rationales": {
+    "4": "It is a disk template, not a picture.",
+    "0": "The hypervisor is separate from guest images.",
+    "3": "That is an inventory.",
+    "2": "Container layers belong to container images."
+   },
+   "reference_source_ids": [
+    "SRC-646"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A list of the physical servers in a cluster and their IP addresses",
+     "The hypervisor's own installation file set",
+     "A screenshot of a running virtual machine",
+     "A saved template used to create identical VMs"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13325",
+    "shuffle_seed": "IT-13325-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13325-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13326",
+   "microtopic_id": "S4.C.2.02",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "What is the relationship between a container image and a container?",
+   "options": [
+    "An image runs only inside a virtual machine",
+    "A container stores many images for sharing",
+    "An image is a running instance of a container",
+    "They are two names for the same object",
+    "A container is a running instance of an image"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An image is an immutable stack of layers; a container is a process started from it; many containers can run from one image (SRC-648, SRC-647; Lesson 2.2).",
+   "distractor_rationales": {
+    "2": "This reverses them.",
+    "3": "They differ: stored package vs running process.",
+    "0": "Images do not need VMs.",
+    "1": "Storing and sharing images is a registry's job."
+   },
+   "reference_source_ids": [
+    "SRC-648",
+    "SRC-647"
+   ],
+   "four_option_variant": {
+    "options": [
+     "An image is a running instance of a container",
+     "A container is a running instance of an image",
+     "An image runs only inside a virtual machine",
+     "They are two names for the same object"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13326",
+    "shuffle_seed": "IT-13326-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13326-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13327",
+   "microtopic_id": "S4.C.2.02",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "Where are container images stored and shared so that servers can pull them?",
+   "options": [
+    "A load balancer pool",
+    "A hypervisor console",
+    "A Kubernetes namespace",
+    "A traceability matrix",
+    "An image registry"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An image registry is a central location for storing and sharing container images; Docker Hub is the default public one (SRC-649; Lesson 2.2).",
+   "distractor_rationales": {
+    "2": "A namespace partitions a cluster.",
+    "1": "Hypervisors manage VMs.",
+    "3": "An RTM maps requirements to tests.",
+    "0": "Load balancers route traffic."
+   },
+   "reference_source_ids": [
+    "SRC-649"
+   ],
+   "four_option_variant": {
+    "options": [
+     "An image registry",
+     "A hypervisor console",
+     "A Kubernetes namespace",
+     "A traceability matrix"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13327",
+    "shuffle_seed": "IT-13327-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13327-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13328",
+   "microtopic_id": "S4.C.2.04",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "Which Kubernetes object ensures that a specified number of identical Pod replicas is running at all times?",
+   "options": [
+    "Ingress",
+    "ReplicaSet",
+    "Namespace",
+    "ConfigMap",
+    "Service"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A ReplicaSet ensures a specified number of Pod replicas are running; Deployments manage ReplicaSets (SRC-652; Lesson 2.4).",
+   "distractor_rationales": {
+    "4": "A Service exposes Pods.",
+    "0": "Ingress routes HTTP traffic.",
+    "3": "A ConfigMap holds configuration.",
+    "2": "A namespace partitions a cluster."
+   },
+   "reference_source_ids": [
+    "SRC-652"
+   ],
+   "four_option_variant": {
+    "options": [
+     "ConfigMap",
+     "Service",
+     "Ingress",
+     "ReplicaSet"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13328",
+    "shuffle_seed": "IT-13328-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13328-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13329",
+   "microtopic_id": "S4.C.2.05",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "What does a HorizontalPodAutoscaler do when load rises?",
+   "options": [
+    "Moves Pods to a larger single node",
+    "Gives existing Pods more memory",
+    "Adds more Pods to the workload",
+    "Restarts the whole cluster",
+    "Rebuilds the container image"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Horizontal scaling responds to load by deploying more Pods; giving running Pods more CPU or memory is vertical scaling (SRC-654; Lesson 2.5).",
+   "distractor_rationales": {
+    "1": "That is vertical scaling.",
+    "0": "That is not what HPA does.",
+    "4": "Images are unchanged.",
+    "3": "No cluster restart is involved."
+   },
+   "reference_source_ids": [
+    "SRC-654"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Moves Pods to a larger single node",
+     "Gives existing Pods more memory",
+     "Adds more Pods to the workload",
+     "Rebuilds the container image"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13329",
+    "shuffle_seed": "IT-13329-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-13329-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13330",
+   "microtopic_id": "S4.C.2.06",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "Oracle VirtualBox running on a developer's Windows laptop is an example of which kind of hypervisor?",
+   "options": [
+    "A container runtime",
+    "Type 2 (hosted)",
+    "A cloud load balancer",
+    "A paravirtualised kernel",
+    "Type 1 (bare-metal)"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Type 2 hypervisors run on a conventional OS as an application; VMware Workstation and VirtualBox are examples (SRC-646; Lesson 2.6).",
+   "distractor_rationales": {
+    "4": "Type 1 runs directly on hardware.",
+    "0": "Container runtimes do not run guest OSs.",
+    "3": "Paravirtualisation is a guest-modification technique.",
+    "2": "Load balancers route traffic."
+   },
+   "reference_source_ids": [
+    "SRC-646"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A paravirtualised kernel",
+     "Type 2 (hosted)",
+     "A container runtime",
+     "Type 1 (bare-metal)"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13330",
+    "shuffle_seed": "IT-13330-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-13330-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13331",
+   "microtopic_id": "S4.C.2.06",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "What characterises paravirtualisation?",
+   "options": [
+    "Applications must be recompiled to run in the VM",
+    "The hypervisor runs on top of a desktop OS",
+    "The guest OS runs unmodified and unaware of virtualisation",
+    "The guest OS is modified to cooperate with the hypervisor",
+    "Containers replace the guest OS entirely"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Paravirtualisation presents an abstraction similar but not identical to hardware and requires guest OS modifications (application binaries unchanged), for better performance (SRC-673; Lesson 2.6).",
+   "distractor_rationales": {
+    "2": "That is full virtualisation.",
+    "0": "Xen kept application binaries unchanged.",
+    "1": "That is a Type 2 hypervisor.",
+    "4": "Containers are a different technology."
+   },
+   "reference_source_ids": [
+    "SRC-673"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The guest OS is modified to cooperate with the hypervisor",
+     "The guest OS runs unmodified and unaware of virtualisation",
+     "The hypervisor runs on top of a desktop OS",
+     "Applications must be recompiled to run in the VM"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13331",
+    "shuffle_seed": "IT-13331-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-13331-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13332",
+   "microtopic_id": "S4.C.2.04",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "A team packages a fraud-scoring API and a log-shipping sidecar so that they always run together on the same machine and share its network. Which Kubernetes object holds them?",
+   "options": [
+    "Pod",
+    "Node",
+    "Namespace",
+    "Cluster",
+    "Deployment"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A Pod is the smallest deployable unit; it holds one or more containers that run together and share network and storage, so an API plus its sidecar go in one Pod (SRC-080; Lesson 2.4 table).",
+   "distractor_rationales": {
+    "1": "A node is a worker machine running Pods.",
+    "3": "A cluster is the whole set of nodes and control plane.",
+    "2": "A namespace partitions a cluster.",
+    "4": "A Deployment manages Pods through ReplicaSets."
+   },
+   "reference_source_ids": [
+    "SRC-080"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Cluster",
+     "Namespace",
+     "Pod",
+     "Node"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13332",
+    "shuffle_seed": "IT-13332-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13332-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13333",
+   "microtopic_id": "S4.C.2.04",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "Pods of a scoring API are created and destroyed over time, so their IP addresses change. How should other services reach the API?",
+   "options": [
+    "Through a ConfigMap",
+    "By opening a node's console",
+    "By hard-coding current Pod IPs",
+    "Through a ReplicaSet",
+    "Through a Kubernetes Service"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Pods are ephemeral; a Service exposes an application running as Pods so clients need not track individual Pods (SRC-653; Lesson 2.4).",
+   "distractor_rationales": {
+    "2": "Pod IPs change.",
+    "0": "ConfigMaps hold configuration.",
+    "1": "Consoles are not service endpoints.",
+    "3": "A ReplicaSet keeps Pods running; it does not expose them."
+   },
+   "reference_source_ids": [
+    "SRC-653"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Through a ConfigMap",
+     "By opening a node's console",
+     "By hard-coding current Pod IPs",
+     "Through a Kubernetes Service"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13333",
+    "shuffle_seed": "IT-13333-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 12,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13333-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13334",
+   "microtopic_id": "S4.C.2.03",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "Why do containers usually start much faster than virtual machines?",
+   "options": [
+    "They are compiled into the host kernel",
+    "They have stronger isolation than VMs",
+    "They do not use any CPU or memory",
+    "They run on dedicated physical hardware reserved for each container",
+    "They start a process without booting a guest OS"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Containers share the host kernel, so there is no guest OS to boot; VMs boot a full OS each (SRC-647, SRC-650; Lesson 2.3).",
+   "distractor_rationales": {
+    "1": "VMs have stronger isolation.",
+    "3": "Containers share hosts.",
+    "2": "They use CPU and memory, which can be capped.",
+    "0": "They run as isolated processes, not kernel code."
+   },
+   "reference_source_ids": [
+    "SRC-647",
+    "SRC-650"
+   ],
+   "four_option_variant": {
+    "options": [
+     "They do not use any CPU or memory",
+     "They have stronger isolation than VMs",
+     "They run on dedicated physical hardware reserved for each container",
+     "They start a process without booting a guest OS"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13334",
+    "shuffle_seed": "IT-13334-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 13,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-13334-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13335",
+   "microtopic_id": "S4.C.2.04",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "A team needs to give Pods a database password without baking it into the container image. Which Kubernetes object fits?",
+   "options": [
+    "A Secret",
+    "An Ingress",
+    "A Namespace",
+    "A node label",
+    "A ReplicaSet"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Kubernetes stores and manages sensitive information and lets you update secrets and configuration without rebuilding images (SRC-650; Lesson 2.4).",
+   "distractor_rationales": {
+    "1": "Ingress routes HTTP traffic.",
+    "4": "A ReplicaSet keeps Pods running.",
+    "2": "A namespace partitions resources.",
+    "3": "Labels classify nodes."
+   },
+   "reference_source_ids": [
+    "SRC-650"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A Namespace",
+     "A Secret",
+     "A ReplicaSet",
+     "An Ingress"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13335",
+    "shuffle_seed": "IT-13335-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 14,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13335-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13336",
+   "microtopic_id": "S4.C.2.05",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "One Pod of a payments service stops responding to its health check. What does Kubernetes self-healing do?",
+   "options": [
+    "Waits for an engineer to restart it manually",
+    "Scales the whole Deployment down to zero",
+    "Deletes the Service that points to the Pods",
+    "Rolls back the whole cluster to last month's saved configuration state",
+    "Kills and replaces it, sending no traffic until ready"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Kubernetes kills containers that fail health checks, replaces them and does not advertise them to clients until they are ready (SRC-650; Lesson 2.5).",
+   "distractor_rationales": {
+    "0": "Self-healing is automatic.",
+    "1": "Other Pods keep serving.",
+    "3": "Rollback applies to Deployment revisions, not the cluster.",
+    "2": "The Service stays; only ready Pods receive traffic."
+   },
+   "reference_source_ids": [
+    "SRC-650"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Rolls back the whole cluster to last month's saved configuration state",
+     "Kills and replaces it, sending no traffic until ready",
+     "Waits for an engineer to restart it manually",
+     "Scales the whole Deployment down to zero"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13336",
+    "shuffle_seed": "IT-13336-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 15,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-13336-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13337",
+   "microtopic_id": "S4.C.2.02",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "A Dockerfile copies all application code before running \"pip install -r requirements.txt\". Every small code change makes the build reinstall all libraries. Why?",
+   "options": [
+    "pip always ignores files that are copied in",
+    "The registry deletes all old image layers after each push, so nothing is cached",
+    "Containers cannot install Python libraries",
+    "The code-copy layer changed, so every later layer is rebuilt",
+    "Docker never caches layers between builds"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Docker reuses a cached layer only when nothing it depends on has changed; a change in one step reruns that step and all later ones, so copy requirements and install first (SRC-648; Lesson 2.2).",
+   "distractor_rationales": {
+    "4": "Docker does cache layers.",
+    "0": "pip installs from the copied file.",
+    "1": "Registry storage does not affect local cache.",
+    "2": "Containers install libraries routinely."
+   },
+   "reference_source_ids": [
+    "SRC-648"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The code-copy layer changed, so every later layer is rebuilt",
+     "Docker never caches layers between builds",
+     "pip always ignores files that are copied in",
+     "The registry deletes all old image layers after each push, so nothing is cached"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13337",
+    "shuffle_seed": "IT-13337-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 16,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13337-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13338",
+   "microtopic_id": "S4.C.2.03",
+   "bullet_id": "S4.C.2",
+   "section_id": "S4",
+   "stem": "A bank must host a Windows-only treasury app, 30 Python microservices that scale with mobile traffic, and a third-party tool needing strict separation from other workloads. Which allocation is best justified?",
+   "options": [
+    "Containers for treasury and VMs for the 30 microservices",
+    "VM for treasury, containers for microservices, dedicated VMs for the tool",
+    "One large container hosting all three applications together",
+    "Containers for all three, since containers are always more secure",
+    "VMs for all three, since containers cannot be scaled automatically"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L5",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Windows-only software needs a Windows kernel (VM); containers suit dense, fast-scaling services; a shared kernel is a weaker boundary, so strict separation favours VMs (SRC-647; Lesson 2.3).",
+   "distractor_rationales": {
+    "3": "Containers are not more isolated than VMs.",
+    "4": "Containers scale well (for example with Kubernetes).",
+    "2": "Combining unrelated apps removes isolation.",
+    "0": "This reverses the fit."
+   },
+   "reference_source_ids": [
+    "SRC-647"
+   ],
+   "four_option_variant": {
+    "options": [
+     "VMs for all three, since containers cannot be scaled automatically",
+     "VM for treasury, containers for microservices, dedicated VMs for the tool",
+     "Containers for all three, since containers are always more secure",
+     "One large container hosting all three applications together"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13338",
+    "shuffle_seed": "IT-13338-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U2",
+   "set_position": 17,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m21_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-13338-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13339",
+   "microtopic_id": "S4.C.3.01",
+   "bullet_id": "S4.C.3",
+   "section_id": "S4",
+   "stem": "What is continuous integration?",
+   "options": [
+    "Copying production data to test servers every night",
+    "Releasing every change straight to customers without any human approval step",
+    "Merging changes often, each verified by an automated build with tests",
+    "Running a monthly integration phase before each release",
+    "Replacing servers gradually with a new software version"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Each member merges into the shared codebase at least daily and each integration is verified by an automated build that includes tests (SRC-655; Lesson 3.1).",
+   "distractor_rationales": {
+    "1": "That is continuous deployment.",
+    "3": "Infrequent integration is what CI avoids.",
+    "4": "That is a rolling deployment.",
+    "0": "That is data refresh, not CI."
+   },
+   "reference_source_ids": [
+    "SRC-655"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Releasing every change straight to customers without any human approval step",
+     "Replacing servers gradually with a new software version",
+     "Merging changes often, each verified by an automated build with tests",
+     "Running a monthly integration phase before each release"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13339",
+    "shuffle_seed": "IT-13339-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U3",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-13339-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13340",
+   "microtopic_id": "S4.C.3.03",
+   "bullet_id": "S4.C.3",
+   "section_id": "S4",
+   "stem": "In GitHub Actions, what is a runner?",
+   "options": [
+    "A registry that stores built images",
+    "An event that starts a workflow run",
+    "A step that runs a shell script",
+    "A YAML file in the repository that lists the pipeline stages and jobs",
+    "A server that runs workflows when triggered"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "GitHub Actions: \"A runner is a server that runs your workflows when they're triggered\" (SRC-658; Lesson 3.3).",
+   "distractor_rationales": {
+    "1": "That is an event.",
+    "3": "That is a workflow file.",
+    "2": "That is a step.",
+    "0": "Registries store images."
+   },
+   "reference_source_ids": [
+    "SRC-658"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A server that runs workflows when triggered",
+     "A step that runs a shell script",
+     "An event that starts a workflow run",
+     "A YAML file in the repository that lists the pipeline stages and jobs"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13340",
+    "shuffle_seed": "IT-13340-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U3",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-13340-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13341",
+   "microtopic_id": "S4.C.3.02",
+   "bullet_id": "S4.C.3",
+   "section_id": "S4",
+   "stem": "What distinguishes continuous delivery from continuous deployment?",
+   "options": [
+    "Delivery skips automated testing entirely",
+    "Deployment applies only to mobile apps",
+    "Delivery keeps a manual approval before production",
+    "Deployment keeps a manual approval before production",
+    "They are two names for the same practice"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In continuous delivery every change is ready to release with a manual approval step; in continuous deployment passing changes go to production automatically (SRC-081; Lesson 3.2).",
+   "distractor_rationales": {
+    "3": "This reverses them.",
+    "0": "Both rely on automated tests.",
+    "1": "Neither is limited to mobile apps.",
+    "4": "The approval gate differs."
+   },
+   "reference_source_ids": [
+    "SRC-081"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Delivery keeps a manual approval before production",
+     "Delivery skips automated testing entirely",
+     "Deployment applies only to mobile apps",
+     "Deployment keeps a manual approval before production"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13341",
+    "shuffle_seed": "IT-13341-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U3",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-13341-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13342",
+   "microtopic_id": "S4.C.3.03",
+   "bullet_id": "S4.C.3",
+   "section_id": "S4",
+   "stem": "Which order of CI/CD pipeline stages is most typical?",
+   "options": [
+    "Test, deploy to production, build, package, staging",
+    "Staging, build, deploy to production, test, package",
+    "Package, deploy to production, build, staging, test",
+    "Build, test, package, deploy to staging, deploy to production",
+    "Deploy to production, build, test, package, staging"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Pipelines build, test, package an artefact, deploy to staging for further tests, then release to production; Jenkins stages such as Build, Test, Deploy follow this order (SRC-659; Lesson 3.3).",
+   "distractor_rationales": {
+    "4": "Production cannot come before building.",
+    "0": "Testing needs a build first.",
+    "2": "Packaging needs a build.",
+    "1": "Staging needs an artefact."
+   },
+   "reference_source_ids": [
+    "SRC-659"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Package, deploy to production, build, staging, test",
+     "Deploy to production, build, test, package, staging",
+     "Build, test, package, deploy to staging, deploy to production",
+     "Test, deploy to production, build, package, staging"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13342",
+    "shuffle_seed": "IT-13342-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U3",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-13342-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13343",
+   "microtopic_id": "S4.C.3.04",
+   "bullet_id": "S4.C.3",
+   "section_id": "S4",
+   "stem": "A team keeps two identical production environments and releases by switching the router from one to the other. What is this strategy?",
+   "options": [
+    "Big-bang integration",
+    "Continuous integration",
+    "Blue-green deployment",
+    "Rolling update",
+    "Canary release"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Blue-green uses two production environments as identical as possible and switches the router to the new one (SRC-656; Lesson 3.4).",
+   "distractor_rationales": {
+    "4": "Canary sends a small subset first.",
+    "3": "Rolling replaces instances gradually in one environment.",
+    "0": "Big bang is an integration-testing approach.",
+    "1": "CI is about merging and testing."
+   },
+   "reference_source_ids": [
+    "SRC-656"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Big-bang integration",
+     "Canary release",
+     "Rolling update",
+     "Blue-green deployment"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13343",
+    "shuffle_seed": "IT-13343-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U3",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-13343-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13344",
+   "microtopic_id": "S4.C.3.04",
+   "bullet_id": "S4.C.3",
+   "section_id": "S4",
+   "stem": "How does a Kubernetes rolling update replace an application version?",
+   "options": [
+    "Gradually scales up new Pods while scaling down old ones",
+    "Copies the new image directly into running containers",
+    "Stops all Pods first, then starts the new version",
+    "Switches all traffic at once to a second environment",
+    "Sends a random sample of users to a separate cluster"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A new ReplicaSet is scaled up gradually while the old one is scaled down, replacing Pods at a controlled rate (SRC-652; Lesson 3.4).",
+   "distractor_rationales": {
+    "3": "That is blue-green.",
+    "4": "That is a canary.",
+    "2": "Stopping everything first causes downtime.",
+    "1": "Images are immutable; Pods are replaced."
+   },
+   "reference_source_ids": [
+    "SRC-652"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Gradually scales up new Pods while scaling down old ones",
+     "Stops all Pods first, then starts the new version",
+     "Switches all traffic at once to a second environment",
+     "Sends a random sample of users to a separate cluster"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13344",
+    "shuffle_seed": "IT-13344-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U3",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-13344-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13345",
+   "microtopic_id": "S4.C.3.01",
+   "bullet_id": "S4.C.3",
+   "section_id": "S4",
+   "stem": "The mainline build fails after a merge at 11 am. Under CI practice, what should happen?",
+   "options": [
+    "Developers keep merging and fix it on Friday",
+    "The failing tests are deleted to make it pass",
+    "Fixing it becomes the team's top priority",
+    "The build server is switched off until release",
+    "Everyone moves work to long-lived branches"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Fowler: \"Fix Broken Builds Immediately\"; a broken mainline blocks everyone (SRC-655; Lesson 3.1).",
+   "distractor_rationales": {
+    "0": "Merging onto a broken build compounds failures.",
+    "1": "Deleting tests hides defects.",
+    "4": "Long-lived branches undermine CI.",
+    "3": "Switching off removes feedback."
+   },
+   "reference_source_ids": [
+    "SRC-655"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The failing tests are deleted to make it pass",
+     "Developers keep merging and fix it on Friday",
+     "Fixing it becomes the team's top priority",
+     "Everyone moves work to long-lived branches"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13345",
+    "shuffle_seed": "IT-13345-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U3",
+   "set_position": 7,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-13345-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13346",
+   "microtopic_id": "S4.C.3.04",
+   "bullet_id": "S4.C.3",
+   "section_id": "S4",
+   "stem": "After a blue-green switch, errors spike in the new environment. What is the fastest rollback?",
+   "options": [
+    "Restore last night's database backup",
+    "Wait for the canary metrics to settle",
+    "Switch the router back to the old environment",
+    "Scale the new environment to more servers",
+    "Rebuild the old version from source code and redeploy it to the servers"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In blue-green, \"if anything goes wrong you switch the router back to your blue environment\" (SRC-656; Lesson 3.4).",
+   "distractor_rationales": {
+    "4": "The old environment is still there; no rebuild needed.",
+    "0": "Data restore is not needed for a code rollback.",
+    "3": "More servers do not fix a bad release.",
+    "1": "This is not a canary."
+   },
+   "reference_source_ids": [
+    "SRC-656"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Restore last night's database backup",
+     "Switch the router back to the old environment",
+     "Scale the new environment to more servers",
+     "Rebuild the old version from source code and redeploy it to the servers"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13346",
+    "shuffle_seed": "IT-13346-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U3",
+   "set_position": 8,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-13346-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13347",
+   "microtopic_id": "S4.C.3.02",
+   "bullet_id": "S4.C.3",
+   "section_id": "S4",
+   "stem": "A bank has CI pipelines for an internal analytics dashboard and for its core payments switch. Which release approach fits each best?",
+   "options": [
+    "Both: continuous deployment with no human gate at any step",
+    "Dashboard: continuous deployment; switch: continuous delivery",
+    "Both: manual builds without any automated test stage",
+    "Switch: deploy straight from developer laptops at night",
+    "Dashboard: continuous delivery; switch: continuous deployment"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Low-risk internal tools suit automatic release; high-risk regulated systems keep a manual approval gate within change management (SRC-081; Lesson 3.2).",
+   "distractor_rationales": {
+    "4": "This reverses the risk logic.",
+    "0": "The payments switch needs an approval gate.",
+    "2": "Both should keep automated tests.",
+    "3": "Laptop deployments bypass controls."
+   },
+   "reference_source_ids": [
+    "SRC-081"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Both: manual builds without any automated test stage",
+     "Both: continuous deployment with no human gate at any step",
+     "Dashboard: continuous delivery; switch: continuous deployment",
+     "Dashboard: continuous deployment; switch: continuous delivery"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13347",
+    "shuffle_seed": "IT-13347-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U3",
+   "set_position": 9,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m21_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-13347-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13348",
+   "microtopic_id": "S4.C.3.04",
+   "bullet_id": "S4.C.3",
+   "section_id": "S4",
+   "stem": "A new fraud-scoring model changes which transactions are flagged. The team wants to measure its real impact before all customers are affected. Which strategy fits best?",
+   "options": [
+    "Blue-green: switch all traffic at once, then watch",
+    "Big-bang: deploy to all regions at the same moment",
+    "Rolling: replace every instance within a few minutes",
+    "Canary: send a small share of traffic first and ramp up",
+    "Manual: copy the new model to each server by hand"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A canary routes a subset of users to the new version, monitors metrics while ramping up and reroutes users back if needed (SRC-657; Lesson 3.4).",
+   "distractor_rationales": {
+    "0": "Blue-green exposes everyone at once.",
+    "2": "A rolling update reaches everyone quickly.",
+    "1": "Big bang gives no gradual measurement.",
+    "4": "Manual copying adds risk and no measurement."
+   },
+   "reference_source_ids": [
+    "SRC-657"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Rolling: replace every instance within a few minutes",
+     "Blue-green: switch all traffic at once, then watch",
+     "Big-bang: deploy to all regions at the same moment",
+     "Canary: send a small share of traffic first and ramp up"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13348",
+    "shuffle_seed": "IT-13348-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U3",
+   "set_position": 10,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m21_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-13348-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13349",
+   "microtopic_id": "S4.C.4.01",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "How does an SLA differ from an SLO?",
+   "options": [
+    "An SLA measures latency; an SLO measures cost",
+    "An SLA is an internal engineering goal with no consequences if it is missed",
+    "An SLA is a contract with consequences if missed",
+    "They are two names for the same target",
+    "An SLO is a contract with penalties if missed"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An SLO is a target value for an SLI; an SLA is an agreement with consequences when objectives are missed (SRC-462; Lesson 4.1).",
+   "distractor_rationales": {
+    "4": "This swaps them.",
+    "0": "Both can cover any SLI.",
+    "3": "They differ in consequences.",
+    "1": "That describes an SLO."
+   },
+   "reference_source_ids": [
+    "SRC-462"
+   ],
+   "four_option_variant": {
+    "options": [
+     "An SLA measures latency; an SLO measures cost",
+     "An SLO is a contract with penalties if missed",
+     "An SLA is a contract with consequences if missed",
+     "They are two names for the same target"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13349",
+    "shuffle_seed": "IT-13349-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.1",
+   "shuffle_seed_5opt": "IT-13349-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13350",
+   "microtopic_id": "S4.C.4.04",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "What does the 3-2-1 backup rule recommend?",
+   "options": [
+    "Backups every three hours kept for 21 days",
+    "Three servers, two data centres, one cloud region",
+    "Three full backups every two days for one month",
+    "Three incrementals, two differentials, one full",
+    "Three copies, on two media types, one copy off-site"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Keep three copies of data on two different types of media, with at least one copy off-site (SRC-664; Lesson 4.4).",
+   "distractor_rationales": {
+    "2": "That is a schedule, not the rule.",
+    "1": "That describes infrastructure, not copies.",
+    "0": "That is a retention policy.",
+    "3": "That mixes backup types."
+   },
+   "reference_source_ids": [
+    "SRC-664"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Three full backups every two days for one month",
+     "Three copies, on two media types, one copy off-site",
+     "Backups every three hours kept for 21 days",
+     "Three servers, two data centres, one cloud region"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13350",
+    "shuffle_seed": "IT-13350-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.4",
+   "shuffle_seed_5opt": "IT-13350-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13351",
+   "microtopic_id": "S4.C.4.06",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "What is the main goal of incident management during an outage?",
+   "options": [
+    "Find and blame the person responsible",
+    "Complete the root-cause analysis first",
+    "Rewrite the affected application",
+    "Restore the service to normal operation",
+    "Approve the next scheduled change"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Incident management responds to unplanned events to restore the service to its operational state; root-cause analysis follows afterwards (SRC-677; Lesson 4.6).",
+   "distractor_rationales": {
+    "0": "Blame is avoided.",
+    "1": "RCA comes after restoring service.",
+    "4": "Change approval is a separate process.",
+    "2": "Rewrites are not incident response."
+   },
+   "reference_source_ids": [
+    "SRC-677"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Approve the next scheduled change",
+     "Complete the root-cause analysis first",
+     "Find and blame the person responsible",
+     "Restore the service to normal operation"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13351",
+    "shuffle_seed": "IT-13351-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.6",
+   "shuffle_seed_5opt": "IT-13351-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13352",
+   "microtopic_id": "S4.C.4.02",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "What is horizontal scaling?",
+   "options": [
+    "Adding more instances to share the load",
+    "Raising the CPU clock of a server",
+    "Moving a database to faster disks",
+    "Adding more memory to a running Pod",
+    "Upgrading one server to a larger size"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Horizontal scaling adds instances of a resource to distribute load; vertical scaling adds capacity to an existing resource (SRC-672; Lesson 4.2).",
+   "distractor_rationales": {
+    "4": "That is vertical scaling.",
+    "3": "That is vertical scaling of a Pod.",
+    "2": "That is a vertical upgrade.",
+    "1": "That is a vertical change too."
+   },
+   "reference_source_ids": [
+    "SRC-672"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Moving a database to faster disks",
+     "Upgrading one server to a larger size",
+     "Adding more instances to share the load",
+     "Adding more memory to a running Pod"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13352",
+    "shuffle_seed": "IT-13352-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.2",
+   "shuffle_seed_5opt": "IT-13352-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13353",
+   "microtopic_id": "S4.C.4.03",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "In observability, what does a trace show?",
+   "options": [
+    "The list of open defects in a release",
+    "The total monthly cloud bill broken down by team and by service",
+    "One event recorded as a line of text",
+    "The path of one request through the services",
+    "A single number sampled every minute"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "OpenTelemetry: traces are \"the path of a request through your application\"; metrics are runtime measurements; logs record events (SRC-660; Lesson 4.3).",
+   "distractor_rationales": {
+    "4": "That is a metric.",
+    "2": "That is a log.",
+    "1": "That is a cost report.",
+    "0": "That is a defect list."
+   },
+   "reference_source_ids": [
+    "SRC-660"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The total monthly cloud bill broken down by team and by service",
+     "A single number sampled every minute",
+     "One event recorded as a line of text",
+     "The path of one request through the services"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13353",
+    "shuffle_seed": "IT-13353-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.3",
+   "shuffle_seed_5opt": "IT-13353-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13354",
+   "microtopic_id": "S4.C.4.04",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "What does a differential backup contain?",
+   "options": [
+    "All changes since the last full backup",
+    "Only files deleted since the previous week",
+    "A complete copy of all data every time",
+    "Only the database transaction logs of one day",
+    "Only changes since the last backup of any type"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A differential captures data changed since the most recent full backup, its base (SRC-665; Lesson 4.4).",
+   "distractor_rationales": {
+    "4": "That is an incremental backup.",
+    "2": "That is a full backup.",
+    "3": "Log backups are a separate type.",
+    "1": "Backups copy data, not just deletions."
+   },
+   "reference_source_ids": [
+    "SRC-665"
+   ],
+   "four_option_variant": {
+    "options": [
+     "All changes since the last full backup",
+     "Only changes since the last backup of any type",
+     "Only the database transaction logs of one day",
+     "A complete copy of all data every time"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13354",
+    "shuffle_seed": "IT-13354-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.4",
+   "shuffle_seed_5opt": "IT-13354-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13355",
+   "microtopic_id": "S4.C.4.05",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "What does the recovery point objective (RPO) describe?",
+   "options": [
+    "The location of the disaster-recovery site",
+    "The point in time to which data can be recovered",
+    "The total outage the business will tolerate",
+    "The number of DR drills held each year",
+    "The maximum time a system may stay unavailable"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "RPO is the point in time before a disruption to which data can be recovered, i.e. the acceptable data-loss window; RTO is the maximum downtime (SRC-669; Lesson 4.5).",
+   "distractor_rationales": {
+    "4": "That is RTO.",
+    "2": "That is MTD.",
+    "0": "Site location is a separate decision.",
+    "3": "Drill frequency is a practice, not RPO."
+   },
+   "reference_source_ids": [
+    "SRC-669"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The maximum time a system may stay unavailable",
+     "The point in time to which data can be recovered",
+     "The location of the disaster-recovery site",
+     "The total outage the business will tolerate"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13355",
+    "shuffle_seed": "IT-13355-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.5",
+   "shuffle_seed_5opt": "IT-13355-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13356",
+   "microtopic_id": "S4.C.4.05",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "Which description fits a warm disaster-recovery site?",
+   "options": [
+    "Fully mirrored with real-time data replication and ready to take over at once",
+    "Empty space with power and cooling only",
+    "Partly equipped, with some hardware, software and links",
+    "A tape vault with no computing equipment",
+    "The production data centre itself"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "NIST: warm sites are partially equipped with some or all system hardware, software, telecommunications and power; cold sites have space and infrastructure; mirrored sites replicate in real time (SRC-669; Lesson 4.5).",
+   "distractor_rationales": {
+    "1": "That is a cold site.",
+    "0": "That is a mirrored site.",
+    "4": "A DR site is separate from production.",
+    "3": "A vault stores media only."
+   },
+   "reference_source_ids": [
+    "SRC-669"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Empty space with power and cooling only",
+     "The production data centre itself",
+     "Fully mirrored with real-time data replication and ready to take over at once",
+     "Partly equipped, with some hardware, software and links"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13356",
+    "shuffle_seed": "IT-13356-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.5",
+   "shuffle_seed_5opt": "IT-13356-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13357",
+   "microtopic_id": "S4.C.4.06",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "What makes a postmortem \"blameless\"?",
+   "options": [
+    "It is kept secret from the team involved",
+    "It seeks causes without faulting individuals",
+    "It is held only when no one made a mistake, so no individual can be blamed",
+    "It is written without naming any systems",
+    "It skips root causes to save time"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A blameless postmortem records impact, actions, root causes and follow-ups while avoiding indicting any individual or team (SRC-668; Lesson 4.6).",
+   "distractor_rationales": {
+    "3": "Systems are named; people are not blamed.",
+    "0": "Postmortems are shared to learn.",
+    "4": "Root causes are central.",
+    "2": "Mistakes are expected and analysed."
+   },
+   "reference_source_ids": [
+    "SRC-668"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It seeks causes without faulting individuals",
+     "It skips root causes to save time",
+     "It is kept secret from the team involved",
+     "It is written without naming any systems"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13357",
+    "shuffle_seed": "IT-13357-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.6",
+   "shuffle_seed_5opt": "IT-13357-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13358",
+   "microtopic_id": "S4.C.4.06",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "A routine, low-risk certificate renewal follows a documented, pre-approved procedure. Which change type is it?",
+   "options": [
+    "Major incident",
+    "Normal change needing CAB review",
+    "Unauthorised change",
+    "Standard change",
+    "Emergency change"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Standard changes are low-risk, commonly repeated and pre-approved; normal changes may need CAB approval; emergency changes address urgent issues (SRC-675; Lesson 4.6).",
+   "distractor_rationales": {
+    "4": "Nothing urgent is described.",
+    "1": "It is already pre-approved.",
+    "2": "It follows an approved procedure.",
+    "0": "It is a change, not an incident."
+   },
+   "reference_source_ids": [
+    "SRC-675"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Unauthorised change",
+     "Normal change needing CAB review",
+     "Standard change",
+     "Emergency change"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13358",
+    "shuffle_seed": "IT-13358-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.6",
+   "shuffle_seed_5opt": "IT-13358-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13359",
+   "microtopic_id": "S4.C.4.06",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "What is a runbook?",
+   "options": [
+    "A dashboard that shows the four golden signals for every production service",
+    "A contract with a cloud provider",
+    "A record of who caused an outage",
+    "A list of approved cloud regions",
+    "A step-by-step guide for a commonly repeated task"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "PagerDuty: a runbook is a detailed how-to guide for a commonly repeated task or procedure; playbooks cover the wider response (SRC-676; Lesson 4.6).",
+   "distractor_rationales": {
+    "2": "Blame is not recorded in runbooks.",
+    "1": "That is a service agreement.",
+    "0": "That is monitoring.",
+    "3": "That is a policy list."
+   },
+   "reference_source_ids": [
+    "SRC-676"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A step-by-step guide for a commonly repeated task",
+     "A record of who caused an outage",
+     "A contract with a cloud provider",
+     "A dashboard that shows the four golden signals for every production service"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13359",
+    "shuffle_seed": "IT-13359-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 11,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.6",
+   "shuffle_seed_5opt": "IT-13359-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13360",
+   "microtopic_id": "S4.C.4.03",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "Which set lists the four golden signals for monitoring a user-facing system?",
+   "options": [
+    "CPU, disk, memory, temperature",
+    "Severity, priority, owner, status",
+    "Latency, traffic, errors, saturation",
+    "Uptime, cost, users, revenue",
+    "Logs, traces, metrics, baggage"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Google SRE names latency, traffic, errors and saturation as the four golden signals (SRC-344; Lesson 4.3).",
+   "distractor_rationales": {
+    "0": "These are resource metrics, not the golden set.",
+    "3": "These are business metrics.",
+    "4": "These are OpenTelemetry signal types.",
+    "1": "These are defect fields."
+   },
+   "reference_source_ids": [
+    "SRC-344"
+   ],
+   "four_option_variant": {
+    "options": [
+     "CPU, disk, memory, temperature",
+     "Uptime, cost, users, revenue",
+     "Logs, traces, metrics, baggage",
+     "Latency, traffic, errors, saturation"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13360",
+    "shuffle_seed": "IT-13360-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 12,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.3",
+   "shuffle_seed_5opt": "IT-13360-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13361",
+   "microtopic_id": "S4.C.4.01",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "A service targets 99.9% availability over a 365-day year. About how much downtime does that allow?",
+   "options": [
+    "52.56 minutes",
+    "87.6 hours",
+    "43.2 minutes",
+    "8.76 hours",
+    "5.26 minutes"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "0.1% of 525,600 minutes = 525.6 minutes ≈ 8.76 hours (DERIVED; SRC-662 gives 52.56 minutes for 99.99%; Lesson 4.1).",
+   "distractor_rationales": {
+    "0": "52.56 minutes is 99.99%.",
+    "1": "87.6 hours is 99%.",
+    "4": "5.26 minutes is 99.999%.",
+    "2": "43.2 minutes is 99.9% of a 30-day month."
+   },
+   "reference_source_ids": [
+    "SRC-662"
+   ],
+   "four_option_variant": {
+    "options": [
+     "87.6 hours",
+     "52.56 minutes",
+     "8.76 hours",
+     "5.26 minutes"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13361",
+    "shuffle_seed": "IT-13361-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 13,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.1",
+   "shuffle_seed_5opt": "IT-13361-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13362",
+   "microtopic_id": "S4.C.4.04",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "A full backup runs on Sunday and incremental backups run Monday, Tuesday and Wednesday nights. The system fails on Thursday morning. How many backup sets are needed to restore it?",
+   "options": [
+    "4",
+    "1",
+    "5",
+    "2",
+    "3"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Restore the last full backup and every subsequent incremental: Sunday + Mon + Tue + Wed = 4 (SRC-666; Lesson 4.4).",
+   "distractor_rationales": {
+    "3": "Two would be correct for differentials (full + latest differential).",
+    "1": "One would need a full backup on Wednesday.",
+    "4": "Three misses one incremental or the full.",
+    "2": "There are only four sets."
+   },
+   "reference_source_ids": [
+    "SRC-666"
+   ],
+   "four_option_variant": {
+    "options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13362",
+    "shuffle_seed": "IT-13362-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 14,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.4",
+   "shuffle_seed_5opt": "IT-13362-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13363",
+   "microtopic_id": "S4.C.4.05",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "Backups of a loan system run every 4 hours; the last completed at 08:00. The system fails at 11:30 and is restored at 15:30. What data loss and downtime occurred?",
+   "options": [
+    "7.5 hours of data lost; 4 hours of downtime",
+    "No data lost; 4 hours of downtime",
+    "3.5 hours of data lost; 4 hours of downtime",
+    "4 hours of data lost; 3.5 hours of downtime",
+    "3.5 hours of data lost; 7.5 hours of downtime"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Data since the 08:00 backup is lost (08:00 to 11:30 = 3.5 h, achieved RPO); downtime is 11:30 to 15:30 = 4 h (achieved RTO) (DERIVED; SRC-669; Lesson 4.5).",
+   "distractor_rationales": {
+    "3": "This swaps the two.",
+    "0": "7.5 h counts from the backup to restoration.",
+    "4": "7.5 h is not the outage.",
+    "1": "Changes after 08:00 were not backed up."
+   },
+   "reference_source_ids": [
+    "SRC-669"
+   ],
+   "four_option_variant": {
+    "options": [
+     "7.5 hours of data lost; 4 hours of downtime",
+     "3.5 hours of data lost; 4 hours of downtime",
+     "4 hours of data lost; 3.5 hours of downtime",
+     "3.5 hours of data lost; 7.5 hours of downtime"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13363",
+    "shuffle_seed": "IT-13363-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 15,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.5",
+   "shuffle_seed_5opt": "IT-13363-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13364",
+   "microtopic_id": "S4.C.4.01",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "Internet banking runs on six app servers behind two load balancers, all using one database server. Which component is the single point of failure?",
+   "options": [
+    "The pair of load balancers",
+    "The single database server",
+    "The DNS name of the site",
+    "The six application servers",
+    "The customers' browsers"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A SPOF is a component whose failure stops the whole service; the database has no redundant copy (Lesson 4.1).",
+   "distractor_rationales": {
+    "3": "Six servers are redundant.",
+    "0": "Two load balancers are redundant.",
+    "4": "Browsers are on the client side.",
+    "2": "DNS is not the issue described."
+   },
+   "reference_source_ids": [
+    "SRC-462"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The customers' browsers",
+     "The six application servers",
+     "The single database server",
+     "The pair of load balancers"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13364",
+    "shuffle_seed": "IT-13364-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 16,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.1",
+   "shuffle_seed_5opt": "IT-13364-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13365",
+   "microtopic_id": "S4.C.4.02",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "A loan portal stores half-filled forms in each server's memory. When servers are added or removed during a campaign, customers lose their forms. What is the right fix?",
+   "options": [
+    "Move session state to a shared store and make servers stateless",
+    "Add more memory to every server in the web tier",
+    "Stop auto-scaling and buy one much larger server instead",
+    "Pin each customer to one server permanently, so the session is never moved elsewhere",
+    "Ask customers to finish forms in a single sitting"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Design applications to be stateless; keep state in an external store so any instance can serve any request and instances can be added or removed (SRC-672; Lesson 4.2).",
+   "distractor_rationales": {
+    "2": "Vertical scaling keeps a SPOF and limits growth.",
+    "3": "Pinning breaks when that server fails or scales in.",
+    "1": "More memory does not stop loss on scale-in.",
+    "4": "This ignores the design fault."
+   },
+   "reference_source_ids": [
+    "SRC-672"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Pin each customer to one server permanently, so the session is never moved elsewhere",
+     "Move session state to a shared store and make servers stateless",
+     "Add more memory to every server in the web tier",
+     "Stop auto-scaling and buy one much larger server instead"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13365",
+    "shuffle_seed": "IT-13365-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 17,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.2",
+   "shuffle_seed_5opt": "IT-13365-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13366",
+   "microtopic_id": "S4.C.4.03",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "An LLM assistant's monthly model bill doubles while request volume stays flat. Which observation would best locate the cause?",
+   "options": [
+    "Tokens per request over time, with traces of each step",
+    "The count of open defects in the tracker",
+    "The number of customer accounts opened that month",
+    "CPU use of the web servers hosting the chat page",
+    "Disk space used by application log files"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "LLM cost is driven by tokens; tracking input/output tokens per request and tracing retrieval and model steps shows what changed (SRC-660; Lesson 4.3 worked example).",
+   "distractor_rationales": {
+    "3": "Web CPU does not drive model cost.",
+    "2": "Accounts opened do not change tokens per request.",
+    "4": "Log disk does not affect model billing.",
+    "1": "Defect counts do not explain cost."
+   },
+   "reference_source_ids": [
+    "SRC-660"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The number of customer accounts opened that month",
+     "Tokens per request over time, with traces of each step",
+     "CPU use of the web servers hosting the chat page",
+     "Disk space used by application log files"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13366",
+    "shuffle_seed": "IT-13366-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 18,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.3",
+   "shuffle_seed_5opt": "IT-13366-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13367",
+   "microtopic_id": "S4.C.4.05",
+   "bullet_id": "S4.C.4",
+   "section_id": "S4",
+   "stem": "A payments system needs RPO of at most 15 minutes and RTO of at most 1 hour. It now has nightly backups and a cold site. What change best meets the targets?",
+   "options": [
+    "Add more application servers in the same data centre",
+    "Move the nightly backup to 2 am and keep the cold site as it is",
+    "Take weekly full backups instead of nightly incremental backups",
+    "Continuous replication to a hot or warm-standby site, tested in drills",
+    "Write a longer DR document and keep the existing setup"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "RPO depends on how recent the recoverable data is (continuous replication); RTO depends on site readiness (hot or warm standby); drills prove both (SRC-669, SRC-663; Lesson 4.5).",
+   "distractor_rationales": {
+    "1": "Backup timing still allows up to 24 h of loss, and a cold site takes days.",
+    "2": "Less frequent backups worsen RPO.",
+    "0": "Same-site servers do not help in a site disaster.",
+    "4": "Documents do not change capability."
+   },
+   "reference_source_ids": [
+    "SRC-669",
+    "SRC-663"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Move the nightly backup to 2 am and keep the cold site as it is",
+     "Continuous replication to a hot or warm-standby site, tested in drills",
+     "Take weekly full backups instead of nightly incremental backups",
+     "Add more application servers in the same data centre"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13367",
+    "shuffle_seed": "IT-13367-4opt"
+   },
+   "stage": "PRACTICE-M21",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M21 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M21-U4",
+   "set_position": 19,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m21_learning_notes.md Lesson 4.5",
+   "shuffle_seed_5opt": "IT-13367-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 58,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

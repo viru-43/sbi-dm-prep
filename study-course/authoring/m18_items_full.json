@@ -1,0 +1,1484 @@
+{
+ "dataset": "M18 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m18-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic/source/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-13160",
+   "microtopic_id": "S4.A.2.04",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "What does an X.509 certificate bind together?",
+   "options": [
+    "A hash and a salt",
+    "A private key and a web server",
+    "A public key and a subject",
+    "A session and a cookie",
+    "A password and a username"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "RFC 5280: certificates are data structures that bind public key values to subjects; the binding is asserted by a trusted CA's signature (SRC-398).",
+   "distractor_rationales": {
+    "4": "Passwords are not part of certificates.",
+    "1": "The private key stays with its owner and is never in the certificate.",
+    "3": "Sessions and cookies are web-application concepts.",
+    "0": "Salts are used in password hashing."
+   },
+   "reference_source_ids": [
+    "SRC-398"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A private key and a web server",
+     "A session and a cookie",
+     "A public key and a subject",
+     "A password and a username"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13160",
+    "shuffle_seed": "IT-13160-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-13160-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13161",
+   "microtopic_id": "S4.A.2.05",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "Where should an application's database password be kept?",
+   "options": [
+    "In a shared spreadsheet that every developer on the team can open",
+    "Hard-coded in the source code of the application's main module",
+    "In a secrets vault, fetched at runtime with least-privilege access",
+    "In the application's log files so that support staff can find it",
+    "In a container image build file so that it ships with every release"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "OWASP: centralise secrets, enforce least privilege, never hard-code secrets (for example in container build files) and never log them (SRC-402).",
+   "distractor_rationales": {
+    "1": "Hard-coded secrets spread to every copy of the code.",
+    "3": "Secrets must never be logged.",
+    "4": "Secrets should be supplied at deployment time, not built into images.",
+    "0": "Shared documents spread secrets without access control or audit."
+   },
+   "reference_source_ids": [
+    "SRC-402"
+   ],
+   "four_option_variant": {
+    "options": [
+     "In the application's log files so that support staff can find it",
+     "In a secrets vault, fetched at runtime with least-privilege access",
+     "Hard-coded in the source code of the application's main module",
+     "In a container image build file so that it ships with every release"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13161",
+    "shuffle_seed": "IT-13161-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-13161-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13162",
+   "microtopic_id": "S4.A.2.06",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "In card payments, what is tokenisation?",
+   "options": [
+    "Hashing the card number with SHA-256 and printing it on receipts",
+    "Deleting the card number after each payment",
+    "Encrypting the card number with the customer's own private key",
+    "Showing only the last four digits of the card number on screen",
+    "Replacing the PAN with a surrogate value called a token"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "PCI SSC: tokenisation is a process by which a surrogate value, called a token, replaces the PAN; the token can be stored instead of the PAN (SRC-403).",
+   "distractor_rationales": {
+    "2": "Customers do not hold encryption keys for their card numbers.",
+    "0": "Hashing is a different technique and is not printed on receipts.",
+    "3": "That is masking (SRC-395).",
+    "1": "Deletion removes data; tokenisation substitutes it."
+   },
+   "reference_source_ids": [
+    "SRC-403"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Showing only the last four digits of the card number on screen",
+     "Replacing the PAN with a surrogate value called a token",
+     "Hashing the card number with SHA-256 and printing it on receipts",
+     "Encrypting the card number with the customer's own private key"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13162",
+    "shuffle_seed": "IT-13162-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-13162-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13163",
+   "microtopic_id": "S4.A.2.01",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "In public-key encryption, which key does a sender use so that only Bank B can read the message?",
+   "options": [
+    "Bank B's private key",
+    "The sender's private key",
+    "Sender's public key",
+    "Bank B's public key",
+    "A key derived from the message hash"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An asymmetric algorithm uses a related public and private key (SRC-393). Encrypting with the recipient's public key means only the recipient's private key can decrypt (Lesson 1.1).",
+   "distractor_rationales": {
+    "0": "B's private key is never shared with senders.",
+    "1": "Anything encrypted with the sender's private key can be decrypted by anyone holding the sender's public key; that is how signing works.",
+    "2": "The sender's public key would let only the sender decrypt.",
+    "4": "A hash is not an encryption key and cannot be reversed."
+   },
+   "reference_source_ids": [
+    "SRC-393"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The sender's private key",
+     "Bank B's private key",
+     "Sender's public key",
+     "Bank B's public key"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13163",
+    "shuffle_seed": "IT-13163-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13163-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13164",
+   "microtopic_id": "S4.A.2.02",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "What does collision resistance of a cryptographic hash function mean?",
+   "options": [
+    "Hashed data can be decrypted later with the original hashing key",
+    "Finding the input from its output is easy only for the holder of the key",
+    "The same input produces a different output each time it is hashed",
+    "Finding two inputs with the same output is computationally infeasible",
+    "The output length grows in proportion to the length of the input data"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "NIST: collision-resistant means it is computationally infeasible to find any two distinct inputs that map to the same output; hash outputs are fixed-length (SRC-394).",
+   "distractor_rationales": {
+    "1": "Hashes use no key; recovering the input is meant to be infeasible for everyone (one-way).",
+    "4": "Hash outputs have a fixed length.",
+    "2": "A hash is deterministic: the same input always gives the same output.",
+    "0": "Hashing is one-way; there is no decryption."
+   },
+   "reference_source_ids": [
+    "SRC-394"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Finding the input from its output is easy only for the holder of the key",
+     "The output length grows in proportion to the length of the input data",
+     "Finding two inputs with the same output is computationally infeasible",
+     "The same input produces a different output each time it is hashed"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13164",
+    "shuffle_seed": "IT-13164-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13164-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13165",
+   "microtopic_id": "S4.A.2.03",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "A bank needs proof, usable later before a third party, that a customer signed a loan agreement. Why is a digital signature suitable but an HMAC not?",
+   "options": [
+    "HMACs cannot detect changes to a document",
+    "Digital signatures are faster to compute than HMACs on long documents",
+    "Digital signatures encrypt the agreement so no third party can read it",
+    "Only the signer holds the private key; an HMAC key is shared",
+    "HMACs need a certificate authority, while signatures need no keys at all"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "FIPS 186-5: signatures detect modification, authenticate the signatory and give non-repudiation (SRC-400). HMAC uses a secret shared key (SRC-399), so either key holder could have produced it.",
+   "distractor_rationales": {
+    "0": "HMACs do detect changes; the difference is non-repudiation.",
+    "2": "A signature proves origin and integrity; it does not encrypt.",
+    "4": "Signatures use a private/public key pair; HMACs need no certificate authority.",
+    "1": "HMACs are generally faster than signatures."
+   },
+   "reference_source_ids": [
+    "SRC-400",
+    "SRC-399"
+   ],
+   "four_option_variant": {
+    "options": [
+     "HMACs need a certificate authority, while signatures need no keys at all",
+     "Only the signer holds the private key; an HMAC key is shared",
+     "Digital signatures encrypt the agreement so no third party can read it",
+     "HMACs cannot detect changes to a document"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13165",
+    "shuffle_seed": "IT-13165-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-13165-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13166",
+   "microtopic_id": "S4.A.2.04",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "A net-banking server's private key is stolen, although its certificate is still within its validity dates. What should happen to the certificate?",
+   "options": [
+    "Nothing, because a certificate stays trustworthy until its notAfter date passes",
+    "The CA revokes it (for example on a CRL) and a new key pair is issued",
+    "Browsers replace their root CA with the bank's",
+    "The bank publishes the stolen private key so that customers can verify it",
+    "The bank extends its notAfter date so that customers are not shown warnings"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "RFC 5280: a CRL is a time-stamped list of revoked certificates signed by a CA (SRC-398). A compromised key means the certificate must be revoked before expiry and replaced.",
+   "distractor_rationales": {
+    "0": "Revocation exists precisely for certificates that must stop being trusted before expiry.",
+    "4": "Extending validity keeps a compromised key in use.",
+    "3": "Publishing the key makes impersonation easier.",
+    "2": "Root CAs are trust anchors managed by browsers and operating systems, not replaced by one bank."
+   },
+   "reference_source_ids": [
+    "SRC-398"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The CA revokes it (for example on a CRL) and a new key pair is issued",
+     "The bank publishes the stolen private key so that customers can verify it",
+     "The bank extends its notAfter date so that customers are not shown warnings",
+     "Nothing, because a certificate stays trustworthy until its notAfter date passes"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13166",
+    "shuffle_seed": "IT-13166-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-13166-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13167",
+   "microtopic_id": "S4.A.2.05",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "A developer accidentally pushes a production API key to a shared Git repository and deletes the commit an hour later. What should be done first?",
+   "options": [
+    "Rotate (revoke and replace) the key at once, then check logs for misuse",
+    "Wait for the next scheduled quarterly rotation and replace it then",
+    "Make the repository private, since a private repository makes the key safe",
+    "Nothing more, since deleting the commit has removed every copy of the key",
+    "Rename the key's variable in the code so that attackers cannot recognise it"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "OWASP: automated rotation must be triggered immediately upon suspected compromise (SRC-402). Copies may already exist in clones and logs, so deletion is not enough.",
+   "distractor_rationales": {
+    "3": "Clones, forks and caches may still hold the key.",
+    "2": "Anyone who already copied it still has it.",
+    "4": "Renaming does not invalidate the key.",
+    "1": "A suspected compromise needs immediate rotation, not the next schedule."
+   },
+   "reference_source_ids": [
+    "SRC-402"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Rotate (revoke and replace) the key at once, then check logs for misuse",
+     "Make the repository private, since a private repository makes the key safe",
+     "Rename the key's variable in the code so that attackers cannot recognise it",
+     "Nothing more, since deleting the commit has removed every copy of the key"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13167",
+    "shuffle_seed": "IT-13167-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 8,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-13167-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13168",
+   "microtopic_id": "S4.A.2.06",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "A fraud-model team needs card transactions linked by card, but must never see real card numbers. Which handling fits best?",
+   "options": [
+    "Use consistent tokens for PANs, mask names, delete the extract after use",
+    "Keep the extract indefinitely in case the model needs to be rebuilt later",
+    "Show only the last four digits, which uniquely identifies every card for linking",
+    "Base64-encode the PANs so that the team cannot read them in the extract",
+    "Give the team the full PANs, since the model needs exact numbers to link transactions"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Tokens stored in place of PANs reduce disclosure risk (SRC-403); masking removes or replaces values (SRC-395); data should be retained only as needed and securely deleted (SRC-404).",
+   "distractor_rationales": {
+    "4": "Full PANs are not needed to link transactions and raise risk.",
+    "2": "Last four digits are not unique across cards.",
+    "3": "Base64 is reversible by anyone.",
+    "1": "Indefinite retention increases exposure."
+   },
+   "reference_source_ids": [
+    "SRC-403",
+    "SRC-395",
+    "SRC-404"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Base64-encode the PANs so that the team cannot read them in the extract",
+     "Show only the last four digits, which uniquely identifies every card for linking",
+     "Use consistent tokens for PANs, mask names, delete the extract after use",
+     "Give the team the full PANs, since the model needs exact numbers to link transactions"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13168",
+    "shuffle_seed": "IT-13168-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-13168-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13169",
+   "microtopic_id": "S4.A.2.02",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "A developer says a token is \"encrypted with Base64\" before being stored. What is wrong with this description?",
+   "options": [
+    "Base64 is asymmetric encryption, so it needs the recipient's public key to work",
+    "Base64 is symmetric encryption, so the key must be rotated every ninety days",
+    "Base64 is a one-way hash, so the stored token could never be read back again",
+    "Base64 is a signature proving who made the token",
+    "Base64 is an encoding anyone can reverse; it uses no key, so no secrecy"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Encoding converts format and is reversible by anyone; encryption needs a key; hashing is one-way (Lesson 1.2). OWASP contrasts one-way hashing with two-way encryption (SRC-076).",
+   "distractor_rationales": {
+    "2": "Base64 is fully reversible; it is not a hash.",
+    "0": "Base64 uses no keys at all.",
+    "1": "There is no key to rotate.",
+    "3": "Base64 proves nothing about origin."
+   },
+   "reference_source_ids": [
+    "SRC-076"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Base64 is symmetric encryption, so the key must be rotated every ninety days",
+     "Base64 is a one-way hash, so the stored token could never be read back again",
+     "Base64 is asymmetric encryption, so it needs the recipient's public key to work",
+     "Base64 is an encoding anyone can reverse; it uses no key, so no secrecy"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13169",
+    "shuffle_seed": "IT-13169-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13169-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13170",
+   "microtopic_id": "S4.A.2.01",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "A group of 50 staff each need a private channel with every other member using only symmetric keys, one key per pair. How many keys are needed?",
+   "options": [
+    "50",
+    "2,450",
+    "100",
+    "12,250",
+    "1,225"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "One key per pair gives n(n-1)/2 = 50 x 49 / 2 = 1,225 keys (Lesson 1.1, DERIVED). With public-key cryptography each person needs one key pair, 100 keys in total.",
+   "distractor_rationales": {
+    "1": "2,450 is n(n-1), counting each pair twice.",
+    "2": "100 is the number of keys in the public-key case (50 pairs).",
+    "0": "50 would be one key per person, which does not give private pairwise channels.",
+    "3": "12,250 is a tenfold slip in the arithmetic of 50 x 49 / 2."
+   },
+   "reference_source_ids": [
+    "SRC-392"
+   ],
+   "four_option_variant": {
+    "options": [
+     "2,450",
+     "100",
+     "1,225",
+     "50"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13170",
+    "shuffle_seed": "IT-13170-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13170-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13171",
+   "microtopic_id": "S4.A.2.01",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "A bank sends a nightly loan file to a bureau over HTTPS and also keeps a copy on a shared drive. An auditor flags a gap. What is the gap and the best fix?",
+   "options": [
+    "The file should be Base64-encoded before saving, which makes the stored copy unreadable",
+    "The stored copy is unprotected; encrypt it at rest with AES, keys in a KMS",
+    "The bureau should send the bank its private key",
+    "There is no gap, because HTTPS encryption also covers files after they are saved to disk",
+    "HTTPS is too weak for transfers; encrypt the whole file with RSA instead of using TLS"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "TLS protects data in transit only (SRC-431). Stored data needs encryption at rest; OWASP recommends AES (at least 128-bit, ideally 256-bit) with keys stored separately from the data (SRC-396).",
+   "distractor_rationales": {
+    "4": "RSA is slow for bulk data; TLS is the right tool in transit, and the gap is at rest.",
+    "3": "HTTPS protection ends when the file arrives and is stored.",
+    "0": "Base64 is an encoding that anyone can reverse.",
+    "2": "Private keys must never be shared; the bank would use the bureau's public key."
+   },
+   "reference_source_ids": [
+    "SRC-431",
+    "SRC-396"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The stored copy is unprotected; encrypt it at rest with AES, keys in a KMS",
+     "HTTPS is too weak for transfers; encrypt the whole file with RSA instead of using TLS",
+     "The file should be Base64-encoded before saving, which makes the stored copy unreadable",
+     "There is no gap, because HTTPS encryption also covers files after they are saved to disk"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13171",
+    "shuffle_seed": "IT-13171-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 12,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13171-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13172",
+   "microtopic_id": "S4.A.2.02",
+   "bullet_id": "S4.A.2",
+   "section_id": "S4",
+   "stem": "After a breach, investigators find staff passwords stored as unsalted SHA-256 hashes; 300 accounts share one hash, which attackers cracked in seconds. Which change best addresses the weakness?",
+   "options": [
+    "Store passwords in plain text but restrict database access to admins",
+    "Encrypt the passwords with AES and keep the key on the same database server",
+    "Use a unique salt per password with a slow algorithm such as Argon2id",
+    "Base64-encode each password before hashing it with plain SHA-256",
+    "Switch from SHA-256 to SHA-512, keeping the scheme fast and unsalted"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Salts make identical passwords hash differently and defeat precomputed tables; fast hashes such as SHA-256 allow rapid guessing, so a slow password-hashing algorithm (Argon2id first, then scrypt, bcrypt, PBKDF2) is recommended (SRC-076).",
+   "distractor_rationales": {
+    "1": "Encryption is two-way; anyone who obtains the key recovers every password.",
+    "4": "A longer fast hash without salt still allows rapid guessing and shared hashes.",
+    "3": "Encoding adds no security; the scheme is still fast and unsalted.",
+    "0": "Plain text exposes every password to anyone with access or a breach."
+   },
+   "reference_source_ids": [
+    "SRC-076"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Switch from SHA-256 to SHA-512, keeping the scheme fast and unsalted",
+     "Encrypt the passwords with AES and keep the key on the same database server",
+     "Use a unique salt per password with a slow algorithm such as Argon2id",
+     "Base64-encode each password before hashing it with plain SHA-256"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13172",
+    "shuffle_seed": "IT-13172-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U1",
+   "set_position": 13,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m18_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13172-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13173",
+   "microtopic_id": "S4.A.3.01",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "Why does a parameterised query prevent SQL injection?",
+   "options": [
+    "The database encrypts the input before it is placed inside the query string",
+    "The query runs with administrator rights, which blocks malicious statements",
+    "The input is sent only as a data value, so it cannot change the SQL text",
+    "The input is hashed, so the attacker's text never reaches the database",
+    "The input is checked against a list of banned SQL keywords before running"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Prepared statements with parameterised queries make the database treat input strictly as data, so it cannot alter the query's structure (SRC-077).",
+   "distractor_rationales": {
+    "0": "Parameterisation is about separating data from code, not encryption.",
+    "4": "Keyword block-lists are bypassable and are not how parameters work.",
+    "1": "Least privilege, not administrator rights, limits damage.",
+    "3": "The input value does reach the database, but only as data."
+   },
+   "reference_source_ids": [
+    "SRC-077"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The input is checked against a list of banned SQL keywords before running",
+     "The database encrypts the input before it is placed inside the query string",
+     "The query runs with administrator rights, which blocks malicious statements",
+     "The input is sent only as a data value, so it cannot change the SQL text"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13173",
+    "shuffle_seed": "IT-13173-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13173-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13174",
+   "microtopic_id": "S4.A.3.02",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "Which description matches stored XSS?",
+   "options": [
+    "The payload is a forged request that uses the victim's session cookie automatically",
+    "The payload is processed only by client-side script and the response never changes",
+    "The payload is SQL text that changes a database query run by the server",
+    "The payload is in a crafted link and is echoed back once in the server's response",
+    "The payload is saved on the server and served to everyone who views that content"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "OWASP: stored XSS occurs when user input is stored on the server (for example in a database) and later retrieved by victims; reflected XSS is immediately returned; DOM-based XSS executes by modifying the DOM while the response does not change (SRC-406).",
+   "distractor_rationales": {
+    "3": "That is reflected XSS.",
+    "1": "That is DOM-based XSS.",
+    "0": "That is CSRF.",
+    "2": "That is SQL injection."
+   },
+   "reference_source_ids": [
+    "SRC-406"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The payload is saved on the server and served to everyone who views that content",
+     "The payload is a forged request that uses the victim's session cookie automatically",
+     "The payload is processed only by client-side script and the response never changes",
+     "The payload is in a crafted link and is echoed back once in the server's response"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13174",
+    "shuffle_seed": "IT-13174-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13174-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13175",
+   "microtopic_id": "S4.A.3.03",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "Why can a CSRF attack succeed against a site that uses session cookies?",
+   "options": [
+    "Session cookies contain the user's password in plain, readable form",
+    "HTTPS connections allow third-party sites to change a request's contents",
+    "The attacker can read the victim's cookies directly from any other website",
+    "The browser attaches the site's cookies even to requests other sites start",
+    "Servers accept requests only from forms that they did not generate"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "CSRF tricks an authenticated user's browser into performing an unwanted action on a trusted site (SRC-352); it works because the browser attaches the site's cookies automatically.",
+   "distractor_rationales": {
+    "2": "In CSRF the attacker cannot read the cookies; the browser sends them.",
+    "1": "HTTPS prevents tampering in transit; the forged request is simply a valid request.",
+    "0": "Session cookies hold an identifier, not the password.",
+    "4": "This is not how servers handle form submissions."
+   },
+   "reference_source_ids": [
+    "SRC-352"
+   ],
+   "four_option_variant": {
+    "options": [
+     "HTTPS connections allow third-party sites to change a request's contents",
+     "The browser attaches the site's cookies even to requests other sites start",
+     "Session cookies contain the user's password in plain, readable form",
+     "The attacker can read the victim's cookies directly from any other website"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13175",
+    "shuffle_seed": "IT-13175-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-13175-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13176",
+   "microtopic_id": "S4.A.3.04",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "An admin endpoint is hidden from the menu for ordinary users, but anyone who calls its URL directly can change limits. What kind of flaw is this?",
+   "options": [
+    "An expired TLS certificate",
+    "A missing function-level check",
+    "A cross-site request forgery flaw",
+    "A stored cross-site scripting flaw",
+    "A SQL injection flaw in the endpoint"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Access must be checked on the server for every request, deny by default (SRC-367); hiding a menu item is not an authorisation check.",
+   "distractor_rationales": {
+    "3": "No script is injected into a page.",
+    "4": "No query is being altered.",
+    "2": "The attacker calls the URL themselves; no victim session is forged.",
+    "0": "Certificates are unrelated to the missing check."
+   },
+   "reference_source_ids": [
+    "SRC-367"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A SQL injection flaw in the endpoint",
+     "A missing function-level check",
+     "A stored cross-site scripting flaw",
+     "A cross-site request forgery flaw"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13176",
+    "shuffle_seed": "IT-13176-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13176-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13177",
+   "microtopic_id": "S4.A.3.05",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "How is the OWASP API Security Top 10 best described?",
+   "options": [
+    "A periodically revised ranking of common API risk categories, used for awareness",
+    "A legally binding regulation that every bank API must certify against each year",
+    "An encryption standard that defines which cipher suites APIs must use",
+    "A list of the ten most popular API products, ranked by market share",
+    "A complete checklist that guarantees an API is secure once every item is ticked"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The OWASP API Security Top 10 (2023 edition) ranks common API risk categories, with broken object level authorisation first (SRC-621). Such lists are awareness documents revised over time, not regulations or complete checklists (Lesson 2.5).",
+   "distractor_rationales": {
+    "1": "It is a community awareness document, not a regulation.",
+    "4": "It ranks common categories; it does not cover every risk.",
+    "2": "It is about risk categories, not cipher suites.",
+    "3": "It lists risks, not products."
+   },
+   "reference_source_ids": [
+    "SRC-621"
+   ],
+   "four_option_variant": {
+    "options": [
+     "An encryption standard that defines which cipher suites APIs must use",
+     "A legally binding regulation that every bank API must certify against each year",
+     "A periodically revised ranking of common API risk categories, used for awareness",
+     "A complete checklist that guarantees an API is secure once every item is ticked"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13177",
+    "shuffle_seed": "IT-13177-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "RETIRED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-13177-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "RETIRED 5 Dec 2026 under Virendra's standing rule (Manager-only frameworks such as OWASP lists must not be needed for a DM item); decision relayed by the coordinator. tests OWASP API Security Top 10 (microtopic S4.A.3.05, SUPPORTING, not in DM scope; OWASP lists are named only in the Manager syllabus)."
+  },
+  {
+   "item_id": "IT-13178",
+   "microtopic_id": "S4.A.3.01",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "A back-office tool runs the shell command \"ping \" + host, with host typed by the user. Someone enters \"8.8.8.8; cat /etc/passwd\". What is the best fix?",
+   "options": [
+    "Base64-encode the host value before appending it to the shell command",
+    "Avoid the shell; use a library call and allow-list the host",
+    "Run the tool with administrator rights so the command finishes quickly",
+    "Remove semicolons from the input and keep building the shell command",
+    "Log every command for later investigation"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "OWASP: the primary defence is to avoid calling OS commands directly and use built-in library functions; otherwise separate data from command, use allow-list validation, and run with least privilege (SRC-405).",
+   "distractor_rationales": {
+    "3": "Block-lists miss other separators and encodings.",
+    "2": "Higher privileges increase the damage of injection.",
+    "0": "The command would then receive a meaningless value; it does not fix the design.",
+    "4": "Logging records an attack; it does not prevent it."
+   },
+   "reference_source_ids": [
+    "SRC-405"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Run the tool with administrator rights so the command finishes quickly",
+     "Base64-encode the host value before appending it to the shell command",
+     "Remove semicolons from the input and keep building the shell command",
+     "Avoid the shell; use a library call and allow-list the host"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13178",
+    "shuffle_seed": "IT-13178-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 6,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13178-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13179",
+   "microtopic_id": "S4.A.3.02",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "A complaint portal shows customer comments to staff by inserting them into the page as HTML. Which change is the primary defence against XSS here?",
+   "options": [
+    "Encode each comment for its output context before rendering it",
+    "Store the comments encrypted at rest in the complaints database",
+    "Require MFA before staff open comments",
+    "Add a Content Security Policy header and keep inserting raw HTML",
+    "Make the session cookie HttpOnly and leave the rendering unchanged"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Context-specific output encoding is the main defence; CSP is an additional layer that should not be the primary defence (SRC-355, SRC-407).",
+   "distractor_rationales": {
+    "3": "CSP is defence in depth and does not replace encoding.",
+    "4": "HttpOnly protects cookies from scripts but does not stop a script running in the page.",
+    "2": "MFA controls who logs in; the script still runs for logged-in staff.",
+    "1": "Encryption at rest does not change how comments are rendered."
+   },
+   "reference_source_ids": [
+    "SRC-355",
+    "SRC-407"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Encode each comment for its output context before rendering it",
+     "Add a Content Security Policy header and keep inserting raw HTML",
+     "Make the session cookie HttpOnly and leave the rendering unchanged",
+     "Require MFA before staff open comments"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13179",
+    "shuffle_seed": "IT-13179-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 7,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13179-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13180",
+   "microtopic_id": "S4.A.3.03",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "The add-beneficiary endpoint accepts POST requests authenticated only by the session cookie. Which measure is the primary CSRF defence?",
+   "options": [
+    "Move the endpoint to HTTPS, since encryption blocks forged requests",
+    "Set the cookie to SameSite=None so that it is sent on every cross-site request",
+    "Add a Content Security Policy that restricts the page's scripts",
+    "Change the endpoint to GET so that browsers treat the request as harmless",
+    "Require a per-session anti-CSRF token and reject requests lacking it"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "In the synchronizer token pattern the server rejects requests that lack the token stored in the session; SameSite is defence in depth; GET must not be used for state changes (SRC-352).",
+   "distractor_rationales": {
+    "1": "SameSite=None allows cross-site sending and removes protection.",
+    "3": "GET must not change state, and it makes CSRF easier.",
+    "0": "Forged requests are valid HTTPS requests.",
+    "2": "CSP mainly limits script sources against XSS; it does not stop forged cross-site form posts."
+   },
+   "reference_source_ids": [
+    "SRC-352"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Require a per-session anti-CSRF token and reject requests lacking it",
+     "Set the cookie to SameSite=None so that it is sent on every cross-site request",
+     "Change the endpoint to GET so that browsers treat the request as harmless",
+     "Move the endpoint to HTTPS, since encryption blocks forged requests"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13180",
+    "shuffle_seed": "IT-13180-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 8,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-13180-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13181",
+   "microtopic_id": "S4.A.3.04",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "Logged in as customer A, a tester changes the account number in GET /accounts/1001/statement to 1002 and receives customer B's statement. What is the correct fix?",
+   "options": [
+    "Replace account numbers with random UUIDs only",
+    "Add rate limiting so that the tester cannot try many account numbers",
+    "Hide the account number from the URL by moving it into a cookie value",
+    "Check on the server that the account belongs to the logged-in user",
+    "Require MFA at login, since stronger authentication prevents this access"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "This is IDOR/BOLA. The key mitigation is server-side access checks for each object; UUIDs reduce guessing but do not replace access control, and authentication alone is not enough (SRC-409, SRC-408).",
+   "distractor_rationales": {
+    "0": "Unguessable IDs are defence in depth only.",
+    "4": "The tester is already properly authenticated; the missing control is authorisation.",
+    "2": "Cookie values can be changed by the user just like URLs.",
+    "1": "Rate limits slow guessing but still return other customers' data."
+   },
+   "reference_source_ids": [
+    "SRC-409",
+    "SRC-408"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Require MFA at login, since stronger authentication prevents this access",
+     "Check on the server that the account belongs to the logged-in user",
+     "Replace account numbers with random UUIDs only",
+     "Hide the account number from the URL by moving it into a cookie value"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13181",
+    "shuffle_seed": "IT-13181-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13181-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13182",
+   "microtopic_id": "S4.A.3.03",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "A bank adds anti-CSRF tokens to its transfer forms. A later test finds a stored XSS flaw on the same site. Why does this matter for CSRF protection?",
+   "options": [
+    "XSS forces the bank to remove HTTPS, which disables the tokens automatically",
+    "Script on the site can read the token and send valid requests",
+    "XSS only affects other websites, so tokens on the bank's own site remain safe",
+    "XSS changes only SameSite settings",
+    "It does not matter, because CSRF tokens also stop any XSS payload from running"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "OWASP: \"Cross-Site Scripting (XSS) can defeat all CSRF mitigation techniques!\" Script running in the site's origin can read the token from the page (SRC-352).",
+   "distractor_rationales": {
+    "4": "CSRF tokens do nothing to stop script execution.",
+    "2": "Stored XSS runs on the bank's own pages.",
+    "0": "XSS has no effect on HTTPS.",
+    "3": "The issue is that script can read the token, not cookie settings."
+   },
+   "reference_source_ids": [
+    "SRC-352"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It does not matter, because CSRF tokens also stop any XSS payload from running",
+     "XSS forces the bank to remove HTTPS, which disables the tokens automatically",
+     "XSS only affects other websites, so tokens on the bank's own site remain safe",
+     "Script on the site can read the token and send valid requests"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13182",
+    "shuffle_seed": "IT-13182-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 10,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-13182-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13183",
+   "microtopic_id": "S4.A.3.01",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "A team \"fixes\" SQL injection in a loan-search page by blocking the words OR and DROP and the quote character. Customers named O'Brien now cannot search, and testers still find a bypass. Which approach is best?",
+   "options": [
+    "Parameterised queries, allow-listed sort fields, least-privilege DB account",
+    "Add more banned words to the block-list and reject every input containing a space",
+    "Replace the database with a spreadsheet that does not understand SQL commands",
+    "Keep the block-list and add a web page warning customers not to type SQL",
+    "Encrypt the search box contents in the browser before sending them to the server"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Parameterised queries are the primary defence; allow-list validation covers parts that cannot be parameterised (such as sort columns); least privilege limits damage (SRC-077). Block-lists break valid input and are bypassable.",
+   "distractor_rationales": {
+    "1": "Longer block-lists remain bypassable and break more valid input.",
+    "3": "Warnings do not stop attackers.",
+    "4": "The server decrypts the input before using it, so the injection risk remains.",
+    "2": "Replacing the data store is disproportionate and unnecessary."
+   },
+   "reference_source_ids": [
+    "SRC-077"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Encrypt the search box contents in the browser before sending them to the server",
+     "Parameterised queries, allow-listed sort fields, least-privilege DB account",
+     "Keep the block-list and add a web page warning customers not to type SQL",
+     "Add more banned words to the block-list and reject every input containing a space"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13183",
+    "shuffle_seed": "IT-13183-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 11,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13183-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13184",
+   "microtopic_id": "S4.A.3.02",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "A page script reads the part of the URL after \"#\" and writes it into the page with innerHTML. Server logs show nothing unusual, but a crafted link runs script in victims' browsers. What type of XSS is this, and what fix fits?",
+   "options": [
+    "DOM-based XSS; write the value with textContent in client code",
+    "SQL injection; switch the page's database queries to parameterised statements",
+    "CSRF; add anti-CSRF tokens to forms",
+    "Stored XSS; clean the database records that hold the attacker's saved script",
+    "Reflected XSS; encode the value in the server's HTML template before sending"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In DOM-based XSS the payload executes by modifying the DOM while the HTTP response does not change (SRC-406); the fix is safe client-side handling such as textContent or proper encoding, with CSP as an extra layer (SRC-355).",
+   "distractor_rationales": {
+    "3": "Nothing is stored on the server.",
+    "4": "The server response does not contain the payload, so server-side template encoding misses it.",
+    "1": "No database query is involved.",
+    "2": "No forged request is involved; attacker script runs in the page."
+   },
+   "reference_source_ids": [
+    "SRC-406",
+    "SRC-355"
+   ],
+   "four_option_variant": {
+    "options": [
+     "SQL injection; switch the page's database queries to parameterised statements",
+     "Stored XSS; clean the database records that hold the attacker's saved script",
+     "Reflected XSS; encode the value in the server's HTML template before sending",
+     "DOM-based XSS; write the value with textContent in client code"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13184",
+    "shuffle_seed": "IT-13184-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 12,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13184-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13185",
+   "microtopic_id": "S4.A.3.04",
+   "bullet_id": "S4.A.3",
+   "section_id": "S4",
+   "stem": "In one test, a clerk reads another clerk's customer files at the same branch; in another, the clerk approves a loan above their limit by calling the approver API directly. How are these best classified?",
+   "options": [
+    "Both are authentication failures; both are fixed by requiring MFA for clerks",
+    "Both are cross-site scripting; both need output encoding on the customer screens",
+    "Horizontal, then vertical escalation; both need server-side checks per request",
+    "Vertical escalation, then horizontal escalation; both need stronger passwords for clerks",
+    "Both are SQL injection; both are fixed with parameterised queries in the API"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Reading a peer's data is horizontal escalation; gaining an approver's privilege is vertical escalation. Both are broken access control, fixed by server-side, deny-by-default authorisation on every request (SRC-367, SRC-409).",
+   "distractor_rationales": {
+    "3": "The order is reversed, and passwords do not address authorisation.",
+    "1": "No script is injected.",
+    "0": "The clerk is correctly authenticated; authorisation is missing.",
+    "4": "No query is being altered by input."
+   },
+   "reference_source_ids": [
+    "SRC-367",
+    "SRC-409"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Horizontal, then vertical escalation; both need server-side checks per request",
+     "Both are cross-site scripting; both need output encoding on the customer screens",
+     "Both are authentication failures; both are fixed by requiring MFA for clerks",
+     "Vertical escalation, then horizontal escalation; both need stronger passwords for clerks"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13185",
+    "shuffle_seed": "IT-13185-4opt"
+   },
+   "stage": "PRACTICE-M18",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M18 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M18-U2",
+   "set_position": 13,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m18_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13185-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 25,
+  "draft_items": [],
+  "retired_items": [
+   "IT-13177"
+  ],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

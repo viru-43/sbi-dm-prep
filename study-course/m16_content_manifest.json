@@ -1,0 +1,743 @@
+{
+ "manifest": "Module M16 content manifest",
+ "version": "m16-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M16",
+ "module_title": "Identity and access: authentication, authorisation, OAuth 2.0, SSO",
+ "section": {
+  "id": "S4",
+  "questions": 10,
+  "marks": 17,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S4.A",
+ "recommended_sequence_position": 16,
+ "canonical_sequence_position": 16,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m16_learning_notes.md",
+  "questions_learner": "m16_practice_questions.json",
+  "answer_key": "m16_answer_key.md",
+  "item_author_records": "authoring/m16_items_full.json",
+  "validation_report": "m16_content_validation.md",
+  "source_additions": "m16_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv (new rows pending merge from m16_source_additions.csv)",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S4.A.1": [
+    "S3.A.1"
+   ]
+  },
+  "handled_by": "S3.A.1 is taught in M13 (Phase 1 of the recommended sequence). The notes restate the three ideas used (client-server, HTTP headers, JSON) in a prerequisites recap.",
+  "recommended_sequence_position": 16,
+  "canonical_sequence_position": 16
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M16-U1",
+   "bullet": "S4.A.1",
+   "item_ids": [
+    "IT-13050",
+    "IT-13051",
+    "IT-13052",
+    "IT-13053",
+    "IT-13054",
+    "IT-13055",
+    "IT-13056",
+    "IT-13057",
+    "IT-13058",
+    "IT-13059",
+    "IT-13060",
+    "IT-13061",
+    "IT-13062",
+    "IT-13063",
+    "IT-13064",
+    "IT-13065",
+    "IT-13066",
+    "IT-13067",
+    "IT-13068"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S4.A.1",
+   "text_verbatim": "Authentication and authorisation; IAM, OAuth 2.0, tokens and Single Sign-On",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.A.1.01",
+     "microtopic": "Authentication vs authorisation",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S4.A.1.01 · Authentication vs authorisation · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.1",
+      "start_line": 95,
+      "end_line": 128,
+      "source_ids_cited": [
+       "SRC-367"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13053",
+       "set": "PS-M16-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-367"
+       ]
+      },
+      {
+       "item_id": "IT-13061",
+       "set": "PS-M16-U1",
+       "position": 12,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-367"
+       ]
+      },
+      {
+       "item_id": "IT-13064",
+       "set": "PS-M16-U1",
+       "position": 15,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-367"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-367"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.1.02",
+     "microtopic": "Authentication factors and MFA (knowledge, possession, inherence)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S4.A.1.02 · Authentication factors and MFA (knowledge, possession, inherence) · `IMPLIED` · P2 · max L2 · banking context",
+      "lesson": "1.2",
+      "start_line": 129,
+      "end_line": 161,
+      "source_ids_cited": [
+       "SRC-361",
+       "SRC-368"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13050",
+       "set": "PS-M16-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-368"
+       ]
+      },
+      {
+       "item_id": "IT-13058",
+       "set": "PS-M16-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-368",
+        "SRC-361"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-361",
+      "SRC-368"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.1.03",
+     "microtopic": "Identity and Access Management (IAM): identities, roles, policies; RBAC vs ABAC; least privilege",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S4.A.1.03 · Identity and Access Management (IAM): identities, roles, policies; RBAC vs ABAC; least privilege · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.3",
+      "start_line": 162,
+      "end_line": 202,
+      "source_ids_cited": [
+       "SRC-363",
+       "SRC-367"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13054",
+       "set": "PS-M16-U1",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-363",
+        "SRC-367"
+       ]
+      },
+      {
+       "item_id": "IT-13062",
+       "set": "PS-M16-U1",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-367"
+       ]
+      },
+      {
+       "item_id": "IT-13065",
+       "set": "PS-M16-U1",
+       "position": 16,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-363",
+        "SRC-367"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-363",
+      "SRC-367"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.1.04",
+     "microtopic": "OAuth 2.0 roles: resource owner, client, authorization server, resource server",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S4.A.1.04 · OAuth 2.0 roles: resource owner, client, authorization server, resource server · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.4",
+      "start_line": 203,
+      "end_line": 239,
+      "source_ids_cited": [
+       "SRC-023"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13051",
+       "set": "PS-M16-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-023"
+       ]
+      },
+      {
+       "item_id": "IT-13059",
+       "set": "PS-M16-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-023"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-023"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.1.05",
+     "microtopic": "OAuth 2.0 grant types: authorization code (+PKCE), client credentials, device code, refresh token; deprecated implicit and password grants",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S4.A.1.05 · OAuth 2.0 grant types: authorization code (+PKCE), client credentials, device code, refresh token; deprecated implicit and password grants · `IMPLIED` · P2 · max L2",
+      "lesson": "1.5",
+      "start_line": 240,
+      "end_line": 275,
+      "source_ids_cited": [
+       "SRC-023",
+       "SRC-358",
+       "SRC-359",
+       "SRC-365"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13052",
+       "set": "PS-M16-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-023",
+        "SRC-358"
+       ]
+      },
+      {
+       "item_id": "IT-13060",
+       "set": "PS-M16-U1",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-358",
+        "SRC-023"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-023",
+      "SRC-358",
+      "SRC-359",
+      "SRC-365"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.1.06",
+     "microtopic": "Tokens: access vs refresh tokens, JWT structure (header.payload.signature), expiry, bearer tokens, scopes",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S4.A.1.06 · Tokens: access vs refresh tokens, JWT structure (header.payload.signature), expiry, bearer tokens, scopes · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.6",
+      "start_line": 276,
+      "end_line": 326,
+      "source_ids_cited": [
+       "SRC-023",
+       "SRC-358",
+       "SRC-360",
+       "SRC-364"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13055",
+       "set": "PS-M16-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-360"
+       ]
+      },
+      {
+       "item_id": "IT-13063",
+       "set": "PS-M16-U1",
+       "position": 14,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-360"
+       ]
+      },
+      {
+       "item_id": "IT-13066",
+       "set": "PS-M16-U1",
+       "position": 17,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-364",
+        "SRC-358"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-023",
+      "SRC-358",
+      "SRC-360",
+      "SRC-364"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.1.07",
+     "microtopic": "OpenID Connect (ID token) vs OAuth 2.0",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S4.A.1.07 · OpenID Connect (ID token) vs OAuth 2.0 · `IMPLIED` · P2 · max L4",
+      "lesson": "1.7",
+      "start_line": 327,
+      "end_line": 357,
+      "source_ids_cited": [
+       "SRC-362"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13056",
+       "set": "PS-M16-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-362",
+        "SRC-023"
+       ]
+      },
+      {
+       "item_id": "IT-13067",
+       "set": "PS-M16-U1",
+       "position": 18,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-362",
+        "SRC-023"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-023",
+      "SRC-362"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.1.08",
+     "microtopic": "Single Sign-On: SAML vs OIDC; identity provider vs service provider",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S4.A.1.08 · Single Sign-On: SAML vs OIDC; identity provider vs service provider · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.8",
+      "start_line": 358,
+      "end_line": 388,
+      "source_ids_cited": [
+       "SRC-366"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13057",
+       "set": "PS-M16-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-366"
+       ]
+      },
+      {
+       "item_id": "IT-13068",
+       "set": "PS-M16-U1",
+       "position": 19,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-366",
+        "SRC-362"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-362",
+      "SRC-366"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-023",
+   "title": "RFC 6749 OAuth 2.0 Authorization Framework",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "access_status": "ACCESSED_V1.1.1 (sections 1.1-1.5)",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Verified: four roles (resource owner, resource server, client, authorization server), four grant types, access vs refresh tokens. Remainder of the RFC not read.",
+   "cited_in_microtopics": [
+    "S4.A.1.04",
+    "S4.A.1.05",
+    "S4.A.1.06",
+    "S4.A.1.07"
+   ]
+  },
+  {
+   "source_id": "SRC-066",
+   "title": "Client-Server Overview",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Request-response; dynamic sites read a database",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-068",
+   "title": "RFC 8259 The JSON Data Interchange Format",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc8259",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "4 primitive + 2 structured types; no date type",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-358",
+   "title": "RFC 9700 Best Current Practice for OAuth 2.0 Security (BCP 240)",
+   "publisher": "IETF (Lodderstedt, Bradley, Labunets, Fett)",
+   "url": "https://www.rfc-editor.org/rfc/rfc9700.html",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). First 100k of 120k characters: implicit SHOULD NOT; password grant MUST NOT; public clients MUST use PKCE, RECOMMENDED for confidential; public-client refresh tokens sender-constrained or rotated; token privileges minimum, audience-restricted (aud, scope); exact redirect URI matching. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.05",
+    "S4.A.1.06"
+   ]
+  },
+  {
+   "source_id": "SRC-359",
+   "title": "RFC 7636 Proof Key for Code Exchange by OAuth Public Clients (PKCE)",
+   "publisher": "IETF (Sakimura, Bradley, Agarwal)",
+   "url": "https://www.rfc-editor.org/rfc/rfc7636",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Code interception attack; code_verifier and code_challenge definitions; S256 and plain; server recomputes at token endpoint. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.05"
+   ]
+  },
+  {
+   "source_id": "SRC-360",
+   "title": "RFC 7519 JSON Web Token (JWT)",
+   "publisher": "IETF (Jones, Bradley, Sakimura)",
+   "url": "https://rfc-editor.org/rfc/rfc7519",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Definition; JWS vs JWE (signed is not encrypted); registered claims iss, sub, aud, exp, nbf, iat, jti; period-separated base64url parts. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.06"
+   ]
+  },
+  {
+   "source_id": "SRC-361",
+   "title": "SP 800-63B (Digital Identity Guidelines, revision 4), Section 3: Authenticator and Verifier Requirements",
+   "publisher": "NIST",
+   "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Biometrics only with a physical authenticator; PSTN (SMS/voice) out-of-band is a restricted authenticator; passwords, OTP and out-of-band not phishing-resistant. Page gives no date; revision 4 web edition. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.02"
+   ]
+  },
+  {
+   "source_id": "SRC-362",
+   "title": "OpenID Connect Core 1.0 incorporating errata set 2",
+   "publisher": "OpenID Foundation (Sakimura et al.)",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). First 100k of 120k characters: identity layer on OAuth 2.0; ID Token is a JWT; iss, sub, aud, exp, iat REQUIRED; openid scope MUST; UserInfo endpoint. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.07",
+    "S4.A.1.08"
+   ]
+  },
+  {
+   "source_id": "SRC-363",
+   "title": "ITL Bulletin: Attribute Based Access Control (ABAC) Definition and Considerations",
+   "publisher": "NIST (Hu, Ferraiolo, Kuhn et al.)",
+   "url": "https://csrc.nist.gov/pubs/itlb/2014/03/attribute-based-access-control-abac-definition-and/final",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). ABAC definition (subject, object, operation, environment attributes against policy). No RBAC comparison on page. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-364",
+   "title": "RFC 6750 The OAuth 2.0 Authorization Framework: Bearer Token Usage",
+   "publisher": "IETF (Jones, Hardt)",
+   "url": "https://rfc-editor.org/rfc/rfc6750",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Bearer definition; Authorization: Bearer header; TLS required; not in cleartext cookies; short-lived (one hour or less); not in page URLs. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.06"
+   ]
+  },
+  {
+   "source_id": "SRC-365",
+   "title": "RFC 8628 OAuth 2.0 Device Authorization Grant",
+   "publisher": "IETF (Denniss, Bradley, Jones, Tschofenig)",
+   "url": "https://rfc-editor.org/rfc/rfc8628",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Devices lacking a browser or input-constrained; device_code, user_code, verification_uri; polling; authorization_pending, slow_down. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.05"
+   ]
+  },
+  {
+   "source_id": "SRC-366",
+   "title": "Security Assertion Markup Language (SAML) V2.0 Technical Overview (Committee Draft 02)",
+   "publisher": "OASIS Security Services TC",
+   "url": "https://docs.oasis-open.org/security/saml/Post2.0/sstc-saml-tech-overview-2.0.html",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). First 100k characters: XML framework for exchanging security information; IdP and SP; web browser SSO; authentication, attribute and authorization decision statements; HTTP Redirect/POST/Artifact bindings; SP- and IdP-initiated. Committee draft, not the normative core spec. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.08"
+   ]
+  },
+  {
+   "source_id": "SRC-367",
+   "title": "Authorization Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Authorization definition vs authentication; least privilege; deny by default; validate on every request; RBAC, ABAC, ReBAC; prefers ABAC/ReBAC for application development. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.01",
+    "S4.A.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-368",
+   "title": "Glossary: multi-factor authentication",
+   "publisher": "NIST CSRC",
+   "url": "https://csrc.nist.gov/glossary/term/multi_factor_authentication",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "M16",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Two or more different factors; something you know, have, are, with examples. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.1.02"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 8,
+  "items": 19,
+  "sources_cited": 15,
+  "new_sources": 11
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 19,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

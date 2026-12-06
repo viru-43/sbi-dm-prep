@@ -34,7 +34,7 @@ describe("GET /api/meta", () => {
 });
 
 describe("notes and units", () => {
-  it("serves the module sections of the pilot module only", async () => {
+  it("serves the module sections of every module", async () => {
     const t = await makeApp();
     const { status, body } = await t.get("/api/modules/M09/notes");
     expect(status).toBe(200);
@@ -43,13 +43,16 @@ describe("notes and units", () => {
     expect(body.after[0].title).toBe("Module M09 final revision sheet (one page)");
     expect(body.after[0].bodyMarkdown.length).toBeGreaterThan(100);
     expect(body.units.map((u: any) => u.unit)).toEqual([0, 1, 2, 3, 4]);
-    expect((await t.get("/api/modules/M01/notes")).status).toBe(404);
+    const m06 = (await t.get("/api/modules/M06/notes")).body;
+    expect(m06).toMatchObject({ moduleId: "M06", units: [{ unit: 1 }] });
+    expect(m06.after[0].title).toBe("Module M06 final revision sheet (one page)");
+    expect((await t.get("/api/modules/M99/notes")).status).toBe(404);
   });
 
   it("serves a unit with its sections, lessons in order and its practice set, never locked", async () => {
     const t = await makeApp();
-    await t.post("/api/lessons/1.1/studied");
-    const { body } = await t.get("/api/units/1");
+    await t.post("/api/lessons/M09-1.1/studied");
+    const { body } = await t.get("/api/modules/M09/units/1");
     expect(body).toMatchObject({
       unit: 1,
       officialBulletId: "S2.A.1",
@@ -60,19 +63,36 @@ describe("notes and units", () => {
     });
     expect(body.intro.map((s: any) => s.title)).toEqual(["Unit learning objectives", "The big picture"]);
     expect(body.closing.at(-1).title).toBe("Unit 1 revision summary");
-    expect(body.lessons.map((l: any) => l.id)).toEqual(["1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8"]);
+    expect(body.lessons.map((l: any) => l.id)).toEqual(["1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8"].map((n) => `M09-${n}`));
+    expect(body).toMatchObject({ moduleId: "M09", moduleTitle: "Generative AI and LLM fundamentals" });
     expect(body.lessons.every((l: any) => l.locked === false)).toBe(true);
     expect(body.lessons[0].studied).toBe(true);
   });
 
   it("has no practice set for the bridge unit and rejects unknown units", async () => {
     const t = await makeApp();
-    const { body } = await t.get("/api/units/0");
+    const { body } = await t.get("/api/modules/M09/units/0");
     expect(body).toMatchObject({ unit: 0, practiceSet: null, previousUnit: null, nextUnit: 1 });
     expect(body.closing[0].title).toMatch(/^Bridge self-check/);
-    expect((await t.get("/api/units/4")).body.nextUnit).toBeNull();
-    expect((await t.get("/api/units/9")).status).toBe(404);
-    expect((await t.get("/api/units/1x")).status).toBe(404);
+    expect((await t.get("/api/modules/M09/units/4")).body.nextUnit).toBeNull();
+    expect((await t.get("/api/modules/M09/units/9")).status).toBe(404);
+    expect((await t.get("/api/modules/M09/units/1x")).status).toBe(404);
+    expect((await t.get("/api/modules/M99/units/1")).status).toBe(404);
+  });
+
+  it("serves the units of other modules, with their own practice sets", async () => {
+    const t = await makeApp({ mode: "production" });
+    const { body } = await t.get("/api/modules/M13/units/5");
+    expect(body).toMatchObject({
+      moduleId: "M13",
+      unit: 5,
+      officialBulletId: "S3.A.5",
+      practiceSet: { setId: "PS-M13-U5", itemCount: 14, locked: false },
+      previousUnit: 4,
+      nextUnit: null,
+    });
+    expect(body.lessons).toHaveLength(6);
+    expect((await t.get("/api/modules/M13/units/0")).status).toBe(404);
   });
 });
 
@@ -80,7 +100,7 @@ describe("GET /api/items/:itemId/question", () => {
   it("serves one item without its key, through the same serving rules", async () => {
     const t = await makeApp();
     const { status, body } = await t.get("/api/items/IT-10020/question?options=4");
-    const item = t.content.pilotItems.find((i) => i.item_id === "IT-10020")!;
+    const item = t.content.items.find((i) => i.item_id === "IT-10020")!;
     expect(status).toBe(200);
     expect(body).toMatchObject({ itemId: "IT-10020", setId: item.practice_set_id, optionCount: 4, label: "DRAFT_FOR_REVIEW", dueDate: null });
     expect(body.options).toEqual(item.four_option_variant!.options);
@@ -112,7 +132,7 @@ describe("POST /api/answers with activity srs_review", () => {
     await answerNext(t, "PS-M09-U1", { correct: true });
     t.advanceDays(1);
     const question = (await t.get("/api/items/IT-10001/question")).body;
-    const item = t.content.pilotItems.find((i) => i.item_id === "IT-10001")!;
+    const item = t.content.items.find((i) => i.item_id === "IT-10001")!;
     const chosen = question.options.indexOf(item.options[item.answer_index]);
     const { body } = await t.post("/api/answers", { itemId: "IT-10001", chosen, optionsServed: 5, seconds: 20, confidence: "sure", activity: "srs_review" });
     expect(body).toMatchObject({ activity: "srs_review", correct: true, nextReviewDue: "2026-12-09" });
@@ -168,7 +188,7 @@ describe("PATCH /api/attempts/:id/recognised", () => {
     expect((await t.patch(`/api/attempts/${right.attemptId}/recognised`, { recognised: true })).status).toBe(409);
 
     const wrong = (await answerNext(t, "PS-M09-U1", { correct: false })).result;
-    const item = t.content.pilotItems.find((i) => i.item_id === wrong.itemId)!;
+    const item = t.content.items.find((i) => i.item_id === wrong.itemId)!;
     await t.post("/api/answers", { itemId: wrong.itemId, chosen: item.answer_index === 0 ? 1 : 0, optionsServed: 5, seconds: 20, confidence: "sure", activity: "srs_review" });
     const superseded = await t.patch(`/api/attempts/${wrong.attemptId}/recognised`, { recognised: true });
     expect(superseded.status).toBe(409);
@@ -193,7 +213,7 @@ describe("GET /api/mistakes", () => {
     const all = (await t.get("/api/mistakes")).body;
     expect(all.items.map((m: any) => m.attemptId)).toEqual([third.attemptId, first.attemptId]);
     expect(all.counts).toMatchObject({ CONCEPT_GAP: 1, MISREAD_QUESTION: 1 });
-    const item = t.content.pilotItems.find((i) => i.item_id === "IT-10001")!;
+    const item = t.content.items.find((i) => i.item_id === "IT-10001")!;
     expect(all.items[1]).toMatchObject({
       itemId: "IT-10001",
       microtopicId: "S2.A.1.04",
@@ -205,7 +225,7 @@ describe("GET /api/mistakes", () => {
         { tag: "CONCEPT_GAP", action: "re-teach + 3 new items in 48h" },
         { tag: "MISREAD_QUESTION", action: t.content.policy.errors.actions.MISREAD_QUESTION },
       ],
-      lessonLink: { id: "1.2" },
+      lessonLink: { id: "M09-1.2", moduleId: "M09" },
     });
     expect(all.items[1].chosenOption).not.toBe(all.items[1].correctOption);
     expect(all.items[1].chosenRationale).toBe(item.distractor_rationales![String(item.options.indexOf(all.items[1].chosenOption))]);

@@ -1,0 +1,3659 @@
+{
+ "dataset": "M01 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m01-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic-handoff/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-11000",
+   "microtopic_id": "S1.A.1.01",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "Which statement about how CPython runs a .py file is correct?",
+   "options": [
+    "It translates the source to a native executable that must be built before each run",
+    "It sends the source to a remote compiler service and runs the returned machine code",
+    "It reads each line as plain text and never translates it into any other form at all",
+    "It converts the source to Java bytecode and runs it on the Java virtual machine",
+    "It compiles the source to bytecode, which the Python virtual machine then executes"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Python is usually called interpreted because source files run directly without a separate build step, but CPython first compiles source code to bytecode, an intermediate form executed by its virtual machine (SRC-204).",
+   "distractor_rationales": {
+    "0": "Building a native executable ahead of time describes a compiled language such as C, not CPython.",
+    "2": "CPython does translate source: it compiles it to bytecode first (SRC-204).",
+    "1": "No remote service is involved; compilation to bytecode happens locally and automatically.",
+    "3": "CPython has its own bytecode and virtual machine; running on the JVM describes a different implementation."
+   },
+   "reference_source_ids": [
+    "SRC-204"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It converts the source to Java bytecode and runs it on the Java virtual machine",
+     "It translates the source to a native executable that must be built before each run",
+     "It reads each line as plain text and never translates it into any other form at all",
+     "It compiles the source to bytecode, which the Python virtual machine then executes"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11000",
+    "shuffle_seed": "IT-11000-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-11000-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11001",
+   "microtopic_id": "S1.A.1.02",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "Which of these Python values is treated as false in an if condition?",
+   "options": [
+    "[0]",
+    "\"False\"",
+    "0.0",
+    "\" \"",
+    "\"0\""
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Zero of any numeric type, including 0.0, is false in truth-value testing, as are None, False and empty containers (SRC-202). Non-empty strings and lists are true whatever they contain.",
+   "distractor_rationales": {
+    "4": "A non-empty string is true even if its character is 0.",
+    "3": "A string containing a space is non-empty, so it is true.",
+    "0": "A list with one element is non-empty, so it is true.",
+    "1": "The string \"False\" is non-empty, so it is true; only the constant False is false."
+   },
+   "reference_source_ids": [
+    "SRC-202"
+   ],
+   "four_option_variant": {
+    "options": [
+     "[0]",
+     "\"0\"",
+     "0.0",
+     "\" \""
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11001",
+    "shuffle_seed": "IT-11001-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-11001-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11002",
+   "microtopic_id": "S1.A.1.10",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "In def f(*args, **kwargs), what types do args and kwargs have when f(1, 2, a=3) is called?",
+   "options": [
+    "args is a list [1, 2] and kwargs is a dict {\"a\": 3}",
+    "args is a dict {0: 1, 1: 2} and kwargs is a tuple (\"a\", 3)",
+    "args is a tuple (1, 2, 3) and kwargs is empty",
+    "args is a tuple (1, 2) and kwargs is a dict {\"a\": 3}",
+    "args is a set {1, 2} and kwargs is a list [\"a\", 3]"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A *name parameter receives a tuple of the extra positional arguments, and a **name parameter receives a dictionary of the extra keyword arguments (SRC-043, SRC-204).",
+   "distractor_rationales": {
+    "0": "*args collects a tuple, not a list.",
+    "1": "The types are the other way round and the shapes are wrong.",
+    "2": "a=3 is a keyword argument, so it goes into kwargs, not args.",
+    "4": "Neither collector produces a set or a list."
+   },
+   "reference_source_ids": [
+    "SRC-043",
+    "SRC-204"
+   ],
+   "four_option_variant": {
+    "options": [
+     "args is a dict {0: 1, 1: 2} and kwargs is a tuple (\"a\", 3)",
+     "args is a tuple (1, 2) and kwargs is a dict {\"a\": 3}",
+     "args is a tuple (1, 2, 3) and kwargs is empty",
+     "args is a list [1, 2] and kwargs is a dict {\"a\": 3}"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11002",
+    "shuffle_seed": "IT-11002-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.10",
+   "shuffle_seed_5opt": "IT-11002-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11003",
+   "microtopic_id": "S1.A.1.13",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What is the role of the base case in a recursive function?",
+   "options": [
+    "It returns a result without a further recursive call, so the recursion can stop",
+    "It sets the maximum recursion depth that the interpreter allows",
+    "It converts the recursive function into an equivalent loop",
+    "It stores the results of earlier calls so they are not computed again",
+    "It is the first recursive call, which splits the problem into two halves"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A recursive function needs a base case that returns directly, and a recursive case that moves towards it. Without a reachable base case, Python eventually raises RecursionError when the maximum recursion depth is exceeded (SRC-214).",
+   "distractor_rationales": {
+    "4": "Splitting the problem is the recursive case, not the base case.",
+    "3": "Storing earlier results is memoisation, an optional optimisation.",
+    "1": "The interpreter's depth limit comes from sys.getrecursionlimit(), not from the base case (SRC-214).",
+    "2": "A base case does not convert recursion into iteration."
+   },
+   "reference_source_ids": [
+    "SRC-214"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It stores the results of earlier calls so they are not computed again",
+     "It returns a result without a further recursive call, so the recursion can stop",
+     "It sets the maximum recursion depth that the interpreter allows",
+     "It is the first recursive call, which splits the problem into two halves"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11003",
+    "shuffle_seed": "IT-11003-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.13",
+   "shuffle_seed_5opt": "IT-11003-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11004",
+   "microtopic_id": "S1.A.1.15",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "In a try statement, when does the else clause run?",
+   "options": [
+    "Only when the try clause completes without raising an exception",
+    "Only when an exception is raised that no except clause matches",
+    "Only after an except clause has handled an exception",
+    "Before the try clause, to set up the values that it will use",
+    "Always, whether or not an exception occurred, as the last step"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The else clause must follow all except clauses and runs only if the try clause does not raise an exception. The finally clause is the one that always runs (SRC-044).",
+   "distractor_rationales": {
+    "2": "After a handled exception, else is skipped.",
+    "4": "That describes finally, not else.",
+    "1": "An unmatched exception propagates; else does not run.",
+    "3": "Nothing runs before the try clause."
+   },
+   "reference_source_ids": [
+    "SRC-044"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Only when the try clause completes without raising an exception",
+     "Only when an exception is raised that no except clause matches",
+     "Always, whether or not an exception occurred, as the last step",
+     "Only after an except clause has handled an exception"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11004",
+    "shuffle_seed": "IT-11004-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.15",
+   "shuffle_seed_5opt": "IT-11004-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11005",
+   "microtopic_id": "S1.A.1.04",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "Running \"3\" + 4 in Python raises TypeError, and the same variable can refer to an int and later to a str. How is Python's typing usually described?",
+   "options": [
+    "Statically and weakly typed",
+    "Dynamically and strongly typed",
+    "Statically and strongly typed",
+    "Dynamically and weakly typed",
+    "Untyped, because values carry no type"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Types belong to values and are checked at run time, so a name can be rebound to a value of another type (dynamic typing); unrelated types such as str and int are not silently mixed, so \"3\" + 4 is a TypeError (strong typing). Type hints are not enforced by the runtime (SRC-211). The lesson flags that strong/weak has no single agreed definition.",
+   "distractor_rationales": {
+    "2": "Static typing would fix the variable's type before run time; Python does not.",
+    "3": "Weak typing would convert \"3\" + 4 silently; Python raises TypeError.",
+    "0": "Python is neither static nor weak in the usual reading.",
+    "4": "Every Python value has a type (for example int or str)."
+   },
+   "reference_source_ids": [
+    "SRC-211",
+    "SRC-202"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Statically and strongly typed",
+     "Dynamically and strongly typed",
+     "Statically and weakly typed",
+     "Dynamically and weakly typed"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11005",
+    "shuffle_seed": "IT-11005-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-11005-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11006",
+   "microtopic_id": "S1.A.1.05",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "After a = [1, 2] and b = [1, 2], what are the values of a == b and a is b?",
+   "options": [
+    "True and an error",
+    "True and True",
+    "False and False",
+    "True and False",
+    "False and True"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "== compares values, and both lists contain 1 and 2. is tests whether two names refer to the same object; the two list displays create two different objects (SRC-200, SRC-216).",
+   "distractor_rationales": {
+    "1": "Two separate list displays create two objects, so is gives False.",
+    "2": "The values are equal, so == gives True.",
+    "4": "Identity cannot hold while equality fails for these lists.",
+    "0": "is never raises an error for two lists; it simply compares identity."
+   },
+   "reference_source_ids": [
+    "SRC-200",
+    "SRC-216"
+   ],
+   "four_option_variant": {
+    "options": [
+     "True and True",
+     "True and False",
+     "False and True",
+     "False and False"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11006",
+    "shuffle_seed": "IT-11006-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-11006-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11007",
+   "microtopic_id": "S1.A.1.07",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What do the Python expressions 0 or \"x\" and 5 and 6 evaluate to, in that order?",
+   "options": [
+    "False and 5",
+    "0 and 6",
+    "True and True",
+    "\"x\" and 6",
+    "\"x\" and True"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "x or y returns x if x is true, else y; x and y returns x if x is false, else y (SRC-202). 0 is false, so 0 or \"x\" gives \"x\"; 5 is true, so 5 and 6 gives 6. The operators return an operand, not a converted bool (SRC-200).",
+   "distractor_rationales": {
+    "2": "and/or return one of their operands, not True or False.",
+    "4": "5 and 6 returns its second operand, 6, not True.",
+    "0": "0 or \"x\" moves on to the second operand because 0 is false.",
+    "1": "or returns the second operand when the first is false, so the first result is \"x\"."
+   },
+   "reference_source_ids": [
+    "SRC-202",
+    "SRC-200"
+   ],
+   "four_option_variant": {
+    "options": [
+     "\"x\" and 6",
+     "False and 5",
+     "True and True",
+     "\"x\" and True"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11007",
+    "shuffle_seed": "IT-11007-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.7",
+   "shuffle_seed_5opt": "IT-11007-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11008",
+   "microtopic_id": "S1.A.1.08",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "When does the else clause attached to a Python for loop run?",
+   "options": [
+    "Each time the loop condition is false during an iteration",
+    "When the loop finishes without executing break",
+    "After every iteration, just before the next one starts",
+    "Only when the iterable is empty and the body never runs",
+    "Only when the loop is ended by a break statement"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "If a for or while loop finishes without executing break, its else clause runs; if break ends the loop, the else clause is skipped (SRC-043). It also runs after a full normal run, not only for an empty iterable.",
+   "distractor_rationales": {
+    "3": "It also runs after a loop that completes all its iterations normally.",
+    "0": "A for loop has no per-iteration condition; else runs once, at the end, if no break happened.",
+    "4": "This is the reverse: break prevents the else clause.",
+    "2": "else runs at most once, after the loop ends."
+   },
+   "reference_source_ids": [
+    "SRC-043"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Only when the iterable is empty and the body never runs",
+     "When the loop finishes without executing break",
+     "Only when the loop is ended by a break statement",
+     "Each time the loop condition is false during an iteration"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11008",
+    "shuffle_seed": "IT-11008-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.8",
+   "shuffle_seed_5opt": "IT-11008-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11009",
+   "microtopic_id": "S1.A.1.14",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "In Python 3, what does map(lambda x: x + 1, [1, 2]) return before it is converted with list()?",
+   "options": [
+    "A dictionary {1: 2, 2: 3} pairing inputs with results",
+    "The list [2, 3], built immediately in memory",
+    "An iterator that yields the results when requested",
+    "The number 5, which is the sum of the two results",
+    "The tuple (2, 3), built immediately in memory"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "map(f, iterable) returns an iterator over f applied to each item (SRC-205, SRC-210); wrapping it in list() produces [2, 3].",
+   "distractor_rationales": {
+    "1": "The list appears only after list() consumes the iterator.",
+    "4": "map does not build a tuple.",
+    "0": "map does not pair inputs with outputs in a dictionary.",
+    "3": "Summing is a reduction; map only transforms each item."
+   },
+   "reference_source_ids": [
+    "SRC-205",
+    "SRC-210"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A dictionary {1: 2, 2: 3} pairing inputs with results",
+     "The list [2, 3], built immediately in memory",
+     "An iterator that yields the results when requested",
+     "The tuple (2, 3), built immediately in memory"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11009",
+    "shuffle_seed": "IT-11009-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.14",
+   "shuffle_seed_5opt": "IT-11009-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11010",
+   "microtopic_id": "S1.A.1.15",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "A handler is written as except LookupError:. Which exception raised in the try block would it catch?",
+   "options": [
+    "TypeError from adding a str and an int",
+    "ZeroDivisionError from dividing by zero",
+    "KeyError from a missing dictionary key",
+    "ValueError from int(\"abc\")",
+    "KeyboardInterrupt from the user pressing Ctrl+C"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In the built-in hierarchy, IndexError and KeyError are subclasses of LookupError, and an except clause matches subclasses of the named class (SRC-214).",
+   "distractor_rationales": {
+    "1": "ZeroDivisionError is an ArithmeticError, not a LookupError.",
+    "0": "TypeError is a direct subclass of Exception, not of LookupError.",
+    "4": "KeyboardInterrupt derives from BaseException, not even from Exception (SRC-044).",
+    "3": "ValueError is not a LookupError."
+   },
+   "reference_source_ids": [
+    "SRC-214",
+    "SRC-044"
+   ],
+   "four_option_variant": {
+    "options": [
+     "ZeroDivisionError from dividing by zero",
+     "KeyError from a missing dictionary key",
+     "TypeError from adding a str and an int",
+     "KeyboardInterrupt from the user pressing Ctrl+C"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11010",
+    "shuffle_seed": "IT-11010-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 11,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.15",
+   "shuffle_seed_5opt": "IT-11010-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11011",
+   "microtopic_id": "S1.A.1.01",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "A function converts a list of transaction amounts into rupees and returns a new list. It reads no global variables, changes none, and gives the same output for the same input. Which paradigm does this style most closely follow?",
+   "options": [
+    "Functional: a pure function that maps inputs to outputs without side effects",
+    "Object-oriented: the list is an object whose internal state the function modifies",
+    "Event-driven: the function runs only when a user interface event is triggered",
+    "Procedural: the defining feature is a global variable updated step by step",
+    "Declarative: the function states the result and a query engine decides how to compute it"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Functional programming decomposes a problem into functions that ideally only take inputs and produce outputs, with no internal state affecting the result; a function with no side effects is called purely functional (SRC-205).",
+   "distractor_rationales": {
+    "1": "The function does not modify any object's state; it returns a new list.",
+    "4": "Declarative code (for example SQL) leaves the computation strategy to an engine; here the function itself computes the result.",
+    "3": "Procedural code is a list of instructions often updating state; the function described has no side effects.",
+    "2": "Nothing in the description mentions events or a user interface."
+   },
+   "reference_source_ids": [
+    "SRC-205"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Object-oriented: the list is an object whose internal state the function modifies",
+     "Procedural: the defining feature is a global variable updated step by step",
+     "Declarative: the function states the result and a query engine decides how to compute it",
+     "Functional: a pure function that maps inputs to outputs without side effects"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11011",
+    "shuffle_seed": "IT-11011-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 12,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-11011-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11012",
+   "microtopic_id": "S1.A.1.03",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\na = [1, 2]\nb = a\nb.append(3)\ns = \"ab\"\nt = s\nt = t + \"c\"\nprint(a, s)",
+   "options": [
+    "[1, 2, 3, 3] ab",
+    "[1, 2, 3] abc",
+    "[1, 2] abc",
+    "[1, 2, 3] ab",
+    "[1, 2] ab"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "b = a binds a second name to the same list, so appending through b changes the list a names (SRC-216). Strings are immutable, so t + \"c\" creates a new string and rebinds t; s still names \"ab\" (SRC-201, SRC-216).",
+   "distractor_rationales": {
+    "4": "The list is shared, so the append is visible through a.",
+    "1": "The string concatenation makes a new object for t; s is unchanged.",
+    "2": "This combines both errors: the list did change and the string did not.",
+    "0": "Only one append happens."
+   },
+   "reference_source_ids": [
+    "SRC-216",
+    "SRC-201"
+   ],
+   "four_option_variant": {
+    "options": [
+     "[1, 2] ab",
+     "[1, 2] abc",
+     "[1, 2, 3] ab",
+     "[1, 2, 3] abc"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11012",
+    "shuffle_seed": "IT-11012-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 13,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-11012-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11013",
+   "microtopic_id": "S1.A.1.05",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What does print(6 & 3, 6 | 3, 6 ^ 3, 6 >> 1) output?",
+   "options": [
+    "9 7 5 12",
+    "2 7 5 3",
+    "2 9 5 3",
+    "2 7 216 3",
+    "3 7 5 12"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "6 is 110 and 3 is 011 in binary. AND gives 010 = 2, OR gives 111 = 7, XOR gives 101 = 5, and a right shift by one is floor division by 2, giving 3 (SRC-202).",
+   "distractor_rationales": {
+    "3": "^ is bitwise XOR in Python, not exponentiation (6 ** 3 = 216).",
+    "0": "AND is not addition, and a right shift halves rather than doubles.",
+    "2": "OR keeps any bit that is set in either number: 110 | 011 = 111 = 7.",
+    "4": "AND keeps only bits set in both (010 = 2), and >> 1 halves the value."
+   },
+   "reference_source_ids": [
+    "SRC-202"
+   ],
+   "four_option_variant": {
+    "options": [
+     "2 9 5 3",
+     "2 7 216 3",
+     "2 7 5 3",
+     "3 7 5 12"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11013",
+    "shuffle_seed": "IT-11013-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 14,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-11013-5opt",
+   "ext_pattern_record_ids": [
+    "ICERT2023-Q085"
+   ],
+   "ext_source_ids": [
+    "SRC-031"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11014",
+   "microtopic_id": "S1.A.1.09",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "How many times does count += 1 run?\n\ncount = 0\nfor i in range(4):\n    for j in range(i, 4):\n        count += 1",
+   "options": [
+    "10",
+    "16",
+    "6",
+    "12",
+    "8"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "For i = 0, 1, 2, 3 the inner range(i, 4) runs 4, 3, 2 and 1 times (the end point is excluded, SRC-043). Total 4 + 3 + 2 + 1 = 10.",
+   "distractor_rationales": {
+    "1": "16 = 4 × 4 would be right only if the inner loop always ran 4 times.",
+    "2": "6 = 3 + 2 + 1 misses the 4 iterations when i is 0.",
+    "3": "12 counts 3 extra iterations; the inner count falls by one each time.",
+    "4": "8 is not the sum of the inner counts 4, 3, 2 and 1."
+   },
+   "reference_source_ids": [
+    "SRC-043"
+   ],
+   "four_option_variant": {
+    "options": [
+     "10",
+     "16",
+     "6",
+     "12"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11014",
+    "shuffle_seed": "IT-11014-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 15,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.9",
+   "shuffle_seed_5opt": "IT-11014-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11015",
+   "microtopic_id": "S1.A.1.14",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nfrom functools import reduce\nsq = [x * x for x in range(6) if x % 2 == 1]\nprint(sq, reduce(lambda a, b: a * 10 + b, [3, 0, 7]))",
+   "options": [
+    "[1, 9, 25] 703",
+    "[1, 9, 25] 10",
+    "[1, 4, 9, 16, 25] 307",
+    "[0, 4, 16] 307",
+    "[1, 9, 25] 307"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The comprehension keeps odd x (1, 3, 5) and squares them (SRC-045). reduce folds left to right: (3 × 10 + 0) = 30, then 30 × 10 + 7 = 307 (SRC-205).",
+   "distractor_rationales": {
+    "3": "x % 2 == 1 keeps the odd numbers, not the even ones.",
+    "1": "reduce applies a * 10 + b, not a sum (3 + 0 + 7 = 10).",
+    "2": "The if clause filters out the even values.",
+    "0": "reduce works left to right, so the digits stay in order 3, 0, 7."
+   },
+   "reference_source_ids": [
+    "SRC-045",
+    "SRC-205"
+   ],
+   "four_option_variant": {
+    "options": [
+     "[0, 4, 16] 307",
+     "[1, 9, 25] 10",
+     "[1, 9, 25] 307",
+     "[1, 4, 9, 16, 25] 307"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11015",
+    "shuffle_seed": "IT-11015-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 16,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.14",
+   "shuffle_seed_5opt": "IT-11015-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11016",
+   "microtopic_id": "S1.A.1.02",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What does this Python code print?\n\nx = True + True\ny = type(3 + 4j).__name__\nprint(x, y)",
+   "options": [
+    "An error, because a bool cannot be added",
+    "2 complex",
+    "2 float",
+    "TrueTrue complex",
+    "True complex"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "bool is a subtype of int, so True behaves like 1 and True + True is 2 (SRC-201, SRC-202). A literal with j is a complex number, so the type name is complex (SRC-202).",
+   "distractor_rationales": {
+    "4": "Adding two bools produces an int, not a bool.",
+    "2": "3 + 4j is complex, not float.",
+    "3": "True + True is arithmetic, not string concatenation.",
+    "0": "bool is a subtype of int, so addition is allowed."
+   },
+   "reference_source_ids": [
+    "SRC-201",
+    "SRC-202"
+   ],
+   "four_option_variant": {
+    "options": [
+     "2 float",
+     "An error, because a bool cannot be added",
+     "2 complex",
+     "True complex"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11016",
+    "shuffle_seed": "IT-11016-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 17,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-11016-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11017",
+   "microtopic_id": "S1.A.1.04",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nprint(int(-3.9), 3 + 2.0, int(\"42\") + 1)",
+   "options": [
+    "-3 5.0 421",
+    "-4 5.0 43",
+    "-4 5 421",
+    "-3 5 43",
+    "-3 5.0 43"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "int() truncates a float towards zero, so int(-3.9) is -3 (SRC-210). In mixed int/float arithmetic the int is widened to float, so 3 + 2.0 is 5.0 (SRC-202). int(\"42\") parses the text to 42, and 42 + 1 is 43.",
+   "distractor_rationales": {
+    "1": "Truncation is towards zero, not down; -4 would be the floor.",
+    "3": "Adding an int and a float gives a float, 5.0.",
+    "2": "Both parts are wrong: truncation towards zero, and int(\"42\") + 1 is arithmetic.",
+    "0": "After int(\"42\") the value is a number, so + 1 is addition, not concatenation."
+   },
+   "reference_source_ids": [
+    "SRC-210",
+    "SRC-202"
+   ],
+   "four_option_variant": {
+    "options": [
+     "-4 5.0 43",
+     "-3 5 43",
+     "-3 5.0 43",
+     "-4 5 421"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11017",
+    "shuffle_seed": "IT-11017-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 18,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-11017-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11018",
+   "microtopic_id": "S1.A.1.06",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "In Python, what does print(-7 // 2, -7 % 2, 2 ** 3 ** 2) output?",
+   "options": [
+    "-4 1 64",
+    "-4 1 512",
+    "-4 -1 512",
+    "-3 -1 512",
+    "-3 1 64"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "Floor division rounds towards minus infinity, so -7 // 2 is -4 (SRC-202). Modulo takes the sign of the divisor and satisfies -7 == (-4)*2 + 1, so -7 % 2 is 1 (SRC-200). ** groups right to left, so 2 ** 3 ** 2 is 2 ** 9 = 512 (SRC-200).",
+   "distractor_rationales": {
+    "3": "Truncation towards zero (-3 and -1) is the C/Java rule, not Python's.",
+    "0": "** is right-associative: 3 ** 2 is evaluated first, not 2 ** 3.",
+    "4": "This uses truncation for // and left-to-right grouping for **, both wrong for Python.",
+    "2": "With floor division -4, the identity forces -7 % 2 to be 1, not -1."
+   },
+   "reference_source_ids": [
+    "SRC-200",
+    "SRC-202"
+   ],
+   "four_option_variant": {
+    "options": [
+     "-4 1 512",
+     "-3 -1 512",
+     "-3 1 64",
+     "-4 1 64"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11018",
+    "shuffle_seed": "IT-11018-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 19,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-11018-5opt",
+   "ext_pattern_record_ids": [
+    "NIELIT2024-Q043"
+   ],
+   "ext_source_ids": [
+    "SRC-030"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11019",
+   "microtopic_id": "S1.A.1.06",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What is the value of the Python expression 3 + 4 * 2 ** 2 - -2 ** 2?",
+   "options": [
+    "32",
+    "19",
+    "23",
+    "15",
+    "71"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "** binds tightest: 2 ** 2 = 4, and -2 ** 2 is -(2 ** 2) = -4, because ** binds more tightly than a unary minus on its left (SRC-200). Then 4 * 4 = 16. So 3 + 16 - (-4) = 23.",
+   "distractor_rationales": {
+    "3": "This applies the unary minus first, (-2) ** 2 = 4, and so subtracts 4 instead of adding it.",
+    "4": "This multiplies before raising to the power, (4 * 2) ** 2 = 64; ** has higher precedence than *.",
+    "0": "This adds before multiplying, (3 + 4) * 4 = 28, then adds 4; * has higher precedence than +.",
+    "1": "This stops at 3 + 16 and drops the last term; subtracting -4 adds 4."
+   },
+   "reference_source_ids": [
+    "SRC-200"
+   ],
+   "four_option_variant": {
+    "options": [
+     "15",
+     "71",
+     "23",
+     "32"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11019",
+    "shuffle_seed": "IT-11019-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 20,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-11019-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11020",
+   "microtopic_id": "S1.A.1.08",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nfor i in range(1, 6):\n    if i == 2:\n        continue\n    if i == 4:\n        pass\n    if i == 5:\n        break\n    print(i, end=\" \")",
+   "options": [
+    "1 3 4",
+    "1 3 4 5",
+    "1 2 3 4",
+    "1 3",
+    "1 3 5"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "range(1, 6) gives 1 to 5 (SRC-043). At 2, continue skips the print. At 4, pass does nothing, so 4 is printed. At 5, break leaves the loop before printing (SRC-043). Output: 1 3 4.",
+   "distractor_rationales": {
+    "3": "pass does nothing, so the print still runs for 4.",
+    "4": "break runs before the print when i is 5, so 5 is not printed.",
+    "2": "continue skips the print for 2.",
+    "1": "break stops the loop before 5 is printed."
+   },
+   "reference_source_ids": [
+    "SRC-043"
+   ],
+   "four_option_variant": {
+    "options": [
+     "1 3 5",
+     "1 3 4",
+     "1 3",
+     "1 2 3 4"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11020",
+    "shuffle_seed": "IT-11020-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 21,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.8",
+   "shuffle_seed_5opt": "IT-11020-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11021",
+   "microtopic_id": "S1.A.1.09",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "How many lines does this code print?\n\nfor i in range(3):\n    for j in range(4):\n        if j == 2:\n            break\n        print(i, j)",
+   "options": [
+    "6",
+    "9",
+    "2",
+    "3",
+    "12"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "break leaves only the innermost loop (SRC-043). For each of the 3 values of i, the inner loop prints for j = 0 and 1, then breaks at j = 2. That is 3 × 2 = 6 lines.",
+   "distractor_rationales": {
+    "3": "Two values of j print before the break, not one.",
+    "2": "break does not end the outer loop, so all three values of i run.",
+    "4": "12 = 3 × 4 ignores the break.",
+    "1": "9 would mean three prints per i; the break comes at j = 2."
+   },
+   "reference_source_ids": [
+    "SRC-043"
+   ],
+   "four_option_variant": {
+    "options": [
+     "12",
+     "6",
+     "2",
+     "3"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11021",
+    "shuffle_seed": "IT-11021-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 22,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.9",
+   "shuffle_seed_5opt": "IT-11021-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11022",
+   "microtopic_id": "S1.A.1.10",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "Given def fee(amount, rate=2, flat=10): return amount * rate // 100 + flat, which call returns 30?",
+   "options": [
+    "fee(rate=2, 1000)",
+    "fee(1000, 3)",
+    "fee(1000, 2, 0)",
+    "fee(500, flat=15)",
+    "fee(1000, flat=10)"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "fee(1000, flat=10) uses rate = 2 by default: 1000 * 2 // 100 + 10 = 20 + 10 = 30. Defaults fill omitted parameters, and keyword arguments must come after positional ones (SRC-043).",
+   "distractor_rationales": {
+    "1": "fee(1000, 3) gives 1000 * 3 // 100 + 10 = 40.",
+    "0": "A positional argument after a keyword argument is a SyntaxError (SRC-043).",
+    "3": "fee(500, flat=15) gives 500 * 2 // 100 + 15 = 10 + 15 = 25.",
+    "2": "fee(1000, 2, 0) gives 20 + 0 = 20."
+   },
+   "reference_source_ids": [
+    "SRC-043"
+   ],
+   "four_option_variant": {
+    "options": [
+     "fee(rate=2, 1000)",
+     "fee(1000, 3)",
+     "fee(1000, flat=10)",
+     "fee(500, flat=15)"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11022",
+    "shuffle_seed": "IT-11022-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 23,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.10",
+   "shuffle_seed_5opt": "IT-11022-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11023",
+   "microtopic_id": "S1.A.1.11",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What happens when update() is called?\n\nrate = 5\ndef update():\n    rate = rate + 1\n    return rate",
+   "options": [
+    "It returns 6 and the global rate stays 5",
+    "It returns 5, because the global value is read and the assignment is ignored",
+    "NameError is raised, because rate is not defined anywhere in the module",
+    "UnboundLocalError is raised, because the assignment makes rate local to update",
+    "It returns 6 and the global rate also becomes 6"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "If a name is assigned anywhere in a function body, it is local to that function unless declared global (SRC-216). Reading the local rate on the right-hand side before it has a value raises UnboundLocalError (SRC-203).",
+   "distractor_rationales": {
+    "4": "Without a global declaration, assignment cannot change the module-level rate.",
+    "0": "The function never reaches the return: the read of the local rate fails first.",
+    "2": "rate is defined at module level; the error is specifically UnboundLocalError (a subclass of NameError).",
+    "1": "Python does not ignore the assignment; it makes rate local for the whole function."
+   },
+   "reference_source_ids": [
+    "SRC-216",
+    "SRC-203"
+   ],
+   "four_option_variant": {
+    "options": [
+     "NameError is raised, because rate is not defined anywhere in the module",
+     "It returns 6 and the global rate stays 5",
+     "UnboundLocalError is raised, because the assignment makes rate local to update",
+     "It returns 6 and the global rate also becomes 6"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11023",
+    "shuffle_seed": "IT-11023-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 24,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.11",
+   "shuffle_seed_5opt": "IT-11023-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11024",
+   "microtopic_id": "S1.A.1.11",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\ndef make_acc(start):\n    total = start\n    def add(x):\n        nonlocal total\n        total += x\n        return total\n    return add\np = make_acc(10)\nq = make_acc(100)\nprint(p(5), p(5), q(1))",
+   "options": [
+    "10 15 100",
+    "15 20 101",
+    "15 15 101",
+    "15 20 116",
+    "15 20 21"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "nonlocal makes total refer to the variable in the nearest enclosing function scope (SRC-203). Each call to make_acc creates its own total, so p accumulates 10 → 15 → 20 while q starts separately at 100 → 101 (SRC-204 nested scope).",
+   "distractor_rationales": {
+    "2": "nonlocal lets add update total, so the second call sees 15 and returns 20.",
+    "4": "p and q are separate closures; q does not continue from p's total.",
+    "3": "q has its own total of 100; it does not share p's running value.",
+    "0": "add returns the total after adding x, not before."
+   },
+   "reference_source_ids": [
+    "SRC-203",
+    "SRC-204"
+   ],
+   "four_option_variant": {
+    "options": [
+     "15 20 21",
+     "15 20 101",
+     "15 20 116",
+     "15 15 101"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11024",
+    "shuffle_seed": "IT-11024-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 25,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.11",
+   "shuffle_seed_5opt": "IT-11024-5opt",
+   "ext_pattern_record_ids": [
+    "GATE2026-Q050"
+   ],
+   "ext_source_ids": [
+    "SRC-004"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11025",
+   "microtopic_id": "S1.A.1.12",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\ndef log(msg, history=[]):\n    history.append(msg)\n    return len(history)\nprint(log(\"a\"), log(\"b\"), log(\"c\", []), log(\"d\"))",
+   "options": [
+    "1 1 1 1",
+    "1 2 1 2",
+    "1 2 1 1",
+    "1 2 1 3",
+    "1 2 3 4"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "The default list is evaluated once, when def runs, so calls that omit history share and grow it: 1, then 2. Passing a new list gives 1 without touching the default. The next default call sees the shared list again, now 3 long (SRC-043).",
+   "distractor_rationales": {
+    "0": "The default list is not recreated on each call.",
+    "4": "log(\"c\", []) uses its own new list, so it returns 1 and does not grow the shared default.",
+    "2": "Supplying a list does not reset the shared default.",
+    "1": "The shared default already holds \"a\" and \"b\", so adding \"d\" makes 3."
+   },
+   "reference_source_ids": [
+    "SRC-043"
+   ],
+   "four_option_variant": {
+    "options": [
+     "1 2 3 4",
+     "1 1 1 1",
+     "1 2 1 1",
+     "1 2 1 3"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11025",
+    "shuffle_seed": "IT-11025-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 26,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.12",
+   "shuffle_seed_5opt": "IT-11025-5opt",
+   "ext_pattern_record_ids": [
+    "GATE2026-Q016"
+   ],
+   "ext_source_ids": [
+    "SRC-004"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11026",
+   "microtopic_id": "S1.A.1.13",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "How many calls to g are made in total, including the first, when g(4) runs?\n\ndef g(n):\n    if n <= 1:\n        return 1\n    return g(n - 1) + g(n - 1)",
+   "options": [
+    "8",
+    "15",
+    "16",
+    "4",
+    "7"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "Let C(n) be the calls made by g(n). C(1) = 1 and C(n) = 1 + 2 × C(n-1). So C(2) = 3, C(3) = 7, C(4) = 15. (g(4) returns 8, which is the number of base-case calls, not the total.)",
+   "distractor_rationales": {
+    "0": "8 is the return value and the number of leaf calls, not all calls.",
+    "4": "7 is C(3), one level short.",
+    "2": "16 counts one call too many; the tree has 1 + 2 + 4 + 8 = 15 nodes.",
+    "3": "4 would be a single chain of calls; here each call makes two more."
+   },
+   "reference_source_ids": [
+    "SRC-214"
+   ],
+   "four_option_variant": {
+    "options": [
+     "8",
+     "16",
+     "7",
+     "15"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11026",
+    "shuffle_seed": "IT-11026-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 27,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.13",
+   "shuffle_seed_5opt": "IT-11026-5opt",
+   "ext_pattern_record_ids": [
+    "GATE2026-Q039"
+   ],
+   "ext_source_ids": [
+    "SRC-004"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11027",
+   "microtopic_id": "S1.A.1.13",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What does t(5) print?\n\ndef t(n):\n    if n > 0:\n        print(n, end=\" \")\n        t(n - 2)\n        print(n, end=\" \")",
+   "options": [
+    "5 3 1 -1 -1 1 3 5",
+    "1 3 5 5 3 1",
+    "5 3 1",
+    "5 3 1 5 3 1",
+    "5 3 1 1 3 5"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "The first print runs on the way down (5, 3, 1). t(-1) does nothing because n > 0 is false. The second print runs as each call returns, in reverse order (1, 3, 5).",
+   "distractor_rationales": {
+    "2": "The print after the recursive call also runs, as each call returns.",
+    "3": "Returning calls unwind in reverse order, so the second half is 1 3 5.",
+    "1": "The calls before recursion print in descending order first.",
+    "0": "When n is -1 the if condition is false, so nothing is printed."
+   },
+   "reference_source_ids": [
+    "SRC-214"
+   ],
+   "four_option_variant": {
+    "options": [
+     "1 3 5 5 3 1",
+     "5 3 1",
+     "5 3 1 5 3 1",
+     "5 3 1 1 3 5"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11027",
+    "shuffle_seed": "IT-11027-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 28,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.13",
+   "shuffle_seed_5opt": "IT-11027-5opt",
+   "ext_pattern_record_ids": [
+    "STQC2021-Q072"
+   ],
+   "ext_source_ids": [
+    "SRC-033"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11028",
+   "microtopic_id": "S1.A.1.15",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nrates = {\"SB\": 3}\nfor code in (\"FD\", \"SB\"):\n    try:\n        r = rates[code]\n    except KeyError:\n        print(\"missing\", end=\" \")\n    else:\n        print(r, end=\" \")\n    finally:\n        print(\"|\", end=\" \")",
+   "options": [
+    "missing 3 |",
+    "missing | 3 |",
+    "missing | missing |",
+    "missing | 3",
+    "| 3 |"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "For \"FD\" the lookup raises KeyError, so the except clause prints \"missing\", else is skipped, and finally prints \"|\". For \"SB\" no exception occurs, so else prints 3 and finally prints \"|\" again (SRC-044; KeyError is raised when a dictionary key is not found, SRC-214).",
+   "distractor_rationales": {
+    "0": "finally runs on every pass, including the one where the exception was handled.",
+    "3": "finally also runs after the else clause on the second pass.",
+    "4": "The except clause runs for \"FD\", so \"missing\" is printed first.",
+    "2": "\"SB\" is in the dictionary, so the second pass prints 3, not \"missing\"."
+   },
+   "reference_source_ids": [
+    "SRC-044",
+    "SRC-214"
+   ],
+   "four_option_variant": {
+    "options": [
+     "missing 3 |",
+     "| 3 |",
+     "missing | 3 |",
+     "missing | 3"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11028",
+    "shuffle_seed": "IT-11028-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 29,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.15",
+   "shuffle_seed_5opt": "IT-11028-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11029",
+   "microtopic_id": "S1.A.1.03",
+   "bullet_id": "S1.A.1",
+   "section_id": "S1",
+   "stem": "A developer wants a dictionary that maps a (branch_code, product_codes) pair to a monthly target. She tries the key (\"PUN01\", [\"SB\", \"FD\"]) and gets an error. Which change fixes it while keeping both pieces of information in the key?",
+   "options": [
+    "Use {\"PUN01\": [\"SB\", \"FD\"]} as the key, because a dict can be a dictionary key",
+    "Use (\"PUN01\", (\"SB\", \"FD\")), because a tuple of strings is hashable",
+    "Keep the key but call hash() on it first, because hashing makes any value usable",
+    "Use [\"PUN01\", [\"SB\", \"FD\"]], because lists are allowed as keys when nested",
+    "Keep the key and convert the dictionary to a set so duplicates are removed"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Dictionary keys must be hashable. A tuple can be a key only if it contains only immutable objects such as strings, numbers or tuples; a list inside it makes it unusable (SRC-045, SRC-204). Replacing the inner list with a tuple keeps the information and makes the key hashable.",
+   "distractor_rationales": {
+    "3": "Lists can never be keys because they can be modified in place (SRC-045).",
+    "4": "A set also requires hashable members, and it drops the mapping to targets.",
+    "2": "hash() on a tuple that contains a list raises an error; it cannot make the key hashable.",
+    "0": "Dictionaries are mutable containers and are not hashable (SRC-204)."
+   },
+   "reference_source_ids": [
+    "SRC-045",
+    "SRC-204"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Use [\"PUN01\", [\"SB\", \"FD\"]], because lists are allowed as keys when nested",
+     "Use (\"PUN01\", (\"SB\", \"FD\")), because a tuple of strings is hashable",
+     "Keep the key but call hash() on it first, because hashing makes any value usable",
+     "Keep the key and convert the dictionary to a set so duplicates are removed"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11029",
+    "shuffle_seed": "IT-11029-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U1",
+   "set_position": 30,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m01_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-11029-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11030",
+   "microtopic_id": "S1.A.2.04",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Class C inherits from B, and B inherits from A. What type of inheritance is this?",
+   "options": [
+    "Multiple",
+    "Multilevel",
+    "Hierarchical",
+    "Single",
+    "Hybrid"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A chain A → B → C is multilevel inheritance. Multiple means one class with several direct bases; hierarchical means several classes sharing one base (Lesson 2.4). In Python, the attribute search proceeds from a class to its base, recursively (SRC-046).",
+   "distractor_rationales": {
+    "0": "Multiple inheritance means one class with two or more direct base classes.",
+    "2": "Hierarchical means several subclasses of the same base class.",
+    "4": "Hybrid combines several patterns, such as a diamond.",
+    "3": "Single inheritance is one class deriving from one base, without a chain of levels."
+   },
+   "reference_source_ids": [
+    "SRC-046"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Multiple",
+     "Hybrid",
+     "Hierarchical",
+     "Multilevel"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11030",
+    "shuffle_seed": "IT-11030-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-11030-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11031",
+   "microtopic_id": "S1.A.2.01",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "In a Python class, what is the difference between a class attribute and an instance attribute?",
+   "options": [
+    "A class attribute can be read only by class methods; an instance attribute only by __init__",
+    "A class attribute must be a constant; an instance attribute must be a mutable value",
+    "A class attribute is shared by all instances; an instance attribute belongs to one object",
+    "A class attribute exists only after the first object is created; an instance attribute exists before",
+    "A class attribute is private to the class; an instance attribute is always public"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Instance variables are for data unique to each instance; class variables are for attributes and methods shared by all instances of the class (SRC-046).",
+   "distractor_rationales": {
+    "0": "Any method, and code outside the class, can read either kind of attribute.",
+    "4": "Python has no enforced private attributes (SRC-046); class attributes are not private by default.",
+    "1": "Either kind can hold any value; the tutorial's shared tricks list is a mutable class attribute.",
+    "3": "A class attribute exists as soon as the class body runs, before any instance is created."
+   },
+   "reference_source_ids": [
+    "SRC-046"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A class attribute is shared by all instances; an instance attribute belongs to one object",
+     "A class attribute can be read only by class methods; an instance attribute only by __init__",
+     "A class attribute must be a constant; an instance attribute must be a mutable value",
+     "A class attribute is private to the class; an instance attribute is always public"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11031",
+    "shuffle_seed": "IT-11031-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-11031-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11032",
+   "microtopic_id": "S1.A.2.07",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "\"A loan account has a repayment schedule.\" Which design does this relationship suggest?",
+   "options": [
+    "Name mangling of the schedule attribute inside the account",
+    "Operator overloading of + between accounts and schedules",
+    "Composition: the account object holds a schedule object",
+    "Inheritance: LoanAccount should subclass RepaymentSchedule",
+    "Multiple inheritance from Account and RepaymentSchedule"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "\"Has-a\" relationships are modelled by composition: an object stores another object and delegates to it. Inheritance models \"is-a\" (Lesson 2.7). Python attributes can hold any object, so the account simply keeps a schedule attribute (SRC-046).",
+   "distractor_rationales": {
+    "3": "A loan account is not a kind of repayment schedule, so inheritance does not fit.",
+    "4": "Multiple inheritance still claims \"is-a\" for both bases.",
+    "1": "Operator overloading defines operators; it does not model the relationship.",
+    "0": "Name mangling concerns attribute names, not the relationship between classes."
+   },
+   "reference_source_ids": [
+    "SRC-046"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Inheritance: LoanAccount should subclass RepaymentSchedule",
+     "Composition: the account object holds a schedule object",
+     "Operator overloading of + between accounts and schedules",
+     "Multiple inheritance from Account and RepaymentSchedule"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11032",
+    "shuffle_seed": "IT-11032-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.7",
+   "shuffle_seed_5opt": "IT-11032-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11033",
+   "microtopic_id": "S1.A.2.17",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Which list orders these growth rates from slowest-growing to fastest-growing?",
+   "options": [
+    "O(log n), O(1), O(n), O(n²), O(n log n)",
+    "O(1), O(log n), O(n log n), O(n), O(n²)",
+    "O(1), O(n), O(log n), O(n²), O(n log n)",
+    "O(1), O(log n), O(n), O(n log n), O(n²)",
+    "O(n), O(1), O(log n), O(n log n), O(n²)"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Constant < logarithmic < linear < linearithmic < quadratic. Big-O is an asymptotic upper bound on growth with problem size n (SRC-207).",
+   "distractor_rationales": {
+    "2": "log n grows more slowly than n, and n log n more slowly than n².",
+    "0": "A constant does not grow at all, so O(1) comes first.",
+    "1": "n log n grows faster than n for large n.",
+    "4": "O(n) grows faster than O(1) and O(log n)."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "O(1), O(log n), O(n), O(n log n), O(n²)",
+     "O(1), O(n), O(log n), O(n²), O(n log n)",
+     "O(1), O(log n), O(n log n), O(n), O(n²)",
+     "O(log n), O(1), O(n), O(n²), O(n log n)"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11033",
+    "shuffle_seed": "IT-11033-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.8",
+   "shuffle_seed_5opt": "IT-11033-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11034",
+   "microtopic_id": "S1.A.2.11",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Why does the Python documentation recommend collections.deque rather than a list for a FIFO queue?",
+   "options": [
+    "A list cannot store more than a fixed number of elements, while a deque can keep growing without any limit",
+    "Lists are immutable, so each dequeue must build a brand-new list in memory",
+    "Removing from the front of a list shifts every element, while a deque pops from either end in about O(1)",
+    "A deque keeps its elements sorted automatically, so the smallest is always served first",
+    "A deque removes duplicate entries, which a queue of requests should never contain"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Lists are not efficient as queues: appends and pops at the end are fast, but inserts or pops at the beginning are slow because all other elements shift (SRC-045). A deque supports appends and pops from either side with about O(1) performance (SRC-213).",
+   "distractor_rationales": {
+    "0": "Lists grow dynamically; size is not the reason.",
+    "3": "Keeping the smallest first describes a heap or priority queue, not a deque.",
+    "1": "Lists are mutable.",
+    "4": "A deque keeps duplicates."
+   },
+   "reference_source_ids": [
+    "SRC-045",
+    "SRC-213"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A deque keeps its elements sorted automatically, so the smallest is always served first",
+     "Removing from the front of a list shifts every element, while a deque pops from either end in about O(1)",
+     "A list cannot store more than a fixed number of elements, while a deque can keep growing without any limit",
+     "Lists are immutable, so each dequeue must build a brand-new list in memory"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11034",
+    "shuffle_seed": "IT-11034-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.12",
+   "shuffle_seed_5opt": "IT-11034-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11035",
+   "microtopic_id": "S1.A.2.14",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Which traversal of a binary search tree visits the keys in ascending order?",
+   "options": [
+    "Inorder",
+    "Level order",
+    "Reverse level order",
+    "Postorder",
+    "Preorder"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In a BST every left subtree has smaller keys and every right subtree larger keys (SRC-207). Inorder traversal processes left subtree, root, right subtree (SRC-207), so it visits keys in ascending order.",
+   "distractor_rationales": {
+    "4": "Preorder visits the root before its subtrees, so the root comes first.",
+    "3": "Postorder visits the root last.",
+    "1": "Level order visits by depth, not by key order.",
+    "2": "Reverse level order is still ordered by depth."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Preorder",
+     "Postorder",
+     "Level order",
+     "Inorder"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11035",
+    "shuffle_seed": "IT-11035-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.15",
+   "shuffle_seed_5opt": "IT-11035-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11036",
+   "microtopic_id": "S1.A.2.02",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Loan derives from abc.ABC and declares interest() with @abstractmethod. HomeLoan(Loan) does not override interest(). What happens on HomeLoan()?",
+   "options": [
+    "TypeError, because an abstract method is still not overridden",
+    "An object is created, but only after a warning is printed to the console",
+    "An object is created, and calling interest() later returns None",
+    "A SyntaxError is reported when the class definition is first compiled",
+    "An object is created, and Loan's interest() body runs when it is called"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A class whose metaclass is derived from ABCMeta cannot be instantiated unless all of its abstract methods and properties are overridden (SRC-209). HomeLoan inherits the un-overridden abstract method, so instantiation raises TypeError.",
+   "distractor_rationales": {
+    "2": "Instantiation fails before any method can be called.",
+    "4": "The abstract method blocks creation of the object; calling it never happens.",
+    "3": "The class definition is valid syntax; the error comes at instantiation.",
+    "1": "Python raises an error, not a warning, for un-overridden abstract methods."
+   },
+   "reference_source_ids": [
+    "SRC-209"
+   ],
+   "four_option_variant": {
+    "options": [
+     "TypeError, because an abstract method is still not overridden",
+     "An object is created, and calling interest() later returns None",
+     "A SyntaxError is reported when the class definition is first compiled",
+     "An object is created, and Loan's interest() body runs when it is called"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11036",
+    "shuffle_seed": "IT-11036-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-11036-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11037",
+   "microtopic_id": "S1.A.2.03",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Inside class Acct, __init__ sets self.__bal = 100. Outside the class, a.__bal raises AttributeError. Why?",
+   "options": [
+    "Python enforces private access, so the value cannot be reached from outside",
+    "A leading double underscore makes the attribute a class attribute instead",
+    "The name is mangled to _Acct__bal, so a.__bal does not exist under that name",
+    "Attributes with two leading underscores are deleted when __init__ returns",
+    "Double underscores mark a read-only constant that is stored inside the method"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An identifier of the form __spam inside a class is textually replaced with _classname__spam. This is designed to avoid accidents; it is still possible to access the value as a._Acct__bal, so it is not real privacy (SRC-046).",
+   "distractor_rationales": {
+    "0": "Python has no truly private instance variables; a._Acct__bal still works (SRC-046).",
+    "3": "The attribute still exists, under its mangled name.",
+    "1": "It remains an instance attribute; only its name changes.",
+    "4": "Mangling does not make a value read-only."
+   },
+   "reference_source_ids": [
+    "SRC-046"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Python enforces private access, so the value cannot be reached from outside",
+     "Attributes with two leading underscores are deleted when __init__ returns",
+     "A leading double underscore makes the attribute a class attribute instead",
+     "The name is mangled to _Acct__bal, so a.__bal does not exist under that name"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11037",
+    "shuffle_seed": "IT-11037-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-11037-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11038",
+   "microtopic_id": "S1.A.2.05",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "How does Python handle \"method overloading\" in the Java sense (several methods with the same name but different parameter lists in one class)?",
+   "options": [
+    "No dispatch by signature; one method uses default or variable arguments",
+    "It picks the method whose parameter count matches the call at run time",
+    "It picks the method whose parameter types match the arguments at compile time",
+    "It merges the bodies of all methods with that name and runs them in order",
+    "It raises SyntaxError if two methods in a class share the same name"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The Python FAQ says to write a single constructor or method that handles all cases using default arguments (SRC-216). If a class defines two methods with the same name, the later definition replaces the earlier one (observed in CPython; the lesson labels this an explanation).",
+   "distractor_rationales": {
+    "1": "Python keeps only one function object per name in the class; it does not dispatch on argument count.",
+    "2": "Python has no compile-time type-based dispatch for methods.",
+    "3": "Bodies are never merged; the later definition simply replaces the earlier one.",
+    "4": "Defining two methods with the same name is legal; the second replaces the first."
+   },
+   "reference_source_ids": [
+    "SRC-216"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It picks the method whose parameter count matches the call at run time",
+     "It merges the bodies of all methods with that name and runs them in order",
+     "It picks the method whose parameter types match the arguments at compile time",
+     "No dispatch by signature; one method uses default or variable arguments"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11038",
+    "shuffle_seed": "IT-11038-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-11038-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11039",
+   "microtopic_id": "S1.A.2.05",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "A function calls obj.speak() on whatever it receives. Classes Duck and Robot are unrelated but both define speak(), and the function works with both. What is this style called?",
+   "options": [
+    "Method overloading",
+    "Name mangling",
+    "Multiple inheritance",
+    "Encapsulation",
+    "Duck typing"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Duck typing does not look at an object's type to decide whether it has the right interface; the method is simply called. It allows polymorphic substitution without a shared base class (SRC-204).",
+   "distractor_rationales": {
+    "0": "Overloading means several same-named methods with different parameters in one class.",
+    "2": "The classes are unrelated, so no inheritance is involved.",
+    "3": "Encapsulation concerns bundling data with methods and controlling access.",
+    "1": "Name mangling renames double-underscore attributes; it is unrelated."
+   },
+   "reference_source_ids": [
+    "SRC-204"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Method overloading",
+     "Encapsulation",
+     "Multiple inheritance",
+     "Duck typing"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11039",
+    "shuffle_seed": "IT-11039-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-11039-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11040",
+   "microtopic_id": "S1.A.2.09",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Compared with an array, which operation is typically cheaper in a singly linked list?",
+   "options": [
+    "Reading the element at position k",
+    "Moving backwards from a node to its predecessor",
+    "Inserting a new element at the head of the list",
+    "Finding the length without a stored counter",
+    "Binary search for a value in sorted order"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Inserting at the head only relinks the head pointer: O(1). An array must shift every element to insert at the front. Reading position k in a linked list means following k links, and an ordinary linked list must be searched linearly (SRC-207).",
+   "distractor_rationales": {
+    "0": "Arrays give O(1) access by position; a linked list needs O(k).",
+    "4": "Binary search needs O(n) traversals on a linked list (SRC-207).",
+    "3": "Counting nodes without a stored count needs a full traversal.",
+    "1": "A singly linked list has no backward links."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Finding the length without a stored counter",
+     "Binary search for a value in sorted order",
+     "Inserting a new element at the head of the list",
+     "Reading the element at position k"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11040",
+    "shuffle_seed": "IT-11040-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 11,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.10",
+   "shuffle_seed_5opt": "IT-11040-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11041",
+   "microtopic_id": "S1.A.2.12",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "According to the CPython documentation, what is the cost of looking up a key in a dict?",
+   "options": [
+    "O(1) in every case, because hashing removes every possible collision",
+    "O(n log n), because the keys are sorted again before each lookup",
+    "O(log n), because the keys are kept in a balanced binary search tree",
+    "O(1) on average; O(n) in the worst case, when all keys collide",
+    "O(n) on average, because each stored key must be compared in turn"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "CPython dict get and set are O(1) on average, assuming a robust hash function; in the worst case, when every key hashes to the same value, they take O(n) (SRC-206). Collisions are a normal part of hash tables (SRC-207).",
+   "distractor_rationales": {
+    "0": "Collisions can occur, so the worst case is not O(1).",
+    "2": "A dict is a hash table, not a search tree.",
+    "4": "Average lookups do not compare every key.",
+    "1": "Dicts are not sorted for lookups."
+   },
+   "reference_source_ids": [
+    "SRC-206",
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "O(1) on average; O(n) in the worst case, when all keys collide",
+     "O(n) on average, because each stored key must be compared in turn",
+     "O(log n), because the keys are kept in a balanced binary search tree",
+     "O(1) in every case, because hashing removes every possible collision"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11041",
+    "shuffle_seed": "IT-11041-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 12,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.13",
+   "shuffle_seed_5opt": "IT-11041-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11042",
+   "microtopic_id": "S1.A.2.15",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Which statement about Python's heapq module is correct?",
+   "options": [
+    "It allows reading any item by priority in O(1) time, not only the smallest",
+    "It keeps a max-heap in a list, so heap[0] is always the largest item",
+    "It stores items in a binary search tree, so inorder gives sorted output",
+    "It keeps a min-heap in a list, so heap[0] is always the smallest item",
+    "It keeps the list fully sorted after every push and pop"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "heapq implements min-heaps: every parent is less than or equal to its children, so the smallest element is always the root, heap[0] (SRC-208). Only parent-child order is guaranteed, not full sorting.",
+   "distractor_rationales": {
+    "1": "heapq is a min-heap; max-heap functions were added separately in Python 3.14 (SRC-208).",
+    "4": "A heap is not sorted; only the heap invariant holds.",
+    "2": "A heap orders parents against children, unlike a BST's left-right order.",
+    "0": "Only the minimum is available in O(1)."
+   },
+   "reference_source_ids": [
+    "SRC-208"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It keeps a min-heap in a list, so heap[0] is always the smallest item",
+     "It keeps a max-heap in a list, so heap[0] is always the largest item",
+     "It keeps the list fully sorted after every push and pop",
+     "It stores items in a binary search tree, so inorder gives sorted output"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11042",
+    "shuffle_seed": "IT-11042-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 13,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.16",
+   "shuffle_seed_5opt": "IT-11042-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11043",
+   "microtopic_id": "S1.A.2.16",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "A graph of transfers has 1,000,000 accounts but each account sends money to only a few others. Which representation is more suitable, and why?",
+   "options": [
+    "Either one, because both use memory proportional to the vertices only",
+    "An adjacency list, because it stores only the edges that exist",
+    "An adjacency list, because it gives O(1) checks for any edge",
+    "An adjacency matrix, because listing a vertex's neighbours is fastest",
+    "An adjacency matrix, because it needs less memory for few edges"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An adjacency list keeps one list of neighbours per vertex and is more compact for sparse graphs (SRC-207). A matrix needs V × V cells, here 10¹² entries.",
+   "distractor_rationales": {
+    "4": "A matrix uses V² cells whatever the number of edges.",
+    "3": "Listing neighbours in a matrix means scanning a whole row of V cells.",
+    "2": "O(1) edge checks are the matrix's advantage, not the list's.",
+    "0": "A list uses O(V + E) and a matrix O(V²); neither depends on vertices alone."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "An adjacency matrix, because listing a vertex's neighbours is fastest",
+     "An adjacency matrix, because it needs less memory for few edges",
+     "An adjacency list, because it gives O(1) checks for any edge",
+     "An adjacency list, because it stores only the edges that exist"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11043",
+    "shuffle_seed": "IT-11043-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 14,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.17",
+   "shuffle_seed_5opt": "IT-11043-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11044",
+   "microtopic_id": "S1.A.2.19",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Which sorting algorithm has a worst-case running time of Θ(n²) but typically runs in O(n log n)?",
+   "options": [
+    "Merge sort",
+    "Selection sort",
+    "Bubble sort on reverse-sorted input",
+    "Timsort",
+    "Quick sort"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "Quick sort has running time Θ(n²) in the worst case but is typically O(n log n) (SRC-207). Merge sort is Θ(n log n) in every case; selection sort is Θ(n²) in every case (SRC-207).",
+   "distractor_rationales": {
+    "0": "Merge sort is Θ(n log n) in all cases.",
+    "1": "Selection sort is Θ(n²) even on typical input.",
+    "2": "Bubble sort is O(n²) on arbitrary data, not typically O(n log n).",
+    "3": "Python's sort is O(n log n) (SRC-206); its worst case is not quadratic."
+   },
+   "reference_source_ids": [
+    "SRC-207",
+    "SRC-206"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Bubble sort on reverse-sorted input",
+     "Merge sort",
+     "Quick sort",
+     "Selection sort"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11044",
+    "shuffle_seed": "IT-11044-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 15,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.19",
+   "shuffle_seed_5opt": "IT-11044-5opt",
+   "ext_pattern_record_ids": [
+    "ICERT2023-Q093"
+   ],
+   "ext_source_ids": [
+    "SRC-031"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11045",
+   "microtopic_id": "S1.A.2.04",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "class A defines hi() returning \"A\". class B(A) defines nothing. class C(A) defines hi() returning \"C\". class D(B, C) defines nothing. What does D().hi() return?",
+   "options": [
+    "It raises TypeError for the diamond",
+    "It raises AttributeError",
+    "\"A\"",
+    "\"B\"",
+    "\"C\""
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The method resolution order of D is D, B, C, A, object: each class appears once and C comes before their shared base A (SRC-046 explains the search order changes dynamically to support super(); SRC-204 defines the MRO). B has no hi(), so C's hi() is found first.",
+   "distractor_rationales": {
+    "2": "A comes after C in the MRO, because C is also a subclass of A.",
+    "3": "B defines no hi() method, so the search moves on.",
+    "1": "hi() is found in C, so there is no AttributeError.",
+    "0": "Python supports the diamond shape through the MRO; it is not an error."
+   },
+   "reference_source_ids": [
+    "SRC-046",
+    "SRC-204"
+   ],
+   "four_option_variant": {
+    "options": [
+     "\"A\"",
+     "\"B\"",
+     "It raises AttributeError",
+     "\"C\""
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11045",
+    "shuffle_seed": "IT-11045-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 16,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-11045-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11046",
+   "microtopic_id": "S1.A.2.06",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Class Wallet defines __str__ returning \"My wallet\" and __repr__ returning \"Wallet(3)\". For w = Wallet(...), what do print(w) and print([w]) display?",
+   "options": [
+    "My wallet and an error",
+    "My wallet and [Wallet(3)]",
+    "My wallet and [My wallet]",
+    "Wallet(3) and [Wallet(3)]",
+    "Wallet(3) and [My wallet]"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "print(w) uses the readable __str__. A list displays each of its items with repr(), which a class controls through __repr__ (SRC-210). So the list shows Wallet(3).",
+   "distractor_rationales": {
+    "2": "Containers show their items' __repr__, not __str__.",
+    "3": "print(w) uses __str__ when it is defined.",
+    "4": "Both parts are reversed.",
+    "0": "Printing a list of objects is always allowed."
+   },
+   "reference_source_ids": [
+    "SRC-210"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Wallet(3) and [Wallet(3)]",
+     "Wallet(3) and [My wallet]",
+     "My wallet and [My wallet]",
+     "My wallet and [Wallet(3)]"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11046",
+    "shuffle_seed": "IT-11046-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 17,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-11046-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11047",
+   "microtopic_id": "S1.A.2.13",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "For A = {2, 4, 6, 8} and B = {4, 8, 12}, what is A ^ B?",
+   "options": [
+    "{2, 4, 6, 8, 12}",
+    "{2, 6}",
+    "{2, 6, 12}",
+    "{4, 8}",
+    "{12}"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "^ on sets is the symmetric difference: elements in exactly one of the two sets. A set is an unordered collection with no duplicate elements (SRC-045).",
+   "distractor_rationales": {
+    "3": "{4, 8} is the intersection A & B.",
+    "1": "{2, 6} is the difference A - B.",
+    "0": "That is the union A | B.",
+    "4": "{12} is B - A only."
+   },
+   "reference_source_ids": [
+    "SRC-045"
+   ],
+   "four_option_variant": {
+    "options": [
+     "{2, 6, 12}",
+     "{2, 4, 6, 8, 12}",
+     "{2, 6}",
+     "{4, 8}"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11047",
+    "shuffle_seed": "IT-11047-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 18,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.14",
+   "shuffle_seed_5opt": "IT-11047-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11048",
+   "microtopic_id": "S1.A.2.17",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "What is the time complexity of this loop in terms of n?\n\ni = n\nwhile i > 1:\n    i = i // 2",
+   "options": [
+    "O(1)",
+    "O(n / 2)",
+    "O(log n)",
+    "O(n)",
+    "O(n²)"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "Each pass halves i, so the loop runs about log₂ n times: O(log n). Big-O describes growth with n (SRC-207).",
+   "distractor_rationales": {
+    "3": "A linear loop changes i by a constant amount each time; this one halves it.",
+    "1": "O(n / 2) would be a loop that does n/2 steps; constant factors are dropped anyway, and halving is logarithmic.",
+    "4": "There is no nested loop.",
+    "0": "The number of passes grows as n grows, so it is not constant."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "O(n / 2)",
+     "O(n)",
+     "O(n²)",
+     "O(log n)"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11048",
+    "shuffle_seed": "IT-11048-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 19,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.8",
+   "shuffle_seed_5opt": "IT-11048-5opt",
+   "ext_pattern_record_ids": [
+    "NIELIT2024-Q045"
+   ],
+   "ext_source_ids": [
+    "SRC-030"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11049",
+   "microtopic_id": "S1.A.2.08",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "For x = [10, 20, 30, 40, 50, 60], what does print(x[1:5:2], x[-3:-1], x[10:]) output?",
+   "options": [
+    "[20, 40, 60] [40, 50, 60] []",
+    "[20, 30] [40, 50] IndexError",
+    "[20, 40] [50, 60] []",
+    "[10, 30] [40, 50] []",
+    "[20, 40] [40, 50] []"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A slice s[i:j:k] takes indices i, i+k, ... and never includes j (SRC-202): x[1:5:2] is indices 1 and 3. x[-3:-1] is indices 3 and 4. A slice beyond the end is silently truncated to an empty list rather than raising IndexError (SRC-214).",
+   "distractor_rationales": {
+    "0": "The end index is excluded in both slices.",
+    "1": "Slices never raise IndexError; the step of 2 skips index 2.",
+    "2": "x[-3:-1] stops before index -1, so 60 is excluded.",
+    "3": "Indexing starts at 0, so index 1 is 20."
+   },
+   "reference_source_ids": [
+    "SRC-202",
+    "SRC-214"
+   ],
+   "four_option_variant": {
+    "options": [
+     "[20, 30] [40, 50] IndexError",
+     "[20, 40] [40, 50] []",
+     "[20, 40] [50, 60] []",
+     "[20, 40, 60] [40, 50, 60] []"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11049",
+    "shuffle_seed": "IT-11049-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 20,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.9",
+   "shuffle_seed_5opt": "IT-11049-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11050",
+   "microtopic_id": "S1.A.2.10",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Using a stack, what is the value of the postfix expression 8 2 3 * - ?",
+   "options": [
+    "18",
+    "30",
+    "-2",
+    "14",
+    "2"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "Push 8, 2, 3. On *, pop 3 and 2 and push 2 × 3 = 6. On -, pop 6 (right operand) then 8 (left operand) and push 8 - 6 = 2. A stack removes the most recently added item first (SRC-207).",
+   "distractor_rationales": {
+    "0": "18 is (8 - 2) × 3, evaluating the operators in the wrong order.",
+    "2": "-2 reverses the operands of -: the first value popped is the right operand.",
+    "1": "30 is (8 + 2) × 3; there is no addition.",
+    "3": "14 is 8 + 6; the operator is subtraction."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "2",
+     "30",
+     "18",
+     "-2"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11050",
+    "shuffle_seed": "IT-11050-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 21,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.11",
+   "shuffle_seed_5opt": "IT-11050-5opt",
+   "ext_pattern_record_ids": [
+    "ISRO2023-Q023"
+   ],
+   "ext_source_ids": [
+    "SRC-034"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11051",
+   "microtopic_id": "S1.A.2.01",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "What does this code print?\n\nclass Branch:\n    region = \"West\"\n    def __init__(self, code):\n        self.code = code\nb1 = Branch(\"P1\")\nb2 = Branch(\"P2\")\nb1.region = \"North\"\nBranch.region = \"South\"\nprint(b1.region, b2.region)",
+   "options": [
+    "West South",
+    "North South",
+    "South South",
+    "North West",
+    "North North"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "b1.region = \"North\" creates an instance attribute on b1 only, which hides the class attribute for b1. Changing Branch.region changes what b2 sees, because b2 has no instance attribute of that name and the search proceeds to the class (SRC-046).",
+   "distractor_rationales": {
+    "2": "b1 now has its own region, so the class change does not affect it.",
+    "4": "Assigning through b1 does not change the class attribute that b2 reads.",
+    "3": "b2 reads the class attribute, which was changed to South.",
+    "0": "b1 was given its own value, North, before the class changed."
+   },
+   "reference_source_ids": [
+    "SRC-046"
+   ],
+   "four_option_variant": {
+    "options": [
+     "North West",
+     "North South",
+     "North North",
+     "South South"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11051",
+    "shuffle_seed": "IT-11051-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 22,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-11051-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11052",
+   "microtopic_id": "S1.A.2.10",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "What is the postfix form of the infix expression A * B + C / D?",
+   "options": [
+    "* A B / C D +",
+    "A B * C + D /",
+    "A B + C D * /",
+    "A B * C D / +",
+    "A B C D * + /"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "* and / have higher precedence than +, so A * B and C / D are formed first and + applies to their results: A B * C D / +. The operator-stack method in Lesson 2.11 produces this; a stack is LIFO (SRC-207).",
+   "distractor_rationales": {
+    "4": "This applies + and / before the multiplication, ignoring precedence.",
+    "1": "This divides (A*B + C) by D, but / binds only C and D.",
+    "0": "Operators in postfix come after their operands; this is a prefix-like mix.",
+    "2": "This adds A and B first, ignoring precedence."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A B * C D / +",
+     "* A B / C D +",
+     "A B * C + D /",
+     "A B C D * + /"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11052",
+    "shuffle_seed": "IT-11052-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 23,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.11",
+   "shuffle_seed_5opt": "IT-11052-5opt",
+   "ext_pattern_record_ids": [
+    "STQC2021-Q060"
+   ],
+   "ext_source_ids": [
+    "SRC-033"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11053",
+   "microtopic_id": "S1.A.2.11",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "A circular queue has capacity 6 (indices 0 to 5). rear is at index 5 and front is at index 3 after some dequeues. At which index is the next element enqueued?",
+   "options": [
+    "4",
+    "2",
+    "0",
+    "3",
+    "6"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In a circular queue the rear index advances modulo the capacity: (5 + 1) mod 6 = 0, reusing a slot freed by earlier dequeues (Lesson 2.12). A queue adds at the tail and removes from the head (SRC-207).",
+   "distractor_rationales": {
+    "4": "Index 6 does not exist; the index wraps around.",
+    "3": "Index 3 is the current front, which is still occupied.",
+    "0": "Index 4 is occupied, between front and rear.",
+    "1": "The rear moves by one position, so the next slot is 0, not 2."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "4",
+     "3",
+     "0",
+     "6"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11053",
+    "shuffle_seed": "IT-11053-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 24,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.12",
+   "shuffle_seed_5opt": "IT-11053-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11054",
+   "microtopic_id": "S1.A.2.12",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "A hash table has 10 slots (0 to 9), uses h(k) = k mod 10 and linear probing. Keys 23, 43, 13 and 27 are inserted in that order. In which slot is 13 stored?",
+   "options": [
+    "5",
+    "7",
+    "6",
+    "4",
+    "3"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "23 goes to slot 3. 43 hashes to 3, which is taken, so it goes to 4. 13 hashes to 3, then tries 4 (taken) and is stored in 5. 27 goes to 7. Linear probing is an open-addressing collision scheme (SRC-207).",
+   "distractor_rationales": {
+    "4": "Slot 3 is already taken by 23.",
+    "3": "Slot 4 is taken by 43 before 13 is inserted.",
+    "1": "Slot 7 is where 27 goes.",
+    "2": "Linear probing stops at the first free slot, which is 5."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "5",
+     "7",
+     "3",
+     "4"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11054",
+    "shuffle_seed": "IT-11054-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 25,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.13",
+   "shuffle_seed_5opt": "IT-11054-5opt",
+   "ext_pattern_record_ids": [
+    "GATE2025-Q018"
+   ],
+   "ext_source_ids": [
+    "SRC-006"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11055",
+   "microtopic_id": "S1.A.2.14",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Keys 40, 25, 60, 10, 30, 50 are inserted in that order into an empty binary search tree. What is the postorder traversal?",
+   "options": [
+    "10, 30, 50, 25, 60, 40",
+    "10, 25, 30, 40, 50, 60",
+    "40, 25, 10, 30, 60, 50",
+    "40, 25, 60, 10, 30, 50",
+    "10, 30, 25, 50, 60, 40"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "The tree has root 40; 25 (children 10, 30) on the left; 60 (left child 50) on the right (BST rule, SRC-207). Postorder is left, right, root at every node: 10, 30, 25, then 50, 60, then 40.",
+   "distractor_rationales": {
+    "2": "That is the preorder traversal (root first).",
+    "1": "That is the inorder traversal (sorted order).",
+    "0": "This lists the leaves first; postorder finishes each subtree, including its root, before moving right.",
+    "3": "That is the level-order traversal (also the insertion order here)."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "10, 30, 25, 50, 60, 40",
+     "40, 25, 10, 30, 60, 50",
+     "10, 25, 30, 40, 50, 60",
+     "10, 30, 50, 25, 60, 40"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11055",
+    "shuffle_seed": "IT-11055-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 26,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.15",
+   "shuffle_seed_5opt": "IT-11055-5opt",
+   "ext_pattern_record_ids": [
+    "ISRO2023-Q004"
+   ],
+   "ext_source_ids": [
+    "SRC-034"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11056",
+   "microtopic_id": "S1.A.2.15",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Values 7, 4, 9, 2, 6 are pushed in that order into an empty list with heapq.heappush. What is the list afterwards?",
+   "options": [
+    "[2, 6, 9, 7, 4]",
+    "[7, 4, 9, 2, 6]",
+    "[2, 4, 9, 7, 6]",
+    "[2, 4, 6, 7, 9]",
+    "[9, 7, 4, 2, 6]"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "7 → [7]; 4 sifts above 7 → [4, 7]; 9 stays → [4, 7, 9]; 2 sifts up past 7 and 4 → [2, 4, 9, 7]; 6 is the child of 4 and stays → [2, 4, 9, 7, 6]. Each push keeps the min-heap invariant heap[k] <= heap[2k+1], heap[2k+2] (SRC-208).",
+   "distractor_rationales": {
+    "3": "A heap is not fully sorted.",
+    "4": "heapq builds a min-heap, not a max-heap.",
+    "0": "6 is greater than its parent 4, so it does not move up.",
+    "1": "Each push restores the heap invariant; the list is not left in insertion order."
+   },
+   "reference_source_ids": [
+    "SRC-208"
+   ],
+   "four_option_variant": {
+    "options": [
+     "[2, 4, 6, 7, 9]",
+     "[2, 4, 9, 7, 6]",
+     "[9, 7, 4, 2, 6]",
+     "[2, 6, 9, 7, 4]"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11056",
+    "shuffle_seed": "IT-11056-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 27,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.16",
+   "shuffle_seed_5opt": "IT-11056-5opt",
+   "ext_pattern_record_ids": [
+    "ICERT2023-Q119"
+   ],
+   "ext_source_ids": [
+    "SRC-031"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11057",
+   "microtopic_id": "S1.A.2.18",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Binary search (mid = (lo + hi) // 2) runs on [2, 5, 9, 14, 20, 27, 33] for the value 27. How many elements are compared with 27?",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "3",
+    "6"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "lo = 0, hi = 6, mid = 3 → 14 < 27, so lo = 4. mid = 5 → 27 found. Two comparisons. Binary search halves a sorted interval each step (SRC-207).",
+   "distractor_rationales": {
+    "2": "The first middle element is 14, not 27.",
+    "3": "The value is found at the second probe.",
+    "4": "Six comparisons would be a linear search from the start.",
+    "1": "Four probes are not needed for 7 elements once 27 is at the second middle."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "2",
+     "1",
+     "3",
+     "6"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11057",
+    "shuffle_seed": "IT-11057-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 28,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.18",
+   "shuffle_seed_5opt": "IT-11057-5opt",
+   "ext_pattern_record_ids": [
+    "GATE2026-Q031"
+   ],
+   "ext_source_ids": [
+    "SRC-004"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11058",
+   "microtopic_id": "S1.A.2.19",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "One pass of bubble sort (compare adjacent pairs left to right, swap if out of order) is applied to [6, 2, 8, 1, 5]. What is the list after this first pass?",
+   "options": [
+    "[2, 6, 1, 5, 8]",
+    "[2, 6, 8, 1, 5]",
+    "[2, 1, 6, 5, 8]",
+    "[1, 2, 5, 6, 8]",
+    "[1, 6, 2, 8, 5]"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "Compare 6,2 → swap: [2, 6, 8, 1, 5]; 6,8 → keep; 8,1 → swap: [2, 6, 1, 8, 5]; 8,5 → swap: [2, 6, 1, 5, 8]. One pass moves the largest item to the end (SRC-207 describes bubble sort as swapping adjacent pairs pass by pass).",
+   "distractor_rationales": {
+    "3": "That is the fully sorted list; one pass is not enough.",
+    "1": "That is the list after only the first comparison.",
+    "4": "That is the first pass of selection sort (smallest swapped to the front).",
+    "2": "6 and 1 are not adjacent when compared; only 8 bubbles all the way to the end in pass 1."
+   },
+   "reference_source_ids": [
+    "SRC-207"
+   ],
+   "four_option_variant": {
+    "options": [
+     "[2, 6, 8, 1, 5]",
+     "[2, 6, 1, 5, 8]",
+     "[1, 6, 2, 8, 5]",
+     "[1, 2, 5, 6, 8]"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11058",
+    "shuffle_seed": "IT-11058-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 29,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.19",
+   "shuffle_seed_5opt": "IT-11058-5opt",
+   "ext_pattern_record_ids": [
+    "GATE2024-Q045"
+   ],
+   "ext_source_ids": [
+    "SRC-027",
+    "SRC-028"
+   ],
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11059",
+   "microtopic_id": "S1.A.2.08",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "A teller system must (1) find a customer instantly by account number and (2) serve waiting customers strictly in arrival order. Which pair of structures fits best?",
+   "options": [
+    "A linked list of customers, and a heap ordered by account number",
+    "A binary tree of arrival times, and a dictionary for the queue",
+    "A set of account numbers, and a list using insert(0, x) and pop()",
+    "A dictionary keyed by account number, and a deque used as a FIFO queue",
+    "A sorted list searched linearly, and a stack for the waiting customers"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Dictionary lookup is O(1) on average (SRC-206). A deque supports appends and pops at either end in about O(1), which makes an efficient FIFO queue (SRC-213).",
+   "distractor_rationales": {
+    "4": "Linear search is O(n), and a stack serves the most recent arrival first (LIFO).",
+    "0": "A linked list needs O(n) search, and a heap ordered by account number ignores arrival order.",
+    "2": "A set holds no customer details, and insert(0, x) on a list is O(n) (SRC-206).",
+    "1": "A dictionary does not keep a waiting order that is cheap to serve from the front."
+   },
+   "reference_source_ids": [
+    "SRC-206",
+    "SRC-213"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A linked list of customers, and a heap ordered by account number",
+     "A set of account numbers, and a list using insert(0, x) and pop()",
+     "A dictionary keyed by account number, and a deque used as a FIFO queue",
+     "A sorted list searched linearly, and a stack for the waiting customers"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11059",
+    "shuffle_seed": "IT-11059-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 30,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.9",
+   "shuffle_seed_5opt": "IT-11059-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11060",
+   "microtopic_id": "S1.A.2.03",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Many modules already set loan.rate = value directly. A new rule requires rates between 0 and 36 percent. The team wants to enforce it without editing every caller. Which change best achieves this?",
+   "options": [
+    "Add a get_rate() and set_rate() pair and ask callers to switch to them",
+    "Make rate a class attribute so that one value is shared by all loans",
+    "Rename the attribute to __rate so that callers can no longer set it",
+    "Turn rate into a @property with a setter that validates the value",
+    "Add a comment above the attribute stating the allowed range of rates"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A property gives managed attribute access: callers keep writing loan.rate = value, but the assignment now runs the setter, which can validate (SRC-210). Name mangling (SRC-046) would break existing callers instead of validating them.",
+   "distractor_rationales": {
+    "2": "Mangling would make existing loan.rate assignments create a separate attribute or fail, without validating anything.",
+    "0": "New methods would work only after every caller is edited, which the team wants to avoid.",
+    "1": "A shared class attribute changes the meaning of the data and adds no validation.",
+    "4": "A comment does not enforce anything."
+   },
+   "reference_source_ids": [
+    "SRC-210",
+    "SRC-046"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Turn rate into a @property with a setter that validates the value",
+     "Add a get_rate() and set_rate() pair and ask callers to switch to them",
+     "Rename the attribute to __rate so that callers can no longer set it",
+     "Make rate a class attribute so that one value is shared by all loans"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11060",
+    "shuffle_seed": "IT-11060-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 31,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-11060-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11061",
+   "microtopic_id": "S1.A.2.07",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "Customers receive alerts by SMS, e-mail or app push, may switch channel at any time, and some want two channels. Designer X proposes SMSCustomer(Customer), EmailCustomer(Customer) and so on. Designer Y proposes that Customer holds a list of notifier objects, each with send(). Which assessment is best?",
+   "options": [
+    "Y is better: channels are things a customer has and changes at run time, so composition fits",
+    "Neither works: Python cannot store objects of different classes in one list",
+    "X is better: inheritance is always preferred because it reuses the most code from the base class",
+    "X is better: switching channel by changing an object's class is simple and safe",
+    "Both are equivalent: the choice between them has no effect on flexibility"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Composition models has-a and lets parts be swapped at run time; notifiers sharing a send() interface also give polymorphism through duck typing (SRC-204). Inheritance would need a class change to switch channel and multiple inheritance for two channels (Lesson 2.7).",
+   "distractor_rationales": {
+    "2": "Inheritance is not always preferred; it couples classes tightly and suits stable is-a hierarchies.",
+    "3": "Changing an object's class at run time is awkward and fragile; composition simply swaps the part.",
+    "4": "The designs differ in coupling and run-time flexibility.",
+    "1": "Python lists can hold objects of any type."
+   },
+   "reference_source_ids": [
+    "SRC-204"
+   ],
+   "four_option_variant": {
+    "options": [
+     "X is better: switching channel by changing an object's class is simple and safe",
+     "X is better: inheritance is always preferred because it reuses the most code from the base class",
+     "Both are equivalent: the choice between them has no effect on flexibility",
+     "Y is better: channels are things a customer has and changes at run time, so composition fits"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11061",
+    "shuffle_seed": "IT-11061-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 32,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.7",
+   "shuffle_seed_5opt": "IT-11061-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11062",
+   "microtopic_id": "S1.A.2.19",
+   "bullet_id": "S1.A.2",
+   "section_id": "S1",
+   "stem": "A list of the day's transactions is already sorted by time. An analyst sorts it by amount and needs transactions with equal amounts to stay in time order. Using Python, what is the right approach?",
+   "options": [
+    "Use selection sort, since it makes the fewest swaps and so preserves order",
+    "Use quick sort, since its partitioning keeps equal items in order",
+    "Sort by amount, then sort again by time to restore the original ties",
+    "Shuffle the list first so that ties are broken fairly before sorting",
+    "Call sorted() with key=amount, since Python's sort is guaranteed stable"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "SUPPORTING",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Python's sorts are guaranteed stable: records with equal keys keep their original order (SRC-212). Since the input is already in time order, one sort by amount keeps equal amounts in time order.",
+   "distractor_rationales": {
+    "0": "Selection sort is usually not stable; few swaps do not guarantee order of equal items.",
+    "2": "Sorting by time afterwards would destroy the amount order.",
+    "1": "Quick sort is usually not stable.",
+    "3": "Shuffling destroys the time order the analyst wants to keep."
+   },
+   "reference_source_ids": [
+    "SRC-212"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Sort by amount, then sort again by time to restore the original ties",
+     "Use quick sort, since its partitioning keeps equal items in order",
+     "Call sorted() with key=amount, since Python's sort is guaranteed stable",
+     "Use selection sort, since it makes the fewest swaps and so preserves order"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11062",
+    "shuffle_seed": "IT-11062-4opt"
+   },
+   "stage": "PRACTICE-M01",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M01 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M01-U2",
+   "set_position": 33,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m01_learning_notes.md Lesson 2.19",
+   "shuffle_seed_5opt": "IT-11062-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 63,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

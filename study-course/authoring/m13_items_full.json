@@ -1,0 +1,3449 @@
+{
+ "dataset": "M13 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m13-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic/source/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-10196",
+   "microtopic_id": "S3.A.1.02",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "In a web application, which component runs the business logic that builds a dynamic response, such as an EMI calculation?",
+   "options": [
+    "The CSS stylesheet",
+    "The application server",
+    "The browser cache",
+    "The TLS certificate",
+    "The DNS resolver"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The application server runs business logic; the web server handles HTTP and static files, and the database stores data (Lesson 1.2; SRC-066 on server code building dynamic responses).",
+   "distractor_rationales": {
+    "4": "DNS maps names to addresses.",
+    "2": "Caches store copies of responses.",
+    "3": "A certificate proves server identity.",
+    "0": "CSS styles pages in the browser."
+   },
+   "reference_source_ids": [
+    "SRC-066"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The DNS resolver",
+     "The TLS certificate",
+     "The application server",
+     "The browser cache"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10196",
+    "shuffle_seed": "IT-10196-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-10196-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10197",
+   "microtopic_id": "S3.A.1.05",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "In the URL https://bank.example.in/loans?type=home#rates, which part is never sent to the server?",
+   "options": [
+    "/loans",
+    "#rates",
+    "https",
+    "type=home",
+    "bank.example.in"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The fragment after # is used by the browser and \"is never sent to the server with the request\" (SRC-429).",
+   "distractor_rationales": {
+    "3": "Query parameters are sent.",
+    "0": "The path is sent.",
+    "4": "The host is used to connect and is sent.",
+    "2": "The scheme decides the protocol used."
+   },
+   "reference_source_ids": [
+    "SRC-429"
+   ],
+   "four_option_variant": {
+    "options": [
+     "/loans",
+     "bank.example.in",
+     "#rates",
+     "type=home"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10197",
+    "shuffle_seed": "IT-10197-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-10197-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10198",
+   "microtopic_id": "S3.A.1.01",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "In the client-server model used on the web, which statement is correct?",
+   "options": [
+    "Clients exchange data directly with each other and need no server",
+    "Client and server share one process and call each other locally",
+    "The server pushes every page before any client has asked for it",
+    "The server sends requests and each browser answers them in turn",
+    "The client sends a request and the server returns a response"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "HTTP is a client-server protocol: the client sends requests and the server answers with responses (SRC-419, SRC-066).",
+   "distractor_rationales": {
+    "3": "Roles reversed.",
+    "0": "That describes peer-to-peer.",
+    "2": "Responses follow requests.",
+    "1": "They are separate programs, usually on different machines."
+   },
+   "reference_source_ids": [
+    "SRC-419",
+    "SRC-066"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The client sends a request and the server returns a response",
+     "The server sends requests and each browser answers them in turn",
+     "Clients exchange data directly with each other and need no server",
+     "The server pushes every page before any client has asked for it"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10198",
+    "shuffle_seed": "IT-10198-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10198-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10199",
+   "microtopic_id": "S3.A.1.01",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "Which description best fits a thick (fat) client compared with a thin client?",
+   "options": [
+    "Almost all logic runs on the server, and the device only shows the results",
+    "It needs no network connection at all, because it never talks to a server",
+    "It is always a web browser page, so it can run on any device unchanged",
+    "It stores the bank's whole database locally in place of a database server",
+    "Much logic runs on the user's device, so updates go to every device"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A thick client runs significant logic locally (and can work partly offline), so each device must be updated; a thin client such as a browser page leaves logic on the server (Lesson 1.1).",
+   "distractor_rationales": {
+    "0": "That is a thin client.",
+    "1": "Thick clients still talk to servers.",
+    "2": "A browser page is the usual thin client.",
+    "3": "Data still lives on servers."
+   },
+   "reference_source_ids": [
+    "SRC-066"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It needs no network connection at all, because it never talks to a server",
+     "Almost all logic runs on the server, and the device only shows the results",
+     "It is always a web browser page, so it can run on any device unchanged",
+     "Much logic runs on the user's device, so updates go to every device"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10199",
+    "shuffle_seed": "IT-10199-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10199-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10200",
+   "microtopic_id": "S3.A.1.02",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "What is the usual role of the web server in front of an application server?",
+   "options": [
+    "Accept HTTP connections, serve static files, forward dynamic requests",
+    "Render HTML inside the user's browser by executing downloaded JavaScript",
+    "Translate domain names into IP addresses for every connected browser",
+    "Store customer records permanently and run SQL queries for every request",
+    "Issue TLS certificates to browsers that connect to the banking site"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Web servers such as Nginx accept HTTP(S) connections, serve static content and pass dynamic requests to application servers; proxies and gateways can sit in between (SRC-419).",
+   "distractor_rationales": {
+    "3": "That is the database tier.",
+    "1": "That is the browser.",
+    "2": "That is DNS.",
+    "4": "Certification authorities issue certificates."
+   },
+   "reference_source_ids": [
+    "SRC-419"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Accept HTTP connections, serve static files, forward dynamic requests",
+     "Render HTML inside the user's browser by executing downloaded JavaScript",
+     "Store customer records permanently and run SQL queries for every request",
+     "Translate domain names into IP addresses for every connected browser"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10200",
+    "shuffle_seed": "IT-10200-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-10200-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10201",
+   "microtopic_id": "S3.A.1.05",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "What is the main job of DNS when a customer types the bank's domain name into a browser?",
+   "options": [
+    "Encrypt the connection between the browser and the server",
+    "Choose which application server runs the business logic",
+    "Compress the web page so that it downloads more quickly",
+    "Store the customer's login session between page requests",
+    "Translate the domain name into the server's IP address"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "DNS is a hierarchical, decentralised naming system whose most prominent function is translating domain names into IP addresses (SRC-430).",
+   "distractor_rationales": {
+    "0": "That is TLS.",
+    "3": "That is a session (cookie or store).",
+    "1": "That is load balancing or routing.",
+    "2": "That is HTTP compression."
+   },
+   "reference_source_ids": [
+    "SRC-430"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Store the customer's login session between page requests",
+     "Translate the domain name into the server's IP address",
+     "Encrypt the connection between the browser and the server",
+     "Choose which application server runs the business logic"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10201",
+    "shuffle_seed": "IT-10201-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-10201-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10202",
+   "microtopic_id": "S3.A.1.03",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "What defines a single-page application (SPA)?",
+   "options": [
+    "It loads one document and updates content with JavaScript",
+    "It runs without JavaScript so that search engines can read it",
+    "It has only one page of content and cannot show other screens",
+    "It is limited to static content that never changes for users",
+    "Its server builds a full new HTML page for every user click"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An SPA loads a single web document and updates the body via JavaScript APIs when different content is shown (SRC-427).",
+   "distractor_rationales": {
+    "2": "It can show many screens in one document.",
+    "4": "That is a multi-page, server-rendered app.",
+    "1": "SPAs depend on JavaScript.",
+    "3": "SPAs are usually highly dynamic."
+   },
+   "reference_source_ids": [
+    "SRC-427"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It loads one document and updates content with JavaScript",
+     "Its server builds a full new HTML page for every user click",
+     "It runs without JavaScript so that search engines can read it",
+     "It has only one page of content and cannot show other screens"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10202",
+    "shuffle_seed": "IT-10202-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-10202-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10203",
+   "microtopic_id": "S3.A.1.04",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "HTTP is stateless. How do web applications usually keep a user logged in across requests?",
+   "options": [
+    "The TCP connection stays open for the whole session and identifies the user",
+    "The URL fragment carries the password so that every request is signed in",
+    "The server remembers the user's IP address and trusts it for all requests",
+    "The server sets a session cookie that the browser sends back each time",
+    "The browser cache stores the account pages so no server check is needed"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Core HTTP keeps no link between requests, but cookies allow stateful sessions: Set-Cookie on the response, Cookie on later requests (SRC-419, SRC-422).",
+   "distractor_rationales": {
+    "0": "Connections are reused or dropped; they do not define a session.",
+    "2": "IP addresses change and are shared; unsafe.",
+    "1": "Fragments are never sent, and passwords must not be in URLs.",
+    "4": "Caching does not authenticate."
+   },
+   "reference_source_ids": [
+    "SRC-419",
+    "SRC-422"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The server sets a session cookie that the browser sends back each time",
+     "The TCP connection stays open for the whole session and identifies the user",
+     "The browser cache stores the account pages so no server check is needed",
+     "The server remembers the user's IP address and trusts it for all requests"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10203",
+    "shuffle_seed": "IT-10203-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-10203-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10204",
+   "microtopic_id": "S3.A.1.04",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "A net-banking session cookie must not be readable by any JavaScript running on the page, to limit damage from cross-site scripting. Which cookie attribute does this?",
+   "options": [
+    "Path=/",
+    "Max-Age",
+    "HttpOnly",
+    "Secure",
+    "SameSite=None"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "HttpOnly cookies cannot be accessed by JavaScript, which helps mitigate XSS; Secure only restricts sending to HTTPS (SRC-422).",
+   "distractor_rationales": {
+    "3": "Secure means sent only over HTTPS.",
+    "4": "SameSite=None allows cross-site sending.",
+    "1": "Max-Age sets lifetime.",
+    "0": "Path limits which URLs receive it."
+   },
+   "reference_source_ids": [
+    "SRC-422"
+   ],
+   "four_option_variant": {
+    "options": [
+     "HttpOnly",
+     "Max-Age",
+     "Secure",
+     "SameSite=None"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10204",
+    "shuffle_seed": "IT-10204-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-10204-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10205",
+   "microtopic_id": "S3.A.1.03",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "A public page listing deposit rates must show content quickly on low-end phones and be easy for search engines and link previews to read. Which rendering approach fits best?",
+   "options": [
+    "A thick desktop client installed on each customer's device",
+    "A PDF download that customers must open in a separate viewer",
+    "A WebSocket connection that streams the rates as raw JSON",
+    "A client-rendered SPA that builds every element in JavaScript",
+    "Server-side rendering or static pages, so HTML arrives ready"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "SSR sends near-complete HTML that crawlers and social previews read easily and that shows content without waiting for JavaScript (SRC-428). Client-side rendering needs JavaScript first and can cause request waterfalls.",
+   "distractor_rationales": {
+    "3": "Slower first content on weak devices; harder for some crawlers.",
+    "0": "Customers will not install software for a rates page.",
+    "2": "Raw JSON is not a page and adds complexity.",
+    "1": "Poor on phones and for search."
+   },
+   "reference_source_ids": [
+    "SRC-428"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Server-side rendering or static pages, so HTML arrives ready",
+     "A WebSocket connection that streams the rates as raw JSON",
+     "A client-rendered SPA that builds every element in JavaScript",
+     "A thick desktop client installed on each customer's device"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10205",
+    "shuffle_seed": "IT-10205-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 10,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-10205-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10206",
+   "microtopic_id": "S3.A.1.01",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "A reporting tool lets 3,000 desktop clients connect directly to the core database with stored credentials, and connection limits are hit at month-end. Which change addresses both the security and the scaling problem?",
+   "options": [
+    "Give each client its own copy of the database for month-end",
+    "Raise the database connection limit to 10,000 connections",
+    "Ask users to run their reports at different times of the day",
+    "Move the stored credentials into a hidden file on each desktop",
+    "Add an application tier between the clients and the database"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A three-tier design keeps credentials on the application server and lets the database serve a small pool of connections; the middle tier can be scaled separately (SRC-448 on tiers improving scalability, with added latency).",
+   "distractor_rationales": {
+    "0": "Copies drift out of sync and multiply the exposure.",
+    "1": "Credentials stay on 3,000 machines.",
+    "3": "Hiding a file is not protection.",
+    "2": "A workaround, not a design fix."
+   },
+   "reference_source_ids": [
+    "SRC-448"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Move the stored credentials into a hidden file on each desktop",
+     "Give each client its own copy of the database for month-end",
+     "Raise the database connection limit to 10,000 connections",
+     "Add an application tier between the clients and the database"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10206",
+    "shuffle_seed": "IT-10206-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 11,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10206-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10207",
+   "microtopic_id": "S3.A.1.04",
+   "bullet_id": "S3.A.1",
+   "section_id": "S3",
+   "stem": "Net banking runs on six servers behind a load balancer, each keeping sessions in its own memory. After two servers restart, about a third of users are logged out. Which design change prevents this?",
+   "options": [
+    "Add two more servers so that each one holds fewer user sessions",
+    "Turn off HTTPS so that requests are routed between servers faster",
+    "Disable the load balancer and send all users to a single server",
+    "Keep sessions in a shared store so any server handles any request",
+    "Make the session cookies permanent with a one-year Max-Age value"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Sessions held in one server's memory are lost when it restarts and force sticky routing. Moving session data to a shared store (or a signed token) makes servers stateless, so restarts and scaling do not log users out (Lesson 1.5; SRC-419 on statelessness).",
+   "distractor_rationales": {
+    "0": "Sessions on restarted servers are still lost.",
+    "4": "The cookie survives but the server-side session does not.",
+    "1": "Unsafe and unrelated.",
+    "2": "Creates a single point of failure."
+   },
+   "reference_source_ids": [
+    "SRC-419"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Make the session cookies permanent with a one-year Max-Age value",
+     "Turn off HTTPS so that requests are routed between servers faster",
+     "Keep sessions in a shared store so any server handles any request",
+     "Add two more servers so that each one holds fewer user sessions"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10207",
+    "shuffle_seed": "IT-10207-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U1",
+   "set_position": 12,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-10207-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10208",
+   "microtopic_id": "S3.A.2.01",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "What is the defining feature of a monolithic architecture?",
+   "options": [
+    "Each module is written in a different programming language",
+    "The application is built and deployed as one single unit",
+    "Every feature runs as a separately deployed network service",
+    "All data must be stored in a NoSQL document database",
+    "The user interface is always a single-page application"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A monolith structures the application as a single deployable/executable component (SRC-454).",
+   "distractor_rationales": {
+    "2": "That is microservices.",
+    "3": "Storage choice does not define a monolith.",
+    "4": "UI style is unrelated.",
+    "0": "Monoliths usually use one technology stack."
+   },
+   "reference_source_ids": [
+    "SRC-454"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Every feature runs as a separately deployed network service",
+     "The user interface is always a single-page application",
+     "The application is built and deployed as one single unit",
+     "All data must be stored in a NoSQL document database"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10208",
+    "shuffle_seed": "IT-10208-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10208-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10209",
+   "microtopic_id": "S3.A.2.02",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "In a layered application, which layer applies rules such as loan eligibility and EMI calculation?",
+   "options": [
+    "Network transport layer",
+    "Presentation layer",
+    "Data access layer",
+    "Business logic layer",
+    "Browser cache layer"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Presentation handles UI, business logic applies rules and workflows, data access reads and writes storage (SRC-448 on layers with specific responsibilities).",
+   "distractor_rationales": {
+    "1": "Presentation shows and collects data.",
+    "2": "Data access talks to the database.",
+    "0": "Not an application layer.",
+    "4": "Not an application layer."
+   },
+   "reference_source_ids": [
+    "SRC-448"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Presentation layer",
+     "Business logic layer",
+     "Network transport layer",
+     "Data access layer"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10209",
+    "shuffle_seed": "IT-10209-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-10209-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10210",
+   "microtopic_id": "S3.A.2.03",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "Which practice is characteristic of microservices?",
+   "options": [
+    "Each service owns its data, reached only through its API",
+    "Each service must expose a graphical user interface",
+    "Services call each other only through shared memory",
+    "All services must be released together on the same day",
+    "All services read and write one shared central database"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Database per service keeps each service's data private and accessible only via its API (SRC-456); microservices persist their own data and deploy independently (SRC-449).",
+   "distractor_rationales": {
+    "4": "A shared database couples services.",
+    "3": "Independent deployment is a defining trait.",
+    "1": "Most services are back-end only.",
+    "2": "They communicate over the network."
+   },
+   "reference_source_ids": [
+    "SRC-456",
+    "SRC-449"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Each service owns its data, reached only through its API",
+     "All services read and write one shared central database",
+     "All services must be released together on the same day",
+     "Each service must expose a graphical user interface"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10210",
+    "shuffle_seed": "IT-10210-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-10210-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10211",
+   "microtopic_id": "S3.A.2.05",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "Which component gives external clients one entry point and can handle authentication and rate limiting for many microservices?",
+   "options": [
+    "A DNS resolver",
+    "An API gateway",
+    "A service registry",
+    "A CSS framework",
+    "A message queue"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An API gateway is a centralised entry point acting as a reverse proxy, routing requests and handling cross-cutting tasks such as authentication, SSL termination and rate limiting (SRC-450).",
+   "distractor_rationales": {
+    "2": "A registry tracks instance locations.",
+    "4": "Queues buffer messages.",
+    "0": "DNS maps names to addresses.",
+    "3": "Unrelated to back-end routing."
+   },
+   "reference_source_ids": [
+    "SRC-450"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A message queue",
+     "An API gateway",
+     "A DNS resolver",
+     "A service registry"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10211",
+    "shuffle_seed": "IT-10211-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-10211-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10212",
+   "microtopic_id": "S3.A.2.01",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "Which is a genuine advantage of a monolith over microservices?",
+   "options": [
+    "Calls between parts are local, and ACID transactions are straightforward",
+    "Teams can deploy their own features without redeploying the others",
+    "Different parts can use different languages and databases freely",
+    "Each feature can be scaled independently according to its own load",
+    "A failure in one feature can never affect the rest of the system"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In a monolith all communication is local and operations can often be ACID transactions (SRC-454). Independent scaling, deployment and technology choice are microservices strengths.",
+   "distractor_rationales": {
+    "3": "A monolith scales as a whole.",
+    "1": "Any change redeploys the whole application.",
+    "2": "A monolith uses one stack.",
+    "4": "One fault can take the whole process down."
+   },
+   "reference_source_ids": [
+    "SRC-454"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Teams can deploy their own features without redeploying the others",
+     "Calls between parts are local, and ACID transactions are straightforward",
+     "Different parts can use different languages and databases freely",
+     "Each feature can be scaled independently according to its own load"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10212",
+    "shuffle_seed": "IT-10212-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10212-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10213",
+   "microtopic_id": "S3.A.2.02",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "What is the difference between a layer and a tier in n-tier architecture?",
+   "options": [
+    "A tier is a database table, while a layer is a column within that table",
+    "A layer is a physical server; a tier is a folder of source code files",
+    "Layers and tiers are two names for exactly the same idea in practice",
+    "A layer is a logical separation; a tier is a physical machine boundary",
+    "Layers apply only to microservices, while tiers apply only to monoliths"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Microsoft: an N-tier architecture divides an application into logical layers and physical tiers; several layers can share one tier (SRC-448).",
+   "distractor_rationales": {
+    "1": "Reversed.",
+    "4": "Both concepts apply to many architectures.",
+    "2": "Several layers can be hosted on one tier.",
+    "0": "Unrelated to tables."
+   },
+   "reference_source_ids": [
+    "SRC-448"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Layers and tiers are two names for exactly the same idea in practice",
+     "Layers apply only to microservices, while tiers apply only to monoliths",
+     "A layer is a physical server; a tier is a folder of source code files",
+     "A layer is a logical separation; a tier is a physical machine boundary"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10213",
+    "shuffle_seed": "IT-10213-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-10213-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10214",
+   "microtopic_id": "S3.A.2.03",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "In microservices design, what is a bounded context?",
+   "options": [
+    "The time limit after which a request to a service is cancelled",
+    "The list of IP addresses that may call a service in production",
+    "A business area with an explicit boundary for its own domain model",
+    "The maximum memory a service may use before it is restarted",
+    "The set of database tables shared by every service in the bank"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Each service should implement a business capability within a bounded context, \"a natural division within a business\" with an explicit boundary for a domain model (SRC-449).",
+   "distractor_rationales": {
+    "3": "That is a resource limit.",
+    "1": "That is network access control.",
+    "0": "That is a timeout.",
+    "4": "Shared tables contradict database per service."
+   },
+   "reference_source_ids": [
+    "SRC-449"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A business area with an explicit boundary for its own domain model",
+     "The maximum memory a service may use before it is restarted",
+     "The time limit after which a request to a service is cancelled",
+     "The list of IP addresses that may call a service in production"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10214",
+    "shuffle_seed": "IT-10214-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-10214-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10215",
+   "microtopic_id": "S3.A.2.04",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "Which is a well-known cost of moving from a monolith to microservices?",
+   "options": [
+    "The system can no longer be scaled beyond a single physical server",
+    "Every feature must now be written in the same programming language",
+    "More network calls, harder data consistency and harder tracing",
+    "Teams can no longer deploy features independently of each other",
+    "Services lose the ability to use HTTP to talk to one another"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Microsoft lists complexity, network congestion and latency, data integrity across services, correlated logging and testing as microservices challenges (SRC-449).",
+   "distractor_rationales": {
+    "1": "Microservices allow different stacks.",
+    "3": "Independent deployment improves.",
+    "0": "Scaling out improves.",
+    "4": "HTTP is a common inter-service protocol."
+   },
+   "reference_source_ids": [
+    "SRC-449"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The system can no longer be scaled beyond a single physical server",
+     "Teams can no longer deploy features independently of each other",
+     "Every feature must now be written in the same programming language",
+     "More network calls, harder data consistency and harder tracing"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10215",
+    "shuffle_seed": "IT-10215-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10215-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10216",
+   "microtopic_id": "S3.A.2.05",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "Why do microservices need service discovery?",
+   "options": [
+    "Browsers need to discover which CSS files belong to each microservice",
+    "Each service must find out which programming language others are using",
+    "Instance counts and addresses change; callers must find current ones",
+    "Discovery replaces authentication, so no tokens need to be checked",
+    "Databases must discover the tables that belong to every other service"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In dynamic environments the number and locations of service instances change; discovery uses a service registry, queried by a router (server-side) or by the caller (client-side) (SRC-455).",
+   "distractor_rationales": {
+    "1": "Language is irrelevant to calls.",
+    "0": "Unrelated to back-end discovery.",
+    "4": "Database per service hides tables.",
+    "3": "Discovery does not authenticate."
+   },
+   "reference_source_ids": [
+    "SRC-455"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Browsers need to discover which CSS files belong to each microservice",
+     "Each service must find out which programming language others are using",
+     "Instance counts and addresses change; callers must find current ones",
+     "Databases must discover the tables that belong to every other service"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10216",
+    "shuffle_seed": "IT-10216-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-10216-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10217",
+   "microtopic_id": "S3.A.2.04",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "A loan disbursement spans three services, each with its own database: Loan, Ledger and Payments. The Payments step fails after Ledger has debited the loan account. How should a saga restore consistency?",
+   "options": [
+    "Run compensating transactions that reverse the completed Ledger and Loan steps",
+    "Ignore the failure, since eventual consistency will correct the balances itself",
+    "Retry the Ledger debit until the Payments service starts to accept requests",
+    "Delete the customer's loan record from every service to remove the mismatch",
+    "Roll back all three databases with a single ACID transaction across services"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Across service databases a local ACID transaction cannot span the steps; a saga undoes completed steps with compensating transactions (SRC-457).",
+   "distractor_rationales": {
+    "4": "No single ACID transaction spans separate service databases.",
+    "1": "Eventual consistency still needs compensation logic.",
+    "3": "Destroys audit history.",
+    "2": "Repeating the debit would debit twice."
+   },
+   "reference_source_ids": [
+    "SRC-457",
+    "SRC-456"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Ignore the failure, since eventual consistency will correct the balances itself",
+     "Run compensating transactions that reverse the completed Ledger and Loan steps",
+     "Delete the customer's loan record from every service to remove the mismatch",
+     "Roll back all three databases with a single ACID transaction across services"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10217",
+    "shuffle_seed": "IT-10217-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 10,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10217-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10218",
+   "microtopic_id": "S3.A.2.04",
+   "bullet_id": "S3.A.2",
+   "section_id": "S3",
+   "stem": "A team of four is building a new internal tool whose features and boundaries are still changing weekly. Load is modest and strong transactional consistency is needed. Which architecture is most sensible now?",
+   "options": [
+    "A microservice per database table, all coordinated by sagas from the start",
+    "A well-structured layered monolith, splitting services out later if needed",
+    "A serverless function for every screen, with no shared data store at all",
+    "Two identical monoliths running different versions for different branches",
+    "Fifteen microservices, one per feature, each with its own separate database"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Microservices add operational complexity, latency and cross-service consistency problems (SRC-449, SRC-457); a monolith keeps calls local and transactions ACID (SRC-454). With unclear boundaries and a small team, start with a modular monolith.",
+   "distractor_rationales": {
+    "4": "Heavy operational cost and unclear boundaries for a team of four.",
+    "0": "Table-level services multiply sagas needlessly.",
+    "2": "Loses consistency and adds complexity.",
+    "3": "Doubles maintenance without benefit."
+   },
+   "reference_source_ids": [
+    "SRC-454",
+    "SRC-449",
+    "SRC-457"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A well-structured layered monolith, splitting services out later if needed",
+     "A microservice per database table, all coordinated by sagas from the start",
+     "A serverless function for every screen, with no shared data store at all",
+     "Fifteen microservices, one per feature, each with its own separate database"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10218",
+    "shuffle_seed": "IT-10218-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U2",
+   "set_position": 11,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10218-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10219",
+   "microtopic_id": "S3.A.3.06",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "A client sends a JSON body to an API. Which request header tells the server the format of that body?",
+   "options": [
+    "Accept: application/json",
+    "Retry-After: 10",
+    "Cache-Control: no-store",
+    "Content-Type: application/json",
+    "Accept-Language: en"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Content-Type describes the body being sent; Accept says what format the client wants back (SRC-425, SRC-424).",
+   "distractor_rationales": {
+    "0": "Accept describes the desired response format.",
+    "4": "Language preference.",
+    "2": "Caching directive.",
+    "1": "Retry timing."
+   },
+   "reference_source_ids": [
+    "SRC-425",
+    "SRC-424"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Accept: application/json",
+     "Accept-Language: en",
+     "Content-Type: application/json",
+     "Cache-Control: no-store"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10219",
+    "shuffle_seed": "IT-10219-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-10219-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10220",
+   "microtopic_id": "S3.A.3.02",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "Which three protections does TLS give a connection?",
+   "options": [
+    "Encryption, integrity and authentication",
+    "Compression, caching and load balancing",
+    "Routing, discovery and failover",
+    "Logging, monitoring and alerting",
+    "Validation, rate limiting and retries"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "MDN: TLS secures a connection through encryption, integrity and authentication (SRC-431).",
+   "distractor_rationales": {
+    "1": "Performance features, not TLS.",
+    "3": "Operations features.",
+    "4": "Application controls.",
+    "2": "Infrastructure features."
+   },
+   "reference_source_ids": [
+    "SRC-431"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Validation, rate limiting and retries",
+     "Compression, caching and load balancing",
+     "Logging, monitoring and alerting",
+     "Encryption, integrity and authentication"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10220",
+    "shuffle_seed": "IT-10220-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-10220-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10221",
+   "microtopic_id": "S3.A.3.03",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "Which of these is valid JSON?",
+   "options": [
+    "{'id': 7, 'active': true}",
+    "{\"id\": 7, \"active\": true}",
+    "{\"id\": 7, \"active\": true,}",
+    "{\"id\": 7, \"active\": True}",
+    "{id: 7, active: true}"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "JSON needs double-quoted keys and strings, lower-case true/false/null and no trailing commas (SRC-068).",
+   "distractor_rationales": {
+    "0": "Single quotes are not allowed.",
+    "3": "True must be lower case.",
+    "2": "Trailing comma not allowed.",
+    "4": "Keys must be quoted strings."
+   },
+   "reference_source_ids": [
+    "SRC-068"
+   ],
+   "four_option_variant": {
+    "options": [
+     "{\"id\": 7, \"active\": True}",
+     "{\"id\": 7, \"active\": true}",
+     "{'id': 7, 'active': true}",
+     "{\"id\": 7, \"active\": true,}"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10221",
+    "shuffle_seed": "IT-10221-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-10221-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10222",
+   "microtopic_id": "S3.A.3.01",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "Which HTTP method is NOT guaranteed to be idempotent?",
+   "options": [
+    "DELETE",
+    "POST",
+    "HEAD",
+    "PUT",
+    "GET"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Safe methods (GET, HEAD) and PUT and DELETE are idempotent; POST and PATCH are not guaranteed to be (SRC-042).",
+   "distractor_rationales": {
+    "3": "PUT replaces a resource; repeating gives the same state.",
+    "0": "Deleting twice leaves the same state.",
+    "4": "GET is safe and idempotent.",
+    "2": "HEAD is safe and idempotent."
+   },
+   "reference_source_ids": [
+    "SRC-042"
+   ],
+   "four_option_variant": {
+    "options": [
+     "DELETE",
+     "PUT",
+     "GET",
+     "POST"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10222",
+    "shuffle_seed": "IT-10222-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-10222-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10223",
+   "microtopic_id": "S3.A.3.01",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "A client calls an API without any login credentials and receives an error. Which status code means the request lacks valid authentication?",
+   "options": [
+    "401",
+    "403",
+    "404",
+    "500",
+    "409"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "401 Unauthorized semantically means \"unauthenticated\"; 403 means the client is known or not but has no access rights (SRC-420).",
+   "distractor_rationales": {
+    "1": "Access refused regardless of authentication.",
+    "2": "Resource not found.",
+    "4": "Conflict with current state.",
+    "3": "Server-side failure."
+   },
+   "reference_source_ids": [
+    "SRC-420"
+   ],
+   "four_option_variant": {
+    "options": [
+     "401",
+     "404",
+     "409",
+     "403"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10223",
+    "shuffle_seed": "IT-10223-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-10223-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10224",
+   "microtopic_id": "S3.A.3.06",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "A client asks for Accept: application/xml, but the API can only produce JSON. Which response does content negotiation allow?",
+   "options": [
+    "304 Not Modified",
+    "202 Accepted",
+    "406 Not Acceptable",
+    "201 Created",
+    "301 Moved Permanently"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "If the server cannot provide a representation matching the Accept header, it may respond 406 Not Acceptable (SRC-424).",
+   "distractor_rationales": {
+    "3": "Nothing was created.",
+    "0": "Used for cache revalidation.",
+    "4": "Used for moved URLs.",
+    "1": "Used for accepted async work."
+   },
+   "reference_source_ids": [
+    "SRC-424"
+   ],
+   "four_option_variant": {
+    "options": [
+     "406 Not Acceptable",
+     "201 Created",
+     "304 Not Modified",
+     "301 Moved Permanently"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10224",
+    "shuffle_seed": "IT-10224-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-10224-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10225",
+   "microtopic_id": "S3.A.3.02",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "A bank site uses HTTPS with a valid certificate. Which statement is correct?",
+   "options": [
+    "Data is protected in transit; stored data needs separate care",
+    "Clients must also present certificates on every single request",
+    "The certificate proves that the site's business is trustworthy",
+    "HTTPS removes the need for passwords or any other authentication",
+    "All data stored in the bank's databases is now encrypted as well"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "TLS encrypts and protects data in transit and authenticates the server to the domain name (SRC-431); data at rest and user authentication are separate controls.",
+   "distractor_rationales": {
+    "4": "TLS does not encrypt databases.",
+    "2": "A certificate binds a key to a domain, not honesty.",
+    "1": "Client authentication is rare on the web.",
+    "3": "Users still need to authenticate."
+   },
+   "reference_source_ids": [
+    "SRC-431"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The certificate proves that the site's business is trustworthy",
+     "Clients must also present certificates on every single request",
+     "Data is protected in transit; stored data needs separate care",
+     "All data stored in the bank's databases is now encrypted as well"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10225",
+    "shuffle_seed": "IT-10225-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-10225-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10226",
+   "microtopic_id": "S3.A.3.04",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "What is the difference between a well-formed and a valid XML document?",
+   "options": [
+    "Valid XML must be smaller than 1 MB, while well-formed XML has no limit",
+    "Valid follows XML syntax; well-formed also conforms to a DTD or schema",
+    "Well-formed follows XML syntax; valid also conforms to a DTD or schema",
+    "Well-formed documents use namespaces, while valid ones never do so",
+    "There is no difference: both terms mean the parser read it successfully"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Well-formedness is about the grammar (proper nesting, one root); validity additionally requires conformance to a declared DTD (or, in practice, an XSD) (SRC-434, SRC-436).",
+   "distractor_rationales": {
+    "1": "Reversed.",
+    "3": "Namespaces are unrelated.",
+    "0": "No size rule.",
+    "4": "Valid is stricter than well-formed."
+   },
+   "reference_source_ids": [
+    "SRC-434",
+    "SRC-436"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Valid XML must be smaller than 1 MB, while well-formed XML has no limit",
+     "Well-formed follows XML syntax; valid also conforms to a DTD or schema",
+     "Valid follows XML syntax; well-formed also conforms to a DTD or schema",
+     "Well-formed documents use namespaces, while valid ones never do so"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10226",
+    "shuffle_seed": "IT-10226-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-10226-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10227",
+   "microtopic_id": "S3.A.3.05",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "Which statement about Protocol Buffers is correct?",
+   "options": [
+    "A compression algorithm applied to JSON after it has been written",
+    "An XML dialect that is validated against an XSD before sending",
+    "Text-based and self-describing, so it needs no schema to be decoded",
+    "Binary and compact; reading a message needs its .proto schema",
+    "A Python-only format that can store any arbitrary Python object"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Protobuf is a language-neutral binary serialisation mechanism, smaller and faster than JSON, defined in .proto files; messages are not self-describing (SRC-437).",
+   "distractor_rationales": {
+    "2": "It is binary and needs the schema.",
+    "4": "That describes pickle.",
+    "1": "Unrelated to XML.",
+    "0": "It is a format, not a compressor."
+   },
+   "reference_source_ids": [
+    "SRC-437"
+   ],
+   "four_option_variant": {
+    "options": [
+     "An XML dialect that is validated against an XSD before sending",
+     "A Python-only format that can store any arbitrary Python object",
+     "Binary and compact; reading a message needs its .proto schema",
+     "Text-based and self-describing, so it needs no schema to be decoded"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10227",
+    "shuffle_seed": "IT-10227-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.6",
+   "shuffle_seed_5opt": "IT-10227-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10228",
+   "microtopic_id": "S3.A.3.07",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "An API lets users upload a \".pkl\" file that the server loads with pickle.load. What is the main risk?",
+   "options": [
+    "The file will be too large for the server to store in its database",
+    "Browsers will refuse to send files whose extension is not .json",
+    "The upload will be slower than an equivalent JSON file of that size",
+    "A crafted file can execute arbitrary code on the server when loaded",
+    "Pickle files cannot hold numbers, so all values will be lost on load"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Python's documentation warns that malicious pickle data can execute arbitrary code during unpickling; never unpickle untrusted data (SRC-439). OWASP lists remote code execution among deserialisation attacks (SRC-442).",
+   "distractor_rationales": {
+    "0": "Size is not the main risk.",
+    "4": "Pickle stores numbers fine.",
+    "2": "Speed is not the issue.",
+    "1": "Browsers send any file type."
+   },
+   "reference_source_ids": [
+    "SRC-439",
+    "SRC-442"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The upload will be slower than an equivalent JSON file of that size",
+     "A crafted file can execute arbitrary code on the server when loaded",
+     "The file will be too large for the server to store in its database",
+     "Pickle files cannot hold numbers, so all values will be lost on load"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10228",
+    "shuffle_seed": "IT-10228-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.7",
+   "shuffle_seed_5opt": "IT-10228-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10229",
+   "microtopic_id": "S3.A.3.03",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "In Python, d = {1: \"a\", \"b\": 2}. What does json.loads(json.dumps(d)) return?",
+   "options": [
+    "{1: 'a', 'b': 2}",
+    "[1, 'a', 'b', 2]",
+    "It raises a TypeError",
+    "{'1': 'a', 'b': 2}",
+    "{'1': 'a', 'b': '2'}"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "JSON object keys are always strings, so the integer key 1 becomes \"1\"; values keep their types (SRC-440).",
+   "distractor_rationales": {
+    "0": "The key does not survive as an int.",
+    "4": "Values are not converted to strings.",
+    "1": "A dict becomes an object, not an array.",
+    "2": "Integer keys are converted, not rejected."
+   },
+   "reference_source_ids": [
+    "SRC-440"
+   ],
+   "four_option_variant": {
+    "options": [
+     "{'1': 'a', 'b': '2'}",
+     "{'1': 'a', 'b': 2}",
+     "[1, 'a', 'b', 2]",
+     "{1: 'a', 'b': 2}"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10229",
+    "shuffle_seed": "IT-10229-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-10229-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10230",
+   "microtopic_id": "S3.A.3.04",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "Which XML fragment is NOT well-formed?",
+   "options": [
+    "<Txn><Amt/></Txn>",
+    "<Txn><Amt>100</Txn></Amt>",
+    "<Txn id=\"7\"><Amt>100</Amt></Txn>",
+    "<Txn><Amt>100</Amt></Txn>",
+    "<Txn><!-- note --></Txn>"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Elements must nest properly; in the first fragment Amt closes after Txn, so tags overlap (SRC-434).",
+   "distractor_rationales": {
+    "3": "Properly nested.",
+    "2": "Attributes are allowed.",
+    "0": "Empty-element tag is allowed.",
+    "4": "Comments are allowed."
+   },
+   "reference_source_ids": [
+    "SRC-434"
+   ],
+   "four_option_variant": {
+    "options": [
+     "<Txn><Amt/></Txn>",
+     "<Txn><Amt>100</Txn></Amt>",
+     "<Txn><Amt>100</Amt></Txn>",
+     "<Txn id=\"7\"><Amt>100</Amt></Txn>"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10230",
+    "shuffle_seed": "IT-10230-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 12,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-10230-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10231",
+   "microtopic_id": "S3.A.3.01",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "A transfer API receives well-formed JSON with all required fields, but the amount breaks the customer's daily limit. Which response is most appropriate?",
+   "options": [
+    "404 Not Found, because no valid transfer could be located",
+    "400 Bad Request, because the JSON body could not be parsed",
+    "500 Internal Server Error, because the transfer did not happen",
+    "201 Created, with a note in the body saying it was refused",
+    "422 Unprocessable Content, with an error code and message"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "422 means the request was well-formed but could not be followed because of semantic errors; 400 is for malformed requests (SRC-420).",
+   "distractor_rationales": {
+    "1": "The body is valid JSON.",
+    "2": "The server did not fail; the client broke a rule.",
+    "3": "Nothing was created.",
+    "0": "The resource exists; the rule failed."
+   },
+   "reference_source_ids": [
+    "SRC-420"
+   ],
+   "four_option_variant": {
+    "options": [
+     "400 Bad Request, because the JSON body could not be parsed",
+     "422 Unprocessable Content, with an error code and message",
+     "500 Internal Server Error, because the transfer did not happen",
+     "201 Created, with a note in the body saying it was refused"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10231",
+    "shuffle_seed": "IT-10231-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 13,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-10231-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10232",
+   "microtopic_id": "S3.A.3.01",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "A mobile app loads many small API resources from one server over a lossy mobile network. With HTTP/2, one lost packet stalls all streams on the connection. What does HTTP/3 change to reduce this?",
+   "options": [
+    "It removes multiplexing, so each request waits for the one before it",
+    "It returns to plain text headers, which are easier to retransmit quickly",
+    "It opens six separate TCP connections per origin for every single page",
+    "It runs streams over QUIC on UDP, so a loss blocks only its own stream",
+    "It disables TLS so that lost packets need no decryption when resent"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "HTTP/2 multiplexes over one TCP connection, so TCP-level loss recovery blocks all streams; HTTP/3 uses QUIC, which runs multiple streams over UDP with per-stream loss recovery (SRC-421).",
+   "distractor_rationales": {
+    "1": "HTTP/3 keeps binary framing.",
+    "2": "That was the HTTP/1.1 browser workaround.",
+    "0": "HTTP/3 keeps multiplexing.",
+    "4": "QUIC always encrypts."
+   },
+   "reference_source_ids": [
+    "SRC-421"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It opens six separate TCP connections per origin for every single page",
+     "It removes multiplexing, so each request waits for the one before it",
+     "It returns to plain text headers, which are easier to retransmit quickly",
+     "It runs streams over QUIC on UDP, so a loss blocks only its own stream"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10232",
+    "shuffle_seed": "IT-10232-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 14,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-10232-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10233",
+   "microtopic_id": "S3.A.3.04",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "Two partners send XML that both use an element named <Account>, with different meanings, and the bank must combine them in one document. Which XML feature prevents the name clash?",
+   "options": [
+    "A single DTD that renames one partner's element whenever it is parsed",
+    "Converting both feeds to JSON, which avoids any need for element names",
+    "Attributes in place of elements, since attribute names can never clash",
+    "CDATA sections, which hide the element names from the XML parser",
+    "Namespaces, declared with xmlns, to qualify each partner's element names"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Namespaces qualify element and attribute names to avoid clashes between vocabularies; they are identified by URI references and declared with xmlns attributes (SRC-435).",
+   "distractor_rationales": {
+    "2": "Attribute names can clash too.",
+    "0": "A DTD validates; it does not rename.",
+    "3": "CDATA hides content, not names.",
+    "1": "Avoids the question; JSON keys can clash as well."
+   },
+   "reference_source_ids": [
+    "SRC-435"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Attributes in place of elements, since attribute names can never clash",
+     "A single DTD that renames one partner's element whenever it is parsed",
+     "Namespaces, declared with xmlns, to qualify each partner's element names",
+     "CDATA sections, which hide the element names from the XML parser"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10233",
+    "shuffle_seed": "IT-10233-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 15,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-10233-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10234",
+   "microtopic_id": "S3.A.3.05",
+   "bullet_id": "S3.A.3",
+   "section_id": "S3",
+   "stem": "A Python scoring service must send results to a Java loan system and a JavaScript dashboard, and staff sometimes read the messages while debugging. Which format fits best?",
+   "options": [
+    "Plain CSV text with no header row, separated by commas and semicolons",
+    "JSON, a readable text format that every one of these languages supports",
+    "Python pickle, because it can store any Python object without conversion",
+    "Protocol Buffers without sharing the .proto files with the other teams",
+    "A custom binary layout written by hand for this one particular service"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "JSON is text, human-readable and interoperable outside Python; pickle is Python-specific and unsafe with untrusted data (SRC-439); Protobuf needs the shared .proto to be read (SRC-437).",
+   "distractor_rationales": {
+    "2": "Python-only and unsafe to load elsewhere.",
+    "4": "Hard to maintain and debug.",
+    "3": "Messages cannot be decoded without the schema.",
+    "0": "Loses structure and types."
+   },
+   "reference_source_ids": [
+    "SRC-439",
+    "SRC-437"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Protocol Buffers without sharing the .proto files with the other teams",
+     "A custom binary layout written by hand for this one particular service",
+     "Python pickle, because it can store any Python object without conversion",
+     "JSON, a readable text format that every one of these languages supports"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10234",
+    "shuffle_seed": "IT-10234-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U3",
+   "set_position": 16,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 3.6",
+   "shuffle_seed_5opt": "IT-10234-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10235",
+   "microtopic_id": "S3.A.4.04",
+   "bullet_id": "S3.A.4",
+   "section_id": "S3",
+   "stem": "An API starts a long report job and returns at once with a link to check progress. Which status code fits this first response?",
+   "options": [
+    "202 Accepted",
+    "303 See Other",
+    "200 OK",
+    "204 No Content",
+    "201 Created"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "202 means the request was accepted for processing but processing is not complete; the response can include a status location (SRC-426, SRC-444).",
+   "distractor_rationales": {
+    "2": "200 implies the result is ready.",
+    "3": "204 has no body or link.",
+    "1": "303 is used later, to redirect to the result.",
+    "4": "Nothing has been created yet."
+   },
+   "reference_source_ids": [
+    "SRC-426",
+    "SRC-444"
+   ],
+   "four_option_variant": {
+    "options": [
+     "204 No Content",
+     "200 OK",
+     "303 See Other",
+     "202 Accepted"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10235",
+    "shuffle_seed": "IT-10235-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U4",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 4.3",
+   "shuffle_seed_5opt": "IT-10235-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10236",
+   "microtopic_id": "S3.A.4.03",
+   "bullet_id": "S3.A.4",
+   "section_id": "S3",
+   "stem": "Which technology gives a two-way, long-lived channel between browser and server, suited to live chat?",
+   "options": [
+    "A 202 status code",
+    "DNS lookup",
+    "HTTP polling",
+    "Server-Sent Events",
+    "WebSocket"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The WebSocket API opens a two-way interactive session so messages flow both ways without polling (SRC-432). SSE is server-to-client only (SRC-069).",
+   "distractor_rationales": {
+    "3": "One-way, server to client.",
+    "2": "Repeated requests, not a channel.",
+    "1": "Name resolution.",
+    "0": "A status code, not a channel."
+   },
+   "reference_source_ids": [
+    "SRC-432",
+    "SRC-069"
+   ],
+   "four_option_variant": {
+    "options": [
+     "DNS lookup",
+     "HTTP polling",
+     "Server-Sent Events",
+     "WebSocket"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10236",
+    "shuffle_seed": "IT-10236-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U4",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 4.4",
+   "shuffle_seed_5opt": "IT-10236-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10237",
+   "microtopic_id": "S3.A.4.01",
+   "bullet_id": "S3.A.4",
+   "section_id": "S3",
+   "stem": "What characterises synchronous request-response communication?",
+   "options": [
+    "Both sides send messages freely over a long-lived two-way channel",
+    "Messages are stored in a queue until a consumer is ready to read",
+    "The caller continues at once and is notified later by a callback",
+    "The server pushes updates to the client without being asked first",
+    "The caller waits until the response arrives or a timeout occurs"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In synchronous communication the caller blocks until it gets the response or times out (Lesson 4.1; SRC-433 on blocking in single-threaded programs).",
+   "distractor_rationales": {
+    "2": "That is asynchronous.",
+    "1": "That is a message queue.",
+    "3": "That is server push (for example SSE).",
+    "0": "That is a WebSocket."
+   },
+   "reference_source_ids": [
+    "SRC-433"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The caller continues at once and is notified later by a callback",
+     "Messages are stored in a queue until a consumer is ready to read",
+     "The caller waits until the response arrives or a timeout occurs",
+     "The server pushes updates to the client without being asked first"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10237",
+    "shuffle_seed": "IT-10237-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U4",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 4.1",
+   "shuffle_seed_5opt": "IT-10237-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10238",
+   "microtopic_id": "S3.A.4.02",
+   "bullet_id": "S3.A.4",
+   "section_id": "S3",
+   "stem": "How does a webhook differ from polling for learning that a long job has finished?",
+   "options": [
+    "Webhooks guarantee each event arrives exactly once without any retries",
+    "With a webhook the server calls the client's URL when the job is done",
+    "Webhooks work only inside one process, while polling crosses a network",
+    "With a webhook the client asks the server every few seconds for status",
+    "Polling needs a public HTTPS endpoint on the client, but webhooks do not"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Polling means repeatedly asking for status; a webhook is an HTTP callback from the server to an endpoint the client exposes. Polling suits clients without callback endpoints (SRC-444).",
+   "distractor_rationales": {
+    "3": "That is polling.",
+    "2": "Both work over networks.",
+    "4": "Reversed: webhooks need the client endpoint.",
+    "0": "Webhooks need retries and duplicate handling."
+   },
+   "reference_source_ids": [
+    "SRC-444"
+   ],
+   "four_option_variant": {
+    "options": [
+     "With a webhook the server calls the client's URL when the job is done",
+     "With a webhook the client asks the server every few seconds for status",
+     "Webhooks work only inside one process, while polling crosses a network",
+     "Polling needs a public HTTPS endpoint on the client, but webhooks do not"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10238",
+    "shuffle_seed": "IT-10238-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U4",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 4.2",
+   "shuffle_seed_5opt": "IT-10238-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10239",
+   "microtopic_id": "S3.A.4.04",
+   "bullet_id": "S3.A.4",
+   "section_id": "S3",
+   "stem": "In the asynchronous request-reply pattern, what does the Retry-After header in the 202 response help with?",
+   "options": [
+    "It sets how long the browser may cache the finished report file",
+    "It tells the server how many times it may retry the failed job",
+    "It tells polling clients roughly when to check again, reducing load",
+    "It marks the job as failed if it is not complete by that time",
+    "It forces the client to repeat the original POST request later"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The 202 response should include Location (the status URL) and Retry-After (an estimate that helps polling clients avoid sending too many requests) (SRC-444).",
+   "distractor_rationales": {
+    "1": "It is guidance for the client.",
+    "0": "Caching uses Cache-Control.",
+    "4": "Repeating the POST could duplicate work.",
+    "3": "It is an estimate, not a deadline."
+   },
+   "reference_source_ids": [
+    "SRC-444"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It sets how long the browser may cache the finished report file",
+     "It tells polling clients roughly when to check again, reducing load",
+     "It forces the client to repeat the original POST request later",
+     "It tells the server how many times it may retry the failed job"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10239",
+    "shuffle_seed": "IT-10239-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U4",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 4.3",
+   "shuffle_seed_5opt": "IT-10239-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10240",
+   "microtopic_id": "S3.A.4.03",
+   "bullet_id": "S3.A.4",
+   "section_id": "S3",
+   "stem": "Many LLM APIs stream generated text to the user as it is produced. What is the main benefit, and which mechanism does one provider's API use?",
+   "options": [
+    "The model generates faster; the API sends one large file at the end",
+    "Answers become more accurate; the API resends each token three times",
+    "Text appears sooner; Anthropic's API streams it as server-sent events",
+    "It removes the need for HTTPS; the API sends tokens over plain DNS",
+    "It cuts the token cost in half; the API uses a nightly batch job"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Streaming shows output incrementally, reducing perceived waiting; Anthropic's Messages API streams with server-sent events when stream is true (SRC-464).",
+   "distractor_rationales": {
+    "0": "Generation speed is unchanged.",
+    "4": "Cost depends on tokens, not streaming.",
+    "3": "Unrelated and false.",
+    "1": "Accuracy is unaffected."
+   },
+   "reference_source_ids": [
+    "SRC-464"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It removes the need for HTTPS; the API sends tokens over plain DNS",
+     "The model generates faster; the API sends one large file at the end",
+     "It cuts the token cost in half; the API uses a nightly batch job",
+     "Text appears sooner; Anthropic's API streams it as server-sent events"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10240",
+    "shuffle_seed": "IT-10240-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U4",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 4.4",
+   "shuffle_seed_5opt": "IT-10240-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10241",
+   "microtopic_id": "S3.A.4.02",
+   "bullet_id": "S3.A.4",
+   "section_id": "S3",
+   "stem": "At month-end, statement requests spike to ten times normal and the PDF service crashes under the load. Customers can receive statements a few minutes later. Which design helps most?",
+   "options": [
+    "Return 500 to every request whenever the PDF service starts to slow down",
+    "Ask customers to refresh the page repeatedly until a PDF finally appears",
+    "Put requests on a queue the PDF service works through at its own pace",
+    "Call the PDF service synchronously and make each customer wait for the PDF",
+    "Remove all timeouts so that every request eventually gets its own response"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A queue buffers requests and decouples them from the service, which processes messages at its own pace, smoothing spikes; it suits work that does not need a low-latency synchronous reply (SRC-453).",
+   "distractor_rationales": {
+    "3": "Synchronous calls pass the spike straight to the service.",
+    "4": "Hung requests exhaust resources.",
+    "0": "Fails customers needlessly.",
+    "1": "Adds more load."
+   },
+   "reference_source_ids": [
+    "SRC-453"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Return 500 to every request whenever the PDF service starts to slow down",
+     "Put requests on a queue the PDF service works through at its own pace",
+     "Remove all timeouts so that every request eventually gets its own response",
+     "Call the PDF service synchronously and make each customer wait for the PDF"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10241",
+    "shuffle_seed": "IT-10241-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U4",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 4.2",
+   "shuffle_seed_5opt": "IT-10241-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10242",
+   "microtopic_id": "S3.A.4.02",
+   "bullet_id": "S3.A.4",
+   "section_id": "S3",
+   "stem": "Payment settlement takes seconds to hours. A large aggregator with a secure server wants to know when each payment settles, and today it polls millions of times a day. Which change is best?",
+   "options": [
+    "Email a daily spreadsheet of settlements and remove the status endpoint itself",
+    "Ask the aggregator to poll more often, so that results arrive a little sooner",
+    "Return 200 OK at once and state that every payment has already been settled",
+    "Hold each original HTTP request open for up to several hours until it settles",
+    "Send signed webhook calls on settlement, with retries, and keep polling as fallback"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Polling wastes calls when results arrive unpredictably; a webhook notifies the client when the event happens. Polling remains useful where callback endpoints are unavailable (SRC-444).",
+   "distractor_rationales": {
+    "1": "Multiplies load.",
+    "3": "Long-held connections time out and tie up resources.",
+    "0": "Too slow and loses automation.",
+    "2": "False and dangerous."
+   },
+   "reference_source_ids": [
+    "SRC-444"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Send signed webhook calls on settlement, with retries, and keep polling as fallback",
+     "Hold each original HTTP request open for up to several hours until it settles",
+     "Ask the aggregator to poll more often, so that results arrive a little sooner",
+     "Email a daily spreadsheet of settlements and remove the status endpoint itself"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10242",
+    "shuffle_seed": "IT-10242-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U4",
+   "set_position": 8,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 4.2",
+   "shuffle_seed_5opt": "IT-10242-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10243",
+   "microtopic_id": "S3.A.5.04",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "In Python's standard logging levels, which level means something unexpected happened but the software is still working as expected?",
+   "options": [
+    "ERROR",
+    "INFO",
+    "CRITICAL",
+    "WARNING",
+    "DEBUG"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "WARNING (30): something unexpected or a problem soon, software still working; ERROR (40): a function failed; CRITICAL (50): the program may not continue (SRC-441).",
+   "distractor_rationales": {
+    "4": "Detailed diagnostic detail.",
+    "1": "Confirmation that things work.",
+    "0": "A function could not be performed.",
+    "2": "The program may be unable to continue."
+   },
+   "reference_source_ids": [
+    "SRC-441"
+   ],
+   "four_option_variant": {
+    "options": [
+     "INFO",
+     "ERROR",
+     "WARNING",
+     "DEBUG"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10243",
+    "shuffle_seed": "IT-10243-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.4",
+   "shuffle_seed_5opt": "IT-10243-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10244",
+   "microtopic_id": "S3.A.5.06",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "In site reliability terms, which statement correctly relates SLI and SLO?",
+   "options": [
+    "An SLO is the name of the logging library used by a service",
+    "SLI and SLO are two names for the uptime of the database",
+    "An SLI is a legal contract with penalties paid to customers",
+    "An SLI is a target set by management, measured by the SLO",
+    "An SLO is a target for a level of service an SLI measures"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An SLI is a quantitative measure of service level; an SLO is a target value measured by an SLI; an SLA is a contract with consequences (SRC-462).",
+   "distractor_rationales": {
+    "2": "That is an SLA.",
+    "0": "Unrelated.",
+    "3": "Reversed.",
+    "1": "Too narrow and wrong."
+   },
+   "reference_source_ids": [
+    "SRC-462"
+   ],
+   "four_option_variant": {
+    "options": [
+     "An SLI is a target set by management, measured by the SLO",
+     "An SLI is a legal contract with penalties paid to customers",
+     "An SLO is a target for a level of service an SLI measures",
+     "An SLO is the name of the logging library used by a service"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10244",
+    "shuffle_seed": "IT-10244-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.6",
+   "shuffle_seed_5opt": "IT-10244-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10245",
+   "microtopic_id": "S3.A.5.01",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "Why must input be validated on the server even when the web page already checks it in JavaScript?",
+   "options": [
+    "JavaScript validation is always slower than validation done on the server",
+    "Browsers delete form values before they are sent if they fail any checks",
+    "Client-side checks can be bypassed by sending requests straight to the API",
+    "Server-side checks make client-side checks illegal under web standards",
+    "Servers cannot read data that has already been validated by a browser"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "OWASP: validation must happen on the server, because client-side checks can be bypassed; client checks are for usability (SRC-351).",
+   "distractor_rationales": {
+    "0": "Speed is not the reason.",
+    "1": "Untrue.",
+    "4": "Untrue.",
+    "3": "Both may coexist."
+   },
+   "reference_source_ids": [
+    "SRC-351"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Client-side checks can be bypassed by sending requests straight to the API",
+     "Servers cannot read data that has already been validated by a browser",
+     "Browsers delete form values before they are sent if they fail any checks",
+     "JavaScript validation is always slower than validation done on the server"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10245",
+    "shuffle_seed": "IT-10245-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.1",
+   "shuffle_seed_5opt": "IT-10245-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10246",
+   "microtopic_id": "S3.A.5.02",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "Why is jitter added to exponential backoff when many clients retry a failed service?",
+   "options": [
+    "It spreads retries out so clients do not all retry at the same moment",
+    "It makes every retry happen at exactly the same fixed interval as before",
+    "It removes the need for a timeout on each outbound network request",
+    "It guarantees that the failed request will succeed on the next attempt",
+    "It converts non-idempotent operations into idempotent ones safely"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Jitter adds randomness to backoff delays so retries are spread out instead of arriving in synchronised waves (SRC-070).",
+   "distractor_rationales": {
+    "1": "That is the opposite of jitter.",
+    "3": "Nothing guarantees success.",
+    "2": "Timeouts are still needed.",
+    "4": "Idempotency needs keys or design."
+   },
+   "reference_source_ids": [
+    "SRC-070"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It guarantees that the failed request will succeed on the next attempt",
+     "It makes every retry happen at exactly the same fixed interval as before",
+     "It removes the need for a timeout on each outbound network request",
+     "It spreads retries out so clients do not all retry at the same moment"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10246",
+    "shuffle_seed": "IT-10246-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.2",
+   "shuffle_seed_5opt": "IT-10246-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10247",
+   "microtopic_id": "S3.A.5.03",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "Why do payment APIs ask clients to send an idempotency key with a POST that creates a payment?",
+   "options": [
+    "So a retry with the same key returns the first result, not a second payment",
+    "So GET requests for the payment can be cached by the browser for longer",
+    "So the payment is processed faster than a request without any key attached",
+    "So the server can encrypt the payment amount before storing it in a database",
+    "So the client never needs to handle errors returned by the payment server"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "POST is not idempotent (SRC-042). With an idempotency key, the server saves the first result and returns it for retries with the same key, so a lost response does not cause a duplicate payment (SRC-458, one provider example).",
+   "distractor_rationales": {
+    "3": "Keys are not encryption.",
+    "1": "Keys are for POST; GET is already idempotent.",
+    "2": "Not a speed feature.",
+    "4": "Errors still need handling."
+   },
+   "reference_source_ids": [
+    "SRC-042",
+    "SRC-458"
+   ],
+   "four_option_variant": {
+    "options": [
+     "So GET requests for the payment can be cached by the browser for longer",
+     "So the server can encrypt the payment amount before storing it in a database",
+     "So the payment is processed faster than a request without any key attached",
+     "So a retry with the same key returns the first result, not a second payment"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10247",
+    "shuffle_seed": "IT-10247-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.3",
+   "shuffle_seed_5opt": "IT-10247-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10248",
+   "microtopic_id": "S3.A.5.04",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "A request passes through an API gateway and four services. Which practice lets the team find every log line for one customer's request?",
+   "options": [
+    "Use a different log level in each service so that the services stand out",
+    "Write all logs as free text paragraphs, which are easier to read by hand",
+    "Disable logging in three of the services to reduce the number of lines",
+    "Log the customer's full card number in each service so lines can be joined",
+    "Pass a correlation ID from the entry point and write it in every log line"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "An interaction identifier links all events for one user interaction (SRC-443); in microservices, logging must correlate calls for one user operation (SRC-449). Card data must be masked, never logged in full (SRC-443).",
+   "distractor_rationales": {
+    "3": "Sensitive data must be masked or removed.",
+    "0": "Levels show severity, not request identity.",
+    "1": "Structured logs are easier to search.",
+    "2": "Loses the trail."
+   },
+   "reference_source_ids": [
+    "SRC-443",
+    "SRC-449"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Use a different log level in each service so that the services stand out",
+     "Log the customer's full card number in each service so lines can be joined",
+     "Pass a correlation ID from the entry point and write it in every log line",
+     "Write all logs as free text paragraphs, which are easier to read by hand"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10248",
+    "shuffle_seed": "IT-10248-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.4",
+   "shuffle_seed_5opt": "IT-10248-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10249",
+   "microtopic_id": "S3.A.5.05",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "What does the HTTP directive Cache-Control: no-cache mean?",
+   "options": [
+    "The response may be reused for a week without checking the server",
+    "No cache may store the response anywhere, under any circumstances",
+    "The response must be compressed before it is placed in any cache",
+    "A cache may store the response but must revalidate it before reuse",
+    "Only CDNs may cache the response, while browsers must never store it"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "no-cache does not prevent storing; it prevents reuse without revalidation. no-store forbids storing (SRC-423).",
+   "distractor_rationales": {
+    "1": "That is no-store.",
+    "0": "That is max-age=604800.",
+    "4": "Not what no-cache says.",
+    "2": "Unrelated to compression."
+   },
+   "reference_source_ids": [
+    "SRC-423"
+   ],
+   "four_option_variant": {
+    "options": [
+     "No cache may store the response anywhere, under any circumstances",
+     "The response may be reused for a week without checking the server",
+     "A cache may store the response but must revalidate it before reuse",
+     "Only CDNs may cache the response, while browsers must never store it"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10249",
+    "shuffle_seed": "IT-10249-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.5",
+   "shuffle_seed_5opt": "IT-10249-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10250",
+   "microtopic_id": "S3.A.5.06",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "A readiness endpoint checks the database and a required service. What should it return when the database check fails?",
+   "options": [
+    "302 Found, redirecting the caller to another health page",
+    "503 Service Unavailable, so traffic is not sent to this instance",
+    "201 Created, because a new health record has been written",
+    "404 Not Found, because the database could not be located",
+    "200 OK, because the process itself is still able to respond"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A deep readiness check returns 200 when the application can serve requests and 503 when a required check fails; a shallow liveness check does not contact dependencies (SRC-452).",
+   "distractor_rationales": {
+    "4": "That is the liveness answer, not readiness.",
+    "2": "Nothing was created.",
+    "3": "Not the documented signal.",
+    "0": "Not the documented signal."
+   },
+   "reference_source_ids": [
+    "SRC-452"
+   ],
+   "four_option_variant": {
+    "options": [
+     "201 Created, because a new health record has been written",
+     "200 OK, because the process itself is still able to respond",
+     "404 Not Found, because the database could not be located",
+     "503 Service Unavailable, so traffic is not sent to this instance"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10250",
+    "shuffle_seed": "IT-10250-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.6",
+   "shuffle_seed_5opt": "IT-10250-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10251",
+   "microtopic_id": "S3.A.5.02",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "A circuit breaker is in the Open state. What happens to new calls, and what happens when its time-out expires?",
+   "options": [
+    "Calls fail at once; after the time-out it lets a few trial calls through",
+    "Calls pass normally; after the time-out it starts counting new failures",
+    "Calls queue until the service recovers; after the time-out they all run",
+    "Calls are retried endlessly; after the time-out it shuts the service down",
+    "Calls are sent to a random service; after the time-out it alerts users"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Open: requests fail immediately. When the timer expires the breaker goes Half-Open and allows a limited number of trial requests; success closes it, failure reopens it (SRC-445).",
+   "distractor_rationales": {
+    "3": "The breaker stops retries.",
+    "2": "It fails fast rather than queuing.",
+    "1": "That is the Closed state.",
+    "4": "Not how the pattern works."
+   },
+   "reference_source_ids": [
+    "SRC-445"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Calls pass normally; after the time-out it starts counting new failures",
+     "Calls fail at once; after the time-out it lets a few trial calls through",
+     "Calls are retried endlessly; after the time-out it shuts the service down",
+     "Calls queue until the service recovers; after the time-out they all run"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10251",
+    "shuffle_seed": "IT-10251-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.2",
+   "shuffle_seed_5opt": "IT-10251-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10252",
+   "microtopic_id": "S3.A.5.05",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "With the cache-aside pattern, what should the application do when a branch's details are updated?",
+   "options": [
+    "Update only the cache, and let the data store catch up some time later",
+    "Leave the cache unchanged, since the entry will expire on its own anyway",
+    "Write the change to the data store, then invalidate that cache entry",
+    "Invalidate the cache entry first, then write the change to the data store",
+    "Clear the entire cache for every key whenever any record is updated"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Cache-aside: update the data store before removing the cached item; removing it first opens a window in which a reader reloads the old value (SRC-446).",
+   "distractor_rationales": {
+    "3": "Risks stale data being cached again.",
+    "0": "The data store is the source of truth.",
+    "1": "Serves stale data until expiry.",
+    "4": "Wasteful and causes a load spike."
+   },
+   "reference_source_ids": [
+    "SRC-446"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Write the change to the data store, then invalidate that cache entry",
+     "Leave the cache unchanged, since the entry will expire on its own anyway",
+     "Invalidate the cache entry first, then write the change to the data store",
+     "Update only the cache, and let the data store catch up some time later"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10252",
+    "shuffle_seed": "IT-10252-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.5",
+   "shuffle_seed_5opt": "IT-10252-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10253",
+   "microtopic_id": "S3.A.5.01",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "An IFSC code field is checked by rejecting a list of \"dangerous\" characters. New attack strings keep getting through. Which approach is more robust?",
+   "options": [
+    "Strip all vowels from the input before it is used anywhere",
+    "Allow-list: accept only input matching the defined IFSC pattern",
+    "Validate only in the browser so attackers see the rules early",
+    "Extend the deny-list every time a new attack string is reported",
+    "Log the bad input and process it anyway to avoid user complaints"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "OWASP recommends allow-listing: define exactly what is valid (for IFSC, a fixed pattern) and reject everything else; deny-lists miss new variants (SRC-351).",
+   "distractor_rationales": {
+    "3": "Always one step behind attackers.",
+    "0": "Meaningless and breaks valid codes.",
+    "2": "Client checks can be bypassed.",
+    "4": "Processing bad input is the risk."
+   },
+   "reference_source_ids": [
+    "SRC-351"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Extend the deny-list every time a new attack string is reported",
+     "Validate only in the browser so attackers see the rules early",
+     "Allow-list: accept only input matching the defined IFSC pattern",
+     "Strip all vowels from the input before it is used anywhere"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10253",
+    "shuffle_seed": "IT-10253-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 11,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.1",
+   "shuffle_seed_5opt": "IT-10253-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10254",
+   "microtopic_id": "S3.A.5.02",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "The credit-bureau API is down for 10 minutes. Each loan request waits 30 seconds and retries three times, threads run out, and the whole loan portal fails. Which combination fixes this best?",
+   "options": [
+    "Remove the bureau check entirely and approve every loan application at once",
+    "Retry immediately in a tight loop, without any delay between the attempts",
+    "Short timeouts, a circuit breaker and a \"check pending\" fallback for loans",
+    "Longer timeouts and ten retries, so that each call eventually gets through",
+    "Restart the loan portal every minute until the bureau service recovers"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Retries suit transient faults, not long outages (SRC-447); a circuit breaker fails fast while the dependency is down (SRC-445); graceful degradation keeps the portal working with reduced function.",
+   "distractor_rationales": {
+    "3": "Makes thread exhaustion worse.",
+    "0": "Removes a required control.",
+    "4": "Does not address the cause.",
+    "1": "Hammers a failing service."
+   },
+   "reference_source_ids": [
+    "SRC-447",
+    "SRC-445"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Remove the bureau check entirely and approve every loan application at once",
+     "Short timeouts, a circuit breaker and a \"check pending\" fallback for loans",
+     "Restart the loan portal every minute until the bureau service recovers",
+     "Longer timeouts and ten retries, so that each call eventually gets through"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10254",
+    "shuffle_seed": "IT-10254-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 12,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.2",
+   "shuffle_seed_5opt": "IT-10254-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10255",
+   "microtopic_id": "S3.A.5.03",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "A mobile app generates a new idempotency key on every retry of the same transfer. Customers report occasional double debits after network timeouts. What is the fix?",
+   "options": [
+    "Retry faster, so that the first request has no time to complete at all",
+    "Switch the transfer endpoint from POST to GET so it becomes idempotent",
+    "Remove idempotency keys and rely on the network not to drop any responses",
+    "Generate one key per user action and reuse it on every retry of that action",
+    "Use the customer's mobile number as the idempotency key for all transfers"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The server recognises retries only if the same key is sent; a new key per retry looks like a new transfer. One key per intended operation, reused on retries, prevents duplicates; keys should not contain personal data (SRC-458).",
+   "distractor_rationales": {
+    "2": "Timeouts happen; that is the problem.",
+    "4": "Would block every later transfer and exposes personal data.",
+    "1": "GET must not change state.",
+    "0": "Makes duplicates more likely."
+   },
+   "reference_source_ids": [
+    "SRC-458"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Use the customer's mobile number as the idempotency key for all transfers",
+     "Remove idempotency keys and rely on the network not to drop any responses",
+     "Switch the transfer endpoint from POST to GET so it becomes idempotent",
+     "Generate one key per user action and reuse it on every retry of that action"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10255",
+    "shuffle_seed": "IT-10255-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 13,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.3",
+   "shuffle_seed_5opt": "IT-10255-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10256",
+   "microtopic_id": "S3.A.5.05",
+   "bullet_id": "S3.A.5",
+   "section_id": "S3",
+   "stem": "A chatbot uses a semantic cache. \"FD rate for 1 year?\" is cached, and \"FD rate for 1 year for senior citizens?\" now returns the general rate. What is the best response?",
+   "options": [
+    "Tighten the similarity threshold and include key parameters in the cache key",
+    "Remove the TTL so that cached answers are kept for as long as possible",
+    "Turn off the language model and answer every question from the cache only",
+    "Lower the threshold further so that more questions hit the existing cache",
+    "Cache answers containing customers' personal details to raise the hit rate"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Semantic caches can return false positives for similar but different questions (SRC-461). Stricter thresholds, parameter-aware keys and short TTLs for rates reduce wrong hits.",
+   "distractor_rationales": {
+    "3": "Causes more false hits.",
+    "1": "Rates change; stale answers last longer.",
+    "4": "Leaks personal data.",
+    "2": "Cannot answer new questions."
+   },
+   "reference_source_ids": [
+    "SRC-461"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Tighten the similarity threshold and include key parameters in the cache key",
+     "Cache answers containing customers' personal details to raise the hit rate",
+     "Remove the TTL so that cached answers are kept for as long as possible",
+     "Lower the threshold further so that more questions hit the existing cache"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10256",
+    "shuffle_seed": "IT-10256-4opt"
+   },
+   "stage": "PRACTICE-M13",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M13 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M13-U5",
+   "set_position": 14,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m13_learning_notes.md Lesson 5.5",
+   "shuffle_seed_5opt": "IT-10256-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 61,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

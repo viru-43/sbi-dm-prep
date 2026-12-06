@@ -1,0 +1,943 @@
+{
+ "dataset": "SBI DM study course - Module M08 practice questions (learner-facing)",
+ "version": "module-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m08_answer_key.md (separate file). Author records with keys: authoring/m08_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision_rules.json).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M08-U1",
+   "title": "Unit 1: Neural networks, deep learning, transformers, tokenisation and embeddings",
+   "official_bullet_id": "S1.C.4",
+   "module_id": "M08",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8",
+    "Lesson 1.9",
+    "Lesson 1.10"
+   ],
+   "item_count": 31,
+   "suggested_time_minutes": 39,
+   "items": [
+    {
+     "item_id": "IT-12200",
+     "position": 1,
+     "microtopic_id": "S1.C.4.01",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does a single artificial neuron compute before its activation function is applied?",
+     "options": [
+      "A probability over all classes that sums to 1",
+      "The average of its inputs without weights",
+      "The product of all its inputs and the bias",
+      "The largest of its inputs, ignoring the rest",
+      "A weighted sum of its inputs plus a bias"
+     ],
+     "options_4": [
+      "The product of all its inputs and the bias",
+      "The average of its inputs without weights",
+      "A weighted sum of its inputs plus a bias",
+      "The largest of its inputs, ignoring the rest"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12201",
+     "position": 2,
+     "microtopic_id": "S1.C.4.02",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which activation function outputs values between −1 and 1 and is symmetric about the origin?",
+     "options": [
+      "tanh",
+      "ReLU",
+      "Sigmoid",
+      "Softmax",
+      "Step function"
+     ],
+     "options_4": [
+      "tanh",
+      "Softmax",
+      "Sigmoid",
+      "ReLU"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12202",
+     "position": 3,
+     "microtopic_id": "S1.C.4.03",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In neural-network training, what does backpropagation compute?",
+     "options": [
+      "The gradient of the loss for every weight",
+      "The number of hidden layers to use",
+      "The best learning rate for the optimiser",
+      "The test-set accuracy after each epoch",
+      "The final class label for each example"
+     ],
+     "options_4": [
+      "The gradient of the loss for every weight",
+      "The final class label for each example",
+      "The number of hidden layers to use",
+      "The best learning rate for the optimiser"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12203",
+     "position": 4,
+     "microtopic_id": "S1.C.4.04",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A dense layer has n inputs and m neurons, each with a bias. How many trainable parameters does it have?",
+     "options": [
+      "n × m + n",
+      "n + m",
+      "n × m",
+      "n × m + m",
+      "(n + m) × 2"
+     ],
+     "options_4": [
+      "n × m + m",
+      "n + m",
+      "n × m + n",
+      "n × m"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12204",
+     "position": 5,
+     "microtopic_id": "S1.C.4.05",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In a CNN, what does a max-pooling layer do?",
+     "options": [
+      "It keeps the largest value in each window",
+      "It converts the image into word tokens",
+      "It applies softmax to each feature map",
+      "It learns a new filter for every pixel",
+      "It adds padding to enlarge the image"
+     ],
+     "options_4": [
+      "It adds padding to enlarge the image",
+      "It converts the image into word tokens",
+      "It keeps the largest value in each window",
+      "It learns a new filter for every pixel"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12205",
+     "position": 6,
+     "microtopic_id": "S1.C.4.06",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In self-attention, where do the queries, keys and values come from?",
+     "options": [
+      "Queries from a separate convolution layer",
+      "Values from the previous training epoch",
+      "All three from the same input sequence",
+      "Keys from a fixed dictionary of known words",
+      "Queries from labels, keys and values from data"
+     ],
+     "options_4": [
+      "Keys from a fixed dictionary of known words",
+      "Queries from labels, keys and values from data",
+      "Values from the previous training epoch",
+      "All three from the same input sequence"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12206",
+     "position": 7,
+     "microtopic_id": "S1.C.4.09",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "GloVe learns word vectors mainly from which kind of information?",
+     "options": [
+      "The pixel values of scanned documents",
+      "Human labels assigned to every word",
+      "Global word-word co-occurrence counts",
+      "Attention masks from a decoder model",
+      "Customer transaction amounts over time"
+     ],
+     "options_4": [
+      "Global word-word co-occurrence counts",
+      "Human labels assigned to every word",
+      "Attention masks from a decoder model",
+      "The pixel values of scanned documents"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12207",
+     "position": 8,
+     "microtopic_id": "S1.C.4.01",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the main limitation of a single perceptron (one neuron with a step activation)?",
+     "options": [
+      "It outputs probabilities that must sum to 1",
+      "It can only separate classes with a straight boundary",
+      "It needs at least two hidden layers to produce output",
+      "It cannot have a bias term, only weights",
+      "It can only be used for regression, not classification"
+     ],
+     "options_4": [
+      "It needs at least two hidden layers to produce output",
+      "It can only separate classes with a straight boundary",
+      "It can only be used for regression, not classification",
+      "It cannot have a bias term, only weights"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12208",
+     "position": 9,
+     "microtopic_id": "S1.C.4.02",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why must hidden layers use a non-linear activation function?",
+     "options": [
+      "It turns the network into an unsupervised learner",
+      "It removes the need for biases in every hidden neuron",
+      "It makes the network train with fewer epochs in all cases",
+      "It guarantees that every output lies between 0 and 1",
+      "Without it, stacked layers collapse into one linear model"
+     ],
+     "options_4": [
+      "It guarantees that every output lies between 0 and 1",
+      "It removes the need for biases in every hidden neuron",
+      "It makes the network train with fewer epochs in all cases",
+      "Without it, stacked layers collapse into one linear model"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12209",
+     "position": 10,
+     "microtopic_id": "S1.C.4.03",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement best describes the Adam optimiser?",
+     "options": [
+      "It removes the need for any learning rate at all",
+      "It adapts step sizes using gradient moment estimates",
+      "It replaces backpropagation for computing gradients",
+      "It computes exact second derivatives for every weight",
+      "It updates weights only once, after the final epoch"
+     ],
+     "options_4": [
+      "It removes the need for any learning rate at all",
+      "It adapts step sizes using gradient moment estimates",
+      "It computes exact second derivatives for every weight",
+      "It updates weights only once, after the final epoch"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12210",
+     "position": 11,
+     "microtopic_id": "S1.C.4.05",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why does a convolution layer need far fewer weights than a fully connected layer on the same image?",
+     "options": [
+      "It works on word tokens instead of pixel values",
+      "It has no weights at all, only fixed pooling rules",
+      "It uses one weight for the whole image in total",
+      "It skips every other pixel, so half the weights go",
+      "Each filter's weights are shared across all positions"
+     ],
+     "options_4": [
+      "It has no weights at all, only fixed pooling rules",
+      "It skips every other pixel, so half the weights go",
+      "Each filter's weights are shared across all positions",
+      "It works on word tokens instead of pixel values"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12211",
+     "position": 12,
+     "microtopic_id": "S1.C.4.05",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A team models customers' transaction sequences with an LSTM rather than a plain RNN. What is the main advantage?",
+     "options": [
+      "It processes all time steps fully in parallel",
+      "It removes the hidden state, so it is faster",
+      "It works only on images, giving extra accuracy",
+      "Gates let it keep information over longer spans",
+      "It needs no training data, only the sequence order"
+     ],
+     "options_4": [
+      "It processes all time steps fully in parallel",
+      "Gates let it keep information over longer spans",
+      "It removes the hidden state, so it is faster",
+      "It needs no training data, only the sequence order"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12212",
+     "position": 13,
+     "microtopic_id": "S1.C.4.06",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why does the Transformer add positional encodings to its input?",
+     "options": [
+      "They reduce the vocabulary to fewer distinct tokens",
+      "They mask future tokens during text generation",
+      "Without recurrence, attention has no sense of order",
+      "They replace the need for any embedding layer",
+      "They split the input into separate attention heads"
+     ],
+     "options_4": [
+      "They replace the need for any embedding layer",
+      "They reduce the vocabulary to fewer distinct tokens",
+      "Without recurrence, attention has no sense of order",
+      "They mask future tokens during text generation"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12213",
+     "position": 14,
+     "microtopic_id": "S1.C.4.07",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which pairing of architecture and example model family is correct?",
+     "options": [
+      "Encoder-only: BERT; decoder-only: GPT-style; encoder-decoder: T5",
+      "Encoder-only: BERT; decoder-only: T5; encoder-decoder: GPT-style",
+      "Encoder-only: T5; decoder-only: GPT-style; encoder-decoder: BERT",
+      "All three families are encoder-only text classifiers",
+      "Encoder-only: GPT-style; decoder-only: BERT; encoder-decoder: T5"
+     ],
+     "options_4": [
+      "Encoder-only: GPT-style; decoder-only: BERT; encoder-decoder: T5",
+      "Encoder-only: T5; decoder-only: GPT-style; encoder-decoder: BERT",
+      "Encoder-only: BERT; decoder-only: T5; encoder-decoder: GPT-style",
+      "Encoder-only: BERT; decoder-only: GPT-style; encoder-decoder: T5"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12214",
+     "position": 15,
+     "microtopic_id": "S1.C.4.08",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the main advantage of subword tokenisation over word-level tokenisation?",
+     "options": [
+      "Rare words split into known pieces, so few are unknown",
+      "Sequences become as long as character-level ones",
+      "It removes the need for embeddings entirely",
+      "Every word always becomes exactly one token",
+      "The vocabulary must include every word in the language"
+     ],
+     "options_4": [
+      "Rare words split into known pieces, so few are unknown",
+      "Sequences become as long as character-level ones",
+      "Every word always becomes exactly one token",
+      "The vocabulary must include every word in the language"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12215",
+     "position": 16,
+     "microtopic_id": "S1.C.4.09",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "In \"the river bank flooded\" and \"the bank approved my loan\", how does a contextual embedding treat the word \"bank\", compared with a Word2Vec embedding?",
+     "options": [
+      "Neither produces a vector for a word like \"bank\"",
+      "Contextual gives two vectors; Word2Vec gives one",
+      "Word2Vec gives two vectors; contextual gives one",
+      "Contextual drops the word; Word2Vec keeps it",
+      "Both give the same single vector in each sentence"
+     ],
+     "options_4": [
+      "Both give the same single vector in each sentence",
+      "Word2Vec gives two vectors; contextual gives one",
+      "Contextual drops the word; Word2Vec keeps it",
+      "Contextual gives two vectors; Word2Vec gives one"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12216",
+     "position": 17,
+     "microtopic_id": "S1.C.4.10",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "When a pre-trained network is fine-tuned for a new classification task, what usually happens to its output layer?",
+     "options": [
+      "It is deleted, and the model outputs embeddings only",
+      "It is kept exactly and frozen, with no changes",
+      "It is copied many times, once per training example",
+      "It is replaced by a new, randomly initialised layer",
+      "It is trained first, before the model is pre-trained"
+     ],
+     "options_4": [
+      "It is replaced by a new, randomly initialised layer",
+      "It is kept exactly and frozen, with no changes",
+      "It is copied many times, once per training example",
+      "It is deleted, and the model outputs embeddings only"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12217",
+     "position": 18,
+     "microtopic_id": "S1.C.4.01",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A neuron has inputs 2 and 3, weights 1 and −1, and bias 0.5. It uses a step activation that outputs 1 if the weighted sum plus bias is at least 0, else 0. What is its output?",
+     "options": [
+      "−0.5",
+      "0",
+      "5.5",
+      "0.5",
+      "1"
+     ],
+     "options_4": [
+      "−0.5",
+      "0.5",
+      "1",
+      "0"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12218",
+     "position": 19,
+     "microtopic_id": "S1.C.4.03",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A fraud model trains on 24,000 transactions with a mini-batch size of 200. How many weight updates happen in one epoch?",
+     "options": [
+      "24,000",
+      "1",
+      "4,800,000",
+      "120",
+      "200"
+     ],
+     "options_4": [
+      "24,000",
+      "120",
+      "1",
+      "200"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12219",
+     "position": 20,
+     "microtopic_id": "S1.C.4.02",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A model must assign each loan document to exactly one of 6 types. Which output-layer activation fits best?",
+     "options": [
+      "tanh on a single output",
+      "ReLU on each of 6 outputs",
+      "Softmax over 6 outputs",
+      "A step function per output",
+      "Leaky ReLU on one output"
+     ],
+     "options_4": [
+      "Leaky ReLU on one output",
+      "Softmax over 6 outputs",
+      "ReLU on each of 6 outputs",
+      "tanh on a single output"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12220",
+     "position": 21,
+     "microtopic_id": "S1.C.4.02",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A sigmoid neuron outputs σ = 0.8. Using σ′ = σ(1 − σ), what is its local derivative, and what does this suggest when many such layers are stacked?",
+     "options": [
+      "0.64; gradients stay roughly constant",
+      "0.2; the gradient is always exactly 1 − σ",
+      "0.16; gradients grow layer after layer",
+      "0.8; the derivative equals the output",
+      "0.16; gradients shrink layer after layer"
+     ],
+     "options_4": [
+      "0.16; gradients grow layer after layer",
+      "0.16; gradients shrink layer after layer",
+      "0.8; the derivative equals the output",
+      "0.64; gradients stay roughly constant"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12221",
+     "position": 22,
+     "microtopic_id": "S1.C.4.04",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A fully connected network has 6 inputs, one hidden layer of 5 neurons and 2 output neurons, with a bias on every neuron. How many trainable parameters does it have?",
+     "options": [
+      "42",
+      "37",
+      "60",
+      "40",
+      "47"
+     ],
+     "options_4": [
+      "47",
+      "40",
+      "42",
+      "60"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12222",
+     "position": 23,
+     "microtopic_id": "S1.C.4.04",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A credit model's network is 20 inputs → 10 hidden → 1 output, with biases. The team widens the hidden layer to 20 neurons. By how many parameters does the model grow?",
+     "options": [
+      "220",
+      "210",
+      "10",
+      "231",
+      "200"
+     ],
+     "options_4": [
+      "210",
+      "200",
+      "231",
+      "220"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12223",
+     "position": 24,
+     "microtopic_id": "S1.C.4.06",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A decoder is generating the 7th token of a reply. Under masked self-attention, which positions may that token attend to?",
+     "options": [
+      "Positions 7 onwards only",
+      "None; it uses no attention",
+      "Positions 1 to 7 only",
+      "Position 6 only",
+      "Every position in the reply"
+     ],
+     "options_4": [
+      "Every position in the reply",
+      "Positions 1 to 7 only",
+      "Positions 7 onwards only",
+      "Position 6 only"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12224",
+     "position": 25,
+     "microtopic_id": "S1.C.4.08",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A BPE tokeniser starts from single characters. In its training text, the adjacent pair (e, r) occurs 40 times, (l, o) 25 times and (o, w) 30 times. What does the next training step do?",
+     "options": [
+      "Merge all three pairs at the same time",
+      "Merge (e, r) into one new symbol \"er\"",
+      "Remove the least frequent pair from the text",
+      "Split every word back into single bytes",
+      "Merge (l, o), the first pair in the text"
+     ],
+     "options_4": [
+      "Merge all three pairs at the same time",
+      "Split every word back into single bytes",
+      "Merge (e, r) into one new symbol \"er\"",
+      "Merge (l, o), the first pair in the text"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12225",
+     "position": 26,
+     "microtopic_id": "S1.C.4.09",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Two sentence embeddings are a = (1, 2, 2) and b = (2, 1, 2). What is their cosine similarity?",
+     "options": [
+      "8/3",
+      "2/3",
+      "0",
+      "8/9",
+      "1"
+     ],
+     "options_4": [
+      "8/9",
+      "2/3",
+      "1",
+      "8/3"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12226",
+     "position": 27,
+     "microtopic_id": "S1.C.4.10",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "During fine-tuning, why is a small learning rate usually used for the pre-trained layers?",
+     "options": [
+      "Their weights are already good and should change gently",
+      "Small rates make the new output layer train from scratch",
+      "It turns fine-tuning into pre-training on the new data",
+      "Large rates are not allowed by any deep-learning library",
+      "A small rate prevents the model from seeing new data"
+     ],
+     "options_4": [
+      "A small rate prevents the model from seeing new data",
+      "Large rates are not allowed by any deep-learning library",
+      "Small rates make the new output layer train from scratch",
+      "Their weights are already good and should change gently"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12227",
+     "position": 28,
+     "microtopic_id": "S1.C.4.07",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank wants to label each incoming customer email with one of 8 departments. It has 15,000 labelled emails and wants fast, cheap inference. Which architecture is the most natural fit?",
+     "options": [
+      "A plain perceptron on the raw email text",
+      "An encoder-decoder model translating each email",
+      "A fine-tuned encoder-only classification model",
+      "A decoder-only model generating a free-text answer",
+      "A CNN trained on photographs of the emails"
+     ],
+     "options_4": [
+      "An encoder-decoder model translating each email",
+      "A decoder-only model generating a free-text answer",
+      "A fine-tuned encoder-only classification model",
+      "A CNN trained on photographs of the emails"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12228",
+     "position": 29,
+     "microtopic_id": "S1.C.4.07",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A team must convert long Hindi circulars into short English summaries. A colleague insists only a BERT-style encoder can do this. Which assessment is best?",
+     "options": [
+      "Correct: encoders are the only models that generate text",
+      "Correct: BERT translates and summarises without any decoder",
+      "Use an LSTM only, since Transformers cannot handle Hindi",
+      "Use a CNN, since summaries are spatial patterns in text",
+      "Text-in, text-out suits an encoder-decoder or decoder model"
+     ],
+     "options_4": [
+      "Correct: encoders are the only models that generate text",
+      "Text-in, text-out suits an encoder-decoder or decoder model",
+      "Correct: BERT translates and summarises without any decoder",
+      "Use a CNN, since summaries are spatial patterns in text"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12229",
+     "position": 30,
+     "microtopic_id": "S1.C.4.08",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank estimates LLM costs for a chatbot that answers in English and Hindi, assuming one token per word in both languages. Which critique is most accurate?",
+     "options": [
+      "Token counts depend only on the number of sentences",
+      "Tokens per word vary by model and language; measure them",
+      "Correct: every tokeniser maps one word to exactly one token",
+      "Costs are charged per character, so tokens are irrelevant",
+      "Hindi will always use fewer tokens than English, so halve it"
+     ],
+     "options_4": [
+      "Costs are charged per character, so tokens are irrelevant",
+      "Hindi will always use fewer tokens than English, so halve it",
+      "Tokens per word vary by model and language; measure them",
+      "Correct: every tokeniser maps one word to exactly one token"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-12230",
+     "position": 31,
+     "microtopic_id": "S1.C.4.10",
+     "bullet_id": "S1.C.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank has 2,500 labelled images of altered and genuine cheques. Training a CNN from scratch overfits badly. What is the most sensible next step?",
+     "options": [
+      "Train from scratch for many more epochs at a high rate",
+      "Pre-train a new model from zero on the 2,500 images",
+      "Switch to a decoder-only language model for the images",
+      "Fine-tune a pre-trained CNN with a new 2-class head",
+      "Remove the labels and cluster the images instead"
+     ],
+     "options_4": [
+      "Switch to a decoder-only language model for the images",
+      "Train from scratch for many more epochs at a high rate",
+      "Fine-tune a pre-trained CNN with a new 2-class head",
+      "Pre-train a new model from zero on the 2,500 images"
+     ],
+     "lesson_ref": "m08_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 31,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

@@ -1,0 +1,1153 @@
+{
+ "dataset": "M03 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m03-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic-handoff/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-11087",
+   "microtopic_id": "S1.A.4.02",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "In Git, what does git add do to a modified file?",
+   "options": [
+    "Stages its current content for the next commit",
+    "Uploads it to the remote repository named origin",
+    "Removes it from the working tree after saving it",
+    "Creates a new branch that contains only that file",
+    "Records it permanently in the repository history"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "git add stages content: it adds precisely that version of the file to the next commit (SRC-247). The commit itself, not add, stores the snapshot in the Git directory (SRC-246).",
+   "distractor_rationales": {
+    "4": "Recording in history is what git commit does (SRC-246).",
+    "1": "Uploading to a remote is git push (SRC-248).",
+    "3": "Branches are created with git branch or git switch -c.",
+    "2": "The file stays in the working tree."
+   },
+   "reference_source_ids": [
+    "SRC-246",
+    "SRC-247"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Creates a new branch that contains only that file",
+     "Uploads it to the remote repository named origin",
+     "Stages its current content for the next commit",
+     "Records it permanently in the repository history"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11087",
+    "shuffle_seed": "IT-11087-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-11087-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11088",
+   "microtopic_id": "S1.A.4.05",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "How does git fetch differ from git pull?",
+   "options": [
+    "fetch works on tags only; pull works on branches only",
+    "fetch deletes remote branches; pull creates new branches",
+    "fetch uploads local commits; pull downloads remote commits",
+    "fetch only downloads; pull also merges into the current branch",
+    "fetch merges into the current branch; pull only downloads"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "git fetch downloads data you do not yet have but does not merge it or modify your work; git pull fetches and then merges the tracked remote branch into the current branch (SRC-248).",
+   "distractor_rationales": {
+    "4": "This reverses the two commands.",
+    "2": "Uploading is git push (SRC-248).",
+    "0": "Both commands work with branches; tags are not their distinguishing feature.",
+    "1": "Neither command deletes or creates branches in this way."
+   },
+   "reference_source_ids": [
+    "SRC-248"
+   ],
+   "four_option_variant": {
+    "options": [
+     "fetch uploads local commits; pull downloads remote commits",
+     "fetch works on tags only; pull works on branches only",
+     "fetch merges into the current branch; pull only downloads",
+     "fetch only downloads; pull also merges into the current branch"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11088",
+    "shuffle_seed": "IT-11088-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-11088-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11089",
+   "microtopic_id": "S1.A.4.07",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "A developer accidentally commits and pushes a file containing a production database password. According to GitHub's guidance, what is the first step?",
+   "options": [
+    "Delete the file in a new commit",
+    "Revoke or rotate the password",
+    "Add the file to .gitignore",
+    "Make the repository private",
+    "Rename the file and push again"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "If a secret such as a password is committed, the first step is to revoke and/or rotate it (SRC-261). Removing it from history needs a coordinated rewrite; a new commit that deletes the file leaves it in earlier commits, and .gitignore does not affect tracked files (SRC-257).",
+   "distractor_rationales": {
+    "0": "Earlier commits, and every clone, still contain the password.",
+    "2": ".gitignore does not affect files that are already tracked (SRC-257).",
+    "3": "People who already cloned or viewed it still have the secret.",
+    "4": "Renaming leaves the password in history and in the renamed file."
+   },
+   "reference_source_ids": [
+    "SRC-257",
+    "SRC-261"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Add the file to .gitignore",
+     "Revoke or rotate the password",
+     "Delete the file in a new commit",
+     "Make the repository private"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11089",
+    "shuffle_seed": "IT-11089-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.7",
+   "shuffle_seed_5opt": "IT-11089-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11090",
+   "microtopic_id": "S1.A.4.08",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "On GitHub, which pull request review outcome signals that the author must address feedback before the change is merged?",
+   "options": [
+    "Fork",
+    "Draft",
+    "Request changes",
+    "Comment",
+    "Approve"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "GitHub reviews have three outcomes: Comment (general feedback without approving or requesting changes), Approve (ready to merge) and Request changes (feedback the author should address before merging) (SRC-259).",
+   "distractor_rationales": {
+    "3": "Comment leaves feedback without approving or requesting changes.",
+    "4": "Approve signals the changes are ready to merge.",
+    "1": "Draft is a pull request state chosen by the author, not a review outcome (SRC-258).",
+    "0": "A fork is a copy of a repository, not a review outcome."
+   },
+   "reference_source_ids": [
+    "SRC-258",
+    "SRC-259"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Request changes",
+     "Approve",
+     "Comment",
+     "Draft"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11090",
+    "shuffle_seed": "IT-11090-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.8",
+   "shuffle_seed_5opt": "IT-11090-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11091",
+   "microtopic_id": "S1.A.4.09",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "In the GitFlow branching model, where does a hotfix branch start, and where is it merged when finished?",
+   "options": [
+    "From master; merged into master and develop",
+    "From master; merged into a release branch only",
+    "From develop; merged into master only",
+    "From a feature branch; merged into develop",
+    "From develop; merged into develop only"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In GitFlow, hotfix branches branch off master and merge back into both master and develop, so the fix reaches production and future work (SRC-263).",
+   "distractor_rationales": {
+    "4": "Starting from develop and merging into develop describes a feature branch.",
+    "2": "Hotfixes start from master, the production line, not from develop.",
+    "3": "Hotfixes do not start from feature branches.",
+    "1": "The fix must also reach develop so it is not lost in the next release."
+   },
+   "reference_source_ids": [
+    "SRC-263"
+   ],
+   "four_option_variant": {
+    "options": [
+     "From develop; merged into develop only",
+     "From master; merged into master and develop",
+     "From develop; merged into master only",
+     "From a feature branch; merged into develop"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11091",
+    "shuffle_seed": "IT-11091-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.9",
+   "shuffle_seed_5opt": "IT-11091-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11092",
+   "microtopic_id": "S1.A.4.01",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "Which statement correctly distinguishes a distributed version control system such as Git from a centralised one such as Subversion?",
+   "options": [
+    "Only a distributed system can store more than one version of a file",
+    "A centralised system lets developers commit while the server is offline",
+    "A distributed system has no server, so teams cannot share any changes",
+    "Each clone holds the full project history, not just a working copy",
+    "A distributed system records only the latest version of each file"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In a DVCS, clients fully mirror the repository including its full history, so every clone is a full backup; a centralised system keeps the history on a single server (SRC-245).",
+   "distractor_rationales": {
+    "0": "Both kinds of system store many versions; that is what version control is for (SRC-245).",
+    "2": "DVCS teams usually still share changes through a server; any clone can even restore it.",
+    "1": "The reverse: with a centralised system, nobody can save versioned changes while the server is down (SRC-245).",
+    "4": "A DVCS keeps the full history, not just the latest version."
+   },
+   "reference_source_ids": [
+    "SRC-245"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Each clone holds the full project history, not just a working copy",
+     "A centralised system lets developers commit while the server is offline",
+     "Only a distributed system can store more than one version of a file",
+     "A distributed system has no server, so teams cannot share any changes"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11092",
+    "shuffle_seed": "IT-11092-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-11092-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11093",
+   "microtopic_id": "S1.A.4.03",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "The main branch has had no new commits since the feature branch was created from it. What happens when feature is merged into main?",
+   "options": [
+    "Git rebases main onto feature and rewrites all the commits on main",
+    "Git deletes the feature branch automatically once the merge is done",
+    "Git fast-forwards main to the feature tip; no merge commit is made",
+    "Git refuses the merge because the two branches have not diverged",
+    "Git creates a merge commit with two parents using a three-way merge"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "When the commit being merged can be reached by following the current branch's history, there is no divergent work, so Git just moves the pointer forward: a fast-forward (SRC-251).",
+   "distractor_rationales": {
+    "4": "A three-way merge with a merge commit happens only when both branches have new commits (SRC-251).",
+    "3": "Git merges happily; no divergence simply means a fast-forward.",
+    "0": "merge does not rebase or rewrite commits.",
+    "1": "Branches are deleted only when you run git branch -d."
+   },
+   "reference_source_ids": [
+    "SRC-251"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Git fast-forwards main to the feature tip; no merge commit is made",
+     "Git refuses the merge because the two branches have not diverged",
+     "Git rebases main onto feature and rewrites all the commits on main",
+     "Git creates a merge commit with two parents using a three-way merge"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11093",
+    "shuffle_seed": "IT-11093-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-11093-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11094",
+   "microtopic_id": "S1.A.4.04",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "What does git cherry-pick <commit> do?",
+   "options": [
+    "Moves that commit off its original branch and deletes it from there",
+    "Shows the diff of that commit without changing any branch or file",
+    "Replays every commit of the current branch onto that commit as a base",
+    "Applies that commit's change to the current branch as a new commit",
+    "Marks that commit with a tag so it can be found again more quickly"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "cherry-pick applies the change each given commit introduces, recording a new commit for each (SRC-256). The original commit stays where it was.",
+   "distractor_rationales": {
+    "0": "The original commit is untouched; cherry-pick copies its change.",
+    "4": "Tagging is git tag (SRC-249).",
+    "2": "Replaying a branch onto a new base is rebase (SRC-252).",
+    "1": "Viewing a commit's diff is git show, which changes nothing."
+   },
+   "reference_source_ids": [
+    "SRC-249",
+    "SRC-252",
+    "SRC-256"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Replays every commit of the current branch onto that commit as a base",
+     "Applies that commit's change to the current branch as a new commit",
+     "Marks that commit with a tag so it can be found again more quickly",
+     "Moves that commit off its original branch and deletes it from there"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11094",
+    "shuffle_seed": "IT-11094-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-11094-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11095",
+   "microtopic_id": "S1.A.4.06",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "After git reset --soft HEAD~1, where are the changes from the undone commit?",
+   "options": [
+    "Still staged in the index, ready to be committed again",
+    "Saved automatically onto the stash stack",
+    "Recorded in a new commit that reverses them",
+    "Discarded from both the index and the working tree",
+    "In the working tree only, no longer staged"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "reset first moves the branch HEAD points to; with --soft it stops there, so the index and working tree are unchanged and the changes remain staged (SRC-254).",
+   "distractor_rationales": {
+    "4": "Unstaged changes in the working tree is the result of --mixed, the default (SRC-254).",
+    "3": "Discarding everything is --hard (SRC-254).",
+    "1": "reset does not stash anything.",
+    "2": "A new reversing commit is what git revert does (SRC-255)."
+   },
+   "reference_source_ids": [
+    "SRC-254",
+    "SRC-255"
+   ],
+   "four_option_variant": {
+    "options": [
+     "In the working tree only, no longer staged",
+     "Discarded from both the index and the working tree",
+     "Still staged in the index, ready to be committed again",
+     "Saved automatically onto the stash stack"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11095",
+    "shuffle_seed": "IT-11095-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-11095-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11096",
+   "microtopic_id": "S1.A.4.07",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "A file config.ini has already been committed. A developer now adds config.ini to .gitignore. What happens to it?",
+   "options": [
+    "Git deletes the file from the working tree on the next commit",
+    "Git moves the file into the staging area and leaves it there",
+    "Git raises an error because tracked files cannot be listed in .gitignore",
+    "Git stops tracking it at once and deletes it from the repository history",
+    "Git keeps tracking it; it must be untracked with git rm --cached first"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A .gitignore file specifies intentionally untracked files to ignore; files already tracked are not affected. To stop tracking one, remove it from the index with git rm --cached and then add it to .gitignore (SRC-257).",
+   "distractor_rationales": {
+    "3": ".gitignore never rewrites history; past commits still contain the file.",
+    "0": "Nothing is deleted from the working tree.",
+    "1": ".gitignore does not stage anything.",
+    "2": "Listing a tracked file is allowed; it simply has no effect on that file (SRC-257)."
+   },
+   "reference_source_ids": [
+    "SRC-257"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Git deletes the file from the working tree on the next commit",
+     "Git keeps tracking it; it must be untracked with git rm --cached first",
+     "Git stops tracking it at once and deletes it from the repository history",
+     "Git moves the file into the staging area and leaves it there"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11096",
+    "shuffle_seed": "IT-11096-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.7",
+   "shuffle_seed_5opt": "IT-11096-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11097",
+   "microtopic_id": "S1.A.4.09",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "Which description best fits trunk-based development?",
+   "options": [
+    "Every developer keeps a personal branch that is merged only before major releases",
+    "Everyone integrates into one trunk branch; long-lived branches are avoided",
+    "Each release gets its own long-lived develop branch that is merged once a year",
+    "Feature work happens on master, and hotfixes go to a separate develop branch",
+    "Changes are shared by emailing patches, with no central branch at all"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In trunk-based development, developers collaborate on code in a single branch called trunk and resist pressure to create other long-lived development branches; short-lived feature branches may be used for review and CI (SRC-264).",
+   "distractor_rationales": {
+    "2": "Long-lived branches merged rarely are what trunk-based development avoids.",
+    "0": "Personal long-lived branches contradict the single-trunk idea.",
+    "3": "This garbles GitFlow's branch roles (SRC-263) and is not trunk-based.",
+    "4": "Trunk-based development has a central trunk branch."
+   },
+   "reference_source_ids": [
+    "SRC-263",
+    "SRC-264"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Everyone integrates into one trunk branch; long-lived branches are avoided",
+     "Feature work happens on master, and hotfixes go to a separate develop branch",
+     "Every developer keeps a personal branch that is merged only before major releases",
+     "Each release gets its own long-lived develop branch that is merged once a year"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11097",
+    "shuffle_seed": "IT-11097-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 11,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.9",
+   "shuffle_seed_5opt": "IT-11097-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11098",
+   "microtopic_id": "S1.A.4.02",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "Before committing, an analyst wants to review the exact line changes that are already staged and will go into the next commit. Which command shows them?",
+   "options": [
+    "git diff",
+    "git fetch --dry-run",
+    "git diff --staged",
+    "git log",
+    "git show HEAD"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "git diff --staged compares the staged changes with the last commit, which is exactly what the next commit will contain; plain git diff compares the working tree with the staging area and shows only unstaged changes (SRC-247).",
+   "distractor_rationales": {
+    "0": "Plain git diff shows only changes that are not yet staged (SRC-247).",
+    "3": "git log lists existing commits; it does not show staged changes.",
+    "4": "git show HEAD shows the last commit, not what is staged for the next one.",
+    "1": "fetch talks to a remote; it shows nothing about the staging area (SRC-248)."
+   },
+   "reference_source_ids": [
+    "SRC-247",
+    "SRC-248"
+   ],
+   "four_option_variant": {
+    "options": [
+     "git diff",
+     "git show HEAD",
+     "git log",
+     "git diff --staged"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11098",
+    "shuffle_seed": "IT-11098-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 12,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-11098-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11099",
+   "microtopic_id": "S1.A.4.05",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "A developer runs git push origin main and the push is rejected because a colleague pushed new commits to main first. What should the developer do?",
+   "options": [
+    "Run git stash, because stashing uploads work that the push missed",
+    "Clone the repository again and copy the local files over the clone",
+    "Fetch the colleague's work, integrate it locally, then push again",
+    "Rename the local branch to origin so that Git accepts the push",
+    "Delete the remote main branch and push the local main in its place"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A push succeeds only if nobody has pushed in the meantime; otherwise it is rejected, and you must fetch their work and incorporate it before you are allowed to push (SRC-248).",
+   "distractor_rationales": {
+    "4": "Deleting the shared branch would destroy the colleague's commits.",
+    "3": "origin is the remote's name; renaming a branch does not help.",
+    "0": "Stash only sets local changes aside; it uploads nothing (SRC-253).",
+    "1": "Re-cloning is unnecessary and risks losing local history; fetch and integrate instead."
+   },
+   "reference_source_ids": [
+    "SRC-248",
+    "SRC-253"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Rename the local branch to origin so that Git accepts the push",
+     "Delete the remote main branch and push the local main in its place",
+     "Fetch the colleague's work, integrate it locally, then push again",
+     "Run git stash, because stashing uploads work that the push missed"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11099",
+    "shuffle_seed": "IT-11099-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 13,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-11099-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11100",
+   "microtopic_id": "S1.A.4.10",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "A library at version 3.7.2 adds a new optional function without breaking existing callers. Under Semantic Versioning 2.0.0, what should the next version be?",
+   "options": [
+    "3.8.2",
+    "4.7.2",
+    "3.7.3",
+    "4.0.0",
+    "3.8.0"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Backward-compatible new functionality increments MINOR, and PATCH must be reset to 0 when MINOR is incremented: 3.7.2 becomes 3.8.0 (SRC-265).",
+   "distractor_rationales": {
+    "2": "PATCH is for backward-compatible bug fixes, not new functionality.",
+    "3": "MAJOR is for incompatible API changes; nothing breaks here.",
+    "0": "PATCH must reset to 0 when MINOR increases.",
+    "1": "This bumps MAJOR without resetting the lower numbers, which matches no rule."
+   },
+   "reference_source_ids": [
+    "SRC-265"
+   ],
+   "four_option_variant": {
+    "options": [
+     "3.8.2",
+     "4.0.0",
+     "3.8.0",
+     "3.7.3"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11100",
+    "shuffle_seed": "IT-11100-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 14,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.10",
+   "shuffle_seed_5opt": "IT-11100-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11101",
+   "microtopic_id": "S1.A.4.06",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "A developer has unfinished edits to tracked files and must switch branches for an urgent fix. After git stash, the fix and a switch back, which command restores the edits and removes them from the stash stack?",
+   "options": [
+    "git stash pop",
+    "git stash list",
+    "git stash apply",
+    "git reset --hard",
+    "git revert HEAD"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "git stash pop applies the most recent stash and immediately drops it from the stack; git stash apply reapplies it but keeps it on the stack (SRC-253).",
+   "distractor_rationales": {
+    "2": "apply restores the edits but keeps the stash on the stack.",
+    "1": "list only shows the stashes.",
+    "3": "reset --hard would discard working-tree changes, not restore them (SRC-254).",
+    "4": "revert adds a commit undoing an earlier commit; it does not touch the stash (SRC-255)."
+   },
+   "reference_source_ids": [
+    "SRC-253",
+    "SRC-254",
+    "SRC-255"
+   ],
+   "four_option_variant": {
+    "options": [
+     "git stash list",
+     "git stash pop",
+     "git reset --hard",
+     "git stash apply"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-11101",
+    "shuffle_seed": "IT-11101-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 15,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-11101-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11102",
+   "microtopic_id": "S1.A.4.03",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "A merge stops with a conflict in rates.cfg. The developer edits the file, keeps the correct line and removes the conflict markers. What should come next to complete the merge?",
+   "options": [
+    "Run git stash, then restart the merge",
+    "Run git commit, then git add rates.cfg",
+    "Run git branch -d on the other branch",
+    "Run git add rates.cfg, then git commit",
+    "Run git fetch, then git push --force"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "After resolving each conflicted section, run git add on the file to mark it resolved, then git commit to finalise the merge commit (SRC-251).",
+   "distractor_rationales": {
+    "1": "The commit cannot complete while the file is still marked as conflicted; staging must come first.",
+    "2": "Deleting a branch does not resolve or complete anything.",
+    "4": "Fetching and force-pushing are unrelated to finishing a local merge.",
+    "0": "Stashing would set aside the resolution instead of recording it."
+   },
+   "reference_source_ids": [
+    "SRC-251"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Run git commit, then git add rates.cfg",
+     "Run git branch -d on the other branch",
+     "Run git add rates.cfg, then git commit",
+     "Run git fetch, then git push --force"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-11102",
+    "shuffle_seed": "IT-11102-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 16,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-11102-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11103",
+   "microtopic_id": "S1.A.4.01",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "A bank's analytics team works from three regional offices with unreliable network links. They must keep recording commits during outages, and they want the project history to survive if the central server is lost. Which approach best meets both needs?",
+   "options": [
+    "Emailing changed files to a coordinator who keeps the master copy up to date",
+    "A distributed system: commits are local and every clone has full history",
+    "A centralised system with nightly backups, because commits can queue while offline",
+    "A centralised system, because one server keeps a single authoritative copy of history",
+    "Shared network folders with dated file names, because they need no special software"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "In a DVCS, nearly every operation (including commit) is local, and every clone fully mirrors the repository, so any clone can restore a lost server (SRC-245, SRC-246). A centralised system is a single point of failure: during an outage nobody can save versioned changes (SRC-245).",
+   "distractor_rationales": {
+    "3": "A single server is exactly the single point of failure the team wants to avoid.",
+    "4": "Dated file copies give no real history, merging or integrity checking; this is the manual practice VCSs replaced.",
+    "2": "With a centralised system, nobody can save versioned changes while the server is unreachable (SRC-245); commits do not queue locally.",
+    "0": "Emailing files is manual and error-prone and gives no version history."
+   },
+   "reference_source_ids": [
+    "SRC-245",
+    "SRC-246"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Shared network folders with dated file names, because they need no special software",
+     "A centralised system with nightly backups, because commits can queue while offline",
+     "A centralised system, because one server keeps a single authoritative copy of history",
+     "A distributed system: commits are local and every clone has full history"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11103",
+    "shuffle_seed": "IT-11103-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 17,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-11103-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11104",
+   "microtopic_id": "S1.A.4.03",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "Two analysts branch from the same commit. One changes the threshold line in limits.py from 0.40 to 0.35; the other changes the same line to 0.45. Both commit, and the second branch is then merged into the first. What should the team expect, and why?",
+   "options": [
+    "A fast-forward merge, because both branches started from the same commit",
+    "A clean merge keeping 0.35, because Git always prefers the current branch",
+    "A clean merge with both lines kept, one after the other, in limits.py",
+    "A clean merge keeping 0.45, because Git always prefers the branch merged in",
+    "A merge conflict, since both sides changed the same line differently"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Both branches have new commits, so Git attempts a three-way merge; when the same part of the same file was changed differently on both sides, it cannot merge cleanly and reports a conflict for a person to resolve (SRC-251).",
+   "distractor_rationales": {
+    "0": "A fast-forward needs one branch to be unchanged since they split; here both moved on (SRC-251).",
+    "3": "Git does not silently pick the incoming side when the same lines conflict.",
+    "1": "Git does not silently keep the current side either; it stops with conflict markers.",
+    "2": "Git does not keep both lines automatically; it marks the conflict for a decision."
+   },
+   "reference_source_ids": [
+    "SRC-251"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A clean merge keeping 0.45, because Git always prefers the branch merged in",
+     "A fast-forward merge, because both branches started from the same commit",
+     "A clean merge keeping 0.35, because Git always prefers the current branch",
+     "A merge conflict, since both sides changed the same line differently"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11104",
+    "shuffle_seed": "IT-11104-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 18,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-11104-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11105",
+   "microtopic_id": "S1.A.4.04",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "Five colleagues have pulled the shared release branch and built work on it. It is now behind main, and one developer wants a tidy linear history by rebasing release onto main and force-pushing. What is the best advice?",
+   "options": [
+    "Rebase as planned, because rebasing and merging produce different final file contents",
+    "Merge main into release, since rebasing shared, pushed commits breaks history",
+    "Reset release to main with --hard, then reapply changes by hand",
+    "Cherry-pick every release commit onto main, then delete the release branch",
+    "Rebase as planned, because rebase never changes commit identities, so colleagues are unaffected"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Pro Git's rule is: do not rebase commits that exist outside your repository and that people may have based work on; rebase only local, unpushed work (SRC-252). Merging integrates main without rewriting the shared commits; the end product is the same either way, only the history differs.",
+   "distractor_rationales": {
+    "0": "Rebase and merge give the same end product; only the history differs (SRC-252).",
+    "4": "Rebase replays changes as new commits; that is why it breaks history others built on.",
+    "3": "Copying and deleting the shared branch disrupts colleagues even more.",
+    "2": "reset --hard discards data and rewrites the shared branch (SRC-254)."
+   },
+   "reference_source_ids": [
+    "SRC-252",
+    "SRC-254"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Rebase as planned, because rebase never changes commit identities, so colleagues are unaffected",
+     "Cherry-pick every release commit onto main, then delete the release branch",
+     "Rebase as planned, because rebasing and merging produce different final file contents",
+     "Merge main into release, since rebasing shared, pushed commits breaks history"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-11105",
+    "shuffle_seed": "IT-11105-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 19,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-11105-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-11106",
+   "microtopic_id": "S1.A.4.06",
+   "bullet_id": "S1.A.4",
+   "section_id": "S1",
+   "stem": "A commit that changed the interest calculation was pushed to the shared main branch yesterday, and colleagues have since pulled and committed on top of it. It turns out to be wrong. Which way of undoing it is most appropriate?",
+   "options": [
+    "git stash the faulty change, then push the stash to main",
+    "git reset --soft to the commit before it, then push normally",
+    "Delete the commit's files by hand and amend the latest commit",
+    "git reset --hard to the commit before it, then force-push main",
+    "git revert that commit, adding a new commit that undoes it"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "git revert records new commits that reverse the effect of earlier ones (SRC-255), so the shared history colleagues already have stays valid. reset moves the branch pointer and rewrites history; --hard also destroys data (SRC-254).",
+   "distractor_rationales": {
+    "3": "Resetting and force-pushing rewrites shared history that colleagues have built on, and --hard can destroy data (SRC-254).",
+    "1": "A soft reset still moves the branch backwards; a normal push of rewritten history would be rejected.",
+    "0": "Stash holds uncommitted local changes only (SRC-253); it cannot remove a pushed commit.",
+    "2": "Amending rewrites the latest commit and does not cleanly reverse the faulty one."
+   },
+   "reference_source_ids": [
+    "SRC-253",
+    "SRC-254",
+    "SRC-255"
+   ],
+   "four_option_variant": {
+    "options": [
+     "git revert that commit, adding a new commit that undoes it",
+     "git reset --hard to the commit before it, then force-push main",
+     "git stash the faulty change, then push the stash to main",
+     "git reset --soft to the commit before it, then push normally"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-11106",
+    "shuffle_seed": "IT-11106-4opt"
+   },
+   "stage": "PRACTICE-M03",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M03 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M03-U1",
+   "set_position": 20,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m03_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-11106-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 20,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

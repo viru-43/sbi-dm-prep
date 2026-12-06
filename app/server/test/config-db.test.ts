@@ -1,9 +1,9 @@
-import { existsSync, mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { loadConfig } from "../src/config.ts";
-import { migrate, openDatabase } from "../src/db.ts";
+import { defaultMigrationsDir, migrate, openDatabase } from "../src/db.ts";
 
 const tempRoot = (envText?: string) => {
   const root = mkdtempSync(join(tmpdir(), "sbi-dm-config-"));
@@ -50,7 +50,7 @@ describe("database and migrations", () => {
 
   it("creates every table, and a second run applies nothing", () => {
     const db = openDatabase(":memory:");
-    expect(migrate(db)).toEqual(["001_initial.sql", "002_recognised_and_card_before.sql"]);
+    expect(migrate(db)).toEqual(["001_initial.sql", "002_recognised_and_card_before.sql", "003_module_scoped_lessons.sql"]);
     expect(tables(db)).toEqual([
       "attempts",
       "item_flags",
@@ -59,6 +59,25 @@ describe("database and migrations", () => {
       "mistakes",
       "review_schedule",
       "schema_migrations",
+    ]);
+    expect(migrate(db)).toEqual([]);
+  });
+
+  it("moves lesson progress recorded before modules existed to M09 keys, once", () => {
+    const db = openDatabase(":memory:");
+    // The database as it was before 003: migrated from a folder holding only 001 and 002.
+    const before = mkdtempSync(join(tmpdir(), "sbi-dm-migrations-"));
+    for (const file of ["001_initial.sql", "002_recognised_and_card_before.sql"]) copyFileSync(join(defaultMigrationsDir, file), join(before, file));
+    migrate(db, before);
+    const insert = db.prepare("INSERT INTO lesson_progress (lesson_id, lesson_ref, studied_at) VALUES (?, ?, ?)");
+    insert.run("0.3", "Bridge 0.3", "2026-12-04T09:00:00.000Z");
+    insert.run("1.2", "Lesson 1.2", "2026-12-05T09:00:00.000Z");
+    insert.run("M06-1.1", "Lesson 1.1", "2026-12-05T10:00:00.000Z");
+    expect(migrate(db)).toEqual(["003_module_scoped_lessons.sql"]);
+    expect(db.prepare("SELECT lesson_id, studied_at FROM lesson_progress ORDER BY lesson_id").all()).toEqual([
+      { lesson_id: "M06-1.1", studied_at: "2026-12-05T10:00:00.000Z" },
+      { lesson_id: "M09-0.3", studied_at: "2026-12-04T09:00:00.000Z" },
+      { lesson_id: "M09-1.2", studied_at: "2026-12-05T09:00:00.000Z" },
     ]);
     expect(migrate(db)).toEqual([]);
   });

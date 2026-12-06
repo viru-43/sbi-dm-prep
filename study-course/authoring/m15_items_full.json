@@ -1,0 +1,1260 @@
+{
+ "dataset": "M15 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m15-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic/source/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-13000",
+   "microtopic_id": "S3.C.1.04",
+   "bullet_id": "S3.C.1",
+   "section_id": "S3",
+   "stem": "According to Nielsen Norman Group guidance, which loading indicator suits a process that usually takes 30 seconds?",
+   "options": [
+    "No indicator, only a final result",
+    "A looped spinner animation",
+    "A blank screen with a timer hidden",
+    "A static \"please wait\" icon only",
+    "A percent-done progress indicator"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Looped animations suit actions of about 2 to 10 seconds; \"percent-done progress indicators should be used for longer processes that take 10 or more seconds\" (SRC-350).",
+   "distractor_rationales": {
+    "1": "Spinners are recommended for roughly 2 to 10 seconds, not 30.",
+    "0": "Any action over about 1 second should show a progress indicator.",
+    "2": "A hidden timer gives the user no feedback at all.",
+    "3": "A static icon does not show that progress is being made or how much remains."
+   },
+   "reference_source_ids": [
+    "SRC-350"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A percent-done progress indicator",
+     "No indicator, only a final result",
+     "A static \"please wait\" icon only",
+     "A looped spinner animation"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13000",
+    "shuffle_seed": "IT-13000-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-13000-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13001",
+   "microtopic_id": "S3.C.1.05",
+   "bullet_id": "S3.C.1",
+   "section_id": "S3",
+   "stem": "In a web page, which technology is mainly responsible for dynamic behaviour, such as showing a confirmation dialog when a button is clicked?",
+   "options": [
+    "XML data documents",
+    "JavaScript code",
+    "CSS style sheets",
+    "SQL database queries",
+    "HTML markup"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "MDN describes HTML as structure, CSS as styling and JavaScript as the scripting language that creates dynamically updating content and behaviour (SRC-353).",
+   "distractor_rationales": {
+    "4": "HTML structures and gives meaning to content.",
+    "2": "CSS applies styling and layout.",
+    "3": "SQL queries databases; it does not run in the page.",
+    "0": "XML is a data format, not the page's behaviour layer."
+   },
+   "reference_source_ids": [
+    "SRC-353"
+   ],
+   "four_option_variant": {
+    "options": [
+     "JavaScript code",
+     "CSS style sheets",
+     "SQL database queries",
+     "HTML markup"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13001",
+    "shuffle_seed": "IT-13001-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-13001-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13002",
+   "microtopic_id": "S3.C.1.01",
+   "bullet_id": "S3.C.1",
+   "section_id": "S3",
+   "stem": "Which statement best describes the relationship between user interface (UI) and user experience (UX)?",
+   "options": [
+    "The UI is one part of the UX, which covers the user's whole interaction with the organisation",
+    "UX is measured only after release, while UI is designed only before release",
+    "UX is the visual styling of screens, while UI covers the back-end services and databases that supply data to those screens",
+    "UI and UX are two names for the same thing, used by designers and developers respectively",
+    "UI covers mobile apps and UX covers websites, so each channel has one of them"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "User experience \"encompasses all aspects of the end-user's interaction with the company, its services, and its products\", and the source stresses distinguishing the total experience from the user interface, which is one part of it (SRC-075).",
+   "distractor_rationales": {
+    "2": "Visual styling belongs to the UI; back-end services are neither UI nor UX by definition.",
+    "3": "The source explicitly says the two must be distinguished.",
+    "1": "Both are designed and evaluated before and after release; timing does not separate them.",
+    "4": "Both apply to every channel; they are not split by channel."
+   },
+   "reference_source_ids": [
+    "SRC-075"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The UI is one part of the UX, which covers the user's whole interaction with the organisation",
+     "UX is measured only after release, while UI is designed only before release",
+     "UI and UX are two names for the same thing, used by designers and developers respectively",
+     "UX is the visual styling of screens, while UI covers the back-end services and databases that supply data to those screens"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13002",
+    "shuffle_seed": "IT-13002-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13002-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13003",
+   "microtopic_id": "S3.C.1.03",
+   "bullet_id": "S3.C.1",
+   "section_id": "S3",
+   "stem": "What does a design system mainly provide to a product team?",
+   "options": [
+    "A low-fidelity sketch of where elements sit on a single page, without styling",
+    "A clickable model of one new feature that is tested with real users before any code is written",
+    "A diagram of the steps a user takes to complete one task across several screens",
+    "A record of which users approved each screen design and when they approved it",
+    "A shared set of standards, reusable components and patterns that keep screens consistent"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "\"A design system is a complete set of standards intended to manage design at scale using reusable components and patterns\"; it brings consistency and efficiency (SRC-354).",
+   "distractor_rationales": {
+    "1": "That is a prototype.",
+    "2": "That is a user flow (flowchart of a task).",
+    "0": "That is a wireframe, which shows page-level layout (SRC-356).",
+    "3": "An approval record is project governance, not a design system."
+   },
+   "reference_source_ids": [
+    "SRC-354",
+    "SRC-356"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A clickable model of one new feature that is tested with real users before any code is written",
+     "A low-fidelity sketch of where elements sit on a single page, without styling",
+     "A diagram of the steps a user takes to complete one task across several screens",
+     "A shared set of standards, reusable components and patterns that keep screens consistent"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13003",
+    "shuffle_seed": "IT-13003-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-13003-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13004",
+   "microtopic_id": "S3.C.1.02",
+   "bullet_id": "S3.C.1",
+   "section_id": "S3",
+   "stem": "In Nielsen's usability heuristics, what does \"recognition rather than recall\" ask designers to do?",
+   "options": [
+    "Use the same words and actions for the same meaning on every screen of the product",
+    "Keep users informed about what is happening through timely feedback after each action",
+    "Make elements, actions and options visible so users choose instead of remembering",
+    "Hide advanced shortcuts so that novice users are not distracted by them",
+    "Ask users to recall a password and a security answer before every sensitive action"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Heuristic 6 is \"Minimize the user's memory load by making elements, actions, and options visible\" (SRC-340), for example picking a saved payee instead of retyping an account number.",
+   "distractor_rationales": {
+    "4": "This increases memory load; it is a security step, not the heuristic.",
+    "0": "That describes consistency and standards (heuristic 4).",
+    "1": "That describes visibility of system status (heuristic 1).",
+    "3": "Shortcuts relate to flexibility and efficiency of use (heuristic 7)."
+   },
+   "reference_source_ids": [
+    "SRC-340"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Ask users to recall a password and a security answer before every sensitive action",
+     "Make elements, actions and options visible so users choose instead of remembering",
+     "Keep users informed about what is happening through timely feedback after each action",
+     "Use the same words and actions for the same meaning on every screen of the product"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13004",
+    "shuffle_seed": "IT-13004-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13004-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13005",
+   "microtopic_id": "S3.C.1.04",
+   "bullet_id": "S3.C.1",
+   "section_id": "S3",
+   "stem": "A user enters a mobile number with 9 digits. Which error message best follows NN/g error-message guidelines?",
+   "options": [
+    "In a pop-up: \"You made a mistake. Please be more careful when entering details.\"",
+    "Next to the field: \"Mobile number needs 10 digits; you entered 9.\" The entered digits stay editable",
+    "Next to the field, in red only with no text, the field border changes colour",
+    "At the bottom of the page: \"Something went wrong. Please try again later.\"",
+    "At the top of the page: \"Error 4021: invalid input.\" The form is cleared so the user can start again"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Good error messages appear close to the source, use plain language, describe the problem precisely, offer a remedy, preserve the user's input and do not blame the user (SRC-348).",
+   "distractor_rationales": {
+    "4": "Uses a code instead of plain words, is far from the field and discards the input.",
+    "0": "Blames the user and does not say what is wrong.",
+    "2": "Colour alone is not enough to communicate an error (also WCAG 1.4.1).",
+    "3": "Vague and not actionable; it does not identify the problem."
+   },
+   "reference_source_ids": [
+    "SRC-348"
+   ],
+   "four_option_variant": {
+    "options": [
+     "At the top of the page: \"Error 4021: invalid input.\" The form is cleared so the user can start again",
+     "In a pop-up: \"You made a mistake. Please be more careful when entering details.\"",
+     "At the bottom of the page: \"Something went wrong. Please try again later.\"",
+     "Next to the field: \"Mobile number needs 10 digits; you entered 9.\" The entered digits stay editable"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13005",
+    "shuffle_seed": "IT-13005-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U1",
+   "set_position": 6,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m15_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-13005-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13006",
+   "microtopic_id": "S3.C.1.02",
+   "bullet_id": "S3.C.1",
+   "section_id": "S3",
+   "stem": "A payments app lets users type a 9-character IFSC code and only reports the problem at the final confirmation step. Which change applies the \"error prevention\" heuristic most directly?",
+   "options": [
+    "Rewrite the final error message in plain language and suggest how to correct the code",
+    "Use the label \"IFSC\" on every screen instead of mixing it with \"branch code\"",
+    "Show a spinner while the final confirmation step is being processed by the server",
+    "Add a help page that explains what an IFSC code is and where to find it",
+    "Check the IFSC format as it is typed, so an 11-character code is needed to continue"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Error prevention means designing so that the problem does not occur in the first place: \"the best designs carefully prevent problems from occurring\" (SRC-340). Checking the format at entry prevents the late failure. Better messages help recovery, not prevention.",
+   "distractor_rationales": {
+    "0": "This improves recovery after the error (heuristic 9), not prevention.",
+    "2": "A spinner gives feedback on status (heuristic 1); it does not prevent the error.",
+    "1": "Consistent labels apply heuristic 4, consistency and standards.",
+    "3": "Documentation is heuristic 10; it does not stop the mistake."
+   },
+   "reference_source_ids": [
+    "SRC-340"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Show a spinner while the final confirmation step is being processed by the server",
+     "Use the label \"IFSC\" on every screen instead of mixing it with \"branch code\"",
+     "Check the IFSC format as it is typed, so an 11-character code is needed to continue",
+     "Rewrite the final error message in plain language and suggest how to correct the code"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13006",
+    "shuffle_seed": "IT-13006-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U1",
+   "set_position": 7,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m15_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13006-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13007",
+   "microtopic_id": "S3.C.1.01",
+   "bullet_id": "S3.C.1",
+   "section_id": "S3",
+   "stem": "A bank's loan app scores well in screen-level usability tests, yet many customers abandon applications because, after submitting, they hear nothing for ten days and must then visit a branch to sign. What is the most accurate diagnosis?",
+   "options": [
+    "A responsive-design problem, because the layout must be breaking on smaller phone screens",
+    "An input-validation problem, because the server must be rejecting part of the submitted data",
+    "A user-interface problem, because the submit screen must be breaking one or more of the usability heuristics",
+    "An accessibility problem, because the app must be failing WCAG Level AA conformance",
+    "A user-experience problem in the end-to-end process and communication, not fixable by screen redesign alone"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The pain comes from waiting, lack of status updates and a branch visit: parts of the total experience beyond the screen. UX covers all aspects of the interaction with the organisation and its services; the UI is only one part (SRC-075). The screens already test well, so this is not a UI fault.",
+   "distractor_rationales": {
+    "2": "The scenario says screen-level usability tests are good; the problem lies outside the screen.",
+    "3": "Nothing in the scenario points to users with disabilities being blocked.",
+    "0": "Nothing suggests layout failures; customers do submit successfully.",
+    "1": "Applications are submitted; the drop-off happens afterwards, during the wait."
+   },
+   "reference_source_ids": [
+    "SRC-075"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A user-experience problem in the end-to-end process and communication, not fixable by screen redesign alone",
+     "A responsive-design problem, because the layout must be breaking on smaller phone screens",
+     "A user-interface problem, because the submit screen must be breaking one or more of the usability heuristics",
+     "An accessibility problem, because the app must be failing WCAG Level AA conformance"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13007",
+    "shuffle_seed": "IT-13007-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U1",
+   "set_position": 8,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m15_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13007-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13008",
+   "microtopic_id": "S3.C.2.01",
+   "bullet_id": "S3.C.2",
+   "section_id": "S3",
+   "stem": "What is the purpose of the meta tag <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">?",
+   "options": [
+    "To match the page width to the device screen so the layout can reflow",
+    "To lock the page at a fixed desktop width of about 980 pixels on every device",
+    "To prevent users from zooming in on the page on touch-screen devices",
+    "To make the browser download smaller image files automatically on mobile networks",
+    "To tell search engines which device types the page is designed to support"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The viewport tag \"tells the browser how to control the page's dimensions and scaling\"; without it mobile browsers render at a desktop width of about 980 px and scale down. width=device-width matches the screen width; initial-scale=1 sets 1:1 scale (SRC-345).",
+   "distractor_rationales": {
+    "3": "Image sizes are controlled by other techniques, not by the viewport tag.",
+    "1": "That is the behaviour the tag prevents.",
+    "4": "The tag controls rendering, not search-engine targeting.",
+    "2": "This tag does not disable zoom; disabling zoom harms accessibility."
+   },
+   "reference_source_ids": [
+    "SRC-345"
+   ],
+   "four_option_variant": {
+    "options": [
+     "To tell search engines which device types the page is designed to support",
+     "To match the page width to the device screen so the layout can reflow",
+     "To make the browser download smaller image files automatically on mobile networks",
+     "To lock the page at a fixed desktop width of about 980 pixels on every device"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13008",
+    "shuffle_seed": "IT-13008-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13008-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13009",
+   "microtopic_id": "S3.C.2.02",
+   "bullet_id": "S3.C.2",
+   "section_id": "S3",
+   "stem": "Which set lists the four WCAG principles?",
+   "options": [
+    "Visible, audible, tactile, compatible",
+    "Accurate, available, auditable, adaptable",
+    "Perceivable, operable, understandable, robust",
+    "Readable, navigable, responsive, secure",
+    "Simple, consistent, flexible, efficient"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "WCAG 2.2 is organised under four principles: perceivable, operable, understandable and robust (POUR) (SRC-025).",
+   "distractor_rationales": {
+    "3": "These are not the WCAG principle names; security is not one of them.",
+    "0": "These describe senses, not the WCAG principles.",
+    "4": "These sound like usability heuristics, not WCAG principles.",
+    "1": "These are invented terms unrelated to WCAG."
+   },
+   "reference_source_ids": [
+    "SRC-025"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Perceivable, operable, understandable, robust",
+     "Simple, consistent, flexible, efficient",
+     "Readable, navigable, responsive, secure",
+     "Visible, audible, tactile, compatible"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13009",
+    "shuffle_seed": "IT-13009-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13009-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13010",
+   "microtopic_id": "S3.C.2.04",
+   "bullet_id": "S3.C.2",
+   "section_id": "S3",
+   "stem": "Why must a web application validate input on the server even when the browser already validates the same fields?",
+   "options": [
+    "Because client-side checks can be bypassed, so they are feedback, not a security control",
+    "Because server-side checks remove the need for output encoding when the data is later displayed",
+    "Because browsers cannot check data types, so all format checks must happen on the server",
+    "Because validation on both sides is required only for accessibility conformance",
+    "Because client-side validation slows the page, so it should be removed once the server checks"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "\"Validate on the server even when the browser checks the same fields\"; client-side validation is bypassable and is for immediate feedback only (SRC-351).",
+   "distractor_rationales": {
+    "2": "Browsers can check types and formats; the issue is that attackers can skip the browser.",
+    "1": "Output encoding is still needed; validation does not make data safe in every context (SRC-351, SRC-355).",
+    "4": "Client checks are kept for user feedback; they are not removed.",
+    "3": "Server-side validation is a security requirement, not an accessibility one."
+   },
+   "reference_source_ids": [
+    "SRC-351"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Because browsers cannot check data types, so all format checks must happen on the server",
+     "Because client-side checks can be bypassed, so they are feedback, not a security control",
+     "Because client-side validation slows the page, so it should be removed once the server checks",
+     "Because server-side checks remove the need for output encoding when the data is later displayed"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13010",
+    "shuffle_seed": "IT-13010-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13010-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13011",
+   "microtopic_id": "S3.C.2.01",
+   "bullet_id": "S3.C.2",
+   "section_id": "S3",
+   "stem": "A team writes single-column CSS as the default and adds \"@media (min-width: 48em)\" rules for two columns on wider screens. Which approach is this?",
+   "options": [
+    "Fixed-width design, because a breakpoint value is measured in em units",
+    "Mobile-first design that enhances the small-screen layout for wider screens",
+    "Server-side rendering, because the server picks the number of columns",
+    "Separate mobile and desktop sites, chosen by checking the device model",
+    "Desktop-first design, which removes columns step by step as the screen becomes narrower"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Starting from the small-screen layout and adding min-width media queries as the screen widens is the \"start small, then work up\" approach (SRC-345), known as mobile-first.",
+   "distractor_rationales": {
+    "4": "Desktop-first would default to the wide layout and use max-width queries to remove columns.",
+    "0": "Media queries make the layout adapt; it is not fixed-width.",
+    "3": "One stylesheet serves all devices; nothing checks device models.",
+    "2": "Media queries are evaluated by the browser, not the server."
+   },
+   "reference_source_ids": [
+    "SRC-345"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Separate mobile and desktop sites, chosen by checking the device model",
+     "Desktop-first design, which removes columns step by step as the screen becomes narrower",
+     "Mobile-first design that enhances the small-screen layout for wider screens",
+     "Fixed-width design, because a breakpoint value is measured in em units"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13011",
+    "shuffle_seed": "IT-13011-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U2",
+   "set_position": 4,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m15_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13011-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13012",
+   "microtopic_id": "S3.C.2.02",
+   "bullet_id": "S3.C.2",
+   "section_id": "S3",
+   "stem": "Body text on a bank web page has a contrast ratio of 3.2:1 against its background. Under WCAG 2.2, what is the result for normal-size text?",
+   "options": [
+    "It passes Level AA, which needs at least 3:1 for all text sizes",
+    "It fails only Level A, which needs at least 7:1 for normal-size text",
+    "It cannot be judged, because WCAG sets no contrast ratios for text",
+    "It fails Level AA, which needs at least 4.5:1 for normal-size text",
+    "It passes Level AAA, which needs at least 3:1 for normal-size text"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "SC 1.4.3 (Level AA) requires at least 4.5:1 for text, with 3:1 allowed only for large text; SC 1.4.6 (AAA) requires 7:1 (SRC-025). 3.2:1 therefore fails AA for normal text.",
+   "distractor_rationales": {
+    "0": "3:1 applies only to large text (at least 18 pt, or 14 pt bold).",
+    "4": "AAA is stricter (7:1), not looser.",
+    "1": "7:1 is the AAA (enhanced) requirement, and contrast minimum is a Level AA criterion.",
+    "2": "WCAG does set contrast ratios (SC 1.4.3 and 1.4.6)."
+   },
+   "reference_source_ids": [
+    "SRC-025"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It passes Level AA, which needs at least 3:1 for all text sizes",
+     "It fails only Level A, which needs at least 7:1 for normal-size text",
+     "It fails Level AA, which needs at least 4.5:1 for normal-size text",
+     "It passes Level AAA, which needs at least 3:1 for normal-size text"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13012",
+    "shuffle_seed": "IT-13012-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U2",
+   "set_position": 5,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m15_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13012-5opt",
+   "standards_detail_flag": true,
+   "standards_detail_note": "Recall of the WCAG 2.2 SC 1.4.3 threshold of 4.5:1 for normal-size text at Level AA.",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13013",
+   "microtopic_id": "S3.C.2.03",
+   "bullet_id": "S3.C.2",
+   "section_id": "S3",
+   "stem": "A developer builds a \"Transfer\" control from a clickable <div> and adds ARIA attributes so screen readers announce it as a button. What does the first rule of ARIA use recommend instead?",
+   "options": [
+    "Use a native HTML <button>, which has the semantics and keyboard behaviour built in",
+    "Make the control work only with a mouse and give keyboard users a phone number",
+    "Add aria-hidden=\"true\" to the <div> so assistive technology ignores it",
+    "Replace the control with an image of a button that has descriptive alt text",
+    "Keep the <div> and keep adding more ARIA roles and properties until every screen reader announces it"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The first rule of ARIA use: if a native HTML element with the required semantics and behaviour exists, use it rather than re-purposing another element with ARIA (SRC-347). A <button> is focusable and keyboard-operable by default.",
+   "distractor_rationales": {
+    "2": "Hiding an interactive control from assistive technology makes it unusable; the fourth rule warns against aria-hidden on focusable elements.",
+    "4": "More ARIA does not fix a non-native control; native HTML comes first.",
+    "3": "An image of a button is not an operable control.",
+    "1": "All functionality must be keyboard operable (WCAG 2.1.1)."
+   },
+   "reference_source_ids": [
+    "SRC-347",
+    "SRC-025"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Replace the control with an image of a button that has descriptive alt text",
+     "Add aria-hidden=\"true\" to the <div> so assistive technology ignores it",
+     "Keep the <div> and keep adding more ARIA roles and properties until every screen reader announces it",
+     "Use a native HTML <button>, which has the semantics and keyboard behaviour built in"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13013",
+    "shuffle_seed": "IT-13013-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U2",
+   "set_position": 6,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m15_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-13013-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13014",
+   "microtopic_id": "S3.C.2.04",
+   "bullet_id": "S3.C.2",
+   "section_id": "S3",
+   "stem": "A loan portal accepts a \"receipt\" upload. It checks that the file name ends in .pdf and that the Content-Type header says application/pdf, then saves the file under the public web folder with its original name. Which change addresses the most serious weaknesses together?",
+   "options": [
+    "Check the file signature as well, rename it to an application-generated name, store it outside the webroot and scan it",
+    "Allow more extensions such as .exe and .js so customers are not blocked from uploading receipts",
+    "Also check that the Content-Type header is lower-case, which proves the browser was not modified",
+    "Keep the original file name but add the upload date to it so that files are easier to find later",
+    "Move the extension check to client-side JavaScript so that bad files are rejected sooner"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "OWASP advises not trusting the Content-Type header (it can be spoofed), validating the file signature (not alone), renaming files to an application-generated name, storing them outside the webroot or on another server, and scanning them (SRC-342).",
+   "distractor_rationales": {
+    "2": "The Content-Type header is attacker-controlled; its letter case proves nothing.",
+    "1": "Extensions should be restricted to an allow-list of what the business needs, not widened to executable types.",
+    "3": "Keeping user-supplied names remains risky; OWASP advises generated names.",
+    "4": "Client-side checks are bypassable; server-side checks are required (SRC-351)."
+   },
+   "reference_source_ids": [
+    "SRC-342",
+    "SRC-351"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Keep the original file name but add the upload date to it so that files are easier to find later",
+     "Allow more extensions such as .exe and .js so customers are not blocked from uploading receipts",
+     "Check the file signature as well, rename it to an application-generated name, store it outside the webroot and scan it",
+     "Also check that the Content-Type header is lower-case, which proves the browser was not modified"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13014",
+    "shuffle_seed": "IT-13014-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U2",
+   "set_position": 7,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m15_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13014-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13015",
+   "microtopic_id": "S3.C.3.01",
+   "bullet_id": "S3.C.3",
+   "section_id": "S3",
+   "stem": "What is the main user-experience benefit of streaming an AI-generated answer to the screen?",
+   "options": [
+    "The answer no longer needs an AI label, because streamed text is clearly machine-generated",
+    "The answer uses fewer tokens, because streamed responses are automatically shortened",
+    "The model can no longer hallucinate, because the user can stop the stream at any time",
+    "The first words appear quickly, so the user sees progress instead of a long wait",
+    "The model produces more accurate answers, because each token is checked before it is shown"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Streaming returns the response incrementally (server-sent events with content deltas), so text can be shown as it arrives (SRC-103). It improves perceived speed and status visibility; it does not change what the model generates.",
+   "distractor_rationales": {
+    "4": "Streaming changes when text is shown, not its accuracy.",
+    "1": "Streaming does not shorten responses or reduce token use.",
+    "0": "AI content should still be labelled clearly (SRC-341).",
+    "2": "Stopping a stream does not prevent hallucination."
+   },
+   "reference_source_ids": [
+    "SRC-103",
+    "SRC-341"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The first words appear quickly, so the user sees progress instead of a long wait",
+     "The answer no longer needs an AI label, because streamed text is clearly machine-generated",
+     "The answer uses fewer tokens, because streamed responses are automatically shortened",
+     "The model produces more accurate answers, because each token is checked before it is shown"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13015",
+    "shuffle_seed": "IT-13015-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U3",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-13015-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13016",
+   "microtopic_id": "S3.C.3.02",
+   "bullet_id": "S3.C.3",
+   "section_id": "S3",
+   "stem": "In an AI answer built from supplied documents, what does a citation give the user?",
+   "options": [
+    "A record of which user asked the question and when they asked it",
+    "A pointer from a claim to the exact source passage, so it can be checked",
+    "A list of every document in the index, whether or not it was used",
+    "A guarantee that the claim is correct, because the model has checked the passage",
+    "A score showing how confident the model is in the whole answer"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Citations return the exact passages that support each claim, with their location in the source documents, so answers can be verified and sources shown to users (SRC-346, one provider's documentation). A citation supports verification but does not by itself prove the claim is correctly drawn from the passage.",
+   "distractor_rationales": {
+    "3": "A citation shows which passage was used; groundedness still has to be checked.",
+    "4": "A confidence score is a different signal from a citation.",
+    "2": "Citations point to the passages used for a claim, not to every document.",
+    "0": "That is an audit-log entry, not a citation."
+   },
+   "reference_source_ids": [
+    "SRC-346"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A score showing how confident the model is in the whole answer",
+     "A guarantee that the claim is correct, because the model has checked the passage",
+     "A list of every document in the index, whether or not it was used",
+     "A pointer from a claim to the exact source passage, so it can be checked"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13016",
+    "shuffle_seed": "IT-13016-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U3",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-13016-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13017",
+   "microtopic_id": "S3.C.3.05",
+   "bullet_id": "S3.C.3",
+   "section_id": "S3",
+   "stem": "Which feedback design is most useful for later evaluation of an AI assistant's answers?",
+   "options": [
+    "A free-text box that appears only after the user closes the application",
+    "Automatic retraining of the model on every thumbs-down, immediately and without any human review",
+    "A thumbs-down with short reasons (wrong, no source) and an option to submit a correction",
+    "A single star rating shown once per month, with no link to any particular answer",
+    "Recording only how long the user kept the chat window open each day"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Guideline G15 \"Encourage granular feedback\" and G9 \"Support efficient correction\" (SRC-341). Reasons and corrections tied to a specific answer turn reactions into labelled evaluation data.",
+   "distractor_rationales": {
+    "3": "Not tied to specific answers, so it cannot be used to evaluate them.",
+    "1": "Feedback can be wrong or malicious; it should be reviewed before use.",
+    "4": "Implicit signals like this are hard to interpret on their own.",
+    "0": "Feedback asked after the session has ended is rarely given and not linked to answers."
+   },
+   "reference_source_ids": [
+    "SRC-341"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Automatic retraining of the model on every thumbs-down, immediately and without any human review",
+     "A single star rating shown once per month, with no link to any particular answer",
+     "A thumbs-down with short reasons (wrong, no source) and an option to submit a correction",
+     "Recording only how long the user kept the chat window open each day"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13017",
+    "shuffle_seed": "IT-13017-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U3",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-13017-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13018",
+   "microtopic_id": "S3.C.3.03",
+   "bullet_id": "S3.C.3",
+   "section_id": "S3",
+   "stem": "A fraud dashboard shows 400 alerts a day, most of them false, and officers have started closing them in bulk. Which term describes this situation?",
+   "options": [
+    "Alert escalation",
+    "Alert fatigue",
+    "Alert routing",
+    "Alert correlation",
+    "Alert enrichment"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "When alerts occur too frequently, people \"second-guess, skim, or even ignore incoming alerts\" (SRC-344). This is alert fatigue; the fix is fewer, actionable, severity-ranked alerts.",
+   "distractor_rationales": {
+    "0": "Escalation means passing an alert to a higher level; it is not the cause here.",
+    "3": "Correlation groups related alerts; it is a remedy, not the problem.",
+    "2": "Routing sends alerts to the right place by severity; it is a remedy.",
+    "4": "Enrichment adds context to an alert; it does not describe ignoring alerts."
+   },
+   "reference_source_ids": [
+    "SRC-344"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Alert routing",
+     "Alert fatigue",
+     "Alert correlation",
+     "Alert escalation"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13018",
+    "shuffle_seed": "IT-13018-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U3",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m15_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-13018-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13019",
+   "microtopic_id": "S3.C.3.04",
+   "bullet_id": "S3.C.3",
+   "section_id": "S3",
+   "stem": "In a maker-checker control for a fee waiver drafted with an AI assistant, which rule must the system enforce?",
+   "options": [
+    "Any logged-in user may act as checker, provided the waiver is under a set amount",
+    "The maker must approve their own waiver a second time after a short delay",
+    "The checker must approve within one minute or the waiver is approved automatically",
+    "The checker must be an authorised user other than the maker who submitted it",
+    "The AI assistant must approve the waiver if its confidence is above a set threshold"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Maker-checker is dual control: one employee inputs and another checks (RBI, SRC-142); banking software describes every operation as one that \"has to be authorized by another user with the requisite rights\" (SRC-343). High-impact AI-proposed actions need human approval before they are taken (SRC-041).",
+   "distractor_rationales": {
+    "4": "The model must not decide whether an action is allowed; a human approves (SRC-041).",
+    "1": "Self-approval defeats dual control, whatever the delay.",
+    "0": "The checker needs the requisite rights; any user is not enough.",
+    "2": "Automatic approval on timeout removes the human check entirely."
+   },
+   "reference_source_ids": [
+    "SRC-142",
+    "SRC-343",
+    "SRC-041"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The AI assistant must approve the waiver if its confidence is above a set threshold",
+     "The checker must be an authorised user other than the maker who submitted it",
+     "Any logged-in user may act as checker, provided the waiver is under a set amount",
+     "The maker must approve their own waiver a second time after a short delay"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13019",
+    "shuffle_seed": "IT-13019-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U3",
+   "set_position": 5,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m15_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-13019-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Explanation now cites RBI (SRC-142) for maker-checker alongside the Oracle vendor page; key unchanged."
+  },
+  {
+   "item_id": "IT-13020",
+   "microtopic_id": "S3.C.3.01",
+   "bullet_id": "S3.C.3",
+   "section_id": "S3",
+   "stem": "A branch-staff assistant answers questions from internal circulars. The team wants staff to trust it appropriately. Which presentation design is best supported by human-AI interaction guidance?",
+   "options": [
+    "Show only answers whose model confidence is above 0.5 and silently drop all other questions",
+    "Show a numeric confidence such as 0.83 after each sentence and let staff decide what the numbers mean",
+    "Hide the AI label so staff treat answers as official guidance and do not waste time checking",
+    "Label answers as AI, state limits early, cite circular passages and say when no source is found",
+    "Add a long legal disclaimer under every answer and remove citations to keep the screen simple"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Guidance says to make clear what the system can do and how well (G1, G2, SRC-341), to communicate capabilities and limitations early so users calibrate trust, and warns that numeric confidence is risky without clear actions (SRC-357). Citations let staff verify.",
+   "distractor_rationales": {
+    "1": "Numeric confidence presumes probability literacy and gives no action to take (SRC-357).",
+    "2": "Hiding the AI origin prevents calibrated trust and contradicts G1/G2.",
+    "4": "Generic legal text is ignored and removing citations removes verification.",
+    "0": "Silently dropping questions hides the system status from users."
+   },
+   "reference_source_ids": [
+    "SRC-341",
+    "SRC-357"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Show a numeric confidence such as 0.83 after each sentence and let staff decide what the numbers mean",
+     "Label answers as AI, state limits early, cite circular passages and say when no source is found",
+     "Hide the AI label so staff treat answers as official guidance and do not waste time checking",
+     "Add a long legal disclaimer under every answer and remove citations to keep the screen simple"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13020",
+    "shuffle_seed": "IT-13020-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U3",
+   "set_position": 6,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m15_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-13020-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13021",
+   "microtopic_id": "S3.C.3.04",
+   "bullet_id": "S3.C.3",
+   "section_id": "S3",
+   "stem": "An AI agent can propose refunds to customers. Which approval-step design best balances control and efficiency?",
+   "options": [
+    "Let the agent issue refunds directly and send a weekly summary email listing all refunds to the operations head for review",
+    "Let the agent ask itself whether the refund is allowed and proceed if it answers yes",
+    "Show the refund, its consequences and evidence; an authorised human approves, rejects or edits; all logged",
+    "Block all refunds and require customers to visit a branch, so that the agent never acts",
+    "Show a pop-up asking \"Approve?\" with no details, so that approvers can process refunds quickly"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "High-impact actions should need human approval before execution, with authorisation enforced outside the model (SRC-041). Showing consequences (G16, SRC-341) and evidence prevents rubber-stamping; edit lets humans fix near-correct drafts; the audit trail records who did what and when.",
+   "distractor_rationales": {
+    "0": "A weekly summary is after the fact; no one approves before money moves.",
+    "4": "Without details the approver cannot judge; this invites rubber-stamping.",
+    "1": "OWASP warns against relying on the LLM to decide whether an action is allowed (SRC-041).",
+    "3": "This removes the benefit of the assistant entirely; control is possible without blocking."
+   },
+   "reference_source_ids": [
+    "SRC-041",
+    "SRC-341"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Show a pop-up asking \"Approve?\" with no details, so that approvers can process refunds quickly",
+     "Let the agent ask itself whether the refund is allowed and proceed if it answers yes",
+     "Let the agent issue refunds directly and send a weekly summary email listing all refunds to the operations head for review",
+     "Show the refund, its consequences and evidence; an authorised human approves, rejects or edits; all logged"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13021",
+    "shuffle_seed": "IT-13021-4opt"
+   },
+   "stage": "PRACTICE-M15",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M15 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M15-U3",
+   "set_position": 7,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m15_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-13021-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 22,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

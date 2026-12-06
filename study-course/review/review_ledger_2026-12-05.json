@@ -1,0 +1,55 @@
+{
+ "reviewer": "Claude (delegated review for Virendra)",
+ "review_date": "2026-12-05",
+ "basis": "academic handoff v1.1.1; project rules in study-course memory (study-first, factual accuracy, single unambiguous key, provider named, Manager-only frameworks not tested, no unbuilt material)",
+ "modules": {
+  "m01": {},
+  "m02": {},
+  "m03": {},
+  "m04": {},
+  "m05": {},
+  "m06": {
+   "changed": {
+    "IT-12015": "Explanation now dates the Spark latency figures (Spark 4.3 guide, VERSIONED) and notes the separate real-time mode; key unchanged."
+   }
+  },
+  "m07": {},
+  "m08": {},
+  "m10": {},
+  "m11": {},
+  "m12": {
+   "changed": {
+    "IT-10097": "Key relabelled from \"label bias\" to \"selection bias\" (approved-only training data = reject-inference / selective-labels problem); explanation and Lesson 2.1 bias table updated; key position unchanged."
+   }
+  },
+  "m13": {},
+  "m14": {},
+  "m15": {
+   "changed": {
+    "IT-13019": "Explanation now cites RBI (SRC-142) for maker-checker alongside the Oracle vendor page; key unchanged."
+   }
+  },
+  "m16": {},
+  "m17": {},
+  "m18": {
+   "retire": {
+    "IT-13177": "RETIRED 5 Dec 2026 under Virendra's standing rule (Manager-only frameworks such as OWASP lists must not be needed for a DM item); decision relayed by the coordinator. tests OWASP API Security Top 10 (microtopic S4.A.3.05, SUPPORTING, not in DM scope; OWASP lists are named only in the Manager syllabus)."
+   }
+  },
+  "m19": {
+   "changed": {
+    "IT-13204": "Stem reworded (\"offers modify and delete functions\") so excessive functionality is clearly distinct from excessive permissions."
+   },
+   "retire": {
+    "IT-13200": "RETIRED 5 Dec 2026 under Virendra's standing rule (Manager-only frameworks such as OWASP lists must not be needed for a DM item); decision relayed by the coordinator. tests OWASP Top 10 for LLM Applications (microtopic S4.A.4.05, SUPPORTING, not in DM scope; named only in the Manager syllabus)."
+   }
+  },
+  "m20": {
+   "changed": {
+    "IT-13258": "Distractor \"Sanity testing\" replaced by \"Usability testing\" (ISTQB lists sanity test as a synonym of smoke test, so it was a second defensible key).",
+    "IT-13261": "Distractor \"Smoke testing\" replaced by \"Load testing\" for the same reason."
+   }
+  },
+  "m21": {}
+ }
+}

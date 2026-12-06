@@ -35,7 +35,6 @@ export function Layout({ children }: { children: ReactNode }) {
           <NavLink to="/review">Review due</NavLink>
           <NavLink to="/progress">Progress</NavLink>
           <NavLink to="/mistakes">Mistakes</NavLink>
-          <NavLink to={`/modules/${meta.pilotModuleId}/guide`}>Guide</NavLink>
         </nav>
       </header>
       <main className="page">{children}</main>

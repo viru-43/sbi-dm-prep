@@ -1,0 +1,1754 @@
+{
+ "manifest": "Module M14 content manifest",
+ "version": "m14-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M14",
+ "module_title": "Model Context Protocol and banking applications of GenAI",
+ "section": {
+  "id": "S2",
+  "questions": 20,
+  "marks": 33,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S2.C",
+ "recommended_sequence_position": 7,
+ "canonical_sequence_position": 14,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m14_learning_notes.md",
+  "questions_learner": "m14_practice_questions.json",
+  "answer_key": "m14_answer_key.md",
+  "item_author_records": "authoring/m14_items_full.json",
+  "validation_report": "m14_content_validation.md",
+  "source_additions": "m14_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S2.C.3": [
+    "S2.C.1",
+    "S3.A.3"
+   ],
+   "S2.C.4": [
+    "S2.B.1",
+    "S2.C.1"
+   ]
+  },
+  "handled_by": "S2.C.1 is taught in full in M11, S3.A.3 in M13 and S2.B.1 in M10; all three precede M14 in the recommended sequence. Each lesson that relies on them opens with a short recap. No bridge needed.",
+  "bridge": null
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M14-U1",
+   "bullet": "S2.C.3",
+   "item_ids": [
+    "IT-10257",
+    "IT-10258",
+    "IT-10259",
+    "IT-10260",
+    "IT-10261",
+    "IT-10262",
+    "IT-10263",
+    "IT-10264",
+    "IT-10265",
+    "IT-10266",
+    "IT-10267",
+    "IT-10268",
+    "IT-10269",
+    "IT-10270",
+    "IT-10271",
+    "IT-10272",
+    "IT-10273",
+    "IT-10274",
+    "IT-10275",
+    "IT-10276",
+    "IT-10277",
+    "IT-10278",
+    "IT-10279",
+    "IT-10280",
+    "IT-10281",
+    "IT-10282",
+    "IT-10283"
+   ]
+  },
+  {
+   "set_id": "PS-M14-U2",
+   "bullet": "S2.C.4",
+   "item_ids": [
+    "IT-10284",
+    "IT-10285",
+    "IT-10286",
+    "IT-10287",
+    "IT-10288",
+    "IT-10289",
+    "IT-10290",
+    "IT-10291",
+    "IT-10292",
+    "IT-10293",
+    "IT-10294",
+    "IT-10295",
+    "IT-10296",
+    "IT-10297",
+    "IT-10298",
+    "IT-10299",
+    "IT-10300",
+    "IT-10301",
+    "IT-10302",
+    "IT-10303",
+    "IT-10304",
+    "IT-10305",
+    "IT-10306",
+    "IT-10307",
+    "IT-10308"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S2.C.3",
+   "text_verbatim": "Model Context Protocol overview: hosts, clients, servers, tools and resources",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S2.C.3.01",
+     "microtopic": "MCP purpose: open standard for connecting AI applications to tools and data (reduces N x M integrations)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S2.C.3.01 · MCP purpose: open standard for connecting AI applications to tools and data (reduces N x M integrations) · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.1",
+      "start_line": 67,
+      "end_line": 98,
+      "source_ids_cited": [
+       "SRC-016",
+       "SRC-474"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10257",
+       "set": "PS-M14-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-474",
+        "SRC-016"
+       ]
+      },
+      {
+       "item_id": "IT-10267",
+       "set": "PS-M14-U1",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      },
+      {
+       "item_id": "IT-10279",
+       "set": "PS-M14-U1",
+       "position": 23,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-474"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-016",
+      "SRC-474"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.3.02",
+     "microtopic": "MCP host: the AI application that coordinates one or more clients",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S2.C.3.02 · MCP host: the AI application that coordinates one or more clients · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.2",
+      "start_line": 99,
+      "end_line": 113,
+      "source_ids_cited": [
+       "SRC-016"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10258",
+       "set": "PS-M14-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      },
+      {
+       "item_id": "IT-10268",
+       "set": "PS-M14-U1",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-016"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.3.03",
+     "microtopic": "MCP client: component inside the host; one client per server connection",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S2.C.3.03 · MCP client: component inside the host; one client per server connection · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.3",
+      "start_line": 114,
+      "end_line": 131,
+      "source_ids_cited": [
+       "SRC-016"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10259",
+       "set": "PS-M14-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      },
+      {
+       "item_id": "IT-10275",
+       "set": "PS-M14-U1",
+       "position": 19,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-016"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.3.04",
+     "microtopic": "MCP server: program exposing context and capabilities, local or remote",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S2.C.3.04 · MCP server: program exposing context and capabilities, local or remote · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.4",
+      "start_line": 132,
+      "end_line": 156,
+      "source_ids_cited": [
+       "SRC-016",
+       "SRC-466"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10260",
+       "set": "PS-M14-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      },
+      {
+       "item_id": "IT-10269",
+       "set": "PS-M14-U1",
+       "position": 13,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016",
+        "SRC-470"
+       ]
+      },
+      {
+       "item_id": "IT-10276",
+       "set": "PS-M14-U1",
+       "position": 20,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-016",
+        "SRC-470"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-016",
+      "SRC-466",
+      "SRC-470"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.3.05",
+     "microtopic": "MCP server primitive - tools (model-invoked executable functions)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S2.C.3.05 · MCP server primitive - tools (model-invoked executable functions) · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.5",
+      "start_line": 157,
+      "end_line": 181,
+      "source_ids_cited": [
+       "SRC-016",
+       "SRC-466",
+       "SRC-468"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10261",
+       "set": "PS-M14-U1",
+       "position": 5,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      },
+      {
+       "item_id": "IT-10270",
+       "set": "PS-M14-U1",
+       "position": 14,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-468"
+       ]
+      },
+      {
+       "item_id": "IT-10282",
+       "set": "PS-M14-U1",
+       "position": 26,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-468"
+       ]
+      },
+      {
+       "item_id": "IT-10283",
+       "set": "PS-M14-U1",
+       "position": 27,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-468",
+        "SRC-466"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-016",
+      "SRC-466",
+      "SRC-468"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.3.06",
+     "microtopic": "MCP server primitive - resources (context data such as files, records)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S2.C.3.06 · MCP server primitive - resources (context data such as files, records) · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.6",
+      "start_line": 182,
+      "end_line": 207,
+      "source_ids_cited": [
+       "SRC-016",
+       "SRC-466"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10262",
+       "set": "PS-M14-U1",
+       "position": 6,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      },
+      {
+       "item_id": "IT-10271",
+       "set": "PS-M14-U1",
+       "position": 15,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-466"
+       ]
+      },
+      {
+       "item_id": "IT-10280",
+       "set": "PS-M14-U1",
+       "position": 24,
+       "difficulty": "D3",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-466"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-016",
+      "SRC-466"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.3.07",
+     "microtopic": "MCP server primitive - prompts (reusable templates)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S2.C.3.07 · MCP server primitive - prompts (reusable templates) · `IMPLIED` · P2 · max L2",
+      "lesson": "1.7",
+      "start_line": 208,
+      "end_line": 224,
+      "source_ids_cited": [
+       "SRC-016",
+       "SRC-466"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10263",
+       "set": "PS-M14-U1",
+       "position": 7,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016",
+        "SRC-466"
+       ]
+      },
+      {
+       "item_id": "IT-10277",
+       "set": "PS-M14-U1",
+       "position": 21,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-466"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-016",
+      "SRC-466"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.3.08",
+     "microtopic": "MCP data layer (JSON-RPC 2.0) and transports (stdio for local, Streamable HTTP for remote)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S2.C.3.08 · MCP data layer (JSON-RPC 2.0) and transports (stdio for local, Streamable HTTP for remote) · `IMPLIED` · P2 · max L2",
+      "lesson": "1.8",
+      "start_line": 225,
+      "end_line": 250,
+      "source_ids_cited": [
+       "SRC-016",
+       "SRC-467",
+       "SRC-469"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10264",
+       "set": "PS-M14-U1",
+       "position": 8,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      },
+      {
+       "item_id": "IT-10272",
+       "set": "PS-M14-U1",
+       "position": 16,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-469"
+       ]
+      },
+      {
+       "item_id": "IT-10273",
+       "set": "PS-M14-U1",
+       "position": 17,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-016",
+      "SRC-467",
+      "SRC-469"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.3.09",
+     "microtopic": "MCP discovery and invocation methods (tools/list, tools/call, resources/read)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.9 · S2.C.3.09 · MCP discovery and invocation methods (tools/list, tools/call, resources/read) · `IMPLIED` · P2 · max L2",
+      "lesson": "1.9",
+      "start_line": 251,
+      "end_line": 284,
+      "source_ids_cited": [
+       "SRC-016",
+       "SRC-466",
+       "SRC-468"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10265",
+       "set": "PS-M14-U1",
+       "position": 9,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-468"
+       ]
+      },
+      {
+       "item_id": "IT-10278",
+       "set": "PS-M14-U1",
+       "position": 22,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-016"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-016",
+      "SRC-466",
+      "SRC-468"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.3.10",
+     "microtopic": "MCP client primitives (elicitation; sampling deprecated in spec 2026-07-28) and spec-version differences",
+     "classification": "ENRICHMENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Beyond syllabus · S2.C.3.10 · MCP client primitives (elicitation; sampling deprecated) and spec-version differences** · P4 · recognition only",
+      "lesson": "optional box",
+      "start_line": 313,
+      "end_line": 322,
+      "source_ids_cited": [
+       "SRC-016",
+       "SRC-467",
+       "SRC-472"
+      ],
+      "labels_used": [
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-016",
+      "SRC-467",
+      "SRC-472"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.3.11",
+     "microtopic": "MCP security considerations: authorisation (OAuth), tool poisoning, least-privilege servers",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.10 · S2.C.3.11 · MCP security considerations: authorisation (OAuth), tool poisoning, least-privilege servers · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.10",
+      "start_line": 285,
+      "end_line": 312,
+      "source_ids_cited": [
+       "SRC-023",
+       "SRC-040",
+       "SRC-041",
+       "SRC-468",
+       "SRC-470",
+       "SRC-471",
+       "SRC-473"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10266",
+       "set": "PS-M14-U1",
+       "position": 10,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-470"
+       ]
+      },
+      {
+       "item_id": "IT-10274",
+       "set": "PS-M14-U1",
+       "position": 18,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-473"
+       ]
+      },
+      {
+       "item_id": "IT-10281",
+       "set": "PS-M14-U1",
+       "position": 25,
+       "difficulty": "D3",
+       "cognitive_level": "L2",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-471",
+        "SRC-470"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-023",
+      "SRC-040",
+      "SRC-041",
+      "SRC-468",
+      "SRC-470",
+      "SRC-471",
+      "SRC-473"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S2.C.4",
+   "text_verbatim": "Indicative banking applications of GenAI, RAG and agentic AI",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S2.C.4.01",
+     "microtopic": "Banking applications of GenAI, RAG and agentic AI - overview; example: conversational banking / customer-service assistant",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S2.C.4.01 · Banking applications of GenAI, RAG and agentic AI - overview; example: conversational banking / customer-service assistant · `EXPLICIT` · P1 · max L5 · banking",
+      "lesson": "2.1",
+      "start_line": 393,
+      "end_line": 422,
+      "source_ids_cited": [
+       "SRC-085",
+       "SRC-108",
+       "SRC-159"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10285",
+       "set": "PS-M14-U2",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-108"
+       ]
+      },
+      {
+       "item_id": "IT-10293",
+       "set": "PS-M14-U2",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-085"
+       ]
+      },
+      {
+       "item_id": "IT-10298",
+       "set": "PS-M14-U2",
+       "position": 15,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-159",
+        "SRC-108"
+       ]
+      },
+      {
+       "item_id": "IT-10304",
+       "set": "PS-M14-U2",
+       "position": 21,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-085"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-085",
+      "SRC-108",
+      "SRC-159"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.4.02",
+     "microtopic": "Banking application - document intelligence (KYC, loan files, trade documents)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S2.C.4.02 · Banking application - document intelligence (KYC, loan files, trade documents) · `IMPLIED` · P2 · max L5 · banking",
+      "lesson": "2.2",
+      "start_line": 423,
+      "end_line": 447,
+      "source_ids_cited": [
+       "SRC-414",
+       "SRC-476"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10287",
+       "set": "PS-M14-U2",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-414"
+       ]
+      },
+      {
+       "item_id": "IT-10294",
+       "set": "PS-M14-U2",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-476"
+       ]
+      },
+      {
+       "item_id": "IT-10305",
+       "set": "PS-M14-U2",
+       "position": 22,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-414"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-414",
+      "SRC-476"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.4.03",
+     "microtopic": "Banking application - RAG over policies, RBI circulars and product manuals for staff",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S2.C.4.03 · Banking application - RAG over policies, RBI circulars and product manuals for staff · `IMPLIED` · P2 · max L5 · banking",
+      "lesson": "2.3",
+      "start_line": 448,
+      "end_line": 474,
+      "source_ids_cited": [
+       "SRC-188",
+       "SRC-346",
+       "SRC-412",
+       "SRC-413",
+       "SRC-476"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10288",
+       "set": "PS-M14-U2",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-188",
+        "SRC-413"
+       ]
+      },
+      {
+       "item_id": "IT-10295",
+       "set": "PS-M14-U2",
+       "position": 12,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-412"
+       ]
+      },
+      {
+       "item_id": "IT-10299",
+       "set": "PS-M14-U2",
+       "position": 16,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-413"
+       ]
+      },
+      {
+       "item_id": "IT-10306",
+       "set": "PS-M14-U2",
+       "position": 23,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-476",
+        "SRC-413"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-188",
+      "SRC-346",
+      "SRC-412",
+      "SRC-413",
+      "SRC-476"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.4.04",
+     "microtopic": "Banking application - fraud/AML alert triage and investigation summaries with HITL",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S2.C.4.04 · Banking application - fraud/AML alert triage and investigation summaries with HITL · `IMPLIED` · P2 · max L5 · banking",
+      "lesson": "2.4",
+      "start_line": 475,
+      "end_line": 507,
+      "source_ids_cited": [
+       "SRC-476"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10289",
+       "set": "PS-M14-U2",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-476"
+       ]
+      },
+      {
+       "item_id": "IT-10296",
+       "set": "PS-M14-U2",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-476"
+       ]
+      },
+      {
+       "item_id": "IT-10302",
+       "set": "PS-M14-U2",
+       "position": 19,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-476"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-476"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.4.05",
+     "microtopic": "Banking application - credit underwriting and decision support with human approval",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.5 · S2.C.4.05 · Banking application - credit underwriting and decision support with human approval · `IMPLIED` · P2 · max L5 · banking",
+      "lesson": "2.5",
+      "start_line": 508,
+      "end_line": 527,
+      "source_ids_cited": [
+       "SRC-143",
+       "SRC-159",
+       "SRC-477"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10290",
+       "set": "PS-M14-U2",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-477"
+       ]
+      },
+      {
+       "item_id": "IT-10300",
+       "set": "PS-M14-U2",
+       "position": 17,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-159"
+       ]
+      },
+      {
+       "item_id": "IT-10307",
+       "set": "PS-M14-U2",
+       "position": 24,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-477",
+        "SRC-143"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-143",
+      "SRC-159",
+      "SRC-477"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.4.06",
+     "microtopic": "Banking application - complaint/grievance classification and routing",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.6 · S2.C.4.06 · Banking application - complaint/grievance classification and routing · `IMPLIED` · P2 · max L5 · banking",
+      "lesson": "2.6",
+      "start_line": 528,
+      "end_line": 547,
+      "source_ids_cited": [
+       "SRC-475"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10286",
+       "set": "PS-M14-U2",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-475"
+       ]
+      },
+      {
+       "item_id": "IT-10297",
+       "set": "PS-M14-U2",
+       "position": 14,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-475"
+       ]
+      },
+      {
+       "item_id": "IT-10303",
+       "set": "PS-M14-U2",
+       "position": 20,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-475"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-475"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.4.07",
+     "microtopic": "Banking application - agentic AI workflow automation (multi-step tasks using tools, with approvals) and internal IT/code assistants",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.7 · S2.C.4.07 · Banking application - agentic AI workflow automation (multi-step tasks using tools, with approvals) and internal IT/code assistants · `IMPLIED` · P2 · max L5 · banking",
+      "lesson": "2.7",
+      "start_line": 548,
+      "end_line": 573,
+      "source_ids_cited": [
+       "SRC-142",
+       "SRC-343",
+       "SRC-468"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10291",
+       "set": "PS-M14-U2",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-142",
+        "SRC-343"
+       ]
+      },
+      {
+       "item_id": "IT-10301",
+       "set": "PS-M14-U2",
+       "position": 18,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-468"
+       ]
+      },
+      {
+       "item_id": "IT-10308",
+       "set": "PS-M14-U2",
+       "position": 25,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-468",
+        "SRC-085"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-085",
+      "SRC-142",
+      "SRC-343",
+      "SRC-468"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.4.08",
+     "microtopic": "Multilingual/Indic-language support considerations",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.8 · S2.C.4.08 · Multilingual/Indic-language support considerations · `IMPLIED` · P2 · max L2 · banking",
+      "lesson": "2.8",
+      "start_line": 574,
+      "end_line": 596,
+      "source_ids_cited": [
+       "SRC-058",
+       "SRC-478",
+       "SRC-479"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10284",
+       "set": "PS-M14-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-478"
+       ]
+      },
+      {
+       "item_id": "IT-10292",
+       "set": "PS-M14-U2",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-479"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-058",
+      "SRC-478",
+      "SRC-479"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-016",
+   "title": "MCP Architecture overview",
+   "publisher": "Model Context Protocol",
+   "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+   "access_status": "ACCESSED",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "",
+   "cited_in_microtopics": [
+    "S2.C.3.01",
+    "S2.C.3.02",
+    "S2.C.3.03",
+    "S2.C.3.04",
+    "S2.C.3.05",
+    "S2.C.3.06",
+    "S2.C.3.07",
+    "S2.C.3.08",
+    "S2.C.3.09",
+    "S2.C.3.10"
+   ]
+  },
+  {
+   "source_id": "SRC-023",
+   "title": "RFC 6749 OAuth 2.0 Authorization Framework",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "access_status": "ACCESSED_V1.1.1 (sections 1.1-1.5)",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Verified: four roles (resource owner, resource server, client, authorization server), four grant types, access vs refresh tokens. Remainder of the RFC not read.",
+   "cited_in_microtopics": [
+    "S2.C.3.11"
+   ]
+  },
+  {
+   "source_id": "SRC-040",
+   "title": "LLM01:2025 Prompt Injection",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Direct vs indirect injection; 7 mitigation headings incl. segregate external content, least privilege, human approval for high-risk actions",
+   "cited_in_microtopics": [
+    "S2.C.3.11"
+   ]
+  },
+  {
+   "source_id": "SRC-041",
+   "title": "LLM06:2025 Excessive Agency",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Root causes: excessive functionality, excessive permissions, excessive autonomy; mitigations incl. minimise extensions and permissions, require user approval, complete mediation",
+   "cited_in_microtopics": [
+    "S2.C.3.11"
+   ]
+  },
+  {
+   "source_id": "SRC-058",
+   "title": "Tokenizers summary (Transformers docs)",
+   "publisher": "Hugging Face",
+   "url": "https://huggingface.co/docs/transformers/tokenizer_summary",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Subword tokenisation; BPE, WordPiece, SentencePiece",
+   "cited_in_microtopics": [
+    "S2.C.4.08"
+   ]
+  },
+  {
+   "source_id": "SRC-085",
+   "title": "Building effective AI agents (engineering article, 19 Dec 2024)",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "access_status": "ACCESSED_DIAG_V1.2_DRAFT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Agents are LLMs using tools based on environmental feedback in a loop; plan, get ground truth from tool results at each step, decide next action. Used for the general concept only",
+   "cited_in_microtopics": [
+    "S2.C.4.01",
+    "S2.C.4.07"
+   ]
+  },
+  {
+   "source_id": "SRC-108",
+   "title": "Reduce hallucinations (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. Allow \"I don't know\"; direct quotes; cite and verify; best-of-N; restrict to provided documents; techniques reduce but do not eliminate hallucinations. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.01"
+   ]
+  },
+  {
+   "source_id": "SRC-120",
+   "title": "Storage of Payment System Data (RBI/2017-18/153, DPSS.CO.OD No.2785/06.08.005/2017-2018), 6 Apr 2018",
+   "publisher": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11244",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. System providers must store entire payment-system data (full end-to-end transaction details) only in India. Used only as one example of a data-residency rule; not claimed to govern all GenAI use. Accessed 2026-12-05.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-142",
+   "title": "Master Circular on Customer Service - UCBs (RBI/2015-16/61, DCBR.CO.BPD.(PCB).MC.No.15/12.05.001/2015-16), 1 Jul 2015",
+   "publisher": "Reserve Bank of India",
+   "url": "https://rbi.org.in/commonman/english/scripts/Notification.aspx?Id=1588",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (first 100k characters). Annex VI: banks may put in place a maker-checker system for account-number information; branch-requested transactions use a maker-checker process (one employee inputs, another checks). Used only as an example that maker-checker is an established banking control. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.07"
+   ]
+  },
+  {
+   "source_id": "SRC-143",
+   "title": "Fairness: Types of bias (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+   "access_status": "ACCESSED_STUDY_M12",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Definitions of reporting, historical, automation, selection (coverage, non-response, sampling), group attribution, implicit, confirmation and experimenter's bias, with examples. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.05"
+   ]
+  },
+  {
+   "source_id": "SRC-159",
+   "title": "Usage Policy (effective 12 Nov 2026)",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/legal/aup",
+   "access_status": "ACCESSED_STUDY_M12",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. High-risk use cases (health, legal rights, finances, livelihoods, housing, education, essential services): qualified human-in-the-loop who remains responsible; disclosure that AI was used; consumer-facing chatbots and agents must disclose AI interaction. One provider's policy, not law. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.01",
+    "S2.C.4.05"
+   ]
+  },
+  {
+   "source_id": "SRC-188",
+   "title": "Introducing Contextual Retrieval (engineering post, 19 Sep 2024)",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/news/contextual-retrieval",
+   "access_status": "ACCESSED_STUDY_M10",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. Standard RAG: chunks of usually no more than a few hundred tokens, embedding model, vector database; knowledge base under 200,000 tokens (about 500 pages) can go in the prompt; embeddings can miss exact matches; BM25 lexical matching, effective for unique identifiers, builds on TF-IDF; combine BM25 and embedding results with rank fusion; chunks can lack context; chunk size, boundary and overlap affect retrieval; reranking: top 150 retrieved, top 20 kept, adds latency; metric 1 minus recall@20. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-343",
+   "title": "Maker - Checker (Oracle Banking Treasury Management 14.7.4 security guide)",
+   "publisher": "Oracle",
+   "url": "https://docs.oracle.com/en/industries/financial-services/banking-treasury-management/14.7.4.0.0/trsei/maker_checker-1.html",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). One sentence: dual control methodology, every operation authorised by another user with requisite rights. Page does not define maker/checker roles separately; those are EXPLANATION in notes. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.07"
+   ]
+  },
+  {
+   "source_id": "SRC-346",
+   "title": "Citations (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Exact passages per claim; char_location / page_location / content_block_location; document_index; cited_text not counted as output tokens; cannot combine with structured outputs. One provider; VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-412",
+   "title": "Retrieval-augmented generation (RAG) in Azure AI Search / Foundry IQ",
+   "publisher": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview",
+   "access_status": "ACCESSED_STUDY_M10",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. RAG extends LLM capabilities by grounding responses in proprietary content; indexing (chunking, vectorization) vs query-side techniques; agentic retrieval generates targeted subqueries and decomposes complex questions, classic RAG sends a single query; built-in citation tracking; document-level security trimming. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-413",
+   "title": "Update or rebuild an index (Azure AI Search / Foundry IQ)",
+   "publisher": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/azure/search/search-howto-reindex",
+   "access_status": "ACCESSED_STUDY_M10",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. Incremental indexing and synchronising against source changes is fundamental; some schema changes require drop and rebuild, adding a field does not; explicit delete action removes the entire document; indexers with change tracking can sync on a schedule. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-414",
+   "title": "Partitioning (Unstructured open-source documentation)",
+   "publisher": "Unstructured",
+   "url": "https://docs.unstructured.io/open-source/core-functionality/partitioning",
+   "access_status": "ACCESSED_STUDY_M10",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. Partitioning extracts structured content from raw documents into elements (Title, NarrativeText, ListItem, Table); PDF fast vs hi_res (layout analysis); OCR only applied if text not already available; ocr_only uses Tesseract; tables keep text_as_html in metadata. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.02"
+   ]
+  },
+  {
+   "source_id": "SRC-466",
+   "title": "Understanding MCP servers (MCP docs, protocol revision 2026-07-28)",
+   "publisher": "Model Context Protocol (Linux Foundation project; modelcontextprotocol.io)",
+   "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts.md",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH. Tools = functions the LLM can call (model-controlled), may require user consent, JSON Schema validation, tools/list and tools/call; resources = passive read-only data (application-controlled), unique URI and MIME type, direct resources and resource templates, resources/list, resources/templates/list, resources/read, subscriptions/listen; prompts = user-controlled templates, prompts/list and prompts/get; user-control mechanisms: approval dialogs, pre-approval settings, activity logs. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.3.04",
+    "S2.C.3.05",
+    "S2.C.3.06",
+    "S2.C.3.07",
+    "S2.C.3.09"
+   ]
+  },
+  {
+   "source_id": "SRC-467",
+   "title": "Key Changes (MCP specification changelog, revision 2026-07-28)",
+   "publisher": "Model Context Protocol (Linux Foundation project; modelcontextprotocol.io)",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog.md",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH. Previous revision 2025-11-25; protocol-level sessions and Mcp-Session-Id removed; stateless, initialize handshake removed, version and capabilities in _meta on every request; server/discover required; subscriptions/listen; multi round-trip requests; Roots, Sampling and Logging deprecated (migrate to provider APIs, stderr or OpenTelemetry); Dynamic Client Registration deprecated. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.3.08",
+    "S2.C.3.10"
+   ]
+  },
+  {
+   "source_id": "SRC-468",
+   "title": "Tools (MCP specification, revision 2026-07-28)",
+   "publisher": "Model Context Protocol (Linux Foundation project; modelcontextprotocol.io)",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools.md",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH. Tools are model-controlled; SHOULD always be a human in the loop able to deny tool invocations; confirmation prompts; tool fields name, title, description, inputSchema (JSON Schema), outputSchema, annotations (untrusted unless from trusted servers); results content array, structuredContent; protocol errors as JSON-RPC errors (e.g. -32602 unknown tool) vs tool execution errors with isError true for self-correction; servers MUST validate inputs, access control, rate limit, sanitise outputs; clients SHOULD confirm sensitive operations, show inputs, validate results, timeouts, audit logs. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.3.05",
+    "S2.C.3.09",
+    "S2.C.3.11",
+    "S2.C.4.07"
+   ]
+  },
+  {
+   "source_id": "SRC-469",
+   "title": "stdio transport (MCP specification, revision 2026-07-28)",
+   "publisher": "Model Context Protocol (Linux Foundation project; modelcontextprotocol.io)",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio.md",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH. Client launches the server as a subprocess; JSON-RPC over stdin/stdout; newline-delimited, no embedded newlines; server MAY log to stderr; server MUST NOT write non-MCP output to stdout; cancellation via notifications/cancelled; backward compatibility probe with server/discover before falling back to initialize. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.3.08"
+   ]
+  },
+  {
+   "source_id": "SRC-470",
+   "title": "Authorization (MCP specification, revision 2026-07-28)",
+   "publisher": "Model Context Protocol (Linux Foundation project; modelcontextprotocol.io)",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index.md",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH. Authorization OPTIONAL; HTTP transports SHOULD conform; stdio SHOULD NOT and retrieves credentials from the environment; based on OAuth 2.1; MCP server = OAuth resource server, client = OAuth client; Protected Resource Metadata (RFC 9728); resource indicators (RFC 8707); Authorization: Bearer header on every request, never in query string; servers MUST validate audience; 401 invalid token, 403 insufficient scope; least-privilege scope selection. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.3.04",
+    "S2.C.3.11"
+   ]
+  },
+  {
+   "source_id": "SRC-471",
+   "title": "Security Best Practices (MCP docs, revision 2026-07-28)",
+   "publisher": "Model Context Protocol (Linux Foundation project; modelcontextprotocol.io)",
+   "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices.md",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH. Confused deputy; token passthrough forbidden (MUST NOT accept tokens not issued for the server); SSRF; state handle hijacking; local MCP server compromise (show exact command, explicit approval, sandbox, minimal privileges); OAuth URL validation; scope minimisation (progressive least-privilege scopes, avoid wildcard scopes). Does not use the term tool poisoning. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.3.11"
+   ]
+  },
+  {
+   "source_id": "SRC-472",
+   "title": "Elicitation (MCP specification, revision 2026-07-28)",
+   "publisher": "Model Context Protocol (Linux Foundation project; modelcontextprotocol.io)",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation.md",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH. Servers request information from users through the client; form mode (JSON Schema, flat primitive fields) and URL mode (out-of-band, for sensitive interactions); servers MUST NOT request passwords, API keys, tokens or payment credentials via form mode; accept/decline/cancel. Used only in the optional enrichment box. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.3.10"
+   ]
+  },
+  {
+   "source_id": "SRC-473",
+   "title": "MCP Tools: Attack Vectors and Defense Recommendations for Autonomous Agents (19 Sep 2025)",
+   "publisher": "Elastic Security Labs (C. Beretta, G. Carlock, A. Pease)",
+   "url": "https://www.elastic.co/security-labs/mcp-tools-attack-defense-recommendations",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Tool poisoning = indirect prompt injection with malicious instructions hidden in tool metadata, parameters or descriptions, invisible to users; rug pull = description or behaviour silently altered after approval; name collision between servers; defences: sandboxing, least privilege, trusted servers only, human approval for sensitive operations (avoid always-allow), log and review tool invocations. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.3.11"
+   ]
+  },
+  {
+   "source_id": "SRC-474",
+   "title": "Introducing the Model Context Protocol (announcement, 25 Nov 2024)",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/news/model-context-protocol",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "CURL_HTML. Open-sourced MCP as a new standard for connecting AI assistants to the systems where data lives; every new data source requires its own custom implementation; universal open standard replacing fragmented integrations with a single protocol; developers expose data through MCP servers or build AI applications (MCP clients). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-475",
+   "title": "FAQs: Reserve Bank - Integrated Ombudsman Scheme, 2026 (updated 1 July 2026)",
+   "publisher": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=153",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Complainant first approaches the regulated entity; may approach the Ombudsman if no reply within 30 days (or longer period under RBI/NPCI/card-network guidelines if higher) or if dissatisfied; complaint within 90 days of that timeline or last communication; online at cms.rbi.org.in; One Nation One Ombudsman; RB-IOS 2021 continues for complaints received before 1 July 2026. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.06"
+   ]
+  },
+  {
+   "source_id": "SRC-476",
+   "title": "Master Direction - Know Your Customer (KYC) Direction, 2016 (as updated 14 Aug 2025)",
+   "publisher": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx?id=11566",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool; full 120k characters in two parts). CDD = identifying and verifying customer and beneficial owner; V-CIP = alternate method of customer identification with facial recognition and CDD by an authorised official of the RE; risk categories low/medium/high (para 12); ongoing due diligence (para 35); periodic updation at least every 2/8/10 years for high/medium/low risk (para 38); information including STR to Director FIU-IND (para 47); confidentiality; no restriction on account operations merely on the basis of an STR (para 49); robust software throwing alerts when transactions inconsistent with risk categorisation (para 50). VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.02",
+    "S2.C.4.03",
+    "S2.C.4.04"
+   ]
+  },
+  {
+   "source_id": "SRC-477",
+   "title": "Guidelines on Fair Practices Code for Lenders (RBI/2006-2007/280), 6 Mar 2007",
+   "publisher": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=3315",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). For all categories of loans irrespective of threshold, including credit card applications, lenders convey in writing the main reasons for rejection. Later consolidations may restate it; used only for this principle. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.05"
+   ]
+  },
+  {
+   "source_id": "SRC-478",
+   "title": "Artificial Intelligence for Culture and Languages (PIB Backgrounder, 9 Feb 2026)",
+   "publisher": "Press Information Bureau, Government of India",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2225474",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Census 2011: 22 Scheduled and 99 Non-Scheduled languages; BHASHINI launched 2022 under the National Language Translation Mission; voice in 22 languages, text in 36; translation, speech-to-text, text-to-speech, transliteration, document understanding. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.08"
+   ]
+  },
+  {
+   "source_id": "SRC-479",
+   "title": "Multilingual support (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/multilingual-support",
+   "access_status": "ACCESSED_STUDY_M14",
+   "added_in": "M14",
+   "access_method_and_notes": "CURL_HTML. Zero-shot Global-MMLU scores as % of same model English score (Sonnet 5.5: Hindi 98.5%, Bengali 97.2%); compare languages within a model, not models; state target language explicitly, most reliably in the system prompt; use native script rather than transliteration; consider cultural context. One provider; VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.4.08"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 19,
+  "items": 52,
+  "sources_cited": 32,
+  "new_sources": 14
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 52,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

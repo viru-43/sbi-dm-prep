@@ -1,0 +1,890 @@
+{
+ "dataset": "SBI DM study course - Module M04 practice questions (learner-facing)",
+ "version": "m04-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m04_answer_key.md (separate file). Author records with keys: authoring/m04_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision rules).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M04-U1",
+   "title": "Unit 1: Data preprocessing, data quality, feature preparation and exploratory data analysis",
+   "official_bullet_id": "S1.B.1",
+   "module_id": "M04",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8",
+    "Lesson 1.9",
+    "Lesson 1.10",
+    "Lesson 1.11",
+    "Lesson 1.12",
+    "Lesson 1.13",
+    "Lesson 1.14",
+    "Lesson 1.15"
+   ],
+   "item_count": 29,
+   "suggested_time_minutes": 36,
+   "items": [
+    {
+     "item_id": "IT-11107",
+     "position": 1,
+     "microtopic_id": "S1.B.1.11",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A branch's monthly deposits include a few extremely large corporate deposits. Which measure of central tendency is least affected by these extreme values?",
+     "options": [
+      "Range",
+      "Standard deviation",
+      "Median",
+      "Mean",
+      "Variance"
+     ],
+     "options_4": [
+      "Range",
+      "Variance",
+      "Median",
+      "Mean"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11108",
+     "position": 2,
+     "microtopic_id": "S1.B.1.15",
+     "bullet_id": "S1.B.1",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which distribution has its mean equal to its variance?",
+     "options": [
+      "Binomial",
+      "Exponential",
+      "Normal",
+      "Uniform",
+      "Poisson"
+     ],
+     "options_4": [
+      "Poisson",
+      "Binomial",
+      "Uniform",
+      "Normal"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11109",
+     "position": 3,
+     "microtopic_id": "S1.B.1.13",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "An analyst wants to compare the spread and outliers of loan amounts across five regions in one chart. Which plot is most suitable?",
+     "options": [
+      "A line chart",
+      "Box plots by region",
+      "A pie chart of the regions",
+      "A single histogram",
+      "A scatter plot"
+     ],
+     "options_4": [
+      "A scatter plot",
+      "Box plots by region",
+      "A single histogram",
+      "A pie chart of the regions"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11110",
+     "position": 4,
+     "microtopic_id": "S1.B.1.03",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which data quality dimension is defined as \"the extent to which the data conforms to the expected format, type, and range\"?",
+     "options": [
+      "Completeness",
+      "Validity",
+      "Accuracy",
+      "Consistency",
+      "Timeliness"
+     ],
+     "options_4": [
+      "Accuracy",
+      "Completeness",
+      "Validity",
+      "Consistency"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11111",
+     "position": 5,
+     "microtopic_id": "S1.B.1.09",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How does SMOTE create new minority-class samples?",
+     "options": [
+      "By duplicating randomly chosen minority samples without any change",
+      "By randomly deleting majority-class samples until the classes balance",
+      "By changing the class labels of majority samples near the boundary",
+      "By interpolating between a minority sample and one of its near neighbours",
+      "By giving minority-class errors a higher weight in the loss function"
+     ],
+     "options_4": [
+      "By changing the class labels of majority samples near the boundary",
+      "By duplicating randomly chosen minority samples without any change",
+      "By randomly deleting majority-class samples until the classes balance",
+      "By interpolating between a minority sample and one of its near neighbours"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.14",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11112",
+     "position": 6,
+     "microtopic_id": "S1.B.1.05",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A \"customer segment\" feature has the categories Retail, SME, Corporate, Agri and NRI. How many binary columns does one-hot encoding create for it?",
+     "options": [
+      "10",
+      "2",
+      "4",
+      "1",
+      "5"
+     ],
+     "options_4": [
+      "5",
+      "4",
+      "10",
+      "1"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11113",
+     "position": 7,
+     "microtopic_id": "S1.B.1.12",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "For x = 1, 2, 3, 4, 5 and y = x squared, which statement about the Pearson and Spearman correlations is correct?",
+     "options": [
+      "Both are exactly 1, because y always increases with x",
+      "Pearson is exactly 1, while Spearman is below 1",
+      "Spearman is exactly 1, while Pearson is high but below 1",
+      "Both are close to 0, because the relationship is not linear",
+      "Pearson is negative, because the points curve upward"
+     ],
+     "options_4": [
+      "Both are close to 0, because the relationship is not linear",
+      "Both are exactly 1, because y always increases with x",
+      "Pearson is exactly 1, while Spearman is below 1",
+      "Spearman is exactly 1, while Pearson is high but below 1"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11114",
+     "position": 8,
+     "microtopic_id": "S1.B.1.02",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does capping (clipping) an outlier mean?",
+     "options": [
+      "Duplicating extreme rows so the model learns them better",
+      "Dividing each value by the largest value in the column",
+      "Replacing values beyond a chosen limit with that limit",
+      "Replacing extreme values with the missing-value marker",
+      "Removing every row that contains a value above the mean"
+     ],
+     "options_4": [
+      "Removing every row that contains a value above the mean",
+      "Dividing each value by the largest value in the column",
+      "Replacing values beyond a chosen limit with that limit",
+      "Replacing extreme values with the missing-value marker"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11115",
+     "position": 9,
+     "microtopic_id": "S1.B.1.06",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "For which of these models is feature scaling usually least necessary?",
+     "options": [
+      "k-means clustering",
+      "k-nearest neighbours",
+      "Support vector machine with an RBF kernel",
+      "L2-regularised logistic regression",
+      "Decision tree"
+     ],
+     "options_4": [
+      "L2-regularised logistic regression",
+      "k-nearest neighbours",
+      "Support vector machine with an RBF kernel",
+      "Decision tree"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11116",
+     "position": 10,
+     "microtopic_id": "S1.B.1.07",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A right-skewed feature contains some zero and negative values. Which statement about transforming it is correct?",
+     "options": [
+      "Neither transform can be used, because both require data with no skew at all",
+      "Both can be used directly, because power transforms accept any real values",
+      "Box-Cox can be used, but Yeo-Johnson cannot, because Yeo-Johnson needs strictly positive data",
+      "A plain log transform suits it best, because log handles zeros and negatives",
+      "Yeo-Johnson can be used, but Box-Cox cannot, because Box-Cox needs strictly positive data"
+     ],
+     "options_4": [
+      "Both can be used directly, because power transforms accept any real values",
+      "Yeo-Johnson can be used, but Box-Cox cannot, because Box-Cox needs strictly positive data",
+      "Neither transform can be used, because both require data with no skew at all",
+      "Box-Cox can be used, but Yeo-Johnson cannot, because Yeo-Johnson needs strictly positive data"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.12",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11117",
+     "position": 11,
+     "microtopic_id": "S1.B.1.08",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Recursive feature elimination (RFE) repeatedly fits a model and removes the least important features. Which family of feature selection does it belong to?",
+     "options": [
+      "Embedded",
+      "Wrapper",
+      "Filter",
+      "Imputation",
+      "Feature extraction"
+     ],
+     "options_4": [
+      "Wrapper",
+      "Feature extraction",
+      "Embedded",
+      "Filter"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.13",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11118",
+     "position": 12,
+     "microtopic_id": "S1.B.1.11",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "Nine personal loans have a mean amount of 40 (thousand rupees). A tenth loan of 70 is added. What is the new mean?",
+     "options": [
+      "47",
+      "41",
+      "44",
+      "43",
+      "55"
+     ],
+     "options_4": [
+      "43",
+      "44",
+      "41",
+      "55"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11119",
+     "position": 13,
+     "microtopic_id": "S1.B.1.11",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "For the sample 1, 3, 5, 7 (mean 4), what is the sample variance using the N - 1 divisor?",
+     "options": [
+      "5",
+      "20",
+      "20/3",
+      "4",
+      "√5"
+     ],
+     "options_4": [
+      "20",
+      "5",
+      "20/3",
+      "4"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11120",
+     "position": 14,
+     "microtopic_id": "S1.B.1.14",
+     "bullet_id": "S1.B.1",
+     "classification": "SUPPORTING",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Events A and B have P(A) = 0.6, P(B) = 0.5 and P(A AND B) = 0.3. Which statement is correct?",
+     "options": [
+      "A and B are independent, because P(A AND B) equals P(A) x P(B)",
+      "A and B are mutually exclusive and also independent of each other",
+      "P(A | B) is 0.3, because it equals P(A AND B) whenever B occurs",
+      "A and B are mutually exclusive, because P(A AND B) is less than P(A)",
+      "A and B are dependent, because P(A) + P(B) is greater than 1"
+     ],
+     "options_4": [
+      "A and B are independent, because P(A AND B) equals P(A) x P(B)",
+      "A and B are dependent, because P(A) + P(B) is greater than 1",
+      "A and B are mutually exclusive, because P(A AND B) is less than P(A)",
+      "A and B are mutually exclusive and also independent of each other"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11121",
+     "position": 15,
+     "microtopic_id": "S1.B.1.15",
+     "bullet_id": "S1.B.1",
+     "classification": "SUPPORTING",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "Each of 400 credit card applications is approved independently with probability 0.25. Which distribution models the number approved, and what is its mean?",
+     "options": [
+      "Binomial, mean 75",
+      "Normal, mean 0.25",
+      "Poisson, mean 0.25",
+      "Uniform, mean 200",
+      "Binomial, mean 100"
+     ],
+     "options_4": [
+      "Uniform, mean 200",
+      "Poisson, mean 0.25",
+      "Normal, mean 0.25",
+      "Binomial, mean 100"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11122",
+     "position": 16,
+     "microtopic_id": "S1.B.1.04",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A DataFrame has the rows (acct, amt): (101, 50), (101, 50), (102, 70), (103, 20), (103, 25). How many rows does df.duplicated() mark True, and how many does df.duplicated(subset=[\"acct\"])?",
+     "options": [
+      "1 and 2",
+      "1 and 1",
+      "2 and 2",
+      "0 and 2",
+      "2 and 4"
+     ],
+     "options_4": [
+      "2 and 4",
+      "1 and 1",
+      "2 and 2",
+      "1 and 2"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11123",
+     "position": 17,
+     "microtopic_id": "S1.B.1.01",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A training column of monthly balances (thousand rupees) is 8, 10, missing, 12, 90. Which median-imputed value fills the gap?",
+     "options": [
+      "11",
+      "0",
+      "12",
+      "10",
+      "30"
+     ],
+     "options_4": [
+      "12",
+      "11",
+      "30",
+      "10"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11124",
+     "position": 18,
+     "microtopic_id": "S1.B.1.06",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A feature has training minimum 20 and maximum 70. What value does min-max scaling to [0, 1] give for 45?",
+     "options": [
+      "0.5",
+      "0.64",
+      "0.25",
+      "0.9",
+      "1.0"
+     ],
+     "options_4": [
+      "0.25",
+      "0.9",
+      "0.64",
+      "0.5"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11125",
+     "position": 19,
+     "microtopic_id": "S1.B.1.09",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A training set has 950 non-default loans and 50 defaults. With class_weight=\"balanced\", what weight does scikit-learn give the default class?",
+     "options": [
+      "19",
+      "10",
+      "20",
+      "0.05",
+      "1"
+     ],
+     "options_4": [
+      "10",
+      "0.05",
+      "1",
+      "19"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.14",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11126",
+     "position": 20,
+     "microtopic_id": "S1.B.1.14",
+     "bullet_id": "S1.B.1",
+     "classification": "SUPPORTING",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "2% of loan applications are fraudulent. A screening rule flags 90% of fraudulent applications and 10% of genuine ones. Approximately what fraction of flagged applications are fraudulent?",
+     "options": [
+      "About 2%",
+      "About 50%",
+      "About 16%",
+      "About 90%",
+      "About 10%"
+     ],
+     "options_4": [
+      "About 2%",
+      "About 50%",
+      "About 16%",
+      "About 90%"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11127",
+     "position": 21,
+     "microtopic_id": "S1.B.1.01",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "In a loan dataset, the \"employment type\" column (Salaried, Self-employed, Pensioner) has 4% missing values, and the other columns are complete. Which strategy is most reasonable as a first approach?",
+     "options": [
+      "Impute the most frequent category (fit on training data) plus an indicator",
+      "Delete every column that contains any missing value, including this one",
+      "Impute the column mean, because mean imputation works for any column type",
+      "Replace missing values with the median of the encoded category numbers",
+      "Copy the employment type of the previous row in the file into each gap"
+     ],
+     "options_4": [
+      "Replace missing values with the median of the encoded category numbers",
+      "Impute the column mean, because mean imputation works for any column type",
+      "Impute the most frequent category (fit on training data) plus an indicator",
+      "Delete every column that contains any missing value, including this one"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11128",
+     "position": 22,
+     "microtopic_id": "S1.B.1.02",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Transaction amounts have Q1 = 200 and Q3 = 600. Using the inner fences of the IQR rule, which amount is flagged as an outlier?",
+     "options": [
+      "1,150",
+      "1,000",
+      "0",
+      "1,250",
+      "800"
+     ],
+     "options_4": [
+      "800",
+      "0",
+      "1,150",
+      "1,250"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11129",
+     "position": 23,
+     "microtopic_id": "S1.B.1.06",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A feature has training mean 120 and standard deviation 15. What standardised (z-score) value does StandardScaler give for a value of 90?",
+     "options": [
+      "6.0",
+      "-30.0",
+      "2.0",
+      "-2.0",
+      "-0.5"
+     ],
+     "options_4": [
+      "2.0",
+      "-2.0",
+      "6.0",
+      "-0.5"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11130",
+     "position": 24,
+     "microtopic_id": "S1.B.1.10",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which workflow avoids train/test contamination when imputing and scaling a dataset?",
+     "options": [
+      "Fit separate imputers and scalers on the training set and on the test set",
+      "Impute and scale all rows first, then split into training and test sets",
+      "Fit the imputer on the test set and the scaler on the training set",
+      "Split first, fit both on the training set, then transform both sets",
+      "Fit both on the full dataset, but evaluate only on a fresh random split"
+     ],
+     "options_4": [
+      "Impute and scale all rows first, then split into training and test sets",
+      "Split first, fit both on the training set, then transform both sets",
+      "Fit the imputer on the test set and the scaler on the training set",
+      "Fit both on the full dataset, but evaluate only on a fresh random split"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.15",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11131",
+     "position": 25,
+     "microtopic_id": "S1.B.1.03",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A customer's date of birth is stored as 12-03-1990 in the correct date format, within the allowed range, but the customer was actually born in 1985. Which data quality dimension is violated?",
+     "options": [
+      "Accuracy",
+      "Timeliness",
+      "Validity",
+      "Completeness",
+      "Uniqueness"
+     ],
+     "options_4": [
+      "Accuracy",
+      "Completeness",
+      "Uniqueness",
+      "Validity"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11132",
+     "position": 26,
+     "microtopic_id": "S1.B.1.05",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A credit model uses \"risk grade\" (Low, Medium, High) and \"branch city\" (about 400 cities). Which encoding plan is most appropriate?",
+     "options": [
+      "Drop both features, because models cannot use categorical data",
+      "Ordered codes for grade; target or frequency encoding for city",
+      "Ordinal for city and one-hot for risk grade, to keep the column count low",
+      "Ordinal for both, using alphabetical order for the cities",
+      "One-hot for both, because one-hot encoding suits every categorical feature"
+     ],
+     "options_4": [
+      "One-hot for both, because one-hot encoding suits every categorical feature",
+      "Ordered codes for grade; target or frequency encoding for city",
+      "Ordinal for both, using alphabetical order for the cities",
+      "Ordinal for city and one-hot for risk grade, to keep the column count low"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11133",
+     "position": 27,
+     "microtopic_id": "S1.B.1.12",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Across 300 branches, the number of ATMs correlates strongly with the number of reported card frauds. A manager proposes removing ATMs to reduce fraud. What is the strongest objection?",
+     "options": [
+      "The covariance would be a better measure, because it shows the direction of causation",
+      "Branch size may drive both counts, so this alone does not show ATMs cause fraud",
+      "Spearman correlation would show that removing ATMs increases fraud instead",
+      "Correlation proves causation only when the sample has more than 1,000 branches",
+      "The correlation must be wrong, because ATMs and fraud cannot be related at all"
+     ],
+     "options_4": [
+      "Correlation proves causation only when the sample has more than 1,000 branches",
+      "The correlation must be wrong, because ATMs and fraud cannot be related at all",
+      "Branch size may drive both counts, so this alone does not show ATMs cause fraud",
+      "Spearman correlation would show that removing ATMs increases fraud instead"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11134",
+     "position": 28,
+     "microtopic_id": "S1.B.1.08",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank must explain each credit decision to customers in terms of their own data (income, tenure, existing EMIs). A data scientist proposes PCA to compress 60 features into 8 components. What is the main concern, and a better alternative?",
+     "options": [
+      "PCA always reduces accuracy to chance level; use no dimensionality reduction at all",
+      "PCA keeps every original feature, so it adds no compression; use one-hot encoding instead",
+      "PCA selects the 8 most important original features, so there is no real concern",
+      "Components are hard to explain; select original features instead, e.g. with L1",
+      "PCA cannot handle 60 features at once; split them into groups of 8 and run PCA on each"
+     ],
+     "options_4": [
+      "PCA keeps every original feature, so it adds no compression; use one-hot encoding instead",
+      "Components are hard to explain; select original features instead, e.g. with L1",
+      "PCA always reduces accuracy to chance level; use no dimensionality reduction at all",
+      "PCA cannot handle 60 features at once; split them into groups of 8 and run PCA on each"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.13",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11135",
+     "position": 29,
+     "microtopic_id": "S1.B.1.10",
+     "bullet_id": "S1.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A loan-default model reaches 0.99 AUC in cross-validation but performs poorly after deployment. One feature is \"number of recovery calls made\", which the collections team logs after an account becomes overdue. What is the most likely cause?",
+     "options": [
+      "Feature scaling: the recovery-call counts were not standardised before training",
+      "Too few cross-validation folds: using 10 folds instead of 5 would fix the gap",
+      "Target leakage: the feature is only logged after the outcome is known",
+      "Class imbalance alone: the default class is rare, which always inflates cross-validated AUC",
+      "Underfitting: the model is too simple to capture the real patterns in the data"
+     ],
+     "options_4": [
+      "Target leakage: the feature is only logged after the outcome is known",
+      "Underfitting: the model is too simple to capture the real patterns in the data",
+      "Too few cross-validation folds: using 10 folds instead of 5 would fix the gap",
+      "Class imbalance alone: the default class is rare, which always inflates cross-validated AUC"
+     ],
+     "lesson_ref": "m04_learning_notes.md Lesson 1.15",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 29,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

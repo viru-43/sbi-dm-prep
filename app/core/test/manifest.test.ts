@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { CONTENT_MANIFEST_PATH, ContentLoadError, memorySource, sha256Hex, verifyContent } from "../src/index.ts";
+import { buildContentManifest, CONTENT_MANIFEST_PATH, ContentLoadError, memorySource, sha256Hex, verifyContent } from "../src/index.ts";
 import { encoder, manifestFor, sourceWithManifest } from "./helpers.ts";
 
 const files = {
@@ -122,5 +122,29 @@ describe("verifyContent", () => {
     const issues = await issuesOf(verifyContent(memorySource({ ...files, [CONTENT_MANIFEST_PATH]: JSON.stringify(manifest) })));
     expect(issues.every((i) => i.code === "MANIFEST_INVALID")).toBe(true);
     expect(issues.map((i) => i.message).join("\n")).toContain(message);
+  });
+});
+
+describe("buildContentManifest", () => {
+  const files = [
+    { path: "study-course/b.md", bytes: encoder.encode("bee") },
+    { path: "academic/a.json", bytes: encoder.encode("{}") },
+  ];
+
+  it("lists every file sorted by path, with size and SHA-256, in a manifest verifyContent accepts", async () => {
+    const manifest = await buildContentManifest(files, "2026-12-06T00:00:00.000Z");
+    expect(manifest).toMatchObject({ algorithm: "sha256", roots: ["academic", "study-course"], file_count: 2, generated: "2026-12-06T00:00:00.000Z" });
+    expect(manifest.files).toEqual([
+      { path: "academic/a.json", bytes: 2, sha256: await sha256Hex(encoder.encode("{}")) },
+      { path: "study-course/b.md", bytes: 3, sha256: await sha256Hex(encoder.encode("bee")) },
+    ]);
+    const source = memorySource({ ...Object.fromEntries(files.map((f) => [f.path, f.bytes])), [CONTENT_MANIFEST_PATH]: JSON.stringify(manifest) });
+    expect((await verifyContent(source)).paths).toEqual(["academic/a.json", "study-course/b.md"]);
+  });
+
+  it("refuses paths outside the content roots, duplicates and empty files", async () => {
+    await expect(buildContentManifest([{ path: "app/x.ts", bytes: encoder.encode("x") }], "t")).rejects.toThrow(ContentLoadError);
+    await expect(buildContentManifest([...files, files[0]!], "t")).rejects.toThrow("is listed twice");
+    await expect(buildContentManifest([{ path: "academic/e.md", bytes: new Uint8Array() }], "t")).rejects.toThrow("is empty");
   });
 });

@@ -1,0 +1,4253 @@
+{
+ "dataset": "M07 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "module-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic-handoff/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "id_block": "IT-12100 to IT-12199 reserved for M07; used IT-12100 to IT-12174",
+ "items": [
+  {
+   "item_id": "IT-12100",
+   "microtopic_id": "S1.C.1.03",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "Ordinary least squares chooses the regression coefficients so as to minimise which quantity?",
+   "options": [
+    "The largest single residual in the data",
+    "The sum of squared residuals",
+    "The correlation between pairs of features",
+    "The sum of absolute coefficient values",
+    "The number of misclassified examples"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Ordinary least squares fits a linear model with coefficients that minimise the residual sum of squares between observed and predicted targets (SRC-052).",
+   "distractor_rationales": {
+    "3": "The sum of absolute coefficients is the L1 (Lasso) penalty, not the OLS objective.",
+    "4": "Counting misclassifications applies to classification, not linear regression.",
+    "0": "OLS sums all squared residuals; it does not minimise only the largest one.",
+    "2": "Feature correlation is a property of the data, not the quantity OLS minimises."
+   },
+   "reference_source_ids": [
+    "SRC-052"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The sum of absolute coefficient values",
+     "The sum of squared residuals",
+     "The number of misclassified examples",
+     "The correlation between pairs of features"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12100",
+    "shuffle_seed": "IT-12100-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-12100-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12101",
+   "microtopic_id": "S1.C.1.11",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "Which loss is usually minimised when training a classifier such as logistic regression or a neural-network classifier?",
+   "options": [
+    "Mean squared error of class IDs",
+    "R-squared of the predictions",
+    "Silhouette coefficient",
+    "Mean absolute error of the inputs",
+    "Cross-entropy (log loss)"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "For classification, the loss minimised in gradient-based training is cross-entropy (SRC-123); MSE is the usual regression loss (SRC-287).",
+   "distractor_rationales": {
+    "0": "Class IDs are labels, not quantities; squared error on them is the wrong loss.",
+    "3": "Inputs are not predicted, so their error is not a training loss.",
+    "1": "R-squared is a regression evaluation metric, not a classification loss.",
+    "2": "Silhouette scores clustering quality and uses no labels."
+   },
+   "reference_source_ids": [
+    "SRC-123",
+    "SRC-287"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Mean squared error of class IDs",
+     "Cross-entropy (log loss)",
+     "Mean absolute error of the inputs",
+     "R-squared of the predictions"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12101",
+    "shuffle_seed": "IT-12101-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-12101-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12102",
+   "microtopic_id": "S1.C.1.05",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "What is the \"naive\" assumption in Naive Bayes classifiers?",
+   "options": [
+    "Features are independent of each other given the class",
+    "Each prediction uses only the single nearest example",
+    "The decision boundary must have the maximum margin",
+    "All classes have exactly equal prior probabilities",
+    "Every feature has been standardised to unit variance"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Naive Bayes applies Bayes' theorem with the \"naive\" assumption of conditional independence between every pair of features given the class (SRC-289).",
+   "distractor_rationales": {
+    "3": "Priors are estimated from the data; they need not be equal.",
+    "2": "Maximum margin describes support vector machines.",
+    "4": "Standardisation is a preprocessing step, not the naive assumption.",
+    "1": "Using the nearest example describes 1-nearest-neighbour classification."
+   },
+   "reference_source_ids": [
+    "SRC-289"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Features are independent of each other given the class",
+     "Every feature has been standardised to unit variance",
+     "All classes have exactly equal prior probabilities",
+     "The decision boundary must have the maximum margin"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12102",
+    "shuffle_seed": "IT-12102-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-12102-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12103",
+   "microtopic_id": "S1.C.1.06",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "Which description best defines a random forest?",
+   "options": [
+    "Bagged decision trees using random feature subsets at splits",
+    "Linear models trained one after another on residuals",
+    "One deep decision tree pruned using cross-validation",
+    "k-means clustering repeated on random subsets of rows",
+    "A single neural network initialised with random weights"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A random forest builds each tree from a bootstrap sample and considers a random subset of features at each split, then combines the trees; this reduces variance (SRC-285).",
+   "distractor_rationales": {
+    "2": "A random forest is many trees, not one pruned tree.",
+    "1": "Sequential training on residuals describes boosting.",
+    "3": "Random forests are supervised tree ensembles, not repeated clustering.",
+    "4": "Random weight initialisation of one network is not an ensemble of trees."
+   },
+   "reference_source_ids": [
+    "SRC-285"
+   ],
+   "four_option_variant": {
+    "options": [
+     "One deep decision tree pruned using cross-validation",
+     "Linear models trained one after another on residuals",
+     "k-means clustering repeated on random subsets of rows",
+     "Bagged decision trees using random feature subsets at splits"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12103",
+    "shuffle_seed": "IT-12103-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-12103-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12104",
+   "microtopic_id": "S1.C.1.09",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "What are the principal components produced by PCA?",
+   "options": [
+    "Random projections that all carry equal importance",
+    "Decision rules learned from the labelled examples",
+    "Original features, ranked by correlation with the label",
+    "Orthogonal directions, ordered by variance explained",
+    "Clusters of customers, ordered by their size"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "PCA decomposes a multivariate dataset into successive orthogonal components that explain a maximum amount of the variance (SRC-292). The first component explains the most.",
+   "distractor_rationales": {
+    "4": "PCA does not form clusters.",
+    "2": "Components are new combined directions, and PCA does not use a label.",
+    "1": "PCA is unsupervised and learns no decision rules.",
+    "0": "Components are ordered: the first explains the most variance."
+   },
+   "reference_source_ids": [
+    "SRC-292"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Orthogonal directions, ordered by variance explained",
+     "Clusters of customers, ordered by their size",
+     "Original features, ranked by correlation with the label",
+     "Decision rules learned from the labelled examples"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12104",
+    "shuffle_seed": "IT-12104-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.9",
+   "shuffle_seed_5opt": "IT-12104-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12105",
+   "microtopic_id": "S1.C.1.10",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "Which description fits a statistical approach to anomaly detection?",
+   "options": [
+    "Reduce the data with PCA and drop the first component",
+    "Train a classifier on thousands of labelled anomalies",
+    "Fit an assumed distribution; flag points far from it",
+    "Isolate each point with random splits and count the depth",
+    "Group the data with k-means and keep the largest cluster"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A statistical approach assumes the regular data come from a known distribution (for example Gaussian), estimates it robustly, and flags observations far from it, for example by Mahalanobis distance (SRC-286).",
+   "distractor_rationales": {
+    "1": "A labelled classifier is supervised learning, which anomaly detection usually lacks.",
+    "4": "Keeping the largest cluster is not a rule for flagging anomalies.",
+    "3": "Random splits and path depth describe isolation forest, not a statistical method.",
+    "0": "Dropping a component is not an anomaly rule."
+   },
+   "reference_source_ids": [
+    "SRC-286"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Train a classifier on thousands of labelled anomalies",
+     "Isolate each point with random splits and count the depth",
+     "Group the data with k-means and keep the largest cluster",
+     "Fit an assumed distribution; flag points far from it"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12105",
+    "shuffle_seed": "IT-12105-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.10",
+   "shuffle_seed_5opt": "IT-12105-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12106",
+   "microtopic_id": "S1.C.1.11",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "What typically happens if the learning rate in gradient descent is set much too large?",
+   "options": [
+    "Steps overshoot, so the loss bounces or diverges",
+    "Training always reaches the same minimum faster",
+    "The loss switches from MSE to cross-entropy",
+    "Only the bias term is updated in each step",
+    "The weights stop changing after the first step"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The learning rate controls step size. Too low makes training slow; too high makes the loss oscillate or diverge instead of converging (SRC-303).",
+   "distractor_rationales": {
+    "1": "Large steps can jump past the minimum, so faster convergence is not guaranteed.",
+    "4": "Large steps make weights change a lot, not stop.",
+    "2": "The loss function is a modelling choice; the learning rate does not change it.",
+    "3": "All weights, not just the bias, are updated with the same rule."
+   },
+   "reference_source_ids": [
+    "SRC-303"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Steps overshoot, so the loss bounces or diverges",
+     "The loss switches from MSE to cross-entropy",
+     "The weights stop changing after the first step",
+     "Training always reaches the same minimum faster"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12106",
+    "shuffle_seed": "IT-12106-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-12106-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12107",
+   "microtopic_id": "S1.C.1.01",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A model is trained on past loan applications, each tagged \"defaulted\" or \"repaid\", to predict the tag for new applications. Which type of learning is this?",
+   "options": [
+    "Self-supervised learning",
+    "Anomaly detection without any labels",
+    "Semi-supervised learning",
+    "Supervised learning",
+    "Unsupervised learning"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Every training example has a known outcome (a label), and the model learns to map features to that label: this is supervised learning (SRC-126).",
+   "distractor_rationales": {
+    "4": "Unsupervised learning has no labels; here every example is tagged.",
+    "0": "Self-supervised learning creates its labels automatically from the data itself; these tags are real recorded outcomes.",
+    "2": "Semi-supervised learning mixes a few labelled examples with many unlabelled ones; here all are labelled.",
+    "1": "Unlabelled anomaly detection ignores outcomes; this task uses them."
+   },
+   "reference_source_ids": [
+    "SRC-126"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Supervised learning",
+     "Self-supervised learning",
+     "Unsupervised learning",
+     "Semi-supervised learning"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12107",
+    "shuffle_seed": "IT-12107-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 8,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-12107-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12108",
+   "microtopic_id": "S1.C.1.01",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "Large language models are pre-trained to predict the next word in huge amounts of unlabelled text. Which description of this learning setup is most accurate?",
+   "options": [
+    "Supervised: humans label the correct next word for each position",
+    "Semi-supervised: a few labelled sentences guide many unlabelled ones",
+    "Anomaly detection: rare words are treated as outliers to remove",
+    "Self-supervised: the targets come from the text itself",
+    "Unsupervised clustering of words into topic groups"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Pre-training is next-word prediction on a large unlabelled corpus (SRC-107). The \"label\" for each position is simply the real next word, generated automatically from the data, which is what the notes call self-supervised learning.",
+   "distractor_rationales": {
+    "0": "No human labels each next word; the text supplies the target automatically.",
+    "4": "The objective is to predict a specific next word, not to group words into clusters.",
+    "1": "There is no small human-labelled subset driving the training.",
+    "2": "Next-word prediction is not about finding or removing outliers."
+   },
+   "reference_source_ids": [
+    "SRC-107"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Semi-supervised: a few labelled sentences guide many unlabelled ones",
+     "Self-supervised: the targets come from the text itself",
+     "Supervised: humans label the correct next word for each position",
+     "Unsupervised clustering of words into topic groups"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12108",
+    "shuffle_seed": "IT-12108-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-12108-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12109",
+   "microtopic_id": "S1.C.1.03",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A model is written as ŷ = w₀ + w₁x + w₂x². Which statement about it is correct?",
+   "options": [
+    "It is still a linear model, as it is linear in w",
+    "It is a classifier, because the fitted curve bends",
+    "It is invalid, because x and x² are related",
+    "It is a clustering model with two centres",
+    "It is non-linear, so least squares cannot fit it"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Polynomial regression builds features such as x² and fits a linear model on them; it is \"still a linear model\" because it is linear in the coefficients, so the same least-squares fitting applies (SRC-052).",
+   "distractor_rationales": {
+    "4": "Least squares fits it exactly as before, because the coefficients enter linearly.",
+    "1": "The output is a continuous number, so it is regression, whatever the curve shape.",
+    "3": "Nothing here groups points into clusters.",
+    "2": "Using x and x² together is the standard polynomial feature construction."
+   },
+   "reference_source_ids": [
+    "SRC-052"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It is still a linear model, as it is linear in w",
+     "It is a clustering model with two centres",
+     "It is non-linear, so least squares cannot fit it",
+     "It is a classifier, because the fitted curve bends"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12109",
+    "shuffle_seed": "IT-12109-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-12109-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12110",
+   "microtopic_id": "S1.C.1.04",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "In logistic regression, an applicant's linear score z is a large negative number. What probability does the sigmoid give for the positive class?",
+   "options": [
+    "Close to 0",
+    "Close to 1",
+    "Undefined, so a class is picked at random",
+    "Exactly 0.5",
+    "A negative probability"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The sigmoid 1 / (1 + e^(−z)) squashes any score into 0..1. A large negative z makes e^(−z) huge, so p is close to 0; z = 0 gives 0.5 (Lesson 1.4; logistic regression in SRC-052).",
+   "distractor_rationales": {
+    "1": "Large positive scores give probabilities near 1.",
+    "3": "0.5 corresponds to z = 0 exactly.",
+    "4": "The sigmoid output always lies between 0 and 1.",
+    "2": "The sigmoid is defined for every real z."
+   },
+   "reference_source_ids": [
+    "SRC-052"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Exactly 0.5",
+     "A negative probability",
+     "Close to 1",
+     "Close to 0"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12110",
+    "shuffle_seed": "IT-12110-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 11,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-12110-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12111",
+   "microtopic_id": "S1.C.1.05",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "In a support vector machine, what are the support vectors?",
+   "options": [
+    "Cluster centres found before the classifier is trained",
+    "The features with the largest learned coefficients",
+    "Random points chosen to start the optimisation",
+    "All test points that the model misclassifies",
+    "Training points nearest the boundary, which fix the margin"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An SVM seeks the hyperplane with the largest distance to the nearest training points of any class; the decision function depends only on a subset of training points, the support vectors (SRC-290).",
+   "distractor_rationales": {
+    "3": "Support vectors come from the training data, not from errors on test data.",
+    "0": "SVMs do not run a clustering step.",
+    "1": "Support vectors are data points, not features.",
+    "2": "They are determined by the optimisation, not chosen at random."
+   },
+   "reference_source_ids": [
+    "SRC-290"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The features with the largest learned coefficients",
+     "Cluster centres found before the classifier is trained",
+     "Training points nearest the boundary, which fix the margin",
+     "All test points that the model misclassifies"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12111",
+    "shuffle_seed": "IT-12111-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 12,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-12111-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12112",
+   "microtopic_id": "S1.C.1.06",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A credit team compares a random forest with a gradient-boosting model for default prediction. Which statement about the two methods is correct?",
+   "options": [
+    "Boosting builds trees in sequence, each fixing earlier errors",
+    "Random forest trains each tree on the previous tree's mistakes",
+    "Boosting trains independent trees in parallel on bootstrap samples",
+    "Both use a single deep tree tuned with a different loss",
+    "Random forest is a form of boosting that uses random features"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Boosting builds estimators sequentially, each one trying to correct its predecessors; bagging methods such as random forests build independent estimators on random subsets and average them (SRC-285).",
+   "distractor_rationales": {
+    "2": "Independent trees on bootstrap samples is bagging (random forest), not boosting.",
+    "1": "Learning from the previous tree's mistakes is boosting, not random forest.",
+    "4": "Random forest is a bagging method, not boosting.",
+    "3": "Both are ensembles of many trees, not a single tree."
+   },
+   "reference_source_ids": [
+    "SRC-285"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Boosting builds trees in sequence, each fixing earlier errors",
+     "Random forest trains each tree on the previous tree's mistakes",
+     "Random forest is a form of boosting that uses random features",
+     "Boosting trains independent trees in parallel on bootstrap samples"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12112",
+    "shuffle_seed": "IT-12112-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 13,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-12112-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12113",
+   "microtopic_id": "S1.C.1.07",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "In k-means, after every point has been assigned to its nearest centroid, what is the next step?",
+   "options": [
+    "Merge the two closest clusters into a single cluster",
+    "Increase k by one and restart from the beginning",
+    "Label every low-density point as noise",
+    "Pick, per cluster, the real point with least total distance",
+    "Recompute each centroid as the mean of its points"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "k-means alternates two steps: assign each sample to its nearest centroid, then create new centroids as the mean of the samples assigned to each, repeating until the centroids stop moving (SRC-051).",
+   "distractor_rationales": {
+    "0": "Merging closest clusters is agglomerative hierarchical clustering.",
+    "2": "Labelling noise is what DBSCAN does.",
+    "3": "Choosing an actual data point as the centre is k-medoids.",
+    "1": "k is fixed in advance for a k-means run."
+   },
+   "reference_source_ids": [
+    "SRC-051"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Label every low-density point as noise",
+     "Merge the two closest clusters into a single cluster",
+     "Recompute each centroid as the mean of its points",
+     "Pick, per cluster, the real point with least total distance"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12113",
+    "shuffle_seed": "IT-12113-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 14,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.7",
+   "shuffle_seed_5opt": "IT-12113-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12114",
+   "microtopic_id": "S1.C.1.08",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "In agglomerative clustering, how do single linkage and complete linkage measure the distance between two clusters?",
+   "options": [
+    "Single needs k in advance; complete never needs k",
+    "Both use the distance between the two cluster medoids",
+    "Single: closest pair of points; complete: farthest pair",
+    "Single: farthest pair of points; complete: closest pair",
+    "Single: centroid distance; complete: mean of all pairs"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "Single linkage uses the minimum distance between observations of the two clusters; complete (maximum) linkage uses the maximum distance; average linkage uses the mean of all pairwise distances (SRC-051).",
+   "distractor_rationales": {
+    "3": "This swaps the two definitions.",
+    "4": "The mean of all pairwise distances is average linkage, and centroid distance is neither of these.",
+    "1": "Medoids belong to k-medoids, not to these linkage criteria.",
+    "0": "Linkage is about measuring cluster distance, not whether k is needed."
+   },
+   "reference_source_ids": [
+    "SRC-051"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Single: closest pair of points; complete: farthest pair",
+     "Single: centroid distance; complete: mean of all pairs",
+     "Both use the distance between the two cluster medoids",
+     "Single: farthest pair of points; complete: closest pair"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12114",
+    "shuffle_seed": "IT-12114-4opt"
+   },
+   "ext_pattern_record_ids": [
+    "GATE2025-Q030"
+   ],
+   "ext_source_ids": [
+    "SRC-006"
+   ],
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 15,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.8",
+   "shuffle_seed_5opt": "IT-12114-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12115",
+   "microtopic_id": "S1.C.1.08",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "Which property distinguishes DBSCAN from k-means?",
+   "options": [
+    "It always returns exactly k round clusters of equal size",
+    "It projects the data onto orthogonal components",
+    "It finds dense regions of any shape and marks noise",
+    "It requires labelled data for every training point",
+    "It merges clusters bottom-up into a dendrogram"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "DBSCAN views clusters as areas of high density separated by low-density areas, so clusters can be any shape; samples that are not in a dense region are labelled noise, and the number of clusters is not set in advance (SRC-051).",
+   "distractor_rationales": {
+    "0": "Fixed k and roughly convex clusters describe k-means, not DBSCAN.",
+    "3": "DBSCAN is unsupervised and uses no labels.",
+    "4": "Building a dendrogram is hierarchical clustering.",
+    "1": "Projecting onto orthogonal components is PCA."
+   },
+   "reference_source_ids": [
+    "SRC-051"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It finds dense regions of any shape and marks noise",
+     "It always returns exactly k round clusters of equal size",
+     "It requires labelled data for every training point",
+     "It merges clusters bottom-up into a dendrogram"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12115",
+    "shuffle_seed": "IT-12115-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 16,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.8",
+   "shuffle_seed_5opt": "IT-12115-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12116",
+   "microtopic_id": "S1.C.1.09",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A dataset has annual income in rupees (values in lakhs) and number of cards (values 0 to 5). Why should the features be standardised before PCA?",
+   "options": [
+    "It guarantees that the first component explains 100%",
+    "PCA can only be run on features that take integer values",
+    "Standardising turns PCA into a supervised method",
+    "Otherwise the large-scale feature dominates the variance",
+    "PCA fails with an error if any feature has a mean above 0"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "PCA looks for directions of maximum variance (SRC-292). A feature measured in much larger units has a much larger variance, so without scaling it would dominate the first component (Lesson 1.9).",
+   "distractor_rationales": {
+    "1": "PCA works on continuous values; integers are not required.",
+    "2": "PCA stays unsupervised after scaling.",
+    "0": "Scaling does not make any component explain all the variance.",
+    "4": "PCA centres the data itself; a non-zero mean causes no error."
+   },
+   "reference_source_ids": [
+    "SRC-292"
+   ],
+   "four_option_variant": {
+    "options": [
+     "PCA can only be run on features that take integer values",
+     "Standardising turns PCA into a supervised method",
+     "It guarantees that the first component explains 100%",
+     "Otherwise the large-scale feature dominates the variance"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12116",
+    "shuffle_seed": "IT-12116-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 17,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.9",
+   "shuffle_seed_5opt": "IT-12116-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12117",
+   "microtopic_id": "S1.C.1.10",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "An isolation forest is used to screen card transactions. Why do anomalous transactions receive high anomaly scores?",
+   "options": [
+    "They carry fraud labels that the forest was trained on",
+    "They have the highest silhouette coefficient in the data",
+    "Few random splits isolate them, so their paths are short",
+    "They need the most random splits, so their paths are longest",
+    "They sit at the centre of the densest transaction cluster"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Isolation Forest isolates observations by randomly choosing a feature and a split value; anomalies are isolated in fewer splits, so a short average path length signals an anomaly (SRC-286).",
+   "distractor_rationales": {
+    "3": "Long paths indicate normal points that are hard to isolate.",
+    "0": "Isolation forest is unsupervised and needs no fraud labels.",
+    "4": "Points in dense regions take many splits to isolate; they look normal.",
+    "1": "Silhouette measures clustering quality, not anomaly scores."
+   },
+   "reference_source_ids": [
+    "SRC-286"
+   ],
+   "four_option_variant": {
+    "options": [
+     "They carry fraud labels that the forest was trained on",
+     "They sit at the centre of the densest transaction cluster",
+     "Few random splits isolate them, so their paths are short",
+     "They need the most random splits, so their paths are longest"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12117",
+    "shuffle_seed": "IT-12117-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 18,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.10",
+   "shuffle_seed_5opt": "IT-12117-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12118",
+   "microtopic_id": "S1.C.1.03",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "In a residual plot, the spread of the residuals grows steadily wider as the predicted value increases (a fan shape). Which regression assumption does this most directly question?",
+   "options": [
+    "Inclusion of an intercept term in the model",
+    "A linear relationship in the coefficients",
+    "Equal variance of the residuals",
+    "Independence of the observations",
+    "Normality of the input feature values"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The LINE assumptions include Equal variance (homoscedasticity): the residual spread should be about the same at every level. Violations show up in residual plots (SRC-311). A widening fan means the variance changes with the level.",
+   "distractor_rationales": {
+    "3": "Independence concerns how observations relate to each other (for example over time), not a widening spread.",
+    "1": "Linearity problems show as a curved pattern in the residuals, not a fan.",
+    "4": "The normality assumption is about the residuals, not the input features.",
+    "0": "An intercept is a modelling choice, not one of the LINE assumptions."
+   },
+   "reference_source_ids": [
+    "SRC-311"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Equal variance of the residuals",
+     "A linear relationship in the coefficients",
+     "Normality of the input feature values",
+     "Independence of the observations"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12118",
+    "shuffle_seed": "IT-12118-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 19,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-12118-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12119",
+   "microtopic_id": "S1.C.1.11",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A loss is L(w) = (w − 5)², with gradient 2(w − 5). Starting at w = 1 with learning rate 0.25, what is w after one gradient-descent step?",
+   "options": [
+    "2",
+    "−1",
+    "9",
+    "5",
+    "3"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Gradient at w = 1: 2 × (1 − 5) = −8. Update: w ← w − learning rate × gradient = 1 − 0.25 × (−8) = 1 + 2 = 3. Gradient descent moves each weight a small step against its gradient (SRC-123).",
+   "distractor_rationales": {
+    "0": "2 uses the gradient (w − 5) = −4 without the factor 2.",
+    "1": "−1 adds the step in the wrong direction (moves with the gradient, not against it).",
+    "2": "9 forgets to multiply the gradient by the learning rate.",
+    "3": "5 is the minimum; one step of size 0.25 × 8 = 2 does not reach it."
+   },
+   "reference_source_ids": [
+    "SRC-123"
+   ],
+   "four_option_variant": {
+    "options": [
+     "−1",
+     "2",
+     "3",
+     "9"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12119",
+    "shuffle_seed": "IT-12119-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 20,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-12119-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12120",
+   "microtopic_id": "S1.C.1.05",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "For a new applicant, the five nearest past applicants, from nearest to fifth nearest, are: repaid, default, repaid, default, default. What does k-NN predict with k = 3 and with k = 5?",
+   "options": [
+    "k = 3: default; k = 5: default",
+    "k = 3: default; k = 5: repaid",
+    "k = 3: repaid; k = 5: default",
+    "k = 3: repaid; k = 5: repaid",
+    "No prediction for either, due to a tie"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "k-NN predicts by majority vote of the k nearest stored examples (SRC-291). k = 3: repaid, default, repaid → 2 of 3 repaid. k = 5: two repaid, three default → default.",
+   "distractor_rationales": {
+    "0": "With k = 3 only the first three count, and two of them are repaid.",
+    "3": "With k = 5 the default votes win 3 to 2.",
+    "1": "This reverses both majority votes.",
+    "4": "With odd k and two classes there is no tie here."
+   },
+   "reference_source_ids": [
+    "SRC-291"
+   ],
+   "four_option_variant": {
+    "options": [
+     "k = 3: default; k = 5: default",
+     "k = 3: repaid; k = 5: default",
+     "k = 3: default; k = 5: repaid",
+     "k = 3: repaid; k = 5: repaid"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12120",
+    "shuffle_seed": "IT-12120-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 21,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-12120-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12121",
+   "microtopic_id": "S1.C.1.01",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A bank has 50,000 customer emails. Staff have tagged 800 of them with a complaint category; the rest are untagged. The team trains one model using both the 800 tagged emails and the untagged ones. Which learning type is this?",
+   "options": [
+    "Clustering with k chosen by the elbow method",
+    "Self-supervised learning",
+    "Unsupervised learning",
+    "Semi-supervised learning",
+    "Supervised learning on the 800 tags"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Semi-supervised learning is the situation where some training samples are not labelled, and the unlabelled data is used together with the labelled data (SRC-309). A few labels plus many unlabelled examples is the textbook case.",
+   "distractor_rationales": {
+    "4": "Plain supervised learning would use only the 800 tagged emails; the team also uses the untagged ones.",
+    "2": "Unsupervised learning would ignore the staff tags completely.",
+    "1": "Self-supervised learning generates labels from the data itself; here the labels were written by staff.",
+    "0": "Clustering ignores labels and needs no tags; this model uses the 800 tags."
+   },
+   "reference_source_ids": [
+    "SRC-309"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Supervised learning on the 800 tags",
+     "Unsupervised learning",
+     "Semi-supervised learning",
+     "Self-supervised learning"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12121",
+    "shuffle_seed": "IT-12121-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 22,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-12121-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12122",
+   "microtopic_id": "S1.C.1.03",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A model predicts monthly EMI capacity (₹ thousand) as ŷ = 4 + 0.5 × income + 2 × existing_loans. A customer has income 30 and 3 existing loans; the actual value is 22. What are the prediction and the squared residual?",
+   "options": [
+    "Prediction 25; squared residual 3",
+    "Prediction 25; squared residual 9",
+    "Prediction 22; squared residual 0",
+    "Prediction 19; squared residual 9",
+    "Prediction 21; squared residual 1"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "ŷ = 4 + 0.5 × 30 + 2 × 3 = 4 + 15 + 6 = 25. Residual = actual − predicted = 22 − 25 = −3; squared residual = 9. Least squares adds up these squared residuals (SRC-052).",
+   "distractor_rationales": {
+    "0": "3 is the absolute residual; the question asks for its square.",
+    "2": "22 is the actual value, not the model's prediction.",
+    "4": "21 comes from adding only 15 + 6 and dropping the intercept.",
+    "3": "19 drops the 2 × existing_loans term; its residual 22 − 19 = 3 has the same square, but the prediction is wrong."
+   },
+   "reference_source_ids": [
+    "SRC-052"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Prediction 21; squared residual 1",
+     "Prediction 22; squared residual 0",
+     "Prediction 25; squared residual 9",
+     "Prediction 25; squared residual 3"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12122",
+    "shuffle_seed": "IT-12122-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 23,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-12122-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12123",
+   "microtopic_id": "S1.C.1.04",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A binary classifier's threshold is raised from 0.5 to 0.7, with the model itself unchanged. What is the expected effect?",
+   "options": [
+    "No effect, since the predicted probabilities are unchanged",
+    "The model must be retrained to learn new weights first",
+    "More positives: fewer false negatives, more false positives",
+    "Fewer false positives and also fewer false negatives",
+    "Fewer positives: fewer false positives, more false negatives"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The threshold converts probabilities into classes (SRC-284). A higher threshold labels fewer examples positive, so false positives fall and false negatives rise.",
+   "distractor_rationales": {
+    "2": "That is the effect of lowering the threshold.",
+    "3": "Moving the threshold trades one error type for the other; it cannot reduce both.",
+    "0": "The probabilities stay the same, but the class decisions change.",
+    "1": "The threshold is applied after the model; no retraining is needed."
+   },
+   "reference_source_ids": [
+    "SRC-284"
+   ],
+   "four_option_variant": {
+    "options": [
+     "More positives: fewer false negatives, more false positives",
+     "Fewer false positives and also fewer false negatives",
+     "Fewer positives: fewer false positives, more false negatives",
+     "No effect, since the predicted probabilities are unchanged"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12123",
+    "shuffle_seed": "IT-12123-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 24,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-12123-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12124",
+   "microtopic_id": "S1.C.1.05",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A decision-tree node has entropy 1.0. A split sends half of its samples to a pure child (entropy 0) and the other half to a child with entropy 0.8. What is the information gain of the split?",
+   "options": [
+    "1.0",
+    "0.2",
+    "0.8",
+    "0.6",
+    "0.4"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "Information gain = parent impurity − weighted impurity of the children. Weighted child entropy = 0.5 × 0 + 0.5 × 0.8 = 0.4, so gain = 1.0 − 0.4 = 0.6 (Lesson 1.5; entropy as a tree impurity criterion in SRC-288).",
+   "distractor_rationales": {
+    "1": "0.2 subtracts the unweighted 0.8 from 1.0.",
+    "4": "0.4 is the weighted child entropy, not the gain.",
+    "0": "1.0 would need both children to be pure.",
+    "2": "0.8 is the entropy of one child only."
+   },
+   "reference_source_ids": [
+    "SRC-288"
+   ],
+   "four_option_variant": {
+    "options": [
+     "1.0",
+     "0.2",
+     "0.4",
+     "0.6"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12124",
+    "shuffle_seed": "IT-12124-4opt"
+   },
+   "ext_pattern_record_ids": [
+    "GATE2024-Q062"
+   ],
+   "ext_source_ids": [
+    "SRC-027"
+   ],
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 25,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-12124-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12125",
+   "microtopic_id": "S1.C.1.07",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "For one sample, the mean distance to the other points in its own cluster is a = 2, and the mean distance to the points of the next-nearest cluster is b = 6. What is its silhouette coefficient?",
+   "options": [
+    "2/3 (about 0.67)",
+    "1/3 (about 0.33)",
+    "−2/3 (about −0.67)",
+    "3",
+    "4"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "s = (b − a) / max(a, b) = (6 − 2) / 6 = 4/6 = 2/3. Silhouette values lie between −1 and +1 (SRC-051).",
+   "distractor_rationales": {
+    "2": "The sign is negative only when a > b; here the sample is closer to its own cluster.",
+    "1": "1/3 divides b − a by a + b (4/12); the formula divides by max(a, b).",
+    "4": "4 is only the numerator b − a; silhouette cannot exceed 1.",
+    "3": "3 is b / a, not the silhouette formula."
+   },
+   "reference_source_ids": [
+    "SRC-051"
+   ],
+   "four_option_variant": {
+    "options": [
+     "−2/3 (about −0.67)",
+     "4",
+     "2/3 (about 0.67)",
+     "1/3 (about 0.33)"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12125",
+    "shuffle_seed": "IT-12125-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 26,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.7",
+   "shuffle_seed_5opt": "IT-12125-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12126",
+   "microtopic_id": "S1.C.1.04",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A logistic-regression model flags loan applications for manual review when p(default) ≥ 0.5. It flags about 200 applications a day, but the review team can handle only 50. The bank wants reviewers to see the riskiest cases. What is the most reasonable first adjustment?",
+   "options": [
+    "Drop the default label and retrain without supervision",
+    "Raise the threshold, flagging only higher-probability cases",
+    "Replace logistic regression with k-means clustering",
+    "Retrain the model with mean squared error as the loss",
+    "Lower the threshold so the model flags more applications"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A higher threshold produces fewer positive predictions, and the ones that remain have higher predicted probability (SRC-284). That matches a fixed review capacity and the aim of seeing the riskiest cases.",
+   "distractor_rationales": {
+    "4": "Lowering the threshold increases the flagged volume, making the capacity problem worse.",
+    "2": "Clustering has no default label and does not rank applicants by risk.",
+    "3": "Changing the training loss does not address the volume of flags; MSE is the regression loss.",
+    "0": "Removing the label throws away the information the model needs."
+   },
+   "reference_source_ids": [
+    "SRC-284"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Retrain the model with mean squared error as the loss",
+     "Lower the threshold so the model flags more applications",
+     "Raise the threshold, flagging only higher-probability cases",
+     "Replace logistic regression with k-means clustering"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12126",
+    "shuffle_seed": "IT-12126-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 27,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-12126-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12127",
+   "microtopic_id": "S1.C.1.12",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A collections team wants to (a) estimate the rupee amount it will recover on each defaulted loan, using past recoveries, and (b) group defaulted loans into collection strategies, with no predefined groups. Which pairing of tasks is right?",
+   "options": [
+    "(a) regression; (b) clustering",
+    "(a) anomaly detection; (b) regression",
+    "(a) regression; (b) classification",
+    "(a) classification; (b) regression",
+    "(a) clustering; (b) classification"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "(a) has a numeric target with past examples: regression. (b) has no labels or predefined groups: clustering, which groups unlabelled examples by similarity (SRC-310; Lesson 1.11 decision rule).",
+   "distractor_rationales": {
+    "3": "A rupee amount is a number, so (a) is regression, and (b) has no target to regress.",
+    "4": "Past recoveries give a numeric label for (a); (b) has no class labels for classification.",
+    "2": "Classification needs predefined classes, which (b) does not have.",
+    "1": "Recovery amount is an ordinary numeric target, not an unusual-point search."
+   },
+   "reference_source_ids": [
+    "SRC-310"
+   ],
+   "four_option_variant": {
+    "options": [
+     "(a) clustering; (b) classification",
+     "(a) classification; (b) regression",
+     "(a) regression; (b) clustering",
+     "(a) regression; (b) classification"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12127",
+    "shuffle_seed": "IT-12127-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 28,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.11",
+   "shuffle_seed_5opt": "IT-12127-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12128",
+   "microtopic_id": "S1.C.1.07",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "An analyst segments retail customers by monthly spend. A handful of corporate accounts spend about 100 times more than everyone else. The analyst wants each cluster centre to be an actual, typical customer that is not dragged towards these extreme accounts. Which method fits best?",
+   "options": [
+    "k-medoids, as each centre is a real data point",
+    "k-means with k equal to the number of customers",
+    "k-means run for many more iterations",
+    "PCA, reading the first component as the segments",
+    "Logistic regression on spend with a 0.5 threshold"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "In k-medoids each centre is a medoid, an actual data point with the least total distance to its cluster members, and k-medoids can be more robust to noise and outliers than k-means (SRC-305). A k-means centroid is a mean and can be pulled towards extreme values.",
+   "distractor_rationales": {
+    "2": "More iterations do not change the fact that centroids are means, which outliers pull.",
+    "1": "One cluster per customer gives no segmentation at all.",
+    "3": "PCA reduces dimensions; it does not produce clusters or typical members.",
+    "4": "Logistic regression needs a label and does not segment customers."
+   },
+   "reference_source_ids": [
+    "SRC-305"
+   ],
+   "four_option_variant": {
+    "options": [
+     "k-means run for many more iterations",
+     "k-medoids, as each centre is a real data point",
+     "k-means with k equal to the number of customers",
+     "PCA, reading the first component as the segments"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12128",
+    "shuffle_seed": "IT-12128-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 29,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.7",
+   "shuffle_seed_5opt": "IT-12128-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12129",
+   "microtopic_id": "S1.C.1.12",
+   "bullet_id": "S1.C.1",
+   "section_id": "S1",
+   "stem": "A team wants to predict which savings customers will close their accounts next quarter. It has three years of history showing, for each customer, whether they closed their account. One member proposes k-means clustering for this. Which evaluation of the proposal is best?",
+   "options": [
+    "Clustering is best, as account closure is group behaviour",
+    "Use PCA alone, as component 1 gives the closure risk",
+    "Use anomaly detection, as closures have no labels here",
+    "Use regression, as the output can be a probability",
+    "Use classification, as past closures provide labels"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D4",
+   "cognitive_level": "L5",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The target (closed or not) is a category, and three years of outcomes provide labels, so this is supervised classification, possibly with probability outputs (SRC-126; Lesson 1.11). Clustering groups unlabelled examples and would not use the known outcomes (SRC-310).",
+   "distractor_rationales": {
+    "0": "Clusters may describe segments but do not learn the known closure outcome.",
+    "2": "The closure outcomes are recorded, so labels do exist.",
+    "3": "A probability output does not make it regression; the target is a category (the classic trap in Lesson 1.11).",
+    "1": "PCA is unsupervised dimensionality reduction and predicts nothing."
+   },
+   "reference_source_ids": [
+    "SRC-126",
+    "SRC-310"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Use anomaly detection, as closures have no labels here",
+     "Clustering is best, as account closure is group behaviour",
+     "Use classification, as past closures provide labels",
+     "Use regression, as the output can be a probability"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12129",
+    "shuffle_seed": "IT-12129-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U1",
+   "set_position": 30,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 1.11",
+   "shuffle_seed_5opt": "IT-12129-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12130",
+   "microtopic_id": "S1.C.2.01",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "Which data split should be used only once, at the very end, to estimate the final model's performance?",
+   "options": [
+    "Each cross-validation fold",
+    "The test set",
+    "The full dataset before any split",
+    "The validation set",
+    "The training set"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The training set fits the model, the validation set guides changes during development, and the test set is used last to double-check the final model (SRC-301).",
+   "distractor_rationales": {
+    "4": "The training set is used repeatedly to fit the model.",
+    "3": "The validation set is used many times while choosing models and settings.",
+    "0": "Folds are reused across many fits during cross-validation.",
+    "2": "Evaluating on all data includes the training data and hides overfitting."
+   },
+   "reference_source_ids": [
+    "SRC-301"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The test set",
+     "Each cross-validation fold",
+     "The training set",
+     "The validation set"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12130",
+    "shuffle_seed": "IT-12130-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-12130-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12131",
+   "microtopic_id": "S1.C.2.02",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "What does stratified k-fold cross-validation guarantee that plain k-fold does not?",
+   "options": [
+    "Each fold contains only examples of a single class",
+    "The number of folds equals the number of classes",
+    "Folds are always taken in time order without shuffling",
+    "Each fold keeps roughly the overall class proportions",
+    "Every sample is used as a one-sample test set once"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Stratified k-fold returns folds in which each set contains approximately the same percentage of samples of each target class as the complete set (SRC-050).",
+   "distractor_rationales": {
+    "0": "Single-class folds would make validation meaningless.",
+    "2": "Time order is the property of time-series splits.",
+    "4": "One-sample test sets describe leave-one-out.",
+    "1": "k is chosen freely; it is not tied to the number of classes."
+   },
+   "reference_source_ids": [
+    "SRC-050"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Each fold contains only examples of a single class",
+     "Folds are always taken in time order without shuffling",
+     "Each fold keeps roughly the overall class proportions",
+     "Every sample is used as a one-sample test set once"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12131",
+    "shuffle_seed": "IT-12131-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-12131-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12132",
+   "microtopic_id": "S1.C.2.07",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "Which of the following is a hyperparameter rather than a learned parameter?",
+   "options": [
+    "A weight learned in training",
+    "A fitted regression coefficient",
+    "A split value chosen by a tree",
+    "The bias term learned in training",
+    "The learning rate"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Hyperparameters are values you control; parameters, such as weights and bias, are values the model calculates during training (SRC-303). The learning rate is set before training.",
+   "distractor_rationales": {
+    "0": "Weights are calculated during training.",
+    "3": "The bias is calculated during training.",
+    "1": "Regression coefficients are fitted from the data.",
+    "2": "A tree learns its split values from the data."
+   },
+   "reference_source_ids": [
+    "SRC-303"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A fitted regression coefficient",
+     "A weight learned in training",
+     "The learning rate",
+     "The bias term learned in training"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12132",
+    "shuffle_seed": "IT-12132-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.7",
+   "shuffle_seed_5opt": "IT-12132-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12133",
+   "microtopic_id": "S1.C.2.01",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "Why should hyperparameters not be tuned by checking scores on the test set?",
+   "options": [
+    "The test set has no labels, so scores cannot be computed",
+    "The test score becomes optimistic, as choices fit it",
+    "Test labels cannot legally be viewed by the analyst",
+    "Tuning on the test set makes training much slower",
+    "The test set is always smaller than the training set"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The test set should be held out from all procedures that make choices about a model (SRC-295). If choices are tuned to it, its score no longer estimates performance on genuinely new data.",
+   "distractor_rationales": {
+    "4": "Size is not the reason; the problem is reuse for choices.",
+    "3": "Speed is not affected by which set you score.",
+    "2": "There is no legal rule here; the issue is statistical.",
+    "0": "A labelled test set does have labels; that is how it is scored."
+   },
+   "reference_source_ids": [
+    "SRC-295"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Test labels cannot legally be viewed by the analyst",
+     "Tuning on the test set makes training much slower",
+     "The test set is always smaller than the training set",
+     "The test score becomes optimistic, as choices fit it"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12133",
+    "shuffle_seed": "IT-12133-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-12133-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12134",
+   "microtopic_id": "S1.C.2.03",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "While a neural network trains, its training loss keeps falling, but its validation loss starts rising after epoch 12. What does this indicate?",
+   "options": [
+    "Underfitting throughout the run",
+    "Labels leaked from the test set",
+    "Convergence to the best model",
+    "Overfitting begins around epoch 12",
+    "The learning rate is much too small"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "On loss curves, overfitting shows as validation loss that begins to rise after a certain number of steps while training loss keeps improving (SRC-302).",
+   "distractor_rationales": {
+    "0": "Underfitting would keep both losses high; here training loss is low and falling.",
+    "4": "A too-small learning rate makes both curves fall slowly; it does not make validation loss rise.",
+    "1": "Leakage tends to make validation look too good, not worse.",
+    "2": "Rising validation loss means generalisation is getting worse."
+   },
+   "reference_source_ids": [
+    "SRC-302"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Labels leaked from the test set",
+     "Overfitting begins around epoch 12",
+     "The learning rate is much too small",
+     "Underfitting throughout the run"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12134",
+    "shuffle_seed": "IT-12134-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-12134-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12135",
+   "microtopic_id": "S1.C.2.04",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "In the bias-variance trade-off, a model with high bias is most likely to be:",
+   "options": [
+    "Perfectly fitted, with low error on all data sets",
+    "Using a learning rate that is far too large",
+    "Underfitting, too simple to capture the pattern",
+    "Leaking test information into its training data",
+    "Overfitting, sensitive to the training sample"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Generalisation error can be decomposed into bias, variance and noise (SRC-299). High bias is systematic error from an overly simple model: underfitting. High variance corresponds to overfitting.",
+   "distractor_rationales": {
+    "4": "Sensitivity to the training sample is high variance.",
+    "3": "Leakage is a validation error, not the bias component.",
+    "0": "High bias means systematic error, not a perfect fit.",
+    "1": "Learning-rate problems are an optimisation issue, not bias."
+   },
+   "reference_source_ids": [
+    "SRC-299"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Overfitting, sensitive to the training sample",
+     "Underfitting, too simple to capture the pattern",
+     "Perfectly fitted, with low error on all data sets",
+     "Leaking test information into its training data"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12135",
+    "shuffle_seed": "IT-12135-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-12135-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12136",
+   "microtopic_id": "S1.C.2.05",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "Which statement correctly contrasts L1 (Lasso) and L2 (Ridge) regularisation?",
+   "options": [
+    "Neither changes the weights; both alter the labels",
+    "L1 is only for classifiers and L2 only for regression",
+    "L1 can set weights to exactly zero; L2 shrinks all",
+    "L2 sets weights to zero; L1 shrinks them evenly",
+    "Both remove features by setting weights to zero"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Ridge adds an L2 penalty that shrinks coefficients; Lasso's L1 penalty produces sparse coefficients, some exactly zero, which acts as feature selection (SRC-052).",
+   "distractor_rationales": {
+    "3": "This swaps the two behaviours.",
+    "4": "Only L1 tends to produce exact zeros.",
+    "0": "Both penalties act on the weights, not on the labels.",
+    "1": "Both penalties are used with regression and classification models."
+   },
+   "reference_source_ids": [
+    "SRC-052"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Neither changes the weights; both alter the labels",
+     "L1 can set weights to exactly zero; L2 shrinks all",
+     "Both remove features by setting weights to zero",
+     "L2 sets weights to zero; L1 shrinks them evenly"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12136",
+    "shuffle_seed": "IT-12136-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-12136-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12137",
+   "microtopic_id": "S1.C.2.06",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "How does dropout regularise a neural network?",
+   "options": [
+    "It deletes rows with missing values",
+    "It drops the output layer at test time",
+    "It removes the least important features",
+    "It randomly drops units during training",
+    "It stops training at a fixed epoch"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The key idea of dropout is to randomly drop units, along with their connections, from the network during training, which prevents units from co-adapting too much (SRC-294).",
+   "distractor_rationales": {
+    "0": "Removing data rows is data cleaning, not dropout.",
+    "2": "Feature removal is feature selection.",
+    "4": "Stopping when validation loss rises is early stopping.",
+    "1": "At test time the full network is used; nothing is dropped."
+   },
+   "reference_source_ids": [
+    "SRC-294"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It deletes rows with missing values",
+     "It removes the least important features",
+     "It stops training at a fixed epoch",
+     "It randomly drops units during training"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12137",
+    "shuffle_seed": "IT-12137-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-12137-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12138",
+   "microtopic_id": "S1.C.2.06",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "In deep learning, \"weight decay\" with minibatch SGD is equivalent to which technique?",
+   "options": [
+    "L2 regularisation of the weights",
+    "Randomly dropping units in training",
+    "Generating altered copies of the inputs",
+    "Ending training when validation loss rises",
+    "L1 regularisation that zeroes weights"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Weight decay restricts the values parameters can take; with minibatch SGD it is the same as L2 regularisation (SRC-306).",
+   "distractor_rationales": {
+    "4": "Zeroing weights is the characteristic effect of L1, not weight decay.",
+    "1": "That is dropout.",
+    "3": "That is early stopping.",
+    "2": "That is data augmentation."
+   },
+   "reference_source_ids": [
+    "SRC-306"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Randomly dropping units in training",
+     "L2 regularisation of the weights",
+     "L1 regularisation that zeroes weights",
+     "Ending training when validation loss rises"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12138",
+    "shuffle_seed": "IT-12138-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-12138-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12139",
+   "microtopic_id": "S1.C.2.08",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "Which pipeline step leaks information from the test data into training?",
+   "options": [
+    "Refitting preprocessing inside each CV training fold",
+    "Splitting first, then fitting the scaler on training rows",
+    "Applying the training-fitted scaler to the test rows",
+    "Keeping only features known at prediction time",
+    "Fitting the scaler on all rows, then splitting"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Preprocessing such as standardisation should be learnt from the training set and applied to held-out data (SRC-050). Fitting it on all rows lets test statistics influence training, an example of data leakage (SRC-048).",
+   "distractor_rationales": {
+    "1": "That is the correct order.",
+    "2": "Applying the training-fitted scaler is the correct practice.",
+    "0": "Refitting within each fold is the leak-free pipeline approach.",
+    "3": "That prevents target leakage."
+   },
+   "reference_source_ids": [
+    "SRC-048",
+    "SRC-050"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Fitting the scaler on all rows, then splitting",
+     "Splitting first, then fitting the scaler on training rows",
+     "Refitting preprocessing inside each CV training fold",
+     "Applying the training-fitted scaler to the test rows"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12139",
+    "shuffle_seed": "IT-12139-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.8",
+   "shuffle_seed_5opt": "IT-12139-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12140",
+   "microtopic_id": "S1.C.2.02",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "A model forecasts monthly branch deposits from 48 months of history. Which validation scheme is most appropriate?",
+   "options": [
+    "Stratified k-fold with each month treated as a class",
+    "Shuffled 10-fold cross-validation over all months",
+    "Train on the latest months and test on the earliest",
+    "Forward-chaining: train on earlier months, test on later",
+    "Leave-one-out with the months taken in random order"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "For time-ordered data, a time-series split trains on earlier folds and tests on the next one, so successive training sets are supersets of earlier ones; shuffling can inflate scores (SRC-050).",
+   "distractor_rationales": {
+    "1": "Shuffling lets the model train on the future and test on the past.",
+    "4": "Random order breaks time order in the same way.",
+    "0": "Stratification is for class proportions, not time order.",
+    "2": "Testing on the past after training on the future is backwards."
+   },
+   "reference_source_ids": [
+    "SRC-050"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Forward-chaining: train on earlier months, test on later",
+     "Stratified k-fold with each month treated as a class",
+     "Leave-one-out with the months taken in random order",
+     "Shuffled 10-fold cross-validation over all months"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12140",
+    "shuffle_seed": "IT-12140-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-12140-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12141",
+   "microtopic_id": "S1.C.2.01",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "A team splits 40,000 labelled records 80/10/10 into training, validation and test sets. How many records go into each?",
+   "options": [
+    "30,000 / 5,000 / 5,000",
+    "36,000 / 2,000 / 2,000",
+    "32,000 / 4,000 / 4,000",
+    "32,000 / 8,000 / 0",
+    "28,000 / 6,000 / 6,000"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "80% of 40,000 = 32,000; 10% = 4,000 each for validation and test. The three sets have distinct roles (SRC-301).",
+   "distractor_rationales": {
+    "0": "30,000 / 5,000 / 5,000 is a 75/12.5/12.5 split.",
+    "1": "36,000 / 2,000 / 2,000 is a 90/5/5 split.",
+    "3": "This leaves no test set at all.",
+    "4": "28,000 / 6,000 / 6,000 is a 70/15/15 split."
+   },
+   "reference_source_ids": [
+    "SRC-301"
+   ],
+   "four_option_variant": {
+    "options": [
+     "30,000 / 5,000 / 5,000",
+     "32,000 / 4,000 / 4,000",
+     "36,000 / 2,000 / 2,000",
+     "32,000 / 8,000 / 0"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12141",
+    "shuffle_seed": "IT-12141-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 12,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-12141-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12142",
+   "microtopic_id": "S1.C.2.02",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "A dataset has 120 samples. With 5-fold cross-validation, how many models are trained and on how many samples each? How many models would leave-one-out need?",
+   "options": [
+    "24 models on 5 each; LOO needs 60",
+    "5 models on 96 each; LOO needs 119",
+    "96 models on 5 each; LOO needs 120",
+    "5 models on 96 each; LOO needs 120",
+    "5 models on 24 each; LOO needs 1"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "k-fold trains k models, each on k − 1 folds: 5 models, each on 4 × 24 = 96 samples. Leave-one-out uses each sample once as the test set, so for n samples there are n training sets: 120 models (SRC-050).",
+   "distractor_rationales": {
+    "4": "Each model trains on four folds (96), and LOO needs one model per sample.",
+    "2": "This swaps the number of models with the training size.",
+    "1": "Each of the 120 samples is left out once, giving 120 models, not 119.",
+    "0": "Neither figure follows from 5 folds or from LOO on 120 samples."
+   },
+   "reference_source_ids": [
+    "SRC-050"
+   ],
+   "four_option_variant": {
+    "options": [
+     "5 models on 96 each; LOO needs 119",
+     "5 models on 96 each; LOO needs 120",
+     "96 models on 5 each; LOO needs 120",
+     "5 models on 24 each; LOO needs 1"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12142",
+    "shuffle_seed": "IT-12142-4opt"
+   },
+   "ext_pattern_record_ids": [
+    "GATE2026-Q012"
+   ],
+   "ext_source_ids": [
+    "SRC-004"
+   ],
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 13,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-12142-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12143",
+   "microtopic_id": "S1.C.2.03",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "A linear model reaches 58% training accuracy and 57% validation accuracy on a problem that is known to be strongly non-linear. What is the best diagnosis and response?",
+   "options": [
+    "Underfitting; try a more flexible model or better features",
+    "A good fit; the small gap means it is ready to deploy",
+    "Overfitting; collect many more training examples",
+    "Data leakage; re-split the data and train again",
+    "Overfitting; add dropout and stronger regularisation"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "If the training score and the validation score are both low, the estimator is underfitting (SRC-299). The fix is more capacity: a more flexible model or better features.",
+   "distractor_rationales": {
+    "4": "Overfitting needs a high training score with a much lower validation score.",
+    "1": "A small gap with low scores on both sets is underfitting, not a good fit.",
+    "3": "Leakage produces suspiciously high scores, not uniformly low ones.",
+    "2": "More data helps high variance; it does not fix a model that is too simple."
+   },
+   "reference_source_ids": [
+    "SRC-299"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Overfitting; add dropout and stronger regularisation",
+     "A good fit; the small gap means it is ready to deploy",
+     "Underfitting; try a more flexible model or better features",
+     "Data leakage; re-split the data and train again"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12143",
+    "shuffle_seed": "IT-12143-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 14,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-12143-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12144",
+   "microtopic_id": "S1.C.2.05",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "A model has weights w = (2, −2, 1, 0) and λ = 1. What are the L1 and L2 penalty terms?",
+   "options": [
+    "L1 = 1, L2 = 1",
+    "L1 = 5, L2 = 9",
+    "L1 = 9, L2 = 5",
+    "L1 = 1, L2 = 9",
+    "L1 = 5, L2 = 3"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "L1 = λ × (|2| + |−2| + |1| + |0|) = 5. L2 = λ × (4 + 4 + 1 + 0) = 9; the L2 term is the sum of squared weights (SRC-296; Lasso and Ridge in SRC-052).",
+   "distractor_rationales": {
+    "3": "L1 uses absolute values; summing signed weights gives 1.",
+    "4": "3 is the square root of 9; the L2 penalty is the sum of squares itself.",
+    "2": "This swaps L1 and L2.",
+    "0": "Both use signed sums, which is wrong for each."
+   },
+   "reference_source_ids": [
+    "SRC-296",
+    "SRC-052"
+   ],
+   "four_option_variant": {
+    "options": [
+     "L1 = 9, L2 = 5",
+     "L1 = 5, L2 = 3",
+     "L1 = 5, L2 = 9",
+     "L1 = 1, L2 = 9"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12144",
+    "shuffle_seed": "IT-12144-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 15,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-12144-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12145",
+   "microtopic_id": "S1.C.2.06",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "A cheque-image classifier is augmented with random flips, crops and brightness changes. To which data should these random changes be applied?",
+   "options": [
+    "Test data only, so the final evaluation is harder",
+    "Validation data only, to choose hyperparameters",
+    "Training data only; validation and test stay as they are",
+    "All three sets equally, before splitting the data",
+    "None; augmentation is applied to the weights"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Image augmentation generates similar but distinct training examples through random changes to the training images (SRC-307). Evaluation sets are kept unchanged so that scores reflect real inputs.",
+   "distractor_rationales": {
+    "0": "Altering test images changes what is measured; the test should reflect real inputs.",
+    "1": "Validation should also reflect real inputs.",
+    "3": "Augmenting before splitting can put near-copies of one image in both training and evaluation sets.",
+    "4": "Augmentation changes the inputs, not the weights."
+   },
+   "reference_source_ids": [
+    "SRC-307"
+   ],
+   "four_option_variant": {
+    "options": [
+     "All three sets equally, before splitting the data",
+     "Test data only, so the final evaluation is harder",
+     "Validation data only, to choose hyperparameters",
+     "Training data only; validation and test stay as they are"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12145",
+    "shuffle_seed": "IT-12145-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 16,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-12145-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12146",
+   "microtopic_id": "S1.C.2.07",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "A grid search tries 4 values of one hyperparameter, 3 of a second and 5 of a third, scoring each combination with 5-fold cross-validation. How many combinations and how many model fits are there?",
+   "options": [
+    "300 combinations; 1,500 fits",
+    "12 combinations; 60 fits",
+    "20 combinations; 100 fits",
+    "60 combinations; 60 fits",
+    "60 combinations; 300 fits"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Grid search tries every combination: 4 × 3 × 5 = 60 (SRC-300). Each combination is fitted once per fold: 60 × 5 = 300 fits.",
+   "distractor_rationales": {
+    "1": "12 adds the value counts (4 + 3 + 5) instead of multiplying them.",
+    "3": "Each combination needs 5 fits under 5-fold cross-validation.",
+    "0": "This multiplies by the folds twice.",
+    "2": "20 multiplies only two of the three counts."
+   },
+   "reference_source_ids": [
+    "SRC-300"
+   ],
+   "four_option_variant": {
+    "options": [
+     "300 combinations; 1,500 fits",
+     "12 combinations; 60 fits",
+     "60 combinations; 60 fits",
+     "60 combinations; 300 fits"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12146",
+    "shuffle_seed": "IT-12146-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 17,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.7",
+   "shuffle_seed_5opt": "IT-12146-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12147",
+   "microtopic_id": "S1.C.2.08",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "During 5-fold cross-validation, where should the step \"select the 20 features most correlated with the label\" be performed to avoid leakage?",
+   "options": [
+    "Once on the full dataset, before cross-validation",
+    "On the final test set, before training",
+    "On the validation part of each fold",
+    "Inside each fold, on that fold's training part only",
+    "After cross-validation, using all scores"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Feature selection, like scaling, \"should be learnt from a training set and applied to held-out data\" (SRC-050). In cross-validation that means refitting it inside each fold, typically with a pipeline (SRC-048).",
+   "distractor_rationales": {
+    "0": "Selecting on all data lets the validation labels influence which features are kept.",
+    "2": "Using validation labels for selection leaks them.",
+    "1": "Using test labels leaks the final evaluation data.",
+    "4": "Selecting after scoring cannot influence the fits already made, and it peeks at results."
+   },
+   "reference_source_ids": [
+    "SRC-050",
+    "SRC-048"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Once on the full dataset, before cross-validation",
+     "On the validation part of each fold",
+     "Inside each fold, on that fold's training part only",
+     "On the final test set, before training"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12147",
+    "shuffle_seed": "IT-12147-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 18,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.8",
+   "shuffle_seed_5opt": "IT-12147-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12148",
+   "microtopic_id": "S1.C.2.04",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "A learning curve for a branch-footfall model shows training and validation scores both levelling off near 70%, close together, as the data grows from 2,000 to 60,000 rows. A manager proposes buying more data. Which assessment is best?",
+   "options": [
+    "More data is unlikely to help; the curves show high bias",
+    "The model is overfitting, so more data will close the gap",
+    "The test set must be leaking, so the curves are wrong",
+    "Both curves at 70% prove the model is the best possible",
+    "More data will help, as the curves show high variance"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A learning curve shows whether an estimator suffers more from variance or bias error (SRC-299). Both curves flat, low and close together indicate high bias; adding rows will not help. A more flexible model or better features is needed.",
+   "distractor_rationales": {
+    "4": "High variance shows as a large gap that narrows with more data; here there is no gap.",
+    "1": "There is no train-validation gap, so this is not overfitting.",
+    "2": "Nothing in the curves suggests leakage.",
+    "3": "A plateau at 70% shows a limit of this model, not of the problem."
+   },
+   "reference_source_ids": [
+    "SRC-299"
+   ],
+   "four_option_variant": {
+    "options": [
+     "More data will help, as the curves show high variance",
+     "More data is unlikely to help; the curves show high bias",
+     "The model is overfitting, so more data will close the gap",
+     "The test set must be leaking, so the curves are wrong"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12148",
+    "shuffle_seed": "IT-12148-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 19,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-12148-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12149",
+   "microtopic_id": "S1.C.2.03",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "Three default models score (training AUC / validation AUC): A 0.97 / 0.71, B 0.84 / 0.82, C 0.61 / 0.60. Which model should be taken forward, and why?",
+   "options": [
+    "A: it has by far the highest training AUC",
+    "B: high validation AUC with a small gap",
+    "C: the simplest model always generalises best",
+    "C: it has the smallest train-validation gap",
+    "A: a large gap shows it learned more patterns"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A overfits (high training, much lower validation); C underfits (both low); B has the best validation score and a small gap (SRC-299). Validation, not training, performance guides the choice.",
+   "distractor_rationales": {
+    "0": "Training AUC rewards memorisation; A's validation AUC is much lower.",
+    "3": "A small gap with low scores is underfitting.",
+    "4": "A large gap signals overfitting, not useful learning.",
+    "2": "Simplicity helps only if the model still fits the pattern; C does not."
+   },
+   "reference_source_ids": [
+    "SRC-299"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A: a large gap shows it learned more patterns",
+     "A: it has by far the highest training AUC",
+     "C: it has the smallest train-validation gap",
+     "B: high validation AUC with a small gap"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12149",
+    "shuffle_seed": "IT-12149-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 20,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-12149-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12150",
+   "microtopic_id": "S1.C.2.05",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "As λ in a ridge model is raised from 0.01 to 100, validation error first falls and then rises sharply at large λ. What best explains the rise?",
+   "options": [
+    "Large λ leaks validation data into training",
+    "Weights shrink too far, so the model underfits",
+    "Validation error must fall as λ increases",
+    "Large λ sets weights to zero, as in Lasso",
+    "Variance grows with λ, so the model overfits"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A higher regularisation rate pushes weights towards zero and makes the model simpler (SRC-296). Small λ allows overfitting; very large λ adds so much bias that the model underfits, so validation error rises again.",
+   "distractor_rationales": {
+    "4": "Increasing λ reduces variance; it does not cause overfitting.",
+    "3": "Ridge (L2) shrinks weights but does not usually set them exactly to zero.",
+    "0": "λ is a penalty strength; it does not move data between sets.",
+    "2": "The typical curve is U-shaped, as described in the stem."
+   },
+   "reference_source_ids": [
+    "SRC-296"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Large λ sets weights to zero, as in Lasso",
+     "Weights shrink too far, so the model underfits",
+     "Variance grows with λ, so the model overfits",
+     "Large λ leaks validation data into training"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12150",
+    "shuffle_seed": "IT-12150-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 21,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-12150-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12151",
+   "microtopic_id": "S1.C.2.07",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "A team must tune 8 hyperparameters but has budget for only about 40 model fits. Experience suggests only two or three of them really matter. Which search strategy is most sensible?",
+   "options": [
+    "Skip tuning and use the largest value of each",
+    "A full grid with 3 values per hyperparameter",
+    "Random search with about 40 sampled settings",
+    "Tune by checking each setting on the test set",
+    "A grid over the first two hyperparameters only"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Bergstra and Bengio report that randomly chosen trials are more efficient than a grid because only a few hyperparameters really matter for most datasets (SRC-297). Random search fits a fixed budget; a 3-value grid over 8 would need 3⁸ = 6,561 fits.",
+   "distractor_rationales": {
+    "1": "A 3-value grid over 8 hyperparameters needs 6,561 combinations, far over budget.",
+    "4": "Nobody knows in advance which two matter; fixing the others risks missing the important ones.",
+    "3": "Tuning on the test set makes the final estimate optimistic.",
+    "0": "Largest values are arbitrary and can cause underfitting or divergence."
+   },
+   "reference_source_ids": [
+    "SRC-297"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A full grid with 3 values per hyperparameter",
+     "Tune by checking each setting on the test set",
+     "Random search with about 40 sampled settings",
+     "A grid over the first two hyperparameters only"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12151",
+    "shuffle_seed": "IT-12151-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 22,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.7",
+   "shuffle_seed_5opt": "IT-12151-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12152",
+   "microtopic_id": "S1.C.2.08",
+   "bullet_id": "S1.C.2",
+   "section_id": "S1",
+   "stem": "A loan-default model reaches validation AUC 0.99. One feature is \"number of collection calls in the 90 days after disbursement\", and default is defined as missing payments within the first 90 days. What is the most likely problem and fix?",
+   "options": [
+    "Class imbalance; switch to stratified cross-validation",
+    "Underfitting; add more features like collection calls",
+    "Overfitting from too many trees; reduce model depth",
+    "Target leakage; drop features recorded after the outcome",
+    "Nothing; 0.99 shows the feature is very predictive"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Data leakage occurs when information that would not be available at prediction time is used to build the model, giving overly optimistic estimates (SRC-048). Collection calls happen after missed payments, so the feature encodes the outcome.",
+   "distractor_rationales": {
+    "1": "A near-perfect score is the opposite of underfitting.",
+    "0": "Stratification keeps class proportions but does not remove a post-outcome feature.",
+    "2": "Depth limits do not fix a feature that is unavailable at decision time.",
+    "4": "The feature would not exist when the loan is approved, so the score will not hold."
+   },
+   "reference_source_ids": [
+    "SRC-048"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Target leakage; drop features recorded after the outcome",
+     "Overfitting from too many trees; reduce model depth",
+     "Underfitting; add more features like collection calls",
+     "Class imbalance; switch to stratified cross-validation"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12152",
+    "shuffle_seed": "IT-12152-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U2",
+   "set_position": 23,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 2.8",
+   "shuffle_seed_5opt": "IT-12152-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12153",
+   "microtopic_id": "S1.C.3.03",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "Which formula defines precision?",
+   "options": [
+    "TP / (TP + FP)",
+    "TN / (TN + FP)",
+    "(TP + TN) / all",
+    "TP / (TP + FN)",
+    "FP / (FP + TN)"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Precision is the ability of the classifier not to label a negative sample as positive: precision = TP / (TP + FP) (SRC-049).",
+   "distractor_rationales": {
+    "3": "TP / (TP + FN) is recall.",
+    "1": "TN / (TN + FP) is specificity.",
+    "2": "(TP + TN) / all is accuracy.",
+    "4": "FP / (FP + TN) is the false positive rate."
+   },
+   "reference_source_ids": [
+    "SRC-049"
+   ],
+   "four_option_variant": {
+    "options": [
+     "TP / (TP + FN)",
+     "TP / (TP + FP)",
+     "(TP + TN) / all",
+     "TN / (TN + FP)"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12153",
+    "shuffle_seed": "IT-12153-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-12153-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12154",
+   "microtopic_id": "S1.C.3.01",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A fraud model flags a genuine customer's transaction as fraud. Which kind of error is this?",
+   "options": [
+    "Regression residual",
+    "True positive",
+    "False positive (Type I error)",
+    "True negative",
+    "False negative (Type II error)"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The model predicted positive (fraud) but the truth is negative (genuine): a false positive (SRC-284). In the notes' convention, a false positive is a Type I error and a false negative a Type II error.",
+   "distractor_rationales": {
+    "4": "A false negative is a missed fraud, a real positive predicted negative.",
+    "1": "A true positive would need the transaction to be real fraud.",
+    "3": "A true negative would need the model to say genuine.",
+    "0": "Residuals belong to regression, not classification outcomes."
+   },
+   "reference_source_ids": [
+    "SRC-284"
+   ],
+   "four_option_variant": {
+    "options": [
+     "True negative",
+     "True positive",
+     "False positive (Type I error)",
+     "False negative (Type II error)"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12154",
+    "shuffle_seed": "IT-12154-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-12154-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12155",
+   "microtopic_id": "S1.C.3.10",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A model's precision and recall are both exactly 0.7. What is its F1 score?",
+   "options": [
+    "1.0",
+    "0.35",
+    "0.49",
+    "1.4",
+    "0.7"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "When precision equals recall, their harmonic mean equals that same value: 2 × 0.7 × 0.7 / 1.4 = 0.7 (F1 as harmonic mean, SRC-049).",
+   "distractor_rationales": {
+    "2": "0.49 is the product P × R.",
+    "3": "1.4 is the sum P + R; F1 cannot exceed 1.",
+    "1": "0.35 halves the value.",
+    "0": "F1 = 1 needs perfect precision and recall."
+   },
+   "reference_source_ids": [
+    "SRC-049"
+   ],
+   "four_option_variant": {
+    "options": [
+     "0.35",
+     "0.7",
+     "1.4",
+     "0.49"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12155",
+    "shuffle_seed": "IT-12155-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.6",
+   "shuffle_seed_5opt": "IT-12155-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12156",
+   "microtopic_id": "S1.C.3.04",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "Recall is also known by which other name?",
+   "options": [
+    "Balanced accuracy",
+    "Sensitivity (true positive rate)",
+    "False positive rate",
+    "Precision",
+    "Specificity (true negative rate)"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Recall, the ability of the classifier to find all the positive samples, is also called sensitivity; it equals the true positive rate (SRC-049, SRC-304).",
+   "distractor_rationales": {
+    "4": "Specificity is the share of actual negatives correctly identified.",
+    "3": "Precision divides by predicted positives, not actual positives.",
+    "2": "FPR = FP / (FP + TN), the share of negatives wrongly flagged.",
+    "0": "Balanced accuracy averages recall and specificity."
+   },
+   "reference_source_ids": [
+    "SRC-049",
+    "SRC-304"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Specificity (true negative rate)",
+     "Precision",
+     "False positive rate",
+     "Sensitivity (true positive rate)"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12156",
+    "shuffle_seed": "IT-12156-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-12156-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12157",
+   "microtopic_id": "S1.C.3.05",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "How does the F2 score differ from the F1 score?",
+   "options": [
+    "F2 gives recall more weight than precision",
+    "F2 is the arithmetic mean of precision and recall",
+    "F2 adds specificity as a third component",
+    "F2 gives precision more weight than recall",
+    "F2 is F1 multiplied by two"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The F-beta measure is a weighted harmonic mean of precision and recall; β > 1 weights recall more, and β = 1 gives F1 (SRC-049).",
+   "distractor_rationales": {
+    "3": "β < 1 (for example F0.5) favours precision.",
+    "1": "All Fβ scores are harmonic, not arithmetic, means.",
+    "4": "Fβ stays between 0 and 1; it is not F1 doubled.",
+    "2": "Fβ uses only precision and recall."
+   },
+   "reference_source_ids": [
+    "SRC-049"
+   ],
+   "four_option_variant": {
+    "options": [
+     "F2 gives precision more weight than recall",
+     "F2 is F1 multiplied by two",
+     "F2 is the arithmetic mean of precision and recall",
+     "F2 gives recall more weight than precision"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12157",
+    "shuffle_seed": "IT-12157-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-12157-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12158",
+   "microtopic_id": "S1.C.3.06",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A model has ROC-AUC = 0.5. What does this indicate?",
+   "options": [
+    "It is right on half of all cases",
+    "It ranks no better than random guessing",
+    "It ranks every case correctly",
+    "It catches half of all positives",
+    "It has precision of exactly 0.5"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An AUC of 0.5 corresponds to random ranking (the diagonal of the ROC plot); 1.0 is a perfect model (SRC-293).",
+   "distractor_rationales": {
+    "2": "Perfect ranking gives AUC 1.0.",
+    "3": "AUC summarises all thresholds; it is not recall at one threshold.",
+    "4": "AUC is not precision.",
+    "0": "AUC is not accuracy."
+   },
+   "reference_source_ids": [
+    "SRC-293"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It has precision of exactly 0.5",
+     "It catches half of all positives",
+     "It ranks every case correctly",
+     "It ranks no better than random guessing"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12158",
+    "shuffle_seed": "IT-12158-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.7",
+   "shuffle_seed_5opt": "IT-12158-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12159",
+   "microtopic_id": "S1.C.3.07",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A dataset has 2% positive cases. Where is the baseline (random-classifier) level on its precision-recall curve?",
+   "options": [
+    "The diagonal from (0, 0) to (1, 1)",
+    "A flat line at precision 0.02",
+    "A flat line at precision 0.98",
+    "A vertical line at recall 0.02",
+    "A flat line at precision 0.5"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "For a random classifier the precision-recall baseline is the positive share P / (P + N), here 0.02 (SRC-298; average precision in SRC-049). The ROC baseline is the diagonal.",
+   "distractor_rationales": {
+    "0": "The diagonal is the ROC baseline, not the PR baseline.",
+    "4": "0.5 would be the baseline only with balanced classes.",
+    "3": "Random classifiers reach any recall; the baseline is in precision.",
+    "2": "0.98 is the negative share."
+   },
+   "reference_source_ids": [
+    "SRC-298",
+    "SRC-049"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A flat line at precision 0.02",
+     "A vertical line at recall 0.02",
+     "The diagonal from (0, 0) to (1, 1)",
+     "A flat line at precision 0.5"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12159",
+    "shuffle_seed": "IT-12159-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.8",
+   "shuffle_seed_5opt": "IT-12159-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12160",
+   "microtopic_id": "S1.C.3.08",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A regression model scores R² = −0.3 on the test set. What does this mean?",
+   "options": [
+    "It does worse than always predicting the mean",
+    "The R² must have been computed incorrectly",
+    "It explains 30% of the variance in the target",
+    "It is a perfect fit with a sign flipped",
+    "It overfits, but only by 0.3 units"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "R² has a best possible value of 1.0; a constant model predicting the mean scores 0, and R² can be negative because a model can be arbitrarily worse (SRC-308).",
+   "distractor_rationales": {
+    "2": "Explaining 30% would be R² = +0.3.",
+    "1": "Negative R² is valid; it is not a computation error.",
+    "3": "A perfect fit is R² = 1.",
+    "4": "R² is unitless and does not measure overfitting directly."
+   },
+   "reference_source_ids": [
+    "SRC-308"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It is a perfect fit with a sign flipped",
+     "It does worse than always predicting the mean",
+     "It explains 30% of the variance in the target",
+     "The R² must have been computed incorrectly"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12160",
+    "shuffle_seed": "IT-12160-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.9",
+   "shuffle_seed_5opt": "IT-12160-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12161",
+   "microtopic_id": "S1.C.3.01",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "Of 500 loans, 40 actually defaulted. A model flags 50 loans as likely to default, and 30 of the flagged loans really did default. What are TP, FP, FN and TN?",
+   "options": [
+    "TP 30, FP 20, FN 10, TN 450",
+    "TP 30, FP 10, FN 20, TN 440",
+    "TP 30, FP 20, FN 20, TN 430",
+    "TP 40, FP 10, FN 0, TN 450",
+    "TP 30, FP 20, FN 10, TN 440"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "TP = 30 (flagged and defaulted). FP = 50 − 30 = 20 (flagged, repaid). FN = 40 − 30 = 10 (defaulted, not flagged). TN = 500 − 30 − 20 − 10 = 440. The four outcomes cover every example (SRC-284).",
+   "distractor_rationales": {
+    "1": "This swaps FP and FN: flagged-but-repaid is 20, missed defaults are 10.",
+    "0": "The four counts must add to 500; 30 + 20 + 10 + 450 = 510.",
+    "3": "40 is the number of actual defaults, not the number correctly flagged.",
+    "2": "FN is actual defaults minus TP = 10, not 20."
+   },
+   "reference_source_ids": [
+    "SRC-284"
+   ],
+   "four_option_variant": {
+    "options": [
+     "TP 30, FP 20, FN 10, TN 440",
+     "TP 40, FP 10, FN 0, TN 450",
+     "TP 30, FP 10, FN 20, TN 440",
+     "TP 30, FP 20, FN 10, TN 450"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12161",
+    "shuffle_seed": "IT-12161-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-12161-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12162",
+   "microtopic_id": "S1.C.3.02",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "Among 2,000 card transactions, 20 are fraud. A \"model\" predicts every transaction as genuine. What are its accuracy and its recall for fraud?",
+   "options": [
+    "Accuracy 99%, recall 0.99",
+    "Accuracy 99%, recall 1",
+    "Accuracy 99%, recall 0",
+    "Accuracy 50%, recall 0.5",
+    "Accuracy 1%, recall 0"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Accuracy = (TP + TN) / total = (0 + 1,980) / 2,000 = 99% (SRC-304). Recall = TP / (TP + FN) = 0 / 20 = 0. High accuracy hides that no fraud is caught on imbalanced data.",
+   "distractor_rationales": {
+    "4": "1% is the fraud share, not the share of correct predictions.",
+    "1": "Recall 1 would need every fraud caught; none are.",
+    "3": "A constant prediction does not give 50%; it gives the majority share.",
+    "0": "Recall is 0 because TP = 0."
+   },
+   "reference_source_ids": [
+    "SRC-304"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Accuracy 50%, recall 0.5",
+     "Accuracy 99%, recall 0",
+     "Accuracy 99%, recall 1",
+     "Accuracy 1%, recall 0"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12162",
+    "shuffle_seed": "IT-12162-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 10,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-12162-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12163",
+   "microtopic_id": "S1.C.3.04",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A classifier has TN = 180 and FP = 20 on the actual negatives. What are its specificity and its false positive rate?",
+   "options": [
+    "Specificity 0.1; FPR 0.9",
+    "Specificity 0.9; FPR 0.1",
+    "Specificity 1.0; FPR 0",
+    "Specificity 0.8; FPR 0.2",
+    "Specificity 0.9; FPR 0.9"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Specificity = TN / (TN + FP) = 180/200 = 0.9 (SRC-049). FPR = FP / (FP + TN) = 20/200 = 0.1 (SRC-304), and specificity + FPR = 1.",
+   "distractor_rationales": {
+    "0": "This swaps the two values.",
+    "4": "Specificity and FPR must add up to 1.",
+    "3": "0.8 and 0.2 do not follow from 180 and 20 out of 200.",
+    "2": "Specificity 1.0 would need FP = 0."
+   },
+   "reference_source_ids": [
+    "SRC-049",
+    "SRC-304"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Specificity 0.8; FPR 0.2",
+     "Specificity 0.1; FPR 0.9",
+     "Specificity 0.9; FPR 0.1",
+     "Specificity 0.9; FPR 0.9"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-12163",
+    "shuffle_seed": "IT-12163-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-12163-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12164",
+   "microtopic_id": "S1.C.3.05",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A model has precision 0.6 and recall 0.4. What is its F1 score?",
+   "options": [
+    "0.50",
+    "0.40",
+    "0.60",
+    "0.24",
+    "0.48"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "F1 is the harmonic mean of precision and recall (SRC-304): 2 × 0.6 × 0.4 / (0.6 + 0.4) = 0.48 / 1.0 = 0.48.",
+   "distractor_rationales": {
+    "0": "0.50 is the arithmetic mean; F1 uses the harmonic mean, which is lower.",
+    "3": "0.24 is the product P × R without the factor 2 and the division.",
+    "1": "0.40 is the recall alone.",
+    "2": "0.60 is the precision alone."
+   },
+   "reference_source_ids": [
+    "SRC-304"
+   ],
+   "four_option_variant": {
+    "options": [
+     "0.50",
+     "0.40",
+     "0.24",
+     "0.48"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12164",
+    "shuffle_seed": "IT-12164-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 12,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-12164-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12165",
+   "microtopic_id": "S1.C.3.06",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A model has ROC-AUC 0.85. Which interpretation is correct?",
+   "options": [
+    "The model classifies 85% of all cases correctly at threshold 0.5",
+    "A random positive outranks a random negative 85% of the time",
+    "Exactly 85% of the actual positives are caught by the model",
+    "At its best threshold the model has a precision of 0.85",
+    "The model's false positive rate is 0.15 at every threshold"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "AUC can be read as the probability that the model ranks a randomly chosen positive above a randomly chosen negative (SRC-293). It summarises performance across all thresholds.",
+   "distractor_rationales": {
+    "0": "AUC is threshold-free; it is not accuracy at 0.5.",
+    "3": "AUC is built from TPR and FPR, not precision.",
+    "2": "Recall depends on the threshold; AUC does not give it.",
+    "4": "FPR changes with the threshold along the ROC curve."
+   },
+   "reference_source_ids": [
+    "SRC-293"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A random positive outranks a random negative 85% of the time",
+     "Exactly 85% of the actual positives are caught by the model",
+     "At its best threshold the model has a precision of 0.85",
+     "The model classifies 85% of all cases correctly at threshold 0.5"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12165",
+    "shuffle_seed": "IT-12165-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 13,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.7",
+   "shuffle_seed_5opt": "IT-12165-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12166",
+   "microtopic_id": "S1.C.3.03",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A classifier's results on 200 cases are TP = 24, FP = 8, FN = 16, TN = 152. What are its precision, recall and accuracy?",
+   "options": [
+    "Precision 0.75, recall 0.86, accuracy 0.88",
+    "Precision 0.75, recall 0.60, accuracy 0.76",
+    "Precision 0.75, recall 0.60, accuracy 0.88",
+    "Precision 0.60, recall 0.75, accuracy 0.88",
+    "Precision 0.80, recall 0.60, accuracy 0.88"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "PATTERN_FROM_EXTERNAL",
+   "explanation": "Precision = 24 / (24 + 8) = 24/32 = 0.75. Recall = 24 / (24 + 16) = 24/40 = 0.60. Accuracy = (24 + 152) / 200 = 176/200 = 0.88 (formulas in SRC-049 and SRC-304).",
+   "distractor_rationales": {
+    "3": "This swaps precision and recall.",
+    "1": "0.76 is (152) / 200; accuracy also counts TP.",
+    "0": "0.86 is not TP / (TP + FN); recall is 24/40.",
+    "4": "0.80 does not follow from 24 / (24 + 8)."
+   },
+   "reference_source_ids": [
+    "SRC-049",
+    "SRC-304"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Precision 0.75, recall 0.60, accuracy 0.76",
+     "Precision 0.75, recall 0.60, accuracy 0.88",
+     "Precision 0.75, recall 0.86, accuracy 0.88",
+     "Precision 0.60, recall 0.75, accuracy 0.88"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12166",
+    "shuffle_seed": "IT-12166-4opt"
+   },
+   "ext_pattern_record_ids": [
+    "GATE2026-Q047"
+   ],
+   "ext_source_ids": [
+    "SRC-004"
+   ],
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 14,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-12166-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12167",
+   "microtopic_id": "S1.C.3.10",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "Without a calculator: TP = 30, FP = 10, FN = 20. What is the F1 score?",
+   "options": [
+    "0.60",
+    "0.75",
+    "0.50",
+    "0.70",
+    "2/3 (about 0.67)"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "F1 = 2TP / (2TP + FP + FN) = 60 / (60 + 10 + 20) = 60/90 = 2/3. Check: precision = 30/40 = 0.75, recall = 30/50 = 0.6, and 2 × 0.75 × 0.6 / 1.35 = 0.9 / 1.35 = 2/3 (F-measure in SRC-049).",
+   "distractor_rationales": {
+    "0": "0.60 is the recall alone.",
+    "1": "0.75 is the precision alone.",
+    "2": "0.50 is TP / (TP + FP + FN) = 30/60, which is not F1.",
+    "3": "0.70 is not the harmonic mean of 0.75 and 0.6."
+   },
+   "reference_source_ids": [
+    "SRC-049"
+   ],
+   "four_option_variant": {
+    "options": [
+     "0.75",
+     "0.50",
+     "0.60",
+     "2/3 (about 0.67)"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12167",
+    "shuffle_seed": "IT-12167-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 15,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.6",
+   "shuffle_seed_5opt": "IT-12167-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12168",
+   "microtopic_id": "S1.C.3.06",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "Default scores: three defaulters score 0.9, 0.6 and 0.4; two non-defaulters score 0.7 and 0.3. What fraction of defaulter / non-defaulter pairs does the model rank correctly (the ROC-AUC)?",
+   "options": [
+    "1/3",
+    "1/2",
+    "5/6",
+    "3/4",
+    "2/3"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "There are 3 × 2 = 6 pairs. Correct (defaulter above non-defaulter): 0.9 > 0.7, 0.9 > 0.3, 0.6 > 0.3, 0.4 > 0.3 = 4. Wrong: 0.6 < 0.7, 0.4 < 0.7. AUC = 4/6 = 2/3; AUC is the probability that a random positive is ranked above a random negative (SRC-293).",
+   "distractor_rationales": {
+    "1": "1/2 would be random ranking (3 of 6 correct).",
+    "2": "5/6 counts one of the wrong pairs as correct.",
+    "0": "1/3 counts the wrong pairs instead of the right ones.",
+    "3": "3/4 would need 6 correct pairs out of 8; there are only 6 pairs, 4 of them correct."
+   },
+   "reference_source_ids": [
+    "SRC-293"
+   ],
+   "four_option_variant": {
+    "options": [
+     "2/3",
+     "1/2",
+     "5/6",
+     "1/3"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12168",
+    "shuffle_seed": "IT-12168-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 16,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.7",
+   "shuffle_seed_5opt": "IT-12168-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12169",
+   "microtopic_id": "S1.C.3.08",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A regression model's errors on four loans are 0, 0, 0 and 4 (₹ lakh). What are the MAE and RMSE?",
+   "options": [
+    "MAE 1, RMSE 4",
+    "MAE 2, RMSE 1",
+    "MAE 4, RMSE 2",
+    "MAE 1, RMSE 2",
+    "MAE 1, RMSE 1"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "MAE = (0 + 0 + 0 + 4) / 4 = 1. MSE = (0 + 0 + 0 + 16) / 4 = 4; RMSE = √4 = 2 (SRC-287). One large error makes RMSE double the MAE.",
+   "distractor_rationales": {
+    "0": "4 is the MSE; RMSE is its square root.",
+    "1": "This swaps the two; RMSE is never below MAE.",
+    "2": "4 is the largest error, not the mean absolute error.",
+    "4": "RMSE equals MAE only when all errors have the same size."
+   },
+   "reference_source_ids": [
+    "SRC-287"
+   ],
+   "four_option_variant": {
+    "options": [
+     "MAE 4, RMSE 2",
+     "MAE 1, RMSE 4",
+     "MAE 2, RMSE 1",
+     "MAE 1, RMSE 2"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12169",
+    "shuffle_seed": "IT-12169-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 17,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.9",
+   "shuffle_seed_5opt": "IT-12169-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12170",
+   "microtopic_id": "S1.C.3.09",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "For a card-fraud model, a false alarm costs little: an SMS asks the customer to confirm. A missed fraud means a direct loss. How should the metric emphasis and threshold be set?",
+   "options": [
+    "Maximise accuracy at threshold 0.5",
+    "Favour recall and use a lower threshold",
+    "Minimise recall to cut customer contacts",
+    "Favour precision and use a higher threshold",
+    "Use RMSE of the predicted probabilities"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "When missing a positive is the costlier error, protect recall; lowering the threshold catches more fraud at the price of more cheap false alarms (SRC-304; threshold choice by error cost in SRC-293).",
+   "distractor_rationales": {
+    "3": "Favouring precision fits a case where false alarms are costly; here they are cheap.",
+    "0": "Accuracy is misleading for rare fraud and ignores the cost difference.",
+    "4": "RMSE is a regression metric.",
+    "2": "Lower recall means more missed fraud, the expensive error."
+   },
+   "reference_source_ids": [
+    "SRC-304",
+    "SRC-293"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Favour precision and use a higher threshold",
+     "Use RMSE of the predicted probabilities",
+     "Maximise accuracy at threshold 0.5",
+     "Favour recall and use a lower threshold"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12170",
+    "shuffle_seed": "IT-12170-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 18,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.10",
+   "shuffle_seed_5opt": "IT-12170-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12171",
+   "microtopic_id": "S1.C.3.02",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A vendor says its AML model is \"99.5% accurate\" on data where 0.3% of transactions are suspicious. The vendor offers no other metric. What is the best response?",
+   "options": [
+    "Convincing: 99.5% is high enough for regulators",
+    "Unconvincing: accuracy must exceed 99.9% for AML",
+    "Unconvincing: accuracy cannot be computed here",
+    "Convincing: accuracy is the standard AML metric",
+    "Unconvincing: flagging nothing would score 99.7%"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "On imbalanced data, a do-nothing model scores the majority share: 99.7% here, higher than the vendor's figure (SRC-304). Ask for recall, precision and PR-AUC of the suspicious class (Lesson 3.2).",
+   "distractor_rationales": {
+    "0": "No accuracy figure alone shows that suspicious cases are caught.",
+    "3": "Accuracy is misleading for rare-event problems such as AML.",
+    "1": "A higher accuracy target still says nothing about catching the rare class.",
+    "2": "Accuracy can be computed; it is just uninformative here."
+   },
+   "reference_source_ids": [
+    "SRC-304"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Convincing: 99.5% is high enough for regulators",
+     "Unconvincing: flagging nothing would score 99.7%",
+     "Convincing: accuracy is the standard AML metric",
+     "Unconvincing: accuracy must exceed 99.9% for AML"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-12171",
+    "shuffle_seed": "IT-12171-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 19,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-12171-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12172",
+   "microtopic_id": "S1.C.3.07",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "For card fraud with 0.05% positives, models X and Y both have ROC-AUC 0.97. X has PR-AUC 0.40 and Y has PR-AUC 0.15. Which should the fraud team prefer?",
+   "options": [
+    "Y, since a lower PR-AUC means fewer alerts",
+    "Either, because equal ROC-AUC means equal value",
+    "X, since PR-AUC tracks precision on rare fraud",
+    "Y, since PR-AUC is not valid for rare events",
+    "Neither, as ROC-AUC 0.97 shows a leakage issue"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "On imbalanced data, ROC plots can be visually deceptive and precision-recall plots are more informative (SRC-298). With equal ROC-AUC, X's much higher PR-AUC means far fewer false alarms per fraud caught.",
+   "distractor_rationales": {
+    "1": "With rare positives, ROC-AUC can hide large differences in precision.",
+    "0": "Lower PR-AUC means worse precision-recall trade-offs, not fewer alerts.",
+    "3": "PR analysis is recommended precisely for rare events.",
+    "4": "A high ROC-AUC alone is not evidence of leakage."
+   },
+   "reference_source_ids": [
+    "SRC-298"
+   ],
+   "four_option_variant": {
+    "options": [
+     "X, since PR-AUC tracks precision on rare fraud",
+     "Y, since a lower PR-AUC means fewer alerts",
+     "Either, because equal ROC-AUC means equal value",
+     "Y, since PR-AUC is not valid for rare events"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12172",
+    "shuffle_seed": "IT-12172-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 20,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.8",
+   "shuffle_seed_5opt": "IT-12172-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12173",
+   "microtopic_id": "S1.C.3.08",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "A model predicts recovery amounts on defaulted loans. A few very large corporate recoveries produce huge errors. Management wants an error measure that reflects typical accuracy and is not dominated by these few cases. Which metric fits best?",
+   "options": [
+    "RMSE, as it weights large errors the most",
+    "MSE, as squaring hides unusual cases",
+    "R², as it is unaffected by outliers",
+    "MAE, as it does not square large errors",
+    "Accuracy, after rounding the amounts"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "MSE and RMSE square the errors, so large errors (outliers) are penalised more than with MAE (SRC-287). MAE reflects typical error size and is less dominated by a few huge errors.",
+   "distractor_rationales": {
+    "0": "RMSE is the metric most dominated by large errors, the opposite of what is wanted.",
+    "1": "Squaring magnifies large errors; it does not hide them.",
+    "2": "R² is built from squared errors and is also sensitive to outliers.",
+    "4": "Accuracy is a classification metric."
+   },
+   "reference_source_ids": [
+    "SRC-287"
+   ],
+   "four_option_variant": {
+    "options": [
+     "MAE, as it does not square large errors",
+     "R², as it is unaffected by outliers",
+     "RMSE, as it weights large errors the most",
+     "MSE, as squaring hides unusual cases"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-12173",
+    "shuffle_seed": "IT-12173-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 21,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.9",
+   "shuffle_seed_5opt": "IT-12173-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-12174",
+   "microtopic_id": "S1.C.3.09",
+   "bullet_id": "S1.C.3",
+   "section_id": "S1",
+   "stem": "An analyst proposes judging an automatic loan-decline model only by its recall on defaulters. Declines are final, with no human review, and rejected good applicants are lost business. Which critique is best?",
+   "options": [
+    "Recall alone is ideal, as missed defaulters are the only cost",
+    "Recall ignores good applicants wrongly declined; check precision",
+    "Accuracy should replace recall, because classes are balanced",
+    "The target should be ROC-AUC 0.5, to treat everyone equally",
+    "RMSE is the right metric for any loan decision model"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D4",
+   "cognitive_level": "L5",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The metric must follow the cost of both errors (Lesson 3.10). A model can reach high recall by declining many applicants; precision of the decline decision measures how many declined applicants were really risky (precision when positive predictions must be accurate, SRC-304).",
+   "distractor_rationales": {
+    "0": "Wrongly declined good applicants are also a cost here.",
+    "2": "Nothing says the classes are balanced; default data usually is not.",
+    "4": "Loan decline is classification; RMSE is for regression.",
+    "3": "AUC 0.5 is random ranking, not fairness."
+   },
+   "reference_source_ids": [
+    "SRC-304"
+   ],
+   "four_option_variant": {
+    "options": [
+     "RMSE is the right metric for any loan decision model",
+     "Recall alone is ideal, as missed defaulters are the only cost",
+     "Accuracy should replace recall, because classes are balanced",
+     "Recall ignores good applicants wrongly declined; check precision"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-12174",
+    "shuffle_seed": "IT-12174-4opt"
+   },
+   "stage": "PRACTICE-M07",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M07 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M07-U3",
+   "set_position": 22,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m07_learning_notes.md Lesson 3.10",
+   "shuffle_seed_5opt": "IT-12174-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 75,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

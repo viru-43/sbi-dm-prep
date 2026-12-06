@@ -106,7 +106,7 @@ describe("pilot_review practice counts toward p_mastery", async () => {
   const content = await loadContent(createFsSource());
 
   it("updates mastery from topic practice on a DRAFT_FOR_REVIEW item served in pilot_review", () => {
-    const draft = content.pilotItems.find((i) => i.item_id === "IT-10001")!;
+    const draft = content.items.find((i) => i.item_id === "IT-10001")!;
     expect(draft.status).toBe("DRAFT_FOR_REVIEW");
 
     const servability = isServable(draft, "pilot_review", content.policy);

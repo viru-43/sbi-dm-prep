@@ -1,0 +1,2341 @@
+{
+ "manifest": "Module M01 content manifest",
+ "version": "m01-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M01",
+ "module_title": "Programming fundamentals: constructs, OOP and data structures",
+ "section": {
+  "id": "S1",
+  "questions": 15,
+  "marks": 25,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S1.A",
+ "recommended_sequence_position": 8,
+ "canonical_sequence_position": 1,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m01_learning_notes.md",
+  "questions_learner": "m01_practice_questions.json",
+  "answer_key": "m01_answer_key.md",
+  "item_author_records": "authoring/m01_items_full.json",
+  "validation_report": "m01_content_validation.md",
+  "source_additions": "m01_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv (new rows pending merge from m01_source_additions.csv)",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S1.A.1": [],
+   "S1.A.2": [
+    "S1.A.1"
+   ]
+  },
+  "handled_by": "M01 has no prerequisite module. S1.A.2 depends on S1.A.1, which is Unit 1 of this module. Supporting topics (Big-O, search, sort) are taught inside the module, Big-O before the data-structure lessons that use it. No bridge needed.",
+  "bridge": null
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M01-U1",
+   "bullet": "S1.A.1",
+   "item_ids": [
+    "IT-11000",
+    "IT-11001",
+    "IT-11002",
+    "IT-11003",
+    "IT-11004",
+    "IT-11005",
+    "IT-11006",
+    "IT-11007",
+    "IT-11008",
+    "IT-11009",
+    "IT-11010",
+    "IT-11011",
+    "IT-11012",
+    "IT-11013",
+    "IT-11014",
+    "IT-11015",
+    "IT-11016",
+    "IT-11017",
+    "IT-11018",
+    "IT-11019",
+    "IT-11020",
+    "IT-11021",
+    "IT-11022",
+    "IT-11023",
+    "IT-11024",
+    "IT-11025",
+    "IT-11026",
+    "IT-11027",
+    "IT-11028",
+    "IT-11029"
+   ]
+  },
+  {
+   "set_id": "PS-M01-U2",
+   "bullet": "S1.A.2",
+   "item_ids": [
+    "IT-11030",
+    "IT-11031",
+    "IT-11032",
+    "IT-11033",
+    "IT-11034",
+    "IT-11035",
+    "IT-11036",
+    "IT-11037",
+    "IT-11038",
+    "IT-11039",
+    "IT-11040",
+    "IT-11041",
+    "IT-11042",
+    "IT-11043",
+    "IT-11044",
+    "IT-11045",
+    "IT-11046",
+    "IT-11047",
+    "IT-11048",
+    "IT-11049",
+    "IT-11050",
+    "IT-11051",
+    "IT-11052",
+    "IT-11053",
+    "IT-11054",
+    "IT-11055",
+    "IT-11056",
+    "IT-11057",
+    "IT-11058",
+    "IT-11059",
+    "IT-11060",
+    "IT-11061",
+    "IT-11062"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S1.A.1",
+   "text_verbatim": "Programming concepts, data types, operators, control structures, functions and exception handling",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.A.1.01",
+     "microtopic": "Programming concepts: paradigms (procedural, object-oriented, functional), compiled vs interpreted execution",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S1.A.1.01 · Programming concepts: paradigms (procedural, object-oriented, functional), compiled vs interpreted execution · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.1",
+      "start_line": 97,
+      "end_line": 177,
+      "source_ids_cited": [
+       "SRC-204",
+       "SRC-205"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11000",
+       "set": "PS-M01-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-204"
+       ]
+      },
+      {
+       "item_id": "IT-11011",
+       "set": "PS-M01-U1",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-205"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-204",
+      "SRC-205"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.02",
+     "microtopic": "Data types: primitive vs composite; Python int, float, complex, bool, str, NoneType",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S1.A.1.02 · Data types: primitive vs composite; Python int, float, complex, bool, str, NoneType · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.2",
+      "start_line": 178,
+      "end_line": 241,
+      "source_ids_cited": [
+       "SRC-201",
+       "SRC-202"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "FLAG"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11001",
+       "set": "PS-M01-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-202"
+       ]
+      },
+      {
+       "item_id": "IT-11016",
+       "set": "PS-M01-U1",
+       "position": 17,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-201",
+        "SRC-202"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-201",
+      "SRC-202"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.03",
+     "microtopic": "Mutable vs immutable types and their consequences",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S1.A.1.03 · Mutable vs immutable types and their consequences · `IMPLIED` · P2 · max L4",
+      "lesson": "1.3",
+      "start_line": 242,
+      "end_line": 315,
+      "source_ids_cited": [
+       "SRC-045",
+       "SRC-201",
+       "SRC-204",
+       "SRC-216"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11012",
+       "set": "PS-M01-U1",
+       "position": 13,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-216",
+        "SRC-201"
+       ]
+      },
+      {
+       "item_id": "IT-11029",
+       "set": "PS-M01-U1",
+       "position": 30,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-045",
+        "SRC-204"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-045",
+      "SRC-201",
+      "SRC-204",
+      "SRC-216"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.04",
+     "microtopic": "Type conversion (implicit vs explicit casting); dynamic vs static typing; strong vs weak typing",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S1.A.1.04 · Type conversion (implicit vs explicit casting); dynamic vs static typing; strong vs weak typing · `IMPLIED` · P2 · max L4",
+      "lesson": "1.4",
+      "start_line": 316,
+      "end_line": 381,
+      "source_ids_cited": [
+       "SRC-202",
+       "SRC-210",
+       "SRC-211"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11005",
+       "set": "PS-M01-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-211",
+        "SRC-202"
+       ]
+      },
+      {
+       "item_id": "IT-11017",
+       "set": "PS-M01-U1",
+       "position": 18,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-210",
+        "SRC-202"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-202",
+      "SRC-210",
+      "SRC-211"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.05",
+     "microtopic": "Operators: arithmetic, comparison, logical, bitwise, assignment, membership (in), identity (is)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S1.A.1.05 · Operators: arithmetic, comparison, logical, bitwise, assignment, membership (in), identity (is) · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.5",
+      "start_line": 382,
+      "end_line": 464,
+      "source_ids_cited": [
+       "SRC-200",
+       "SRC-202",
+       "SRC-216"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11006",
+       "set": "PS-M01-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-200",
+        "SRC-216"
+       ]
+      },
+      {
+       "item_id": "IT-11013",
+       "set": "PS-M01-U1",
+       "position": 14,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-202"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-200",
+      "SRC-202",
+      "SRC-216"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.06",
+     "microtopic": "Operator precedence and associativity; floor division and modulo with negative numbers; exponent operator",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S1.A.1.06 · Operator precedence and associativity; floor division and modulo with negative numbers; exponent operator · `IMPLIED` · P2 · max L3",
+      "lesson": "1.6",
+      "start_line": 465,
+      "end_line": 543,
+      "source_ids_cited": [
+       "SRC-200",
+       "SRC-202",
+       "SRC-216"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11018",
+       "set": "PS-M01-U1",
+       "position": 19,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-200",
+        "SRC-202"
+       ]
+      },
+      {
+       "item_id": "IT-11019",
+       "set": "PS-M01-U1",
+       "position": 20,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-200"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-200",
+      "SRC-202",
+      "SRC-216"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.07",
+     "microtopic": "Short-circuit evaluation of and/or",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S1.A.1.07 · Short-circuit evaluation of and/or · `IMPLIED` · P2 · max L2",
+      "lesson": "1.7",
+      "start_line": 544,
+      "end_line": 593,
+      "source_ids_cited": [
+       "SRC-200",
+       "SRC-202"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11007",
+       "set": "PS-M01-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-202",
+        "SRC-200"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-200",
+      "SRC-202"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.08",
+     "microtopic": "Control structures: if/elif/else, for, while, break, continue, pass, loop-else",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S1.A.1.08 · Control structures: if/elif/else, for, while, break, continue, pass, loop-else · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.8",
+      "start_line": 594,
+      "end_line": 679,
+      "source_ids_cited": [
+       "SRC-043"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11008",
+       "set": "PS-M01-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-043"
+       ]
+      },
+      {
+       "item_id": "IT-11020",
+       "set": "PS-M01-U1",
+       "position": 21,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-043"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-043"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.09",
+     "microtopic": "Output tracing of loops and nested loops (iteration counting)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.9 · S1.A.1.09 · Output tracing of loops and nested loops (iteration counting) · `IMPLIED` · P2 · max L3",
+      "lesson": "1.9",
+      "start_line": 680,
+      "end_line": 768,
+      "source_ids_cited": [
+       "SRC-043"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11014",
+       "set": "PS-M01-U1",
+       "position": 15,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-043"
+       ]
+      },
+      {
+       "item_id": "IT-11021",
+       "set": "PS-M01-U1",
+       "position": 22,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-043"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-043"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.10",
+     "microtopic": "Functions: definition, return values, positional/keyword/default arguments, *args and **kwargs",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.10 · S1.A.1.10 · Functions: definition, return values, positional/keyword/default arguments, *args and **kwargs · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.10",
+      "start_line": 769,
+      "end_line": 844,
+      "source_ids_cited": [
+       "SRC-043",
+       "SRC-204"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11002",
+       "set": "PS-M01-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-043",
+        "SRC-204"
+       ]
+      },
+      {
+       "item_id": "IT-11022",
+       "set": "PS-M01-U1",
+       "position": 23,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-043"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-043",
+      "SRC-204"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.11",
+     "microtopic": "Variable scope (LEGB rule), global and nonlocal, closures",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.11 · S1.A.1.11 · Variable scope (LEGB rule), global and nonlocal, closures · `IMPLIED` · P2 · max L3",
+      "lesson": "1.11",
+      "start_line": 845,
+      "end_line": 926,
+      "source_ids_cited": [
+       "SRC-203",
+       "SRC-204",
+       "SRC-216"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11023",
+       "set": "PS-M01-U1",
+       "position": 24,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-216",
+        "SRC-203"
+       ]
+      },
+      {
+       "item_id": "IT-11024",
+       "set": "PS-M01-U1",
+       "position": 25,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-203",
+        "SRC-204"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-203",
+      "SRC-204",
+      "SRC-216"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.12",
+     "microtopic": "Mutable default-argument pitfall in Python",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.12 · S1.A.1.12 · Mutable default-argument pitfall in Python · `IMPLIED` · P2 · max L3",
+      "lesson": "1.12",
+      "start_line": 927,
+      "end_line": 981,
+      "source_ids_cited": [
+       "SRC-043"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11025",
+       "set": "PS-M01-U1",
+       "position": 26,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-043"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-043"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.13",
+     "microtopic": "Recursion basics: base case, call stack, counting recursive calls",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.13 · S1.A.1.13 · Recursion basics: base case, call stack, counting recursive calls · `IMPLIED` · P2 · max L3",
+      "lesson": "1.13",
+      "start_line": 982,
+      "end_line": 1070,
+      "source_ids_cited": [
+       "SRC-214"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11003",
+       "set": "PS-M01-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-214"
+       ]
+      },
+      {
+       "item_id": "IT-11026",
+       "set": "PS-M01-U1",
+       "position": 27,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-214"
+       ]
+      },
+      {
+       "item_id": "IT-11027",
+       "set": "PS-M01-U1",
+       "position": 28,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-214"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-214"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.14",
+     "microtopic": "Lambda functions, map/filter/reduce, list/dict/set comprehensions",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.14 · S1.A.1.14 · Lambda functions, map/filter/reduce, list/dict/set comprehensions · `IMPLIED` · P2 · max L3",
+      "lesson": "1.14",
+      "start_line": 1071,
+      "end_line": 1139,
+      "source_ids_cited": [
+       "SRC-043",
+       "SRC-045",
+       "SRC-200",
+       "SRC-204",
+       "SRC-205"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11009",
+       "set": "PS-M01-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-205",
+        "SRC-210"
+       ]
+      },
+      {
+       "item_id": "IT-11015",
+       "set": "PS-M01-U1",
+       "position": 16,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-045",
+        "SRC-205"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-043",
+      "SRC-045",
+      "SRC-200",
+      "SRC-204",
+      "SRC-205",
+      "SRC-210"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.15",
+     "microtopic": "Exception handling: try/except/else/finally, raise, custom exceptions, built-in exception hierarchy",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.15 · S1.A.1.15 · Exception handling: try/except/else/finally, raise, custom exceptions, built-in exception hierarchy · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.15",
+      "start_line": 1150,
+      "end_line": 1260,
+      "source_ids_cited": [
+       "SRC-044",
+       "SRC-214"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11004",
+       "set": "PS-M01-U1",
+       "position": 5,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-044"
+       ]
+      },
+      {
+       "item_id": "IT-11010",
+       "set": "PS-M01-U1",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-214",
+        "SRC-044"
+       ]
+      },
+      {
+       "item_id": "IT-11028",
+       "set": "PS-M01-U1",
+       "position": 29,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-044",
+        "SRC-214"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-044",
+      "SRC-214"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.1.16",
+     "microtopic": "Iterators, generators (yield) and decorators",
+     "classification": "ENRICHMENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Beyond syllabus · S1.A.1.16 · Iterators, generators (yield) and decorators** · ENRICHMENT · P4 · recognition only (max L2)",
+      "lesson": "optional box",
+      "start_line": 1140,
+      "end_line": 1149,
+      "source_ids_cited": [
+       "SRC-046",
+       "SRC-204"
+      ],
+      "labels_used": [
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-046",
+      "SRC-204"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S1.A.2",
+   "text_verbatim": "Object-Oriented Programming concepts and basic data structures",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.A.2.01",
+     "microtopic": "Object-Oriented Programming concepts: class, object, constructor (__init__), self, instance vs class attributes; the four pillars (overview)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S1.A.2.01 · Object-Oriented Programming concepts: class, object, constructor (__init__), self, instance vs class attributes; the four pillars (overview) · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.1",
+      "start_line": 1364,
+      "end_line": 1446,
+      "source_ids_cited": [
+       "SRC-046"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11031",
+       "set": "PS-M01-U2",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-046"
+       ]
+      },
+      {
+       "item_id": "IT-11051",
+       "set": "PS-M01-U2",
+       "position": 22,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-046"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-046"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.02",
+     "microtopic": "OOP pillar - Abstraction (abstract base classes, interfaces)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S1.A.2.02 · OOP pillar - Abstraction (abstract base classes, interfaces) · `IMPLIED` · P2 · max L2",
+      "lesson": "2.2",
+      "start_line": 1447,
+      "end_line": 1497,
+      "source_ids_cited": [
+       "SRC-204",
+       "SRC-209"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11036",
+       "set": "PS-M01-U2",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-209"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-204",
+      "SRC-209"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.03",
+     "microtopic": "OOP pillar - Encapsulation (access control, Python name mangling, getters/setters, @property)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S1.A.2.03 · OOP pillar - Encapsulation (access control, Python name mangling, getters/setters, @property) · `IMPLIED` · P2 · max L4",
+      "lesson": "2.3",
+      "start_line": 1498,
+      "end_line": 1573,
+      "source_ids_cited": [
+       "SRC-046",
+       "SRC-210"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11037",
+       "set": "PS-M01-U2",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-046"
+       ]
+      },
+      {
+       "item_id": "IT-11060",
+       "set": "PS-M01-U2",
+       "position": 31,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-210",
+        "SRC-046"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-046",
+      "SRC-210"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.04",
+     "microtopic": "OOP pillar - Inheritance (single, multiple, multilevel, hierarchical; method resolution order; super())",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S1.A.2.04 · OOP pillar - Inheritance (single, multiple, multilevel, hierarchical; method resolution order; super()) · `IMPLIED` · P2 · max L2",
+      "lesson": "2.4",
+      "start_line": 1574,
+      "end_line": 1636,
+      "source_ids_cited": [
+       "SRC-046",
+       "SRC-204",
+       "SRC-210"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11030",
+       "set": "PS-M01-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-046"
+       ]
+      },
+      {
+       "item_id": "IT-11045",
+       "set": "PS-M01-U2",
+       "position": 16,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-046",
+        "SRC-204"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-046",
+      "SRC-204",
+      "SRC-210"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.05",
+     "microtopic": "OOP pillar - Polymorphism (method overriding, overloading, duck typing, operator overloading)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.5 · S1.A.2.05 · OOP pillar - Polymorphism (method overriding, overloading, duck typing, operator overloading) · `IMPLIED` · P2 · max L2",
+      "lesson": "2.5",
+      "start_line": 1637,
+      "end_line": 1706,
+      "source_ids_cited": [
+       "SRC-204",
+       "SRC-215",
+       "SRC-216"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11038",
+       "set": "PS-M01-U2",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-216"
+       ]
+      },
+      {
+       "item_id": "IT-11039",
+       "set": "PS-M01-U2",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-204"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-204",
+      "SRC-215",
+      "SRC-216"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.06",
+     "microtopic": "Dunder/magic methods (__str__, __repr__, __eq__, __len__)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.6 · S1.A.2.06 · Dunder/magic methods (__str__, __repr__, __eq__, __len__) · `IMPLIED` · P2 · max L2",
+      "lesson": "2.6",
+      "start_line": 1707,
+      "end_line": 1770,
+      "source_ids_cited": [
+       "SRC-202",
+       "SRC-204",
+       "SRC-210"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11046",
+       "set": "PS-M01-U2",
+       "position": 17,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-210"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-202",
+      "SRC-204",
+      "SRC-210"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.07",
+     "microtopic": "Composition vs inheritance",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.7 · S1.A.2.07 · Composition vs inheritance · `IMPLIED` · P2 · max L4",
+      "lesson": "2.7",
+      "start_line": 1771,
+      "end_line": 1832,
+      "source_ids_cited": [],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11032",
+       "set": "PS-M01-U2",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-046"
+       ]
+      },
+      {
+       "item_id": "IT-11061",
+       "set": "PS-M01-U2",
+       "position": 32,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-204"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-046",
+      "SRC-204"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.08",
+     "microtopic": "Basic data structures: overview (linear vs non-linear); arrays and Python lists (indexing, slicing, append/insert costs)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.9 · S1.A.2.08 · Basic data structures: overview (linear vs non-linear); arrays and Python lists (indexing, slicing, append/insert costs) · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.9",
+      "start_line": 1911,
+      "end_line": 1976,
+      "source_ids_cited": [
+       "SRC-045",
+       "SRC-202",
+       "SRC-206",
+       "SRC-214"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11049",
+       "set": "PS-M01-U2",
+       "position": 20,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-202",
+        "SRC-214"
+       ]
+      },
+      {
+       "item_id": "IT-11059",
+       "set": "PS-M01-U2",
+       "position": 30,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-206",
+        "SRC-213"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-045",
+      "SRC-202",
+      "SRC-206",
+      "SRC-213",
+      "SRC-214"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.09",
+     "microtopic": "Basic data structures - linked lists (singly, doubly, circular)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.10 · S1.A.2.09 · Basic data structures - linked lists (singly, doubly, circular) · `IMPLIED` · P2 · max L3",
+      "lesson": "2.10",
+      "start_line": 1977,
+      "end_line": 2045,
+      "source_ids_cited": [
+       "SRC-207"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11040",
+       "set": "PS-M01-U2",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-207"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.10",
+     "microtopic": "Basic data structures - stacks (LIFO, push/pop, applications such as expression evaluation, undo)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.11 · S1.A.2.10 · Basic data structures - stacks (LIFO, push/pop, applications such as expression evaluation, undo) · `IMPLIED` · P2 · max L3",
+      "lesson": "2.11",
+      "start_line": 2046,
+      "end_line": 2107,
+      "source_ids_cited": [
+       "SRC-045",
+       "SRC-206",
+       "SRC-207"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11050",
+       "set": "PS-M01-U2",
+       "position": 21,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      },
+      {
+       "item_id": "IT-11052",
+       "set": "PS-M01-U2",
+       "position": 23,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-045",
+      "SRC-206",
+      "SRC-207"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.11",
+     "microtopic": "Basic data structures - queues (FIFO, circular queue, deque, priority queue)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.12 · S1.A.2.11 · Basic data structures - queues (FIFO, circular queue, deque, priority queue) · `IMPLIED` · P2 · max L3",
+      "lesson": "2.12",
+      "start_line": 2108,
+      "end_line": 2165,
+      "source_ids_cited": [
+       "SRC-045",
+       "SRC-207",
+       "SRC-208",
+       "SRC-213"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11034",
+       "set": "PS-M01-U2",
+       "position": 5,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-045",
+        "SRC-213"
+       ]
+      },
+      {
+       "item_id": "IT-11053",
+       "set": "PS-M01-U2",
+       "position": 24,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-045",
+      "SRC-207",
+      "SRC-208",
+      "SRC-213"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.12",
+     "microtopic": "Basic data structures - hash tables / dictionaries (hashing, collisions, chaining, open addressing)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.13 · S1.A.2.12 · Basic data structures - hash tables / dictionaries (hashing, collisions, chaining, open addressing) · `IMPLIED` · P2 · max L3",
+      "lesson": "2.13",
+      "start_line": 2166,
+      "end_line": 2220,
+      "source_ids_cited": [
+       "SRC-045",
+       "SRC-204",
+       "SRC-206",
+       "SRC-207"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11041",
+       "set": "PS-M01-U2",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-206",
+        "SRC-207"
+       ]
+      },
+      {
+       "item_id": "IT-11054",
+       "set": "PS-M01-U2",
+       "position": 25,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-045",
+      "SRC-204",
+      "SRC-206",
+      "SRC-207"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.13",
+     "microtopic": "Basic data structures - sets",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.14 · S1.A.2.13 · Basic data structures - sets · `IMPLIED` · P2 · max L2",
+      "lesson": "2.14",
+      "start_line": 2221,
+      "end_line": 2260,
+      "source_ids_cited": [
+       "SRC-045",
+       "SRC-204",
+       "SRC-206"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11047",
+       "set": "PS-M01-U2",
+       "position": 18,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-045"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-045",
+      "SRC-204",
+      "SRC-206"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.14",
+     "microtopic": "Basic data structures - trees (binary tree, binary search tree, traversals in/pre/post/level order)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.15 · S1.A.2.14 · Basic data structures - trees (binary tree, binary search tree, traversals in/pre/post/level order) · `IMPLIED` · P2 · max L3",
+      "lesson": "2.15",
+      "start_line": 2261,
+      "end_line": 2330,
+      "source_ids_cited": [
+       "SRC-207"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11035",
+       "set": "PS-M01-U2",
+       "position": 6,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      },
+      {
+       "item_id": "IT-11055",
+       "set": "PS-M01-U2",
+       "position": 26,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-207"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.15",
+     "microtopic": "Basic data structures - heaps (min/max heap, heapq)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.16 · S1.A.2.15 · Basic data structures - heaps (min/max heap, heapq) · `IMPLIED` · P2 · max L3",
+      "lesson": "2.16",
+      "start_line": 2331,
+      "end_line": 2394,
+      "source_ids_cited": [
+       "SRC-207",
+       "SRC-208"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11042",
+       "set": "PS-M01-U2",
+       "position": 13,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-208"
+       ]
+      },
+      {
+       "item_id": "IT-11056",
+       "set": "PS-M01-U2",
+       "position": 27,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-208"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-207",
+      "SRC-208"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.16",
+     "microtopic": "Basic data structures - graphs (adjacency list/matrix) - introductory",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.17 · S1.A.2.16 · Basic data structures - graphs (adjacency list/matrix) - introductory · `IMPLIED` · P2 · max L2",
+      "lesson": "2.17",
+      "start_line": 2395,
+      "end_line": 2451,
+      "source_ids_cited": [
+       "SRC-207"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11043",
+       "set": "PS-M01-U2",
+       "position": 14,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-207"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.17",
+     "microtopic": "Big-O time and space complexity of common operations",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.8 · S1.A.2.17 · Big-O time and space complexity of common operations · `SUPPORTING` · P3 · max L3",
+      "lesson": "2.8",
+      "start_line": 1833,
+      "end_line": 1910,
+      "source_ids_cited": [
+       "SRC-206",
+       "SRC-207"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11033",
+       "set": "PS-M01-U2",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      },
+      {
+       "item_id": "IT-11048",
+       "set": "PS-M01-U2",
+       "position": 19,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-206",
+      "SRC-207"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.18",
+     "microtopic": "Linear and binary search; their complexities",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.18 · S1.A.2.18 · Linear and binary search; their complexities · `SUPPORTING` · P3 · max L3",
+      "lesson": "2.18",
+      "start_line": 2461,
+      "end_line": 2520,
+      "source_ids_cited": [
+       "SRC-207"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11057",
+       "set": "PS-M01-U2",
+       "position": 28,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-207"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.19",
+     "microtopic": "Sorting algorithms (bubble, insertion, selection, merge, quick) and their complexities",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.19 · S1.A.2.19 · Sorting algorithms (bubble, insertion, selection, merge, quick) and their complexities · `SUPPORTING` · P3 · max L4",
+      "lesson": "2.19",
+      "start_line": 2521,
+      "end_line": 2584,
+      "source_ids_cited": [
+       "SRC-206",
+       "SRC-207",
+       "SRC-212"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-11044",
+       "set": "PS-M01-U2",
+       "position": 15,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-207",
+        "SRC-206"
+       ]
+      },
+      {
+       "item_id": "IT-11058",
+       "set": "PS-M01-U2",
+       "position": 29,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-207"
+       ]
+      },
+      {
+       "item_id": "IT-11062",
+       "set": "PS-M01-U2",
+       "position": 33,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-212"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-206",
+      "SRC-207",
+      "SRC-212"
+     ]
+    },
+    {
+     "microtopic_id": "S1.A.2.20",
+     "microtopic": "Graph traversals (BFS, DFS) and shortest paths",
+     "classification": "ENRICHMENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Beyond syllabus · S1.A.2.20 · Graph traversals (BFS, DFS) and shortest paths** · ENRICHMENT · P4 · recognition only (max L2)",
+      "lesson": "optional box",
+      "start_line": 2452,
+      "end_line": 2460,
+      "source_ids_cited": [
+       "SRC-207"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-207"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-043",
+   "title": "Python Tutorial 4: More Control Flow Tools (default argument values)",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/tutorial/controlflow.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Default values evaluated once; mutable default pitfall",
+   "cited_in_microtopics": [
+    "S1.A.1.08",
+    "S1.A.1.09",
+    "S1.A.1.10",
+    "S1.A.1.12",
+    "S1.A.1.14"
+   ]
+  },
+  {
+   "source_id": "SRC-044",
+   "title": "Python Tutorial 8: Errors and Exceptions",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/tutorial/errors.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "else runs when no exception; finally runs last, just before return",
+   "cited_in_microtopics": [
+    "S1.A.1.15"
+   ]
+  },
+  {
+   "source_id": "SRC-045",
+   "title": "Python Tutorial 5: Data Structures",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/tutorial/datastructures.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Tuples immutable; dict keys must be immutable; lists cannot be keys",
+   "cited_in_microtopics": [
+    "S1.A.1.03",
+    "S1.A.1.14",
+    "S1.A.2.08",
+    "S1.A.2.10",
+    "S1.A.2.11",
+    "S1.A.2.12",
+    "S1.A.2.13"
+   ]
+  },
+  {
+   "source_id": "SRC-046",
+   "title": "Python Tutorial 9: Classes (class and instance variables)",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/tutorial/classes.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Mutable class variable shared by all instances",
+   "cited_in_microtopics": [
+    "S1.A.1.16",
+    "S1.A.2.01",
+    "S1.A.2.03",
+    "S1.A.2.04",
+    "S1.A.2.07"
+   ]
+  },
+  {
+   "source_id": "SRC-200",
+   "title": "The Python Language Reference, 6. Expressions",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/reference/expressions.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH in two parts (whole page). Power binds tighter than unary minus on its left (-1**2 is -1); floor division; modulo takes the sign of the second operand; identity x == (x//y)*y + (x%y); x and y / x or y return an operand; in = membership; is = identity; chained comparisons evaluate the middle once; precedence table (lowest := ... highest displays); same row groups left to right except ** and conditional expressions; lambda yields a function object. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.1.05",
+    "S1.A.1.06",
+    "S1.A.1.07",
+    "S1.A.1.14"
+   ]
+  },
+  {
+   "source_id": "SRC-201",
+   "title": "The Python Language Reference, 3. Data model",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/reference/datamodel.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH, first 100,000 characters only (special-method section not reached; summary-level for the rest). Identity, type and value; is compares identity; mutability set by type (numbers, strings, tuples immutable; lists, dicts mutable); immutable container may hold a mutable object; None single object, returned by functions without return, falsy; bool is a subtype of int. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.1.02",
+    "S1.A.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-202",
+   "title": "The Python Standard Library: Built-in Types",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/stdtypes.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH, first 100,000 characters plus a targeted re-read. int/float/complex; bool subtype of int; unlimited-precision ints; floats usually C double; mixed arithmetic widens the narrower operand; truth-value testing (falsy built-ins); and/or short-circuit table; floor division rounds towards minus infinity; bitwise operators in two's complement, shifts equal multiply/floor-divide by 2**n; slicing s[i:j:k] excludes j; str is an immutable sequence of Unicode code points. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.1.02",
+    "S1.A.1.04",
+    "S1.A.1.05",
+    "S1.A.1.06",
+    "S1.A.1.07",
+    "S1.A.2.06",
+    "S1.A.2.08"
+   ]
+  },
+  {
+   "source_id": "SRC-203",
+   "title": "The Python Language Reference, 4. Execution model",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/reference/executionmodel.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH (whole page). Name bound in a block is local unless declared nonlocal or global; resolution uses the nearest enclosing scope; global refers to the top-level namespace; nonlocal to the nearest enclosing function scope (SyntaxError if none); UnboundLocalError when a local is used before binding; builtins searched after globals. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.1.11"
+   ]
+  },
+  {
+   "source_id": "SRC-204",
+   "title": "Python Glossary",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/glossary.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH, first 100,000 characters. Entries used: bytecode, interpreted, duck-typing, EAFP, hashable, immutable, mutable, iterator, iterable, generator expression, decorator, lambda, list comprehension, method resolution order, nested scope, argument, parameter (five kinds), abstract base class, dunder, special method, sequence, dictionary. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.1.01",
+    "S1.A.1.03",
+    "S1.A.1.10",
+    "S1.A.1.11",
+    "S1.A.1.14",
+    "S1.A.1.16",
+    "S1.A.2.02",
+    "S1.A.2.04",
+    "S1.A.2.05",
+    "S1.A.2.06",
+    "S1.A.2.07",
+    "S1.A.2.12",
+    "S1.A.2.13"
+   ]
+  },
+  {
+   "source_id": "SRC-205",
+   "title": "Functional Programming HOWTO",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/howto/functional.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH. Procedural, declarative, object-oriented and functional decomposition; Python is multi-paradigm; side effects and purely functional functions; map() and filter() return iterators; functools.reduce cumulatively applies an operation; list comprehensions and generator expressions. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.1.01",
+    "S1.A.1.14"
+   ]
+  },
+  {
+   "source_id": "SRC-206",
+   "title": "Time complexity of built-in types",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/builtins/time-complexity.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH (page moved from wiki.python.org/moin/TimeComplexity, which now redirects here). CPython costs: list append O(1) amortised, pop(k)/insert(k) O(n-k), get item O(1), x in list O(n), sort O(n log n); set membership O(1) average; dict get/set O(1) average, O(n) worst when all keys collide. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.2.08",
+    "S1.A.2.10",
+    "S1.A.2.12",
+    "S1.A.2.13",
+    "S1.A.2.17",
+    "S1.A.2.19"
+   ]
+  },
+  {
+   "source_id": "SRC-207",
+   "title": "Dictionary of Algorithms and Data Structures (DADS)",
+   "publisher": "NIST (Paul E. Black, ed.)",
+   "url": "https://xlinux.nist.gov/dads/",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH of individual entries (each under https://xlinux.nist.gov/dads/HTML/): bigOnotation, binarytree, binarySearchTree, inorderTraversal, breadthfirst, linkedList, stack, queue, hashtab, heap, graph, adjacencyListRep, binarySearch, bubblesort, insertionSort, selectionSort, mergesort, quicksort. Entries are short definitions; complexity notes quoted as given. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.2.09",
+    "S1.A.2.10",
+    "S1.A.2.11",
+    "S1.A.2.12",
+    "S1.A.2.14",
+    "S1.A.2.15",
+    "S1.A.2.16",
+    "S1.A.2.17",
+    "S1.A.2.18",
+    "S1.A.2.19",
+    "S1.A.2.20"
+   ]
+  },
+  {
+   "source_id": "SRC-208",
+   "title": "heapq - Heap queue algorithm",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/heapq.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH. Min-heap invariant heap[k] <= heap[2k+1], heap[2k+2] (zero-based); smallest at heap[0]; heapify in place in linear time; heappush/heappop; max-heap functions added in Python 3.14; priority queues as a common use. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.2.11",
+    "S1.A.2.15"
+   ]
+  },
+  {
+   "source_id": "SRC-209",
+   "title": "abc - Abstract Base Classes",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/abc.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH. Infrastructure for abstract base classes (PEP 3119); ABC helper class; a class whose metaclass derives from ABCMeta cannot be instantiated unless all abstract methods and properties are overridden. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.2.02"
+   ]
+  },
+  {
+   "source_id": "SRC-210",
+   "title": "The Python Standard Library: Built-in Functions",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/functions.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH in two parts. property() and the @property getter; int() truncates floats towards zero; isinstance includes subclasses; id() unique and constant for an object's lifetime; map/filter return iterators; repr() and __repr__; super() returns a proxy delegating to a parent or sibling class; type(). str() entry is a stub pointing elsewhere. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.1.04",
+    "S1.A.1.14",
+    "S1.A.2.03",
+    "S1.A.2.04",
+    "S1.A.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-211",
+   "title": "typing - Support for type hints",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/typing.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH (opening note only used). The Python runtime does not enforce function and variable type annotations; they are used by type checkers, IDEs and linters. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.1.04"
+   ]
+  },
+  {
+   "source_id": "SRC-212",
+   "title": "Sorting Techniques (HOWTO)",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/howto/sorting.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH. list.sort() sorts in place and returns None; sorted() builds a new list; sorts are guaranteed stable; Timsort exploits existing order; key functions called once per element. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.2.19"
+   ]
+  },
+  {
+   "source_id": "SRC-213",
+   "title": "collections - Container datatypes",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/collections.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH. deque generalises stacks and queues, appends/pops from either side in approximately O(1); list pop(0)/insert(0, v) cost O(n) memory movement; maxlen bounds a deque; appendleft/popleft; Counter, defaultdict, namedtuple one-line descriptions. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.2.08",
+    "S1.A.2.11"
+   ]
+  },
+  {
+   "source_id": "SRC-214",
+   "title": "Built-in Exceptions",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/exceptions.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH. Exception class hierarchy (BaseException; Exception; ArithmeticError, LookupError, NameError, OSError, RuntimeError, ...); definitions of ZeroDivisionError, KeyError, IndexError (slices silently truncated), TypeError, ValueError, RecursionError (maximum recursion depth, sys.getrecursionlimit). VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.1.13",
+    "S1.A.1.15",
+    "S1.A.2.08"
+   ]
+  },
+  {
+   "source_id": "SRC-215",
+   "title": "operator - Standard operators as functions",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/operator.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH. Functions corresponding to intrinsic operators (operator.add(x, y) is x+y); many names are special-method names without the double underscores; mapping table rows for +, concatenation, in, is, &, **. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.2.05"
+   ]
+  },
+  {
+   "source_id": "SRC-216",
+   "title": "Programming FAQ",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/faq/programming.html",
+   "access_status": "ACCESSED_STUDY_M01",
+   "added_in": "M01",
+   "access_method_and_notes": "WEBFETCH. UnboundLocalError explanation; implicit globals; variables are names referring to objects (y = x does not copy); mutable vs immutable consequences; arguments passed by assignment; -22 // 10 is -3 so that i % j has the sign of j; overloading via a single function with default arguments; is tests identity, equality preferred; copy.copy / copy.deepcopy. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.A.1.03",
+    "S1.A.1.05",
+    "S1.A.1.06",
+    "S1.A.1.11",
+    "S1.A.2.05"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 36,
+  "items": 63,
+  "sources_cited": 22,
+  "new_sources": 17
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 63,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

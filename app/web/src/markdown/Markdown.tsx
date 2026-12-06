@@ -5,6 +5,7 @@ import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
 import { badgeClass, isBadge, parseLabel, slugify } from "./labels.ts";
 import { Mermaid } from "./Mermaid.tsx";
+import { remarkOptionalBoxes } from "./optional-box.ts";
 
 interface MdNode {
   type: string;
@@ -33,7 +34,7 @@ const hastText = (node: HastNode | undefined): string =>
   node === undefined ? "" : node.type === "text" ? (node.value ?? "") : (node.children ?? []).map(hastText).join("");
 
 type PluggableList = NonNullable<Options["remarkPlugins"]>;
-const remarkPlugins: PluggableList = [remarkHtmlAsText, remarkGfm, [remarkMath, { singleDollarTextMath: false }]];
+const remarkPlugins: PluggableList = [remarkHtmlAsText, remarkGfm, [remarkMath, { singleDollarTextMath: false }], remarkOptionalBoxes];
 const rehypePlugins: PluggableList = [[rehypeKatex, { throwOnError: false, strict: "ignore" }]];
 
 export function LabelChip({ text, kind }: { text: string; kind: string }) {
@@ -98,7 +99,7 @@ const components: Components = {
 
 const inlineComponents: Components = { ...components, p: ({ children }) => <>{children}</> };
 
-/** Renders note markdown: GFM tables, code blocks, $$ math, Mermaid diagrams and label chips. No raw HTML. */
+/** Renders note markdown: GFM tables, code blocks, $$ math, Mermaid diagrams, label chips and optional boxes. No raw HTML. */
 export function Markdown({ children, className }: { children: string; className?: string }) {
   return (
     <div className={className ? `markdown ${className}` : "markdown"}>

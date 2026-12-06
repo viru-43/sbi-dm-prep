@@ -85,12 +85,46 @@ describe("the 51 real pilot items", async () => {
   const content = await loadContent(createFsSource());
 
   it("are all refused in production", () => {
-    expect(content.pilotItems.filter((i) => isServable(i, "production", content.policy).servable)).toEqual([]);
+    expect(content.modules.find((m) => m.pilot)!.items.filter((i) => isServable(i, "production", content.policy).servable)).toEqual([]);
   });
 
   it("are all served with the DRAFT_FOR_REVIEW label in pilot_review", () => {
-    const results = content.pilotItems.map((i) => isServable(i, "pilot_review", content.policy));
+    const results = content.modules.find((m) => m.pilot)!.items.map((i) => isServable(i, "pilot_review", content.policy));
     expect(results.every((r) => r.servable && r.label === "DRAFT_FOR_REVIEW")).toBe(true);
+  });
+});
+
+describe("serving counts over all 21 modules", async () => {
+  const content = await loadContent(createFsSource());
+  const served = (mode: "production" | "pilot_review") => content.items.filter((i) => isServable(i, mode, content.policy).servable);
+
+  it("serves exactly the 778 APPROVED items in production, unlabelled", () => {
+    const production = served("production");
+    expect(production).toHaveLength(778);
+    expect(production.every((i) => i.status === "APPROVED")).toBe(true);
+    expect(production.some((i) => content.modules.find((m) => m.pilot)!.items.includes(i))).toBe(false);
+    const results = content.items.filter((i) => i.status === "APPROVED").map((i) => isServable(i, "production", content.policy));
+    expect(results.every((r) => r.servable && r.label === null)).toBe(true);
+  });
+
+  it("adds only the 51 M09 drafts in pilot_review, labelled, and approved items stay unlabelled", () => {
+    const pilotReview = served("pilot_review");
+    expect(pilotReview).toHaveLength(778 + 51);
+    const labelled = content.items
+      .map((i) => ({ i, r: isServable(i, "pilot_review", content.policy) }))
+      .filter(({ r }) => r.servable && r.label !== null);
+    expect(labelled).toHaveLength(51);
+    expect(labelled.every(({ i }) => i.status === "DRAFT_FOR_REVIEW" && i.item_id.startsWith("IT-100"))).toBe(true);
+  });
+
+  it("never serves the two RETIRED items, in either mode", () => {
+    const retired = content.items.filter((i) => i.status === "RETIRED");
+    expect(retired.map((i) => i.item_id)).toEqual(["IT-13177", "IT-13200"]);
+    for (const item of retired) {
+      for (const mode of ["production", "pilot_review"] as const) {
+        expect(isServable(item, mode, content.policy)).toEqual({ servable: false, reason: `status RETIRED is not served in ${mode} mode` });
+      }
+    }
   });
 });
 
@@ -126,9 +160,9 @@ describe("serveItem", () => {
     expect(served.options).not.toContain(item.options[item.drop_if_4!]);
   });
 
-  it("serves every real pilot item as 4 options with the same keyed answer", async () => {
+  it("serves every real item as 4 options with the same keyed answer", async () => {
     const content = await loadContent(createFsSource());
-    for (const pilot of content.pilotItems) {
+    for (const pilot of content.items) {
       const served = serveItem(pilot, 4, content.policy);
       expect(served.options).toEqual(pilot.four_option_variant!.options);
       expect(served.options[served.answerIndex]).toBe(pilot.options[pilot.answer_index]);

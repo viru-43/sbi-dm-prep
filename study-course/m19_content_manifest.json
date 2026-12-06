@@ -1,0 +1,961 @@
+{
+ "manifest": "Module M19 content manifest",
+ "version": "m19-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M19",
+ "module_title": "AI security, guardrails and privacy: prompt injection, data leakage, insecure tool use, excessive agency, guardrails, least privilege, audit logging, privacy controls",
+ "section": {
+  "id": "S4",
+  "questions": 10,
+  "marks": 17,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S4.A",
+ "recommended_sequence_position": 19,
+ "canonical_sequence_position": 19,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m19_learning_notes.md",
+  "questions_learner": "m19_practice_questions.json",
+  "answer_key": "m19_answer_key.md",
+  "item_author_records": "authoring/m19_items_full.json",
+  "validation_report": "m19_content_validation.md",
+  "source_additions": "m19_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv (new rows pending merge from m19_source_additions.csv)",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S4.A.4": [
+    "S2.A.2",
+    "S2.C.1"
+   ],
+   "S4.A.5": [
+    "S4.A.4",
+    "S4.A.1"
+   ]
+  },
+  "handled_by": "S2.A.2 is taught in M09 and S2.C.1 in M11 (Phase 1); S4.A.1 in M16. The notes restate every idea used (system and user prompts, structured output, RAG, agent loop and tool calling, authentication vs authorisation and scopes, injection and output encoding) in a prerequisites recap.",
+  "recommended_sequence_position": 19,
+  "canonical_sequence_position": 19
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M19-U1",
+   "bullet": "S4.A.4",
+   "item_ids": [
+    "IT-13200",
+    "IT-13201",
+    "IT-13202",
+    "IT-13203",
+    "IT-13204",
+    "IT-13205",
+    "IT-13206",
+    "IT-13207",
+    "IT-13208",
+    "IT-13209",
+    "IT-13210",
+    "IT-13211",
+    "IT-13212"
+   ]
+  },
+  {
+   "set_id": "PS-M19-U2",
+   "bullet": "S4.A.5",
+   "item_ids": [
+    "IT-13213",
+    "IT-13214",
+    "IT-13215",
+    "IT-13216",
+    "IT-13217",
+    "IT-13218",
+    "IT-13219",
+    "IT-13220",
+    "IT-13221",
+    "IT-13222",
+    "IT-13223"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S4.A.4",
+   "text_verbatim": "AI-security basics: prompt injection, data leakage, insecure tool use and excessive agency",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.A.4.01",
+     "microtopic": "Prompt injection: direct vs indirect (via retrieved documents, web pages, tool outputs)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S4.A.4.01 · Prompt injection: direct vs indirect (via retrieved documents, web pages, tool outputs) · `EXPLICIT` · P1 · max L4 · banking context",
+      "lesson": "1.1",
+      "start_line": 98,
+      "end_line": 134,
+      "source_ids_cited": [
+       "SRC-040",
+       "SRC-135",
+       "SRC-627"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13201",
+       "set": "PS-M19-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-040"
+       ]
+      },
+      {
+       "item_id": "IT-13206",
+       "set": "PS-M19-U1",
+       "position": 7,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-040",
+        "SRC-627"
+       ]
+      },
+      {
+       "item_id": "IT-13210",
+       "set": "PS-M19-U1",
+       "position": 11,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-040",
+        "SRC-627"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-040",
+      "SRC-135",
+      "SRC-627"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.4.02",
+     "microtopic": "Data leakage: sensitive-information disclosure, system-prompt leakage, cross-user leakage",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S4.A.4.02 · Data leakage: sensitive-information disclosure, system-prompt leakage, cross-user leakage · `EXPLICIT` · P1 · max L4 · banking context",
+      "lesson": "1.2",
+      "start_line": 135,
+      "end_line": 168,
+      "source_ids_cited": [
+       "SRC-065",
+       "SRC-158"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13202",
+       "set": "PS-M19-U1",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-158"
+       ]
+      },
+      {
+       "item_id": "IT-13205",
+       "set": "PS-M19-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-065"
+       ]
+      },
+      {
+       "item_id": "IT-13209",
+       "set": "PS-M19-U1",
+       "position": 10,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-065",
+        "SRC-158"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-065",
+      "SRC-158"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.4.03",
+     "microtopic": "Insecure tool use: unvalidated tool arguments, improper output handling, unsafe execution",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S4.A.4.03 · Insecure tool use: unvalidated tool arguments, improper output handling, unsafe execution · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.3",
+      "start_line": 169,
+      "end_line": 207,
+      "source_ids_cited": [
+       "SRC-133",
+       "SRC-622",
+       "SRC-628"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13203",
+       "set": "PS-M19-U1",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-622"
+       ]
+      },
+      {
+       "item_id": "IT-13207",
+       "set": "PS-M19-U1",
+       "position": 8,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-133"
+       ]
+      },
+      {
+       "item_id": "IT-13211",
+       "set": "PS-M19-U1",
+       "position": 12,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-622"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-133",
+      "SRC-622",
+      "SRC-628"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.4.04",
+     "microtopic": "Excessive agency: excessive functionality, excessive permissions, excessive autonomy",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S4.A.4.04 · Excessive agency: excessive functionality, excessive permissions, excessive autonomy · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.4",
+      "start_line": 208,
+      "end_line": 239,
+      "source_ids_cited": [
+       "SRC-041"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13204",
+       "set": "PS-M19-U1",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-041"
+       ]
+      },
+      {
+       "item_id": "IT-13208",
+       "set": "PS-M19-U1",
+       "position": 9,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-041"
+       ]
+      },
+      {
+       "item_id": "IT-13212",
+       "set": "PS-M19-U1",
+       "position": 13,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-041"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-041"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.4.05",
+     "microtopic": "OWASP Top 10 for LLM Applications 2025 (LLM01-LLM10) awareness",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S4.A.4.05 · OWASP Top 10 for LLM Applications 2025 (LLM01-LLM10) awareness · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.5",
+      "start_line": 240,
+      "end_line": 260,
+      "source_ids_cited": [
+       "SRC-017"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13200",
+       "set": "PS-M19-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-017"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-017"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.4.06",
+     "microtopic": "Jailbreaking, data/model poisoning, model theft/inversion - named only in Manager syllabus",
+     "classification": "MANAGER_ADJACENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Manager syllabus · S4.A.4.06 · Jailbreaking, data/model poisoning, model theft/inversion - named only in Manager syllabus** · `OPTIONAL · MANAGER SYLLABUS` · P4 · recognition only (max L2)",
+      "lesson": "optional box",
+      "start_line": 261,
+      "end_line": 270,
+      "source_ids_cited": [
+       "SRC-040"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-040"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S4.A.5",
+   "text_verbatim": "Guardrails, least privilege, audit logging and privacy controls",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.A.5.01",
+     "microtopic": "Guardrails: input rails, output rails, topical rails, safety classifiers, structured-output validation",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S4.A.5.01 · Guardrails: input rails, output rails, topical rails, safety classifiers, structured-output validation · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.1",
+      "start_line": 341,
+      "end_line": 387,
+      "source_ids_cited": [
+       "SRC-040",
+       "SRC-133",
+       "SRC-135",
+       "SRC-155",
+       "SRC-156",
+       "SRC-623"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13214",
+       "set": "PS-M19-U2",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-623"
+       ]
+      },
+      {
+       "item_id": "IT-13219",
+       "set": "PS-M19-U2",
+       "position": 7,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-156"
+       ]
+      },
+      {
+       "item_id": "IT-13221",
+       "set": "PS-M19-U2",
+       "position": 9,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-623"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-040",
+      "SRC-133",
+      "SRC-135",
+      "SRC-155",
+      "SRC-156",
+      "SRC-623"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.5.02",
+     "microtopic": "Least privilege: scoped tokens, per-tool permissions, sandboxing",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S4.A.5.02 · Least privilege: scoped tokens, per-tool permissions, sandboxing · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.2",
+      "start_line": 388,
+      "end_line": 429,
+      "source_ids_cited": [
+       "SRC-041",
+       "SRC-367",
+       "SRC-402",
+       "SRC-628"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13215",
+       "set": "PS-M19-U2",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-041",
+        "SRC-367"
+       ]
+      },
+      {
+       "item_id": "IT-13220",
+       "set": "PS-M19-U2",
+       "position": 8,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-628",
+        "SRC-367"
+       ]
+      },
+      {
+       "item_id": "IT-13222",
+       "set": "PS-M19-U2",
+       "position": 10,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-628",
+        "SRC-367"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-041",
+      "SRC-367",
+      "SRC-402",
+      "SRC-628"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.5.03",
+     "microtopic": "Audit logging: who/what/when, tamper-evident logs, retention",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S4.A.5.03 · Audit logging: who/what/when, tamper-evident logs, retention · `EXPLICIT` · P1 · max L2 · banking context",
+      "lesson": "2.3",
+      "start_line": 430,
+      "end_line": 469,
+      "source_ids_cited": [
+       "SRC-443"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13213",
+       "set": "PS-M19-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-443"
+       ]
+      },
+      {
+       "item_id": "IT-13216",
+       "set": "PS-M19-U2",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-443"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-443"
+     ]
+    },
+    {
+     "microtopic_id": "S4.A.5.04",
+     "microtopic": "Privacy controls: PII detection and redaction, data minimisation, consent, retention limits",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S4.A.5.04 · Privacy controls: PII detection and redaction, data minimisation, consent, retention limits · `EXPLICIT` · P1 · max L4 · banking context",
+      "lesson": "2.4",
+      "start_line": 470,
+      "end_line": 512,
+      "source_ids_cited": [
+       "SRC-065",
+       "SRC-625",
+       "SRC-626"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13217",
+       "set": "PS-M19-U2",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-626"
+       ]
+      },
+      {
+       "item_id": "IT-13218",
+       "set": "PS-M19-U2",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-625"
+       ]
+      },
+      {
+       "item_id": "IT-13223",
+       "set": "PS-M19-U2",
+       "position": 11,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-626",
+        "SRC-625",
+        "SRC-065"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-065",
+      "SRC-625",
+      "SRC-626"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-017",
+   "title": "OWASP Top 10 for LLM Applications 2025",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llm-top-10/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1.1: primary page fetched (LLM01-LLM10 names verified). Replaces the v1.0 HackerOne summary (https://www.hackerone.com/ai/owasp-top-10-llms-2025), kept as secondary only.",
+   "cited_in_microtopics": [
+    "S4.A.4.05"
+   ]
+  },
+  {
+   "source_id": "SRC-040",
+   "title": "LLM01:2025 Prompt Injection",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Direct vs indirect injection; 7 mitigation headings incl. segregate external content, least privilege, human approval for high-risk actions",
+   "cited_in_microtopics": [
+    "S4.A.4.01",
+    "S4.A.4.06",
+    "S4.A.5.01"
+   ]
+  },
+  {
+   "source_id": "SRC-041",
+   "title": "LLM06:2025 Excessive Agency",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Root causes: excessive functionality, excessive permissions, excessive autonomy; mitigations incl. minimise extensions and permissions, require user approval, complete mediation",
+   "cited_in_microtopics": [
+    "S4.A.4.04",
+    "S4.A.5.02"
+   ]
+  },
+  {
+   "source_id": "SRC-065",
+   "title": "LLM02:2025 Sensitive Information Disclosure",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "PII/financial details; sanitisation, redaction, access control",
+   "cited_in_microtopics": [
+    "S4.A.4.02",
+    "S4.A.5.04"
+   ]
+  },
+  {
+   "source_id": "SRC-085",
+   "title": "Building effective AI agents (engineering article, 19 Dec 2024)",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "access_status": "ACCESSED_DIAG_V1.2_DRAFT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Agents are LLMs using tools based on environmental feedback in a loop; plan, get ground truth from tool results at each step, decide next action. Used for the general concept only",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-133",
+   "title": "Strict tool use (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. strict: true guarantees tool inputs match the JSON Schema via grammar-constrained sampling; without it the model might return wrong types or omit required fields. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.4.03",
+    "S4.A.5.01"
+   ]
+  },
+  {
+   "source_id": "SRC-135",
+   "title": "Mitigate jailbreaks and prompt injections (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. Harmlessness screens with a lightweight model; input validation for known injection patterns; least privilege (no unneeded secrets, sandboxed tools, narrow permissions); continuous monitoring. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.4.01",
+    "S4.A.5.01"
+   ]
+  },
+  {
+   "source_id": "SRC-155",
+   "title": "Moderation (OpenAI API docs)",
+   "publisher": "OpenAI",
+   "url": "https://developers.openai.com/api/docs/guides/moderation",
+   "access_status": "ACCESSED_STUDY_M12",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). omni-moderation-latest identifies harmful content in text and images; output flagged, categories, category_scores 0-1; categories harassment, hate, illicit, self-harm, sexual, violence with subcategories; endpoint free. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.5.01"
+   ]
+  },
+  {
+   "source_id": "SRC-156",
+   "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+   "publisher": "Inan et al. (Meta; arXiv 2312.06674)",
+   "url": "https://arxiv.org/abs/2312.06674",
+   "access_status": "ACCESSED_STUDY_M12",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Abstract page via WEBFETCH. LLM-based input-output safeguard model; safety risk taxonomy used to classify prompts and responses. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.5.01"
+   ]
+  },
+  {
+   "source_id": "SRC-158",
+   "title": "LLM07:2025 System Prompt Leakage",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/",
+   "access_status": "ACCESSED_STUDY_M12",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). System prompt should not be considered a secret nor used as a security control; risks: sensitive functionality, internal rules, filtering criteria, permissions and roles; mitigations: separate sensitive data, avoid reliance on prompts for strict control, guardrails, enforce controls independently of the LLM. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.4.02"
+   ]
+  },
+  {
+   "source_id": "SRC-367",
+   "title": "Authorization Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M16",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Authorization definition vs authentication; least privilege; deny by default; validate on every request; RBAC, ABAC, ReBAC; prefers ABAC/ReBAC for application development. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.5.02"
+   ]
+  },
+  {
+   "source_id": "SRC-402",
+   "title": "Secrets Management Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Centralise secrets; least privilege; automated rotation, immediately on suspected compromise; no hard-coding; never logged; envelope encryption with KMS; alerting. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.5.02"
+   ]
+  },
+  {
+   "source_id": "SRC-443",
+   "title": "Logging Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. Record when, where, who and what; interaction identifier links events for one user interaction; remove, mask, sanitize, hash or encrypt session IDs, access tokens, passwords, bank account or payment card holder data, sensitive personal data. Not the OWASP Top 10. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.5.03"
+   ]
+  },
+  {
+   "source_id": "SRC-622",
+   "title": "LLM05:2025 Improper Output Handling",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/",
+   "access_status": "ACCESSED_STUDY_M19",
+   "added_in": "M19",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Definition (insufficient validation, sanitization and handling of LLM outputs); shell/exec/eval, XSS, SQL examples; zero-trust, validation, context encoding, parameterised queries, CSP, monitoring. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-623",
+   "title": "NeMo Guardrails documentation: Guardrail Types",
+   "publisher": "NVIDIA",
+   "url": "https://docs.nvidia.com/nemo/guardrails/latest/about/rail-types.html",
+   "access_status": "ACCESSED_STUDY_M19",
+   "added_in": "M19",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Five rail types (input, retrieval, dialog, execution, output) quoted; topic control is a use case of input and dialog rails; \"topical rails\" not used as a rail type. One toolkit; vocabulary only. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.5.01"
+   ]
+  },
+  {
+   "source_id": "SRC-625",
+   "title": "Presidio documentation (data protection and de-identification SDK)",
+   "publisher": "Microsoft",
+   "url": "https://microsoft.github.io/presidio/",
+   "access_status": "ACCESSED_STUDY_M19",
+   "added_in": "M19",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Identification and anonymisation of private entities in text and images; recognisers using NER, regex, rules, checksums; operators; \"no guarantee\" of finding all sensitive information. Reached via redirect. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.5.04"
+   ]
+  },
+  {
+   "source_id": "SRC-626",
+   "title": "Glossary: minimization",
+   "publisher": "NIST CSRC",
+   "url": "https://csrc.nist.gov/glossary/term/minimization",
+   "access_status": "ACCESSED_STUDY_M19",
+   "added_in": "M19",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Privacy principle limiting PII to what is directly relevant and necessary for a legally authorised purpose, retained only as long as necessary. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.5.04"
+   ]
+  },
+  {
+   "source_id": "SRC-627",
+   "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+   "publisher": "Greshake et al. (arXiv 2302.12173)",
+   "url": "https://arxiv.org/abs/2302.12173",
+   "access_status": "ACCESSED_STUDY_M19",
+   "added_in": "M19",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Abstract-level: adversaries inject prompts into data likely to be retrieved; LLM-integrated apps blur data and instructions; impacts include data theft. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.4.01"
+   ]
+  },
+  {
+   "source_id": "SRC-628",
+   "title": "Code execution tool (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+   "access_status": "ACCESSED_STUDY_M19",
+   "added_in": "M19",
+   "access_method_and_notes": "DIRECT download of the documentation page (markdown) and read in full. Provider-specific. Secure sandboxed container; internet access completely disabled; isolation; workspace-limited file access; resource limits. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.A.4.03",
+    "S4.A.5.02"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 10,
+  "items": 24,
+  "sources_cited": 20,
+  "new_sources": 6
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 23,
+  "draft_items": [],
+  "retired_items": [
+   "IT-13200"
+  ],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

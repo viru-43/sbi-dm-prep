@@ -1,12 +1,12 @@
 {
   "description": "SHA-256 of every file under academic/ and study-course/ (read-only inputs), hashed as raw bytes.",
-  "generated": "2026-12-05T09:17:59.493Z",
+  "generated": "2026-12-05T20:54:41.992Z",
   "algorithm": "sha256",
   "roots": [
     "academic",
     "study-course"
   ],
-  "file_count": 24,
+  "file_count": 168,
   "files": [
     {
       "path": "academic/diagnostic/diagnostic_stage1_v1.json",
@@ -70,8 +70,108 @@
     },
     {
       "path": "study-course/CHANGELOG.md",
-      "bytes": 12723,
-      "sha256": "9bcc2feb067dc638244dd422a5736bf5dce515ec7a4ba6b5f157bf5dd8b0a614"
+      "bytes": 35258,
+      "sha256": "38e614eee1c866c38fba643f7f0b075cea58fbfaa1086da6d180937349ce0bc3"
+    },
+    {
+      "path": "study-course/authoring/m01_items_full.json",
+      "bytes": 134372,
+      "sha256": "359f4400e8d210957e62494d4100a5ff689eafbd347a115f0c70c9eaafa8a90e"
+    },
+    {
+      "path": "study-course/authoring/m02_items_full.json",
+      "bytes": 52081,
+      "sha256": "7a0891191e72b0e1068de276f64c6d8ca06a29cea6d618f646807fb02e047d58"
+    },
+    {
+      "path": "study-course/authoring/m03_items_full.json",
+      "bytes": 46605,
+      "sha256": "73db84d267bc747c5ac9b035f860faf36639273008e2718eb6784c358fb2ff32"
+    },
+    {
+      "path": "study-course/authoring/m04_items_full.json",
+      "bytes": 61805,
+      "sha256": "c9faab747ade288ad1e06a14a839b07e068786fd98e88b25d684e47952757b7a"
+    },
+    {
+      "path": "study-course/authoring/m05_items_full.json",
+      "bytes": 96243,
+      "sha256": "11e55c2683dbe7b24eb8bc21fd16c6236ab002b8f6934e43b7a324f446b897fc"
+    },
+    {
+      "path": "study-course/authoring/m06_items_full.json",
+      "bytes": 41947,
+      "sha256": "1d17079a0d31983f0f11cb03519c6d1cb9be2cd01c551c1cf128fd5f8e6262f0"
+    },
+    {
+      "path": "study-course/authoring/m07_items_full.json",
+      "bytes": 159484,
+      "sha256": "7c0ced70e1e122b60769d96d48e3878d99b27985365ef51d9b4131841a76e6b4"
+    },
+    {
+      "path": "study-course/authoring/m08_items_full.json",
+      "bytes": 65358,
+      "sha256": "e0f35e64a37b8f8f5e88ccd27d95de1c474cc72baaf297d775d3ba54564fb409"
+    },
+    {
+      "path": "study-course/authoring/m10_items_full.json",
+      "bytes": 110062,
+      "sha256": "1e93d0226cd0546123a85dcac9ff1861b346deafcf6800d663a35787d6360cbd"
+    },
+    {
+      "path": "study-course/authoring/m11_items_full.json",
+      "bytes": 64629,
+      "sha256": "28d231cd48ac2203d2b92e28ca61818872a6fbfc76154bfc6a569120f4d6ac5a"
+    },
+    {
+      "path": "study-course/authoring/m12_items_full.json",
+      "bytes": 63861,
+      "sha256": "830cf588bfaff8be477801612350e18261e50f84b693ed3fd8c652a031c4a04e"
+    },
+    {
+      "path": "study-course/authoring/m13_items_full.json",
+      "bytes": 129281,
+      "sha256": "ea984c75b92c19c72bc9b811c37ba0651477cc8559363bee270bf85b84920f13"
+    },
+    {
+      "path": "study-course/authoring/m14_items_full.json",
+      "bytes": 120008,
+      "sha256": "d3239625091eb6d15b0ffb0f7d1512b7e2ffb8ec3263802cd875683f5d8b59cf"
+    },
+    {
+      "path": "study-course/authoring/m15_items_full.json",
+      "bytes": 56163,
+      "sha256": "444d6117c2d2dcc515cbfbd7c609a3a21edba68db8f9dc58d21f7a7f2deff155"
+    },
+    {
+      "path": "study-course/authoring/m16_items_full.json",
+      "bytes": 46341,
+      "sha256": "769411c5c7aca6b721884ed064dda70cca8d8cdf9a4036b8b2e7429796a4e391"
+    },
+    {
+      "path": "study-course/authoring/m17_items_full.json",
+      "bytes": 117946,
+      "sha256": "b007bafa70c32231be2f0533de469c828b593deb321821f6c49a639fa1f33122"
+    },
+    {
+      "path": "study-course/authoring/m18_items_full.json",
+      "bytes": 61414,
+      "sha256": "dfb858b6a5b7cad2a9121ad0d7cd4da947364475ec462289d0ad5a2d48dceb45"
+    },
+    {
+      "path": "study-course/authoring/m19_items_full.json",
+      "bytes": 52984,
+      "sha256": "79f1dbdd2700e7b1dfd99f6dc2ab3dcda4c7582d7ab6b902c692053d8d7f0335"
+    },
+    {
+      "path": "study-course/authoring/m20_items_full.json",
+      "bytes": 118481,
+      "sha256": "8995182841c794ee08f153ea74d3293c1da2caf020e32d675b41c66141f77f33"
+    },
+    {
+      "path": "study-course/authoring/m21_items_full.json",
+      "bytes": 113769,
+      "sha256": "fa28fd9608b27706507e9c842c7165a61d5a64d477ef4bd146612aaeb651ec08"
     },
     {
       "path": "study-course/authoring/pilot_items_full.json",
@@ -85,18 +185,623 @@
     },
     {
       "path": "study-course/learning_priority_plan.csv",
-      "bytes": 149616,
-      "sha256": "678c323a9b6bf2d1dde10e6d212f4eb055bdd369b403b93899ded264c9034792"
+      "bytes": 152512,
+      "sha256": "14bb07fd6004af63b601ef3472dae46c390b95f959286fc893178880f59d28b6"
+    },
+    {
+      "path": "study-course/m01_answer_key.md",
+      "bytes": 71354,
+      "sha256": "1e5b40074e4e5904dbe02596e317916f3ceed9bb6762e830db160d4df080402e"
+    },
+    {
+      "path": "study-course/m01_content_manifest.json",
+      "bytes": 67938,
+      "sha256": "249227f787ecd9ff83f6acd9a0147f7be5e77fd32ada5a523cfbb1f43ca14654"
+    },
+    {
+      "path": "study-course/m01_content_validation.md",
+      "bytes": 9253,
+      "sha256": "4e06a0c6acea3c94527387283fd1b0a497216d92f0affa33e41df05a1efa2984"
+    },
+    {
+      "path": "study-course/m01_learning_notes.md",
+      "bytes": 150360,
+      "sha256": "bfc8e6c714978e08c187d02509400f1df56de1c7b82dba505f7b6e25b6836cdb"
+    },
+    {
+      "path": "study-course/m01_practice_questions.json",
+      "bytes": 65807,
+      "sha256": "d8358c4fd21466bf22caa0e2522bfa3e4d48d2fc306aedd46f2bd0435b19d0d7"
+    },
+    {
+      "path": "study-course/m01_source_additions.csv",
+      "bytes": 9680,
+      "sha256": "5411b5d81721cc75955ddbff00a137120d084d59bfc4da0beea7f9ce5c91a1f6"
+    },
+    {
+      "path": "study-course/m02_answer_key.md",
+      "bytes": 28213,
+      "sha256": "c57baca38ad51f40a5ff4a35293f04ad4d066cadb55f14da8ae24926546e40fb"
+    },
+    {
+      "path": "study-course/m02_content_manifest.json",
+      "bytes": 42935,
+      "sha256": "4549e79f1dcd5e60a784439b70a9594c9c70c15f952fc1181d5d35f94160b4b8"
+    },
+    {
+      "path": "study-course/m02_content_validation.md",
+      "bytes": 7997,
+      "sha256": "df8edeb5843e62425d21517c7d252009784d5ce67e6370f5f426f60e9bc246fa"
+    },
+    {
+      "path": "study-course/m02_learning_notes.md",
+      "bytes": 69283,
+      "sha256": "1e92b71935dc0f024912c56a8b34cfa07274b20997db268936020bfc8a9ef5aa"
+    },
+    {
+      "path": "study-course/m02_practice_questions.json",
+      "bytes": 27263,
+      "sha256": "7d91aff7f989f1e04150af394269637229daec0f5eea3d55eab0128821e758fd"
+    },
+    {
+      "path": "study-course/m02_source_additions.csv",
+      "bytes": 14752,
+      "sha256": "587df87b5c69aa33a91e60fa9caa836ccf67e1b1b023ec830108f82b3a3640b2"
+    },
+    {
+      "path": "study-course/m03_answer_key.md",
+      "bytes": 26263,
+      "sha256": "9fd3c3e889fe03f0144348da3f85700d711b6c631b9eddbe4fca70513d2db31e"
+    },
+    {
+      "path": "study-course/m03_content_manifest.json",
+      "bytes": 31903,
+      "sha256": "68a5e3271e65b0166117d3bcfb6b57e272c0c4f7dde07333ee493cfb4e29e079"
+    },
+    {
+      "path": "study-course/m03_content_validation.md",
+      "bytes": 7947,
+      "sha256": "3d87b7774654c1d32dad5271272fdc134dabac834fa5bd7693d31e3d097da987"
+    },
+    {
+      "path": "study-course/m03_learning_notes.md",
+      "bytes": 47982,
+      "sha256": "162cac92c5f31b0aa108d0f96af1d9b138a51f8238088f20e71ea2d467b4227a"
+    },
+    {
+      "path": "study-course/m03_practice_questions.json",
+      "bytes": 25319,
+      "sha256": "b859495ac12f913df82de4e10b319acd5bc45a7374f1b9df4309f053caebe3f4"
+    },
+    {
+      "path": "study-course/m03_source_additions.csv",
+      "bytes": 12224,
+      "sha256": "81a2d4621bad8212fd8530af72c2ea7147cf81953e9c3875dc40460ef4eaca6c"
+    },
+    {
+      "path": "study-course/m04_answer_key.md",
+      "bytes": 33212,
+      "sha256": "a138a26a37fc49adc1984265a6a1d880d683554b98df22551917828ac1cbb73f"
+    },
+    {
+      "path": "study-course/m04_content_manifest.json",
+      "bytes": 48575,
+      "sha256": "534e38781370b9191849fb8bb412e46dbdc14fadde0996d9b2a165d8abb6d1b9"
+    },
+    {
+      "path": "study-course/m04_content_validation.md",
+      "bytes": 8278,
+      "sha256": "3e2537737a4e4cb60b110648af73afad4b05bafbf371e951f53989296675db0b"
+    },
+    {
+      "path": "study-course/m04_learning_notes.md",
+      "bytes": 62261,
+      "sha256": "a9cbb2c5d601240bf4831964fe7f210996b2bfae9d56eeacb3f3759aa435858c"
+    },
+    {
+      "path": "study-course/m04_practice_questions.json",
+      "bytes": 31096,
+      "sha256": "713e286f7b1fdd69ae00c192d04f8c825e86a7acc3cfb89790674c01bc31fb50"
+    },
+    {
+      "path": "study-course/m04_source_additions.csv",
+      "bytes": 15303,
+      "sha256": "d6dc5f427c1830081e9ec018f4ed9bcd32a8e6159ee1f11da88a51f24bfb4089"
+    },
+    {
+      "path": "study-course/m05_answer_key.md",
+      "bytes": 50497,
+      "sha256": "fe680c854ec7a909cf6491c60221d1bbea1733d9fffde680982e81686c05a971"
+    },
+    {
+      "path": "study-course/m05_content_manifest.json",
+      "bytes": 61564,
+      "sha256": "9da657a7aeb3476e41b8308b4e6eaeef6abdd884f97e1a42da198489503797b0"
+    },
+    {
+      "path": "study-course/m05_content_validation.md",
+      "bytes": 7789,
+      "sha256": "a88fd85dc789c6b40cb29a9bd9d72638e5296735e5d9749655a88d1d56714df9"
+    },
+    {
+      "path": "study-course/m05_learning_notes.md",
+      "bytes": 60410,
+      "sha256": "7fa42ab1ed8222b436adabd0784396bc5adbca01232436bea67f34354aebe978"
+    },
+    {
+      "path": "study-course/m05_practice_questions.json",
+      "bytes": 54309,
+      "sha256": "6fa09b2ea08588b39fe34bb7029ad7e4aa941fa10956a0ebb972bb358457ed3f"
+    },
+    {
+      "path": "study-course/m05_source_additions.csv",
+      "bytes": 15141,
+      "sha256": "1948af0be01d74bff2908429e7abcf6e2b1b41b8cc91bba9ed35b000eb02f851"
+    },
+    {
+      "path": "study-course/m06_answer_key.md",
+      "bytes": 23924,
+      "sha256": "070a4784c91f980bf9c3c4d4ef5032ddd4c1ea5b506e94cb5653a8574477045b"
+    },
+    {
+      "path": "study-course/m06_content_manifest.json",
+      "bytes": 27789,
+      "sha256": "168a16fdcad076904807734473bc4734a54baff618c7cee275c431dacfa49124"
+    },
+    {
+      "path": "study-course/m06_content_validation.md",
+      "bytes": 12681,
+      "sha256": "0852ccfa4c632ed9690d7f84dfe1d4419ee6c6db93f4c4f9c04d3a3d1c78e702"
+    },
+    {
+      "path": "study-course/m06_learning_notes.md",
+      "bytes": 47768,
+      "sha256": "6ab8469d30ab0a971d429a387917d1e08caca5bff594dbdb834605e954ccf58e"
+    },
+    {
+      "path": "study-course/m06_practice_questions.json",
+      "bytes": 21587,
+      "sha256": "a1db546ef95e357bf64d6995b13257d559cf058d42a6c892c9c73a4a60fe296e"
+    },
+    {
+      "path": "study-course/m06_source_additions.csv",
+      "bytes": 9365,
+      "sha256": "f4fd34067c29f3561c13938edbce62eed9f2d908fcfedb078bd15dc4900bdce5"
+    },
+    {
+      "path": "study-course/m07_answer_key.md",
+      "bytes": 85657,
+      "sha256": "4e55cf34f1cd887c8d068e207226a9c1f244a223aa3e92ae2da19bb4e59f4707"
+    },
+    {
+      "path": "study-course/m07_content_manifest.json",
+      "bytes": 78547,
+      "sha256": "5a2bb624e0828cca4cafd45bf782acde4e8fe949a2d7ca67d0b89ec0455909a3"
+    },
+    {
+      "path": "study-course/m07_content_validation.md",
+      "bytes": 13192,
+      "sha256": "32a54465e4bd940526e80ffe24b3c72b7aa9b639e8b7df88c9254fd858188121"
+    },
+    {
+      "path": "study-course/m07_learning_notes.md",
+      "bytes": 111582,
+      "sha256": "6168b119dc458f3d3a51979959ec5c08b3896fede64c89d7c4661d17a39bef41"
+    },
+    {
+      "path": "study-course/m07_practice_questions.json",
+      "bytes": 81885,
+      "sha256": "63fd27824fd55068c67bf271e54276d277fc1940c2976358055567fe4a15ee8d"
+    },
+    {
+      "path": "study-course/m07_source_additions.csv",
+      "bytes": 18358,
+      "sha256": "af7c0cd2b7cd85f709b86021b3a829da18108eaea78f4f53dec796b93cf8a5c4"
+    },
+    {
+      "path": "study-course/m08_answer_key.md",
+      "bytes": 34941,
+      "sha256": "915b3542b3651829001c3d5178ff537713cf6fbab011d70088cf8decaac9a56d"
+    },
+    {
+      "path": "study-course/m08_content_manifest.json",
+      "bytes": 38454,
+      "sha256": "75b26093ec37cb69da1075263d61fa1ac6117e1d1f6605829636de3d9450d53f"
+    },
+    {
+      "path": "study-course/m08_content_validation.md",
+      "bytes": 13044,
+      "sha256": "62b4642f117b10995c761dabdd2ed399d9a674c562602f40b37b8359742ea2ee"
+    },
+    {
+      "path": "study-course/m08_learning_notes.md",
+      "bytes": 57293,
+      "sha256": "5d31b18291554e31b9e03841eb8084768044cd1b748f05541e9dd01e5307f62f"
+    },
+    {
+      "path": "study-course/m08_practice_questions.json",
+      "bytes": 33666,
+      "sha256": "46f66ba01e349c52897378aa6e47982d7deebecfe9fb2d3958022cc4dc796acb"
+    },
+    {
+      "path": "study-course/m08_source_additions.csv",
+      "bytes": 8736,
+      "sha256": "187a4dbf73133ea0d14324b56fae7b0ce50a88946b0066dd04f286ec3b4aa470"
+    },
+    {
+      "path": "study-course/m10_answer_key.md",
+      "bytes": 59476,
+      "sha256": "a679b90858232393d5acc3aa5b6f69052855eb3d274678d20fb6f566df290465"
+    },
+    {
+      "path": "study-course/m10_content_manifest.json",
+      "bytes": 55061,
+      "sha256": "af764688c667819f5537e1f7cd5442ad3e16cefbe3ad2057b9832984cefbe2de"
+    },
+    {
+      "path": "study-course/m10_content_validation.md",
+      "bytes": 8479,
+      "sha256": "b523a2e789aadfb1b6811fd0e4c7663f0dfbe65827d7151efc0837f51912b55e"
+    },
+    {
+      "path": "study-course/m10_learning_notes.md",
+      "bytes": 59898,
+      "sha256": "5162faa7a82f416c48a00c216c853ffee26298535164d46493b2264df8575118"
+    },
+    {
+      "path": "study-course/m10_practice_questions.json",
+      "bytes": 64174,
+      "sha256": "d1ba40602395928bbf9e31c600f856d2827657425c83082e751119ad7aade1ed"
+    },
+    {
+      "path": "study-course/m10_source_additions.csv",
+      "bytes": 11988,
+      "sha256": "372d3ec252bbbb0be42844b79dc687476798c699a93d822d2fad22bc9fb85aa9"
+    },
+    {
+      "path": "study-course/m11_answer_key.md",
+      "bytes": 37299,
+      "sha256": "284530918848468c66540a2ed7ae8b5e22848dd8619d650cf7a059ed64334cf0"
+    },
+    {
+      "path": "study-course/m11_content_manifest.json",
+      "bytes": 32976,
+      "sha256": "84c8f9d9a052360a5c961ea75d888b9db95262a68fc59b22ef9fe42384b2b5e3"
+    },
+    {
+      "path": "study-course/m11_content_validation.md",
+      "bytes": 7962,
+      "sha256": "ddd1c73d595ff18769c72f3ba955ff3b424240931c7163c82f5d0261ae1b6fc3"
+    },
+    {
+      "path": "study-course/m11_learning_notes.md",
+      "bytes": 45729,
+      "sha256": "9bf454b70f8b09fa6e5ee0743a4aff8e1ad3314332f4121dc40f72cb013345a2"
+    },
+    {
+      "path": "study-course/m11_practice_questions.json",
+      "bytes": 37264,
+      "sha256": "c7099198aa699f69ab00a6cb92ebd1dca1b3ca0e9703f3fe4fa43bbe87a4dd6e"
+    },
+    {
+      "path": "study-course/m11_source_additions.csv",
+      "bytes": 6963,
+      "sha256": "bce3d8bcad8680dc2603257f271cfb3880a25a8b2ffb1e82f267c298ece13fa6"
+    },
+    {
+      "path": "study-course/m12_answer_key.md",
+      "bytes": 35841,
+      "sha256": "111eb5922e994d428c97a26bc365386e6958cc0b40161529f87d83383e0ddfd5"
+    },
+    {
+      "path": "study-course/m12_content_manifest.json",
+      "bytes": 37828,
+      "sha256": "b31673aa389912d8bca936b81e2f4d029d17af89b311c4e71872e4bf23e8145e"
+    },
+    {
+      "path": "study-course/m12_content_validation.md",
+      "bytes": 9264,
+      "sha256": "d6eb86aa5249dff6bb5a38d301611b3546614c6ec64e328126c0655487dcbd55"
+    },
+    {
+      "path": "study-course/m12_learning_notes.md",
+      "bytes": 50728,
+      "sha256": "218cec953b569a9ecd7f749946ff560f2db5db7db454226e8cb106f723b75c5d"
+    },
+    {
+      "path": "study-course/m12_practice_questions.json",
+      "bytes": 37210,
+      "sha256": "935738e1b834dcb999d0e7634430374136078c853bf02ea74102b8144736df45"
+    },
+    {
+      "path": "study-course/m12_source_additions.csv",
+      "bytes": 9950,
+      "sha256": "601c56d07a252b2e5381750cdbb42586abd8ef55cfb18692c9c5e9287ecda56f"
+    },
+    {
+      "path": "study-course/m13_answer_key.md",
+      "bytes": 66732,
+      "sha256": "b4f8e439545474a7359e7137807e77b78fe6dd81896f5a3b6fa6971b8f4e3290"
+    },
+    {
+      "path": "study-course/m13_content_manifest.json",
+      "bytes": 80892,
+      "sha256": "e021809b4289241c5f894b04ae82ef603611f4c0c172fdd9f1753f83107faac3"
+    },
+    {
+      "path": "study-course/m13_content_validation.md",
+      "bytes": 7912,
+      "sha256": "8682bdae3558ef768be8fcadf71cf73a55e367f2b1bb99497fc9fe2f40fba6a1"
+    },
+    {
+      "path": "study-course/m13_learning_notes.md",
+      "bytes": 72866,
+      "sha256": "9a417554e27e0371e7a10e0e59da15d2e696f1c2f69edc703e8a82e0aa66ae48"
+    },
+    {
+      "path": "study-course/m13_practice_questions.json",
+      "bytes": 75252,
+      "sha256": "e7fcd6299c5aa319acbed88e5ec4e569a49c2e2328949de137fa1ff2624bd758"
+    },
+    {
+      "path": "study-course/m13_source_additions.csv",
+      "bytes": 22481,
+      "sha256": "4bba06388ee9a88bed71753fae92ae048638cf87fb851a04335e10b5328e9f7b"
+    },
+    {
+      "path": "study-course/m14_answer_key.md",
+      "bytes": 64343,
+      "sha256": "e6aadb5caedf0f389aebb569fb78552ffd28150c73391212c5ab18f73c9044b4"
+    },
+    {
+      "path": "study-course/m14_content_manifest.json",
+      "bytes": 58558,
+      "sha256": "2cc700c3da435099071b09242b0c93e9b2cb2808b16bdd397e9de03a1dc39e86"
+    },
+    {
+      "path": "study-course/m14_content_validation.md",
+      "bytes": 7756,
+      "sha256": "6a3c75ca91eb6417f5338c7182f2098e7465136847529fcb9cc451e4ffd63745"
+    },
+    {
+      "path": "study-course/m14_learning_notes.md",
+      "bytes": 62709,
+      "sha256": "93013b72a8d715678e0847e3b9a858b06946095fcccf596bd02220f6f120a5f5"
+    },
+    {
+      "path": "study-course/m14_practice_questions.json",
+      "bytes": 70180,
+      "sha256": "3aaaf0b332e822d95bc3e8e7667a43a53535dc2c464dc6104320a67aa3b63517"
+    },
+    {
+      "path": "study-course/m14_source_additions.csv",
+      "bytes": 10600,
+      "sha256": "bc51dcc31748d3054f66821f8420be9a1471dece1082ef934191d87f3c447171"
+    },
+    {
+      "path": "study-course/m15_answer_key.md",
+      "bytes": 32355,
+      "sha256": "5bf2b8f4875a339247359d024d0d62d3f9614cf736c8dcb3237599814903fc30"
+    },
+    {
+      "path": "study-course/m15_content_manifest.json",
+      "bytes": 38496,
+      "sha256": "30c2d233b4e0d3a28d37ab735eeb1e61c1963e788e6230114cb147a6c0a5fa44"
+    },
+    {
+      "path": "study-course/m15_content_validation.md",
+      "bytes": 11201,
+      "sha256": "4b5a1e24822ab7d6ebd37f02df3dccce3e80031205bb79d58dfdebdc5f446d64"
+    },
+    {
+      "path": "study-course/m15_learning_notes.md",
+      "bytes": 61305,
+      "sha256": "d51f5898b11d165eb26ed9929df5a8c1659703a5e0e03cc4a63b18f5e991aa58"
+    },
+    {
+      "path": "study-course/m15_practice_questions.json",
+      "bytes": 32850,
+      "sha256": "2a6e6c805d20bd24f6abb4f1c3ecb8dce8e0a5d02b575c9a27d1e1e0cfc4e82a"
+    },
+    {
+      "path": "study-course/m15_source_additions.csv",
+      "bytes": 9744,
+      "sha256": "50a26203ac2fe51fb81c923111e906c757786f3a82b4486697caa46d98ecfe15"
+    },
+    {
+      "path": "study-course/m16_answer_key.md",
+      "bytes": 26030,
+      "sha256": "0a1b48b1968a8cf322bc95e0edc7ae80cedc219b6b2f8caafed3e85eaf462eda"
+    },
+    {
+      "path": "study-course/m16_content_manifest.json",
+      "bytes": 24339,
+      "sha256": "b176a53a232481c0087043d06ca1e47b3e85502c8dbb1d9ac77d8fcf04a15ef5"
+    },
+    {
+      "path": "study-course/m16_content_validation.md",
+      "bytes": 10541,
+      "sha256": "3cc100f3cc7747f578bcba0b74b770e46a6eb3ac1d7e7fa2a4c9919e38ffbcaf"
+    },
+    {
+      "path": "study-course/m16_learning_notes.md",
+      "bytes": 33933,
+      "sha256": "9dab38c19b6a887aebf11b8b1fcea4a79827990380e1544a821e571bb12b4b6e"
+    },
+    {
+      "path": "study-course/m16_practice_questions.json",
+      "bytes": 26751,
+      "sha256": "686aa56b02e7e2d21d0a49600db9691a7b66d6f9b6d43ad733fdfbc4d56320df"
+    },
+    {
+      "path": "study-course/m16_source_additions.csv",
+      "bytes": 6311,
+      "sha256": "67d9f168ebf02ab423ac2b5c585a38fb481760b6cc28a04ad3d88c95b1be9c63"
+    },
+    {
+      "path": "study-course/m17_answer_key.md",
+      "bytes": 63787,
+      "sha256": "7c05f2a9bc5215043e8ceabc97bc90bf289a40c34b8e7a87bbc82dcdbade48fd"
+    },
+    {
+      "path": "study-course/m17_content_manifest.json",
+      "bytes": 71909,
+      "sha256": "046a55c133a151e3afd617e735d457e33dc1546f2a39a69f432de825ffb7e949"
+    },
+    {
+      "path": "study-course/m17_content_validation.md",
+      "bytes": 11430,
+      "sha256": "09d3a2d9453eea910f2092624f4e2ea884b93f82801482c710522ddbdc376215"
+    },
+    {
+      "path": "study-course/m17_learning_notes.md",
+      "bytes": 123994,
+      "sha256": "015666d8a494039c2a001a0229b578139fd90f6a8dc30e0d1bdc597b8797c9a2"
+    },
+    {
+      "path": "study-course/m17_practice_questions.json",
+      "bytes": 66248,
+      "sha256": "233675d7fdc5b0442eecd32099cba8da14115db049bcca7cd0d551794dc82521"
+    },
+    {
+      "path": "study-course/m17_source_additions.csv",
+      "bytes": 13158,
+      "sha256": "180ffd800829f1c526a2252bcf8e5fa75c23669a96d302d2dfe7276a5ab6bb75"
+    },
+    {
+      "path": "study-course/m18_answer_key.md",
+      "bytes": 33738,
+      "sha256": "718777ae3b5104ebb4d4112a56bb3182c2ce77b482e997f67cd5c1fe4c3cb846"
+    },
+    {
+      "path": "study-course/m18_content_manifest.json",
+      "bytes": 37921,
+      "sha256": "046ceba0448664e088133e3b5f6e7db564ba10860a9c0d2dfc81e9ac7cd17292"
+    },
+    {
+      "path": "study-course/m18_content_validation.md",
+      "bytes": 11442,
+      "sha256": "d73f0dc6cd1f710779770f3a4c0c062ef781a6fa4b3c83b9d15e32a78349c958"
+    },
+    {
+      "path": "study-course/m18_learning_notes.md",
+      "bytes": 60581,
+      "sha256": "b4a93376c2c9c445af5f460670a5652890cb5ddd8c3790c8cdc72fadca97f9b6"
+    },
+    {
+      "path": "study-course/m18_practice_questions.json",
+      "bytes": 35362,
+      "sha256": "3d2141675ad61c351208486097c8b16e7dd009129569aae4680e51c5435f7913"
+    },
+    {
+      "path": "study-course/m18_source_additions.csv",
+      "bytes": 10011,
+      "sha256": "bbbfb68f596bddc984a509f9464a112facb5ed4614b48630179bdfdd02980d28"
+    },
+    {
+      "path": "study-course/m19_answer_key.md",
+      "bytes": 28263,
+      "sha256": "cb035e9ed7c04512782222f66a724db1cb5f0b17295432feae8c68c6ba2def2e"
+    },
+    {
+      "path": "study-course/m19_content_manifest.json",
+      "bytes": 31550,
+      "sha256": "3a46a16235a8d7f1a0714d570b5c944f6d8d015c9d422fcce692eb86b9f4fd26"
+    },
+    {
+      "path": "study-course/m19_content_validation.md",
+      "bytes": 11042,
+      "sha256": "86c7b2db97953ebe94cd839c76c8b4f49fa7f9dec71a63af88415d9e9c6af381"
+    },
+    {
+      "path": "study-course/m19_learning_notes.md",
+      "bytes": 51755,
+      "sha256": "9f60ac7b906ea29c12b4cca15bbe798c72132eef1e0695ae0448ff2470e3093e"
+    },
+    {
+      "path": "study-course/m19_practice_questions.json",
+      "bytes": 30252,
+      "sha256": "31ea83671e2b993f8023f3844146e03fadba76cd5a18625a735cb99eb74d611d"
+    },
+    {
+      "path": "study-course/m19_source_additions.csv",
+      "bytes": 3411,
+      "sha256": "6e5b08986a2c4938df2cff918aa2a0ed509c8868c236195b834818ec072fb988"
+    },
+    {
+      "path": "study-course/m20_answer_key.md",
+      "bytes": 59432,
+      "sha256": "b0b4450b14ca3ee8b30c6fe6a7ad9ddafe00151e444d6cfc477e0a897aafa3cc"
+    },
+    {
+      "path": "study-course/m20_content_manifest.json",
+      "bytes": 62633,
+      "sha256": "1b6a6cc7eed2154dc10878e11ad2eeb23ef053219572e42c81fff83550c640fd"
+    },
+    {
+      "path": "study-course/m20_content_validation.md",
+      "bytes": 12172,
+      "sha256": "285609cdc29285c38d75e97de9752919bc0647ede7b46f3465f8881fe34766d2"
+    },
+    {
+      "path": "study-course/m20_learning_notes.md",
+      "bytes": 85064,
+      "sha256": "88364e7215e90a7833835b93e338a9168fdb3a5bb4a30b3c0ba1857a8de2e8ca"
+    },
+    {
+      "path": "study-course/m20_practice_questions.json",
+      "bytes": 63153,
+      "sha256": "2aee360546ba753e2b5bbc7d249ee0b9c2b8a66fa3db7116faaf31c7ada1a9a8"
+    },
+    {
+      "path": "study-course/m20_source_additions.csv",
+      "bytes": 8463,
+      "sha256": "7c079ac01a00dd3d5cc910c7fb6aef25e1fa2d8c46e7b437ff156b84e9585ac1"
+    },
+    {
+      "path": "study-course/m21_answer_key.md",
+      "bytes": 57242,
+      "sha256": "3ecf3dc1edd2d92732c968a8c26ac9cd6c1d5dc089e4893c42c7e8353a8c7b22"
+    },
+    {
+      "path": "study-course/m21_content_manifest.json",
+      "bytes": 66970,
+      "sha256": "55fbaa978c3739182e19b83c09d9dc7849256a8d0ada1cd2f319499f3cbaea6f"
+    },
+    {
+      "path": "study-course/m21_content_validation.md",
+      "bytes": 12412,
+      "sha256": "62f55d51a5ea712984c63ff8217f8dde2241bf6d463e63ed168c356fcc680bbe"
+    },
+    {
+      "path": "study-course/m21_learning_notes.md",
+      "bytes": 88835,
+      "sha256": "fdb146a930fedda66aaa46e506a00650948bba7f30ddc0f317f6099731024803"
+    },
+    {
+      "path": "study-course/m21_practice_questions.json",
+      "bytes": 62030,
+      "sha256": "eed2bff4f28cc1ff8636568b5fa2b57247af941091cae146706d982476894a76"
+    },
+    {
+      "path": "study-course/m21_source_additions.csv",
+      "bytes": 17208,
+      "sha256": "72c3d89a46a39194295b8794cbd31d8b04728b35bc4e29cc0f64dfc7addb4b98"
     },
     {
       "path": "study-course/pilot_answer_key.md",
-      "bytes": 68798,
-      "sha256": "02c23bc4477295ff75fad1bffb9f11de3f73c405e35dea25bfacafa1ab4a07e1"
+      "bytes": 68903,
+      "sha256": "86323cb46160b8e38fa2ce47e9173433d899c3de37aea27cff53eb4c648a0836"
     },
     {
       "path": "study-course/pilot_content_manifest.json",
-      "bytes": 84274,
-      "sha256": "709e11d865cc1be3f2a3ea5c05c35ebd3090a1c4fc9383614117693d68f038b9"
+      "bytes": 84550,
+      "sha256": "fd8fafea33509383ee4c14db1dea23e6040c79444aea06d8eacba75e840ad17f"
+    },
+    {
+      "path": "study-course/pilot_content_validation.md",
+      "bytes": 24984,
+      "sha256": "7619b7400af04e7967578310ae1a94f0ca9313e067a9ee829f6de897307cb062"
     },
     {
       "path": "study-course/pilot_learning_notes.md",
@@ -105,8 +810,8 @@
     },
     {
       "path": "study-course/pilot_practice_questions.json",
-      "bytes": 65686,
-      "sha256": "73fbfa329c6e78572ec01955e206eaf55ae1f6b7da37a44e7161f5f6313b486d"
+      "bytes": 65689,
+      "sha256": "4ccaf23e30e69ad4a7be075846235faeb19de5ec1119609d4404e5571d94a10d"
     },
     {
       "path": "study-course/policy/effective_preparation_policy.md",
@@ -124,9 +829,24 @@
       "sha256": "8784f50dc9b230f29e482b9b57ae24c0c38f15d4833b0c1ffc8d9230ec7edf3f"
     },
     {
+      "path": "study-course/review/review_ledger_2026-12-05.json",
+      "bytes": 2278,
+      "sha256": "97dcd1ea4552827ddc497ccc5b9a9ef6798399acd7e96f7d20b3f2dd9fc0c4e7"
+    },
+    {
+      "path": "study-course/review/review_report_2026-12-05.md",
+      "bytes": 6586,
+      "sha256": "0ef55789dde7b02f1939d61d119018dc35ead475471cb40cc28b4d4525b8bf6f"
+    },
+    {
       "path": "study-course/source_register_additions.csv",
       "bytes": 19570,
       "sha256": "7ed7993310d9523b60723edf50c04876bd0fca36da11d9c89af8e47c3181f55e"
+    },
+    {
+      "path": "study-course/source_register_merged.csv",
+      "bytes": 280448,
+      "sha256": "faad295ec2fc8ae9ce0e67e23573038a95f69c83ce3556c0a5d956bf508dc7c6"
     }
   ]
 }

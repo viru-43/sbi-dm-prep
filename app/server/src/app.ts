@@ -10,17 +10,19 @@ import {
   gradeResponse,
   isServable,
   itemHash,
-  type Lesson,
+  LESSON_REF,
   type LoadedContent,
   masteryState,
+  type ModuleLesson,
   newCard,
-  type PilotItem,
   rankRevision,
   type ReviewCard,
   scheduleReview,
   serveItem,
   type Servability,
   type ServingMode,
+  type StudyItem,
+  type StudyModule,
   toCsv,
   updateMastery,
   withReviewInterval,
@@ -90,30 +92,68 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
   }
   const flagValues = [...LEARNER_FLAGS, "OTHER"] as const;
 
-  // Indexes over the verified content.
-  const lessonsById = new Map(content.lessons.map((l) => [l.id, l]));
-  const lessonsByRef = new Map(content.lessons.map((l) => [l.ref, l]));
-  const itemsById = new Map(content.pilotItems.map((i) => [i.item_id, i]));
+  // Indexes over the verified content. Lesson numbers repeat across modules, so lessons are keyed "M06-1.2".
+  const moduleById = new Map(content.modules.map((m) => [m.moduleId, m]));
+  const lessonsByKey = new Map(content.lessons.map((l) => [l.key, l]));
+  const lessonsByModuleRef = new Map(content.lessons.map((l) => [`${l.moduleId} ${l.ref}`, l]));
+  const itemsById = new Map(content.items.map((i) => [i.item_id, i]));
+  const moduleOfItem = new Map(content.modules.flatMap((m) => m.items.map((i) => [i.item_id, m] as const)));
   const hashes = new Map<string, string>();
-  for (const item of content.pilotItems) hashes.set(item.item_id, await itemHash(item));
+  for (const item of content.items) hashes.set(item.item_id, await itemHash(item));
   const microtopicsById = new Map(content.microtopics.map((m) => [m.id, m]));
-  const setItems = new Map<string, PilotItem[]>();
-  for (const set of content.pilotManifest.practice_sets) {
-    setItems.set(set.set_id, set.item_ids.map((id) => itemsById.get(id)!));
+  const moduleOfMicrotopic = new Map(content.priorityPlan.map((r) => [r.microtopicId, r.moduleId]));
+  const setItems = new Map<string, StudyItem[]>();
+  const setModule = new Map<string, StudyModule>();
+  for (const module of content.modules) {
+    for (const set of module.manifest.practice_sets) {
+      setItems.set(set.set_id, set.item_ids.map((id) => itemsById.get(id)!));
+      setModule.set(set.set_id, module);
+    }
   }
-  const setByBullet = new Map(content.pilotManifest.practice_sets.map((s) => [s.bullet, s.set_id]));
-  const bulletByUnit = new Map(content.pilotManifest.official_bullets.map((b) => [Number(b.unit.replace("Unit ", "")), b.official_bullet_id]));
-  const setForUnit = (unit: number) => {
-    const bullet = bulletByUnit.get(unit);
-    return bullet === undefined ? null : (setByBullet.get(bullet) ?? null);
+  const unitNumber = (unit: string) => Number(unit.replace("Unit ", ""));
+  const bulletForUnit = (module: StudyModule, unit: number) =>
+    module.manifest.official_bullets.find((b) => unitNumber(b.unit) === unit)?.official_bullet_id ?? null;
+  const setForUnit = (module: StudyModule, unit: number) => {
+    const bullet = bulletForUnit(module, unit);
+    return bullet === null ? null : (module.manifest.practice_sets.find((s) => s.bullet === bullet)?.set_id ?? null);
   };
-  const pilotMicrotopicIds = content.pilotManifest.official_bullets.flatMap((b) => b.microtopics.map((m) => m.microtopic_id));
+  /** Every microtopic of every module, in module order: lesson microtopics and optional boxes alike. */
+  const moduleMicrotopics = content.modules.flatMap((m) =>
+    m.manifest.official_bullets.flatMap((b) => b.microtopics.map((t) => ({ moduleId: m.moduleId, microtopicId: t.microtopic_id }))),
+  );
 
-  const lessonLink = (lesson: Lesson) => ({ id: lesson.id, ref: lesson.ref, title: lesson.title, href: `/api/lessons/${lesson.id}` });
-  const lessonForItem = (item: PilotItem) => lessonsByRef.get(item.lesson_ref.replace(/^pilot_learning_notes\.md /, ""))!;
-  const lessonForMicrotopic = (microtopicId: string) => content.lessons.find((l) => l.microtopicIds.includes(microtopicId)) ?? null;
-  const unitNotes = new Map(content.noteSections.units.map((u) => [u.unit, u]));
-  const unitNumbers = content.noteSections.units.map((u) => u.unit);
+  const lessonLink = (lesson: ModuleLesson) => ({
+    id: lesson.key,
+    moduleId: lesson.moduleId,
+    ref: lesson.ref,
+    title: lesson.title,
+    href: `/api/lessons/${lesson.key}`,
+  });
+  const lessonForItem = (item: StudyItem) => {
+    const module = moduleOfItem.get(item.item_id)!;
+    return lessonsByModuleRef.get(`${module.moduleId} ${LESSON_REF.exec(item.lesson_ref)![2]}`)!;
+  };
+  /** The lesson that teaches a microtopic, preferring its own module over a bridge preview elsewhere. */
+  const lessonForMicrotopic = (microtopicId: string) => {
+    const owner = moduleOfMicrotopic.get(microtopicId);
+    const teaching = content.lessons.filter((l) => l.microtopicIds.includes(microtopicId));
+    return teaching.find((l) => l.moduleId === owner) ?? teaching[0] ?? null;
+  };
+  const unitsOf = (module: StudyModule) => module.noteSections.units.map((u) => u.unit);
+  const lessonSummary = (l: ModuleLesson, studied: ReadonlyMap<string, string>) => ({
+    ...lessonLink(l),
+    microtopicIds: l.microtopicIds,
+    badge: l.badge,
+    badges: l.badges,
+    tags: l.tags,
+    studied: studied.has(l.key),
+    locked: false,
+  });
+  const findModule = (moduleId: string) => {
+    const module = moduleById.get(moduleId);
+    if (!module) throw new ApiError(404, `no module ${moduleId}`);
+    return module;
+  };
 
   const parseOptionCount = (query: unknown) => {
     const optionCount = parse(nextQuery, query).options ?? policy.serving.defaultOptionCount;
@@ -123,7 +163,7 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     return optionCount;
   };
   /** A question as served: never the key, the explanation or the rationales. */
-  const questionPayload = (item: PilotItem, servability: Extract<Servability, { servable: true }>, optionCount: number) => {
+  const questionPayload = (item: StudyItem, servability: Extract<Servability, { servable: true }>, optionCount: number) => {
     const served = serveItem(servability.item, optionCount, policy);
     return {
       mode,
@@ -151,19 +191,14 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     return reply.code(500).send({ error: "internal error", message: (error as Error).message });
   });
 
-  // 1. Module map
+  // 1. Module map: every module with its units, lessons and practice sets. Nothing is locked.
   app.get("/api/modules", async () => {
     const studied = store.studiedLessons();
-    const modules = new Map<string, { rows: (typeof content.priorityPlan)[number][] }>();
-    for (const row of content.priorityPlan) {
-      const entry = modules.get(row.moduleId) ?? { rows: [] };
-      entry.rows.push(row);
-      modules.set(row.moduleId, entry);
-    }
-    const pilotModule = content.pilotManifest.module_id;
-    const list = [...modules.entries()].map(([moduleId, { rows }]) => {
+    const rowsByModule = new Map<string, (typeof content.priorityPlan)[number][]>();
+    for (const row of content.priorityPlan) rowsByModule.set(row.moduleId, [...(rowsByModule.get(row.moduleId) ?? []), row]);
+    const list = [...rowsByModule.entries()].map(([moduleId, rows]) => {
       const first = rows[0]!;
-      const isPilot = moduleId === pilotModule;
+      const module = moduleById.get(moduleId);
       return {
         moduleId,
         title: first.moduleTitle,
@@ -171,19 +206,19 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
         recommendedSeq: Number(first.raw.recommended_module_seq),
         microtopicCount: rows.length,
         contentStatus: [...new Set(rows.map((r) => r.contentStatus))],
-        hasLessons: isPilot,
+        pilot: module?.pilot ?? false,
+        hasLessons: module !== undefined && module.lessons.length > 0,
         locked: false,
-        units: isPilot
-          ? [...new Set(content.lessons.map((l) => l.unit))].map((unit) => {
-              const bullet = bulletByUnit.get(unit);
-              const setId = setForUnit(unit);
+        units: module
+          ? unitsOf(module).map((unit) => {
+              const setId = setForUnit(module, unit);
+              const bullet = bulletForUnit(module, unit);
+              const notes = module.noteSections.units.find((u) => u.unit === unit)!;
               return {
                 unit,
-                title: bullet ? content.syllabus.bullets.get(bullet)?.text ?? bullet : "Foundations bridge",
-                officialBulletId: bullet ?? null,
-                lessons: content.lessons
-                  .filter((l) => l.unit === unit)
-                  .map((l) => ({ ...lessonLink(l), microtopicIds: l.microtopicIds, badge: l.badge, studied: studied.has(l.id), locked: false })),
+                title: bullet ? (content.syllabus.bullets.get(bullet)?.text ?? notes.title) : notes.title,
+                officialBulletId: bullet,
+                lessons: module.lessons.filter((l) => l.unit === unit).map((l) => lessonSummary(l, studied)),
                 practiceSet: setId ? { setId, itemCount: setItems.get(setId)!.length } : null,
               };
             })
@@ -196,15 +231,17 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
 
   // 2. Lesson
   app.get<{ Params: { id: string } }>("/api/lessons/:id", async (request) => {
-    const lesson = lessonsById.get(request.params.id);
+    const lesson = lessonsByKey.get(request.params.id);
     if (!lesson) throw new ApiError(404, `no lesson ${request.params.id}`);
-    const studiedAt = store.studiedLessons().get(lesson.id) ?? null;
-    const previous = content.lessons[lesson.order - 1];
-    const next = content.lessons[lesson.order + 1];
-    const setId = setForUnit(lesson.unit);
+    const module = moduleById.get(lesson.moduleId)!;
+    const studiedAt = store.studiedLessons().get(lesson.key) ?? null;
+    const previous = module.lessons[lesson.order - 1];
+    const next = module.lessons[lesson.order + 1];
+    const setId = setForUnit(module, lesson.unit);
     return {
       ...lessonLink(lesson),
       kind: lesson.kind,
+      number: lesson.id,
       unit: lesson.unit,
       microtopicId: lesson.microtopicId,
       microtopicIds: lesson.microtopicIds,
@@ -224,10 +261,10 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
 
   // 3. Mark studied
   app.post<{ Params: { id: string } }>("/api/lessons/:id/studied", async (request) => {
-    const lesson = lessonsById.get(request.params.id);
+    const lesson = lessonsByKey.get(request.params.id);
     if (!lesson) throw new ApiError(404, `no lesson ${request.params.id}`);
-    const result = store.markStudied(lesson.id, lesson.ref, nowIso());
-    return { lessonId: lesson.id, ref: lesson.ref, ...result };
+    const result = store.markStudied(lesson.key, lesson.ref, nowIso());
+    return { lessonId: lesson.key, moduleId: lesson.moduleId, ref: lesson.ref, ...result };
   });
 
   // 4. Next question in a practice set
@@ -385,17 +422,17 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     };
   });
 
-  // 7. Progress
+  // 7. Progress over every module
   app.get("/api/progress", async () => {
     const day = today();
     const studied = store.studiedLessons();
-    const units = [...new Set(content.lessons.map((l) => l.unit))];
     const attempts = store.attempts();
-    const microtopics = pilotMicrotopicIds.map((id) => {
-      const mastery = store.getMastery(id, policy);
+    const microtopics = moduleMicrotopics.map(({ moduleId, microtopicId }) => {
+      const mastery = store.getMastery(microtopicId, policy);
       return {
-        microtopicId: id,
-        title: microtopicsById.get(id)?.title ?? id,
+        moduleId,
+        microtopicId,
+        title: microtopicsById.get(microtopicId)?.title ?? microtopicId,
         state: masteryState(mastery, day, policy),
         pMastery: effectivePMastery(mastery, day, policy),
         attempts: mastery.attempts.length,
@@ -407,18 +444,21 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
       mode,
       today: day,
       lessons: {
-        studied: content.lessons.filter((l) => studied.has(l.id)).length,
+        studied: content.lessons.filter((l) => studied.has(l.key)).length,
         total: content.lessons.length,
-        perUnit: units.map((unit) => {
-          const inUnit = content.lessons.filter((l) => l.unit === unit);
-          return { unit, studied: inUnit.filter((l) => studied.has(l.id)).length, total: inUnit.length };
-        }),
+        perModule: content.modules.map((m) => ({
+          moduleId: m.moduleId,
+          title: m.title,
+          studied: m.lessons.filter((l) => studied.has(l.key)).length,
+          total: m.lessons.length,
+        })),
       },
       practiceSets: [...setItems.entries()].map(([setId, items]) => {
         const ids = new Set(items.map((i) => i.item_id));
         const inSet = attempts.filter((a) => ids.has(a.item_id));
         return {
           setId,
+          moduleId: setModule.get(setId)!.moduleId,
           totalItems: items.length,
           answeredItems: new Set(inSet.map((a) => a.item_id)).size,
           attempts: inSet.length,
@@ -536,7 +576,7 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     mode,
     today: today(),
     examDate,
-    pilotModuleId: content.pilotManifest.module_id,
+    pilotModuleId: content.pilotModuleId,
     serving: {
       allowedOptionCounts: policy.serving.allowedOptionCounts,
       defaultOptionCount: policy.serving.defaultOptionCount,
@@ -550,12 +590,10 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
 
   // 12. Module-level notes: how to use, module map, final revision sheet, sources.
   app.get<{ Params: { moduleId: string } }>("/api/modules/:moduleId/notes", async (request) => {
-    if (request.params.moduleId !== content.pilotManifest.module_id) {
-      throw new ApiError(404, `no notes for module ${request.params.moduleId}`);
-    }
-    const n = content.noteSections;
+    const module = findModule(request.params.moduleId);
+    const n = module.noteSections;
     return {
-      moduleId: content.pilotManifest.module_id,
+      moduleId: module.moduleId,
       title: n.title,
       preamble: n.preamble,
       before: n.before,
@@ -564,27 +602,31 @@ export async function buildApp(options: AppOptions): Promise<FastifyInstance> {
     };
   });
 
-  // 13. A unit: preamble, opening sections, lessons, closing sections and its practice set.
-  app.get<{ Params: { unit: string } }>("/api/units/:unit", async (request) => {
+  // 13. A unit of a module: preamble, opening sections, lessons, closing sections and its practice set.
+  app.get<{ Params: { moduleId: string; unit: string } }>("/api/modules/:moduleId/units/:unit", async (request) => {
+    const module = findModule(request.params.moduleId);
     const unit = /^\d+$/.test(request.params.unit) ? Number(request.params.unit) : Number.NaN;
-    const notes = unitNotes.get(unit);
-    if (!notes) throw new ApiError(404, `no unit ${request.params.unit}`);
+    const notes = module.noteSections.units.find((u) => u.unit === unit);
+    if (!notes) throw new ApiError(404, `no unit ${request.params.unit} in ${module.moduleId}`);
     const studied = store.studiedLessons();
-    const lessons = content.lessons.filter((l) => l.unit === unit);
-    const setId = setForUnit(unit);
-    const index = unitNumbers.indexOf(unit);
+    const lessons = module.lessons.filter((l) => l.unit === unit);
+    const setId = setForUnit(module, unit);
+    const units = unitsOf(module);
+    const index = units.indexOf(unit);
     return {
+      moduleId: module.moduleId,
+      moduleTitle: module.title,
       unit,
       title: notes.title,
-      officialBulletId: bulletByUnit.get(unit) ?? null,
+      officialBulletId: bulletForUnit(module, unit),
       preamble: notes.preamble,
       intro: notes.intro,
       closing: notes.closing,
-      lessons: lessons.map((l) => ({ ...lessonLink(l), microtopicIds: l.microtopicIds, badge: l.badge, badges: l.badges, tags: l.tags, studied: studied.has(l.id), locked: false })),
-      studiedLessons: lessons.filter((l) => studied.has(l.id)).length,
+      lessons: lessons.map((l) => lessonSummary(l, studied)),
+      studiedLessons: lessons.filter((l) => studied.has(l.key)).length,
       practiceSet: setId ? { setId, itemCount: setItems.get(setId)!.length, locked: false } : null,
-      previousUnit: unitNumbers[index - 1] ?? null,
-      nextUnit: unitNumbers[index + 1] ?? null,
+      previousUnit: units[index - 1] ?? null,
+      nextUnit: units[index + 1] ?? null,
     };
   });
 

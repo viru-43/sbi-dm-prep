@@ -6,7 +6,9 @@ export type AnswerActivity = "topic_practice" | "srs_review";
 export type MasteryState = "NOT_STARTED" | "LEARNING" | "DEVELOPING" | "MASTERED" | "AUTOMATIC";
 
 export interface LessonLink {
+  /** Unique across modules: "M06-1.2". */
   readonly id: string;
+  readonly moduleId: string;
   readonly ref: string;
   readonly title: string;
   readonly href: string;
@@ -45,6 +47,8 @@ export interface ModuleSummary {
   readonly recommendedSeq: number;
   readonly microtopicCount: number;
   readonly contentStatus: readonly string[];
+  /** The pilot module (M09), whose draft items pilot_review mode serves. */
+  readonly pilot: boolean;
   readonly hasLessons: boolean;
   readonly locked: false;
   readonly units: readonly {
@@ -73,6 +77,8 @@ export interface ModuleNotes {
 }
 
 export interface UnitDetail {
+  readonly moduleId: string;
+  readonly moduleTitle: string;
   readonly unit: number;
   readonly title: string;
   readonly officialBulletId: string | null;
@@ -88,6 +94,8 @@ export interface UnitDetail {
 
 export interface LessonDetail extends LessonLink {
   readonly kind: "bridge" | "lesson";
+  /** The lesson number within its module: "1.2". */
+  readonly number: string;
   readonly unit: number;
   readonly microtopicId: string;
   readonly microtopicIds: readonly string[];
@@ -176,6 +184,7 @@ export interface TagResult {
 }
 
 export interface MicrotopicProgress {
+  readonly moduleId: string;
   readonly microtopicId: string;
   readonly title: string;
   readonly state: MasteryState;
@@ -189,10 +198,11 @@ export interface Progress {
   readonly lessons: {
     readonly studied: number;
     readonly total: number;
-    readonly perUnit: readonly { readonly unit: number; readonly studied: number; readonly total: number }[];
+    readonly perModule: readonly { readonly moduleId: string; readonly title: string; readonly studied: number; readonly total: number }[];
   };
   readonly practiceSets: readonly {
     readonly setId: string;
+    readonly moduleId: string;
     readonly totalItems: number;
     readonly answeredItems: number;
     readonly attempts: number;
@@ -265,7 +275,7 @@ export interface Api {
   meta(): Promise<Meta>;
   modules(): Promise<{ readonly mode: Mode; readonly modules: readonly ModuleSummary[] }>;
   moduleNotes(moduleId: string): Promise<ModuleNotes>;
-  unit(unit: number): Promise<UnitDetail>;
+  unit(moduleId: string, unit: number): Promise<UnitDetail>;
   lesson(id: string): Promise<LessonDetail>;
   markStudied(id: string): Promise<{ readonly lessonId: string; readonly studiedAt: string; readonly alreadyStudied: boolean }>;
   nextQuestion(setId: string, options: number): Promise<NextQuestion>;
@@ -321,7 +331,7 @@ export function httpApi(base = "", fetchImpl: typeof fetch = (...args) => fetch(
     meta: () => call("GET", "/api/meta"),
     modules: () => call("GET", "/api/modules"),
     moduleNotes: (moduleId) => call("GET", `/api/modules/${enc(moduleId)}/notes`),
-    unit: (unit) => call("GET", `/api/units/${unit}`),
+    unit: (moduleId, unit) => call("GET", `/api/modules/${enc(moduleId)}/units/${unit}`),
     lesson: (id) => call("GET", `/api/lessons/${enc(id)}`),
     markStudied: (id) => call("POST", `/api/lessons/${enc(id)}/studied`, {}),
     nextQuestion: (setId, options) => call("GET", `/api/practice-sets/${enc(setId)}/next?options=${options}`),
@@ -339,3 +349,6 @@ export function httpApi(base = "", fetchImpl: typeof fetch = (...args) => fetch(
 
 /** The web route for a lesson link from the API. */
 export const lessonPath = (link: { readonly id: string }) => `/lessons/${link.id}`;
+
+/** The web route for a unit of a module. */
+export const unitPath = (moduleId: string, unit: number) => `/modules/${moduleId}/units/${unit}`;

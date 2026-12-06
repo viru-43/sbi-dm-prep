@@ -1,0 +1,2550 @@
+{
+ "manifest": "Module M13 content manifest",
+ "version": "m13-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M13",
+ "module_title": "Web and application architecture, data formats and reliable services",
+ "section": {
+  "id": "S3",
+  "questions": 15,
+  "marks": 25,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S3.A",
+ "recommended_sequence_position": 6,
+ "canonical_sequence_position": 13,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m13_learning_notes.md",
+  "questions_learner": "m13_practice_questions.json",
+  "answer_key": "m13_answer_key.md",
+  "item_author_records": "authoring/m13_items_full.json",
+  "validation_report": "m13_content_validation.md",
+  "source_additions": "m13_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S3.A.1": [],
+   "S3.A.2": [
+    "S3.A.1"
+   ],
+   "S3.A.3": [
+    "S3.A.1"
+   ],
+   "S3.A.4": [
+    "S3.A.3"
+   ],
+   "S3.A.5": [
+    "S3.A.3"
+   ]
+  },
+  "handled_by": "S3.A.1 has no prerequisite; S3.A.2 to S3.A.5 depend only on earlier units of this module. JSON Schema is recapped from M09 Lesson 2.5. No bridge needed.",
+  "bridge": null
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M13-U1",
+   "bullet": "S3.A.1",
+   "item_ids": [
+    "IT-10196",
+    "IT-10197",
+    "IT-10198",
+    "IT-10199",
+    "IT-10200",
+    "IT-10201",
+    "IT-10202",
+    "IT-10203",
+    "IT-10204",
+    "IT-10205",
+    "IT-10206",
+    "IT-10207"
+   ]
+  },
+  {
+   "set_id": "PS-M13-U2",
+   "bullet": "S3.A.2",
+   "item_ids": [
+    "IT-10208",
+    "IT-10209",
+    "IT-10210",
+    "IT-10211",
+    "IT-10212",
+    "IT-10213",
+    "IT-10214",
+    "IT-10215",
+    "IT-10216",
+    "IT-10217",
+    "IT-10218"
+   ]
+  },
+  {
+   "set_id": "PS-M13-U3",
+   "bullet": "S3.A.3",
+   "item_ids": [
+    "IT-10219",
+    "IT-10220",
+    "IT-10221",
+    "IT-10222",
+    "IT-10223",
+    "IT-10224",
+    "IT-10225",
+    "IT-10226",
+    "IT-10227",
+    "IT-10228",
+    "IT-10229",
+    "IT-10230",
+    "IT-10231",
+    "IT-10232",
+    "IT-10233",
+    "IT-10234"
+   ]
+  },
+  {
+   "set_id": "PS-M13-U4",
+   "bullet": "S3.A.4",
+   "item_ids": [
+    "IT-10235",
+    "IT-10236",
+    "IT-10237",
+    "IT-10238",
+    "IT-10239",
+    "IT-10240",
+    "IT-10241",
+    "IT-10242"
+   ]
+  },
+  {
+   "set_id": "PS-M13-U5",
+   "bullet": "S3.A.5",
+   "item_ids": [
+    "IT-10243",
+    "IT-10244",
+    "IT-10245",
+    "IT-10246",
+    "IT-10247",
+    "IT-10248",
+    "IT-10249",
+    "IT-10250",
+    "IT-10251",
+    "IT-10252",
+    "IT-10253",
+    "IT-10254",
+    "IT-10255",
+    "IT-10256"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S3.A.1",
+   "text_verbatim": "Client-server architecture and web-application concepts",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S3.A.1.01",
+     "microtopic": "Client-server architecture: request-response, thin vs thick clients, two-tier vs three-tier",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S3.A.1.01 · Client-server architecture: request-response, thin vs thick clients, two-tier vs three-tier · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.1",
+      "start_line": 75,
+      "end_line": 108,
+      "source_ids_cited": [
+       "SRC-066",
+       "SRC-419",
+       "SRC-448"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10198",
+       "set": "PS-M13-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-419",
+        "SRC-066"
+       ]
+      },
+      {
+       "item_id": "IT-10199",
+       "set": "PS-M13-U1",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-066"
+       ]
+      },
+      {
+       "item_id": "IT-10206",
+       "set": "PS-M13-U1",
+       "position": 11,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-448"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-066",
+      "SRC-419",
+      "SRC-448"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.1.02",
+     "microtopic": "Web-application concepts: browser, web server, application server, database tier",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S3.A.1.02 · Web-application concepts: browser, web server, application server, database tier · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.2",
+      "start_line": 109,
+      "end_line": 126,
+      "source_ids_cited": [
+       "SRC-419"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10196",
+       "set": "PS-M13-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-066"
+       ]
+      },
+      {
+       "item_id": "IT-10200",
+       "set": "PS-M13-U1",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-419"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-066",
+      "SRC-419"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.1.03",
+     "microtopic": "Static vs dynamic content; single-page vs multi-page apps; client-side vs server-side rendering",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S3.A.1.03 · Static vs dynamic content; single-page vs multi-page apps; client-side vs server-side rendering · `IMPLIED` · P2 · max L4",
+      "lesson": "1.4",
+      "start_line": 152,
+      "end_line": 177,
+      "source_ids_cited": [
+       "SRC-427",
+       "SRC-428"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10202",
+       "set": "PS-M13-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-427"
+       ]
+      },
+      {
+       "item_id": "IT-10205",
+       "set": "PS-M13-U1",
+       "position": 10,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-428"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-427",
+      "SRC-428"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.1.04",
+     "microtopic": "Sessions, cookies, stateful vs stateless servers",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S3.A.1.04 · Sessions, cookies, stateful vs stateless servers · `IMPLIED` · P2 · max L4",
+      "lesson": "1.5",
+      "start_line": 178,
+      "end_line": 203,
+      "source_ids_cited": [
+       "SRC-419",
+       "SRC-422"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10203",
+       "set": "PS-M13-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-419",
+        "SRC-422"
+       ]
+      },
+      {
+       "item_id": "IT-10204",
+       "set": "PS-M13-U1",
+       "position": 9,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-422"
+       ]
+      },
+      {
+       "item_id": "IT-10207",
+       "set": "PS-M13-U1",
+       "position": 12,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-419"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-419",
+      "SRC-422"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.1.05",
+     "microtopic": "URL anatomy and DNS resolution flow",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S3.A.1.05 · URL anatomy and DNS resolution flow · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.3",
+      "start_line": 127,
+      "end_line": 151,
+      "source_ids_cited": [
+       "SRC-429",
+       "SRC-430"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10197",
+       "set": "PS-M13-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-429"
+       ]
+      },
+      {
+       "item_id": "IT-10201",
+       "set": "PS-M13-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-430"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-429",
+      "SRC-430"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S3.A.2",
+   "text_verbatim": "Monolithic, layered and microservices architectures",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S3.A.2.01",
+     "microtopic": "Monolithic architecture: characteristics, pros and cons",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S3.A.2.01 · Monolithic architecture: characteristics, pros and cons · `EXPLICIT` · P1 · max L2",
+      "lesson": "2.1",
+      "start_line": 259,
+      "end_line": 276,
+      "source_ids_cited": [
+       "SRC-454"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10208",
+       "set": "PS-M13-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-454"
+       ]
+      },
+      {
+       "item_id": "IT-10212",
+       "set": "PS-M13-U2",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-454"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-454"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.2.02",
+     "microtopic": "Layered (n-tier) architecture: presentation, business logic, data access layers",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S3.A.2.02 · Layered (n-tier) architecture: presentation, business logic, data access layers · `EXPLICIT` · P1 · max L2",
+      "lesson": "2.2",
+      "start_line": 277,
+      "end_line": 297,
+      "source_ids_cited": [
+       "SRC-448"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10209",
+       "set": "PS-M13-U2",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-448"
+       ]
+      },
+      {
+       "item_id": "IT-10213",
+       "set": "PS-M13-U2",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-448"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-448"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.2.03",
+     "microtopic": "Microservices: independent deployability, bounded contexts, database-per-service, inter-service communication",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S3.A.2.03 · Microservices: independent deployability, bounded contexts, database-per-service, inter-service communication · `EXPLICIT` · P1 · max L2",
+      "lesson": "2.3",
+      "start_line": 298,
+      "end_line": 314,
+      "source_ids_cited": [
+       "SRC-067",
+       "SRC-074",
+       "SRC-449",
+       "SRC-456"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10210",
+       "set": "PS-M13-U2",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-456",
+        "SRC-449"
+       ]
+      },
+      {
+       "item_id": "IT-10214",
+       "set": "PS-M13-U2",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-449"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-067",
+      "SRC-074",
+      "SRC-449",
+      "SRC-456"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.2.04",
+     "microtopic": "Microservices trade-offs: operational complexity, distributed transactions, network latency, observability",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S3.A.2.04 · Microservices trade-offs: operational complexity, distributed transactions, network latency, observability · `IMPLIED` · P2 · max L4",
+      "lesson": "2.4",
+      "start_line": 315,
+      "end_line": 333,
+      "source_ids_cited": [
+       "SRC-449",
+       "SRC-456",
+       "SRC-457"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10215",
+       "set": "PS-M13-U2",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-449"
+       ]
+      },
+      {
+       "item_id": "IT-10217",
+       "set": "PS-M13-U2",
+       "position": 10,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-457",
+        "SRC-456"
+       ]
+      },
+      {
+       "item_id": "IT-10218",
+       "set": "PS-M13-U2",
+       "position": 11,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-454",
+        "SRC-449",
+        "SRC-457"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-449",
+      "SRC-454",
+      "SRC-456",
+      "SRC-457"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.2.05",
+     "microtopic": "Service discovery and API gateway in microservices",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.5 · S3.A.2.05 · Service discovery and API gateway in microservices · `IMPLIED` · P2 · max L2",
+      "lesson": "2.5",
+      "start_line": 334,
+      "end_line": 350,
+      "source_ids_cited": [
+       "SRC-450",
+       "SRC-455"
+      ],
+      "labels_used": [
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10211",
+       "set": "PS-M13-U2",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-450"
+       ]
+      },
+      {
+       "item_id": "IT-10216",
+       "set": "PS-M13-U2",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-455"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-450",
+      "SRC-455"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.2.06",
+     "microtopic": "Serverless and event-driven architectures",
+     "classification": "ENRICHMENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Beyond syllabus · S3.A.2.06 · Serverless and event-driven architectures** · P4 · recognition only",
+      "lesson": "optional box",
+      "start_line": 351,
+      "end_line": 358,
+      "source_ids_cited": [
+       "SRC-451"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-451"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S3.A.3",
+   "text_verbatim": "HTTP/HTTPS, JSON, XML and data-serialization concepts",
+   "unit": "Unit 3",
+   "microtopics": [
+    {
+     "microtopic_id": "S3.A.3.01",
+     "microtopic": "HTTP: methods, headers, status codes, statelessness; HTTP/1.1 vs HTTP/2 vs HTTP/3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.1 · S3.A.3.01 · HTTP: methods, headers, status codes, statelessness; HTTP/1.1 vs HTTP/2 vs HTTP/3 · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.1",
+      "start_line": 413,
+      "end_line": 471,
+      "source_ids_cited": [
+       "SRC-042",
+       "SRC-071",
+       "SRC-419",
+       "SRC-420",
+       "SRC-421"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10222",
+       "set": "PS-M13-U3",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-042"
+       ]
+      },
+      {
+       "item_id": "IT-10223",
+       "set": "PS-M13-U3",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-420"
+       ]
+      },
+      {
+       "item_id": "IT-10231",
+       "set": "PS-M13-U3",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-420"
+       ]
+      },
+      {
+       "item_id": "IT-10232",
+       "set": "PS-M13-U3",
+       "position": 14,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-421"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-042",
+      "SRC-071",
+      "SRC-419",
+      "SRC-420",
+      "SRC-421"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.3.02",
+     "microtopic": "HTTPS: TLS, certificates, encryption in transit; TLS handshake overview",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.3 · S3.A.3.02 · HTTPS: TLS, certificates, encryption in transit; TLS handshake overview · `EXPLICIT` · P1 · max L2",
+      "lesson": "3.3",
+      "start_line": 487,
+      "end_line": 502,
+      "source_ids_cited": [
+       "SRC-431"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10220",
+       "set": "PS-M13-U3",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-431"
+       ]
+      },
+      {
+       "item_id": "IT-10225",
+       "set": "PS-M13-U3",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-431"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-431"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.3.03",
+     "microtopic": "JSON: syntax, data types, nesting, JSON Schema",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 3.4 · S3.A.3.03 · JSON: syntax, data types, nesting, JSON Schema · `EXPLICIT` · P1 · max L3",
+      "lesson": "3.4",
+      "start_line": 503,
+      "end_line": 534,
+      "source_ids_cited": [
+       "SRC-068",
+       "SRC-114",
+       "SRC-440"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10221",
+       "set": "PS-M13-U3",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-068"
+       ]
+      },
+      {
+       "item_id": "IT-10229",
+       "set": "PS-M13-U3",
+       "position": 11,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-440"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-068",
+      "SRC-114",
+      "SRC-440"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.3.04",
+     "microtopic": "XML: elements, attributes, well-formed vs valid, XSD, namespaces; XML vs JSON",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.5 · S3.A.3.04 · XML: elements, attributes, well-formed vs valid, XSD, namespaces; XML vs JSON · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.5",
+      "start_line": 535,
+      "end_line": 572,
+      "source_ids_cited": [
+       "SRC-434",
+       "SRC-435",
+       "SRC-436"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10226",
+       "set": "PS-M13-U3",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-434",
+        "SRC-436"
+       ]
+      },
+      {
+       "item_id": "IT-10230",
+       "set": "PS-M13-U3",
+       "position": 12,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-434"
+       ]
+      },
+      {
+       "item_id": "IT-10233",
+       "set": "PS-M13-U3",
+       "position": 15,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-435"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-434",
+      "SRC-435",
+      "SRC-436"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.3.05",
+     "microtopic": "Data serialization: concept; JSON, XML, Protocol Buffers, Avro; Python json vs pickle",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.6 · S3.A.3.05 · Data serialization: concept; JSON, XML, Protocol Buffers, Avro; Python json vs pickle · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.6",
+      "start_line": 573,
+      "end_line": 601,
+      "source_ids_cited": [
+       "SRC-074",
+       "SRC-437",
+       "SRC-438",
+       "SRC-439",
+       "SRC-442"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10227",
+       "set": "PS-M13-U3",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-437"
+       ]
+      },
+      {
+       "item_id": "IT-10234",
+       "set": "PS-M13-U3",
+       "position": 16,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-439",
+        "SRC-437"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-074",
+      "SRC-437",
+      "SRC-438",
+      "SRC-439",
+      "SRC-442"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.3.06",
+     "microtopic": "Content-Type, Accept and MIME types; content negotiation",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.2 · S3.A.3.06 · Content-Type, Accept and MIME types; content negotiation · `IMPLIED` · P2 · max L2",
+      "lesson": "3.2",
+      "start_line": 472,
+      "end_line": 486,
+      "source_ids_cited": [
+       "SRC-424",
+       "SRC-425"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10219",
+       "set": "PS-M13-U3",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-425",
+        "SRC-424"
+       ]
+      },
+      {
+       "item_id": "IT-10224",
+       "set": "PS-M13-U3",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-424"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-424",
+      "SRC-425"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.3.07",
+     "microtopic": "Insecure deserialization risk",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.7 · S3.A.3.07 · Insecure deserialization risk · `IMPLIED` · P2 · max L2",
+      "lesson": "3.7",
+      "start_line": 602,
+      "end_line": 616,
+      "source_ids_cited": [
+       "SRC-439",
+       "SRC-442"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10228",
+       "set": "PS-M13-U3",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-439",
+        "SRC-442"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-439",
+      "SRC-442"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S3.A.4",
+   "text_verbatim": "Synchronous, asynchronous and streaming communication",
+   "unit": "Unit 4",
+   "microtopics": [
+    {
+     "microtopic_id": "S3.A.4.01",
+     "microtopic": "Synchronous communication: blocking request-response",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 4.1 · S3.A.4.01 · Synchronous communication: blocking request-response · `EXPLICIT` · P1 · max L2",
+      "lesson": "4.1",
+      "start_line": 676,
+      "end_line": 690,
+      "source_ids_cited": [
+       "SRC-433"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10237",
+       "set": "PS-M13-U4",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-433"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-433"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.4.02",
+     "microtopic": "Asynchronous communication: callbacks, async/await, message queues, webhooks vs polling",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 4.2 · S3.A.4.02 · Asynchronous communication: callbacks, async/await, message queues, webhooks vs polling · `EXPLICIT` · P1 · max L4",
+      "lesson": "4.2",
+      "start_line": 691,
+      "end_line": 721,
+      "source_ids_cited": [
+       "SRC-244",
+       "SRC-433",
+       "SRC-444",
+       "SRC-453"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10238",
+       "set": "PS-M13-U4",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-444"
+       ]
+      },
+      {
+       "item_id": "IT-10241",
+       "set": "PS-M13-U4",
+       "position": 7,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-453"
+       ]
+      },
+      {
+       "item_id": "IT-10242",
+       "set": "PS-M13-U4",
+       "position": 8,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-444"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-244",
+      "SRC-433",
+      "SRC-444",
+      "SRC-453"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.4.03",
+     "microtopic": "Streaming communication: Server-Sent Events, WebSockets, gRPC streaming, LLM token streaming",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 4.4 · S3.A.4.03 · Streaming communication: Server-Sent Events, WebSockets, gRPC streaming, LLM token streaming · `EXPLICIT` · P1 · max L2",
+      "lesson": "4.4",
+      "start_line": 743,
+      "end_line": 762,
+      "source_ids_cited": [
+       "SRC-069",
+       "SRC-074",
+       "SRC-432",
+       "SRC-464",
+       "SRC-465"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10236",
+       "set": "PS-M13-U4",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-432",
+        "SRC-069"
+       ]
+      },
+      {
+       "item_id": "IT-10240",
+       "set": "PS-M13-U4",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-464"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-069",
+      "SRC-074",
+      "SRC-432",
+      "SRC-464",
+      "SRC-465"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.4.04",
+     "microtopic": "Long-running jobs: 202 Accepted + status endpoint pattern",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 4.3 · S3.A.4.04 · Long-running jobs: 202 Accepted + status endpoint pattern · `IMPLIED` · P2 · max L2",
+      "lesson": "4.3",
+      "start_line": 722,
+      "end_line": 742,
+      "source_ids_cited": [
+       "SRC-426",
+       "SRC-444"
+      ],
+      "labels_used": [
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10235",
+       "set": "PS-M13-U4",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-426",
+        "SRC-444"
+       ]
+      },
+      {
+       "item_id": "IT-10239",
+       "set": "PS-M13-U4",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-444"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-426",
+      "SRC-444"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.4.05",
+     "microtopic": "Backpressure and flow control",
+     "classification": "ENRICHMENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Beyond syllabus · S3.A.4.05 · Backpressure and flow control** · P4 · recognition only",
+      "lesson": "optional box",
+      "start_line": 763,
+      "end_line": 770,
+      "source_ids_cited": [
+       "SRC-463"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-463"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S3.A.5",
+   "text_verbatim": "Input validation, error handling, logging, caching and application monitoring",
+   "unit": "Unit 5",
+   "microtopics": [
+    {
+     "microtopic_id": "S3.A.5.01",
+     "microtopic": "Input validation: client vs server side, allow-listing, schema validation",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 5.1 · S3.A.5.01 · Input validation: client vs server side, allow-listing, schema validation · `EXPLICIT` · P1 · max L4",
+      "lesson": "5.1",
+      "start_line": 823,
+      "end_line": 850,
+      "source_ids_cited": [
+       "SRC-114",
+       "SRC-351"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10245",
+       "set": "PS-M13-U5",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-351"
+       ]
+      },
+      {
+       "item_id": "IT-10253",
+       "set": "PS-M13-U5",
+       "position": 11,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-351"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-114",
+      "SRC-351"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.5.02",
+     "microtopic": "Error handling: meaningful error responses, retries with exponential backoff and jitter, timeouts, circuit breaker, graceful degradation",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 5.2 · S3.A.5.02 · Error handling: meaningful error responses, retries with exponential backoff and jitter, timeouts, circuit breaker, graceful degradation · `EXPLICIT` · P1 · max L4",
+      "lesson": "5.2",
+      "start_line": 851,
+      "end_line": 877,
+      "source_ids_cited": [
+       "SRC-070",
+       "SRC-445",
+       "SRC-447"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10246",
+       "set": "PS-M13-U5",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-070"
+       ]
+      },
+      {
+       "item_id": "IT-10251",
+       "set": "PS-M13-U5",
+       "position": 9,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-445"
+       ]
+      },
+      {
+       "item_id": "IT-10254",
+       "set": "PS-M13-U5",
+       "position": 12,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-447",
+        "SRC-445"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-070",
+      "SRC-445",
+      "SRC-447"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.5.03",
+     "microtopic": "Idempotency and idempotency keys (e.g., payment retries)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 5.3 · S3.A.5.03 · Idempotency and idempotency keys (e.g., payment retries) · `IMPLIED` · P2 · max L4",
+      "lesson": "5.3",
+      "start_line": 878,
+      "end_line": 903,
+      "source_ids_cited": [
+       "SRC-042",
+       "SRC-447",
+       "SRC-458"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10247",
+       "set": "PS-M13-U5",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-042",
+        "SRC-458"
+       ]
+      },
+      {
+       "item_id": "IT-10255",
+       "set": "PS-M13-U5",
+       "position": 13,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-458"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-042",
+      "SRC-447",
+      "SRC-458"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.5.04",
+     "microtopic": "Logging: log levels, structured logs, correlation IDs, masking PII in logs",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 5.4 · S3.A.5.04 · Logging: log levels, structured logs, correlation IDs, masking PII in logs · `EXPLICIT` · P1 · max L2",
+      "lesson": "5.4",
+      "start_line": 904,
+      "end_line": 926,
+      "source_ids_cited": [
+       "SRC-441",
+       "SRC-443",
+       "SRC-449"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10243",
+       "set": "PS-M13-U5",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-441"
+       ]
+      },
+      {
+       "item_id": "IT-10248",
+       "set": "PS-M13-U5",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-443",
+        "SRC-449"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-441",
+      "SRC-443",
+      "SRC-449"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.5.05",
+     "microtopic": "Caching: browser/CDN/application caches, cache-aside, TTL, invalidation, Redis; LLM response and semantic caching",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 5.5 · S3.A.5.05 · Caching: browser/CDN/application caches, cache-aside, TTL, invalidation, Redis; LLM response and semantic caching · `EXPLICIT` · P1 · max L4",
+      "lesson": "5.5",
+      "start_line": 927,
+      "end_line": 954,
+      "source_ids_cited": [
+       "SRC-423",
+       "SRC-446",
+       "SRC-459",
+       "SRC-460",
+       "SRC-461"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10249",
+       "set": "PS-M13-U5",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-423"
+       ]
+      },
+      {
+       "item_id": "IT-10252",
+       "set": "PS-M13-U5",
+       "position": 10,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-446"
+       ]
+      },
+      {
+       "item_id": "IT-10256",
+       "set": "PS-M13-U5",
+       "position": 14,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-461"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-423",
+      "SRC-446",
+      "SRC-459",
+      "SRC-460",
+      "SRC-461"
+     ]
+    },
+    {
+     "microtopic_id": "S3.A.5.06",
+     "microtopic": "Application monitoring: metrics, health checks, APM, alerting, SLIs/SLOs",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 5.6 · S3.A.5.06 · Application monitoring: metrics, health checks, APM, alerting, SLIs/SLOs · `EXPLICIT` · P1 · max L2",
+      "lesson": "5.6",
+      "start_line": 955,
+      "end_line": 974,
+      "source_ids_cited": [
+       "SRC-344",
+       "SRC-452",
+       "SRC-462"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10244",
+       "set": "PS-M13-U5",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-462"
+       ]
+      },
+      {
+       "item_id": "IT-10250",
+       "set": "PS-M13-U5",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-452"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-344",
+      "SRC-452",
+      "SRC-462"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-042",
+   "title": "Glossary: Idempotent",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Safe methods plus PUT and DELETE are idempotent; POST and PATCH are not guaranteed idempotent. Links to RFC 9110 idempotent.methods.",
+   "cited_in_microtopics": [
+    "S3.A.3.01",
+    "S3.A.5.03"
+   ]
+  },
+  {
+   "source_id": "SRC-066",
+   "title": "Client-Server Overview",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Request-response; dynamic sites read a database",
+   "cited_in_microtopics": [
+    "S3.A.1.01",
+    "S3.A.1.02"
+   ]
+  },
+  {
+   "source_id": "SRC-067",
+   "title": "Microservices",
+   "publisher": "Martin Fowler and James Lewis",
+   "url": "https://martinfowler.com/articles/microservices.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Small services in own process; independently deployable; own database",
+   "cited_in_microtopics": [
+    "S3.A.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-068",
+   "title": "RFC 8259 The JSON Data Interchange Format",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc8259",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "4 primitive + 2 structured types; no date type",
+   "cited_in_microtopics": [
+    "S3.A.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-069",
+   "title": "Server-sent events",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Server push via EventSource, text/event-stream",
+   "cited_in_microtopics": [
+    "S3.A.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-070",
+   "title": "Exponential Backoff And Jitter",
+   "publisher": "Amazon Web Services (Architecture Blog)",
+   "url": "https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Jitter spreads retries",
+   "cited_in_microtopics": [
+    "S3.A.5.02"
+   ]
+  },
+  {
+   "source_id": "SRC-071",
+   "title": "RFC 6585 Additional HTTP Status Codes (429)",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc6585",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "429 Too Many Requests; Retry-After MAY be included",
+   "cited_in_microtopics": [
+    "S3.A.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-074",
+   "title": "Introduction to gRPC",
+   "publisher": "gRPC Authors (CNCF)",
+   "url": "https://grpc.io/docs/what-is-grpc/introduction/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": ".proto service definitions; Protocol Buffers default",
+   "cited_in_microtopics": [
+    "S3.A.2.03",
+    "S3.A.3.05",
+    "S3.A.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-114",
+   "title": "What is JSON Schema?",
+   "publisher": "JSON Schema project",
+   "url": "https://json-schema.org/overview/what-is-jsonschema",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. Declarative language for structure and constraints of JSON data; validation requires a validator. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.03",
+    "S3.A.5.01"
+   ]
+  },
+  {
+   "source_id": "SRC-244",
+   "title": "asyncio - Asynchronous I/O",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/asyncio.html",
+   "access_status": "ACCESSED_STUDY_M02",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (landing page). Library to write concurrent code using async/await; often a perfect fit for IO-bound and high-level structured network code; asyncio.run(main()) example. Used only in the optional ENRICHMENT box (no items). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.4.02"
+   ]
+  },
+  {
+   "source_id": "SRC-344",
+   "title": "Site Reliability Engineering, Chapter 6: Monitoring Distributed Systems",
+   "publisher": "Google (Beyer et al., eds.)",
+   "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Every page actionable; robotic response should not be a page; frequent pages are ignored; pages vs tickets vs email alerts; four golden signals latency, traffic, errors, saturation. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.06"
+   ]
+  },
+  {
+   "source_id": "SRC-351",
+   "title": "Input Validation Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M15",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Fetched via URL with a ref query parameter (same page). Syntax and semantics; allow-list; server-side even when browser checks; client-side bypassable; parameterised queries and output encoding for SQLi/XSS. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.01"
+   ]
+  },
+  {
+   "source_id": "SRC-419",
+   "title": "Overview of HTTP",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. HTTP is a client-server protocol; requests and responses; stateless but cookies allow stateful sessions; request has method, path, version, headers; response has status code; proxies act as gateways or caches; HTTP/2 binary frames and multiplexing. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.1.01",
+    "S3.A.1.02",
+    "S3.A.1.04",
+    "S3.A.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-420",
+   "title": "HTTP response status codes",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Five classes 1xx-5xx; meanings of 200, 201, 202, 204, 301, 304, 400, 401 (semantically unauthenticated), 403, 404, 409, 422, 429, 500, 502, 503, 504. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-421",
+   "title": "Evolution of HTTP",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Evolution_of_HTTP",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. HTTP/1.1 connection reuse and pipelining, head-of-line blocking, up to six TCP connections per origin; HTTP/2 binary, multiplexed, header compression; HTTP/3 over QUIC runs multiple streams over UDP with per-stream loss recovery. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-422",
+   "title": "Using HTTP cookies",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Set-Cookie and Cookie headers; uses: session management, personalization, tracking; session vs permanent (Expires, Max-Age); Secure only over HTTPS; HttpOnly not accessible to JavaScript, mitigates XSS; SameSite Strict/Lax/None, some CSRF protection; None requires Secure. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.1.04"
+   ]
+  },
+  {
+   "source_id": "SRC-423",
+   "title": "HTTP caching",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Private vs shared caches (proxy, managed: reverse proxies, CDNs); fresh vs stale; max-age; no-cache = store but revalidate; no-store = do not store; ETag/If-None-Match and 304; cache busting by changing URL. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.05"
+   ]
+  },
+  {
+   "source_id": "SRC-424",
+   "title": "Content negotiation",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Content_negotiation",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Serving different representations at one URI; server-driven negotiation with Accept (MIME types with quality factors), Accept-Language; 406 Not Acceptable or 415 Unsupported Media Type; Vary header. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.06"
+   ]
+  },
+  {
+   "source_id": "SRC-425",
+   "title": "MIME types (IANA media types)",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Media type indicates nature and format of a document; type/subtype; application/json, text/html, application/octet-stream (unknown binary, download), multipart/form-data; browsers use MIME type not file extension. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.06"
+   ]
+  },
+  {
+   "source_id": "SRC-426",
+   "title": "202 Accepted",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/202",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Accepted for processing but not completed; non-committal, no way to later send an asynchronous HTTP response with the outcome; used when handled by another process or in batches; example returns task ID and monitor URL. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.4.04"
+   ]
+  },
+  {
+   "source_id": "SRC-427",
+   "title": "Glossary: SPA (Single-page application)",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/SPA",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Loads a single web document and updates its body via JavaScript APIs; performance and dynamic experience; trade-offs SEO, state, navigation, performance monitoring. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-428",
+   "title": "Glossary: SSR (Server-side rendering)",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/SSR",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. HTML generated on the server; opposed to client-side rendering; can be combined; crawler-friendly, somewhat usable without JS; CSR can cause request waterfalls. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-429",
+   "title": "What is a URL?",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Scheme; authority = domain + port (80/443 usually omitted); path; parameters after ? as key=value separated by &; anchor/fragment after # never sent to the server. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.1.05"
+   ]
+  },
+  {
+   "source_id": "SRC-430",
+   "title": "Glossary: DNS",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/DNS",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Hierarchical and decentralized naming system; translates domain names to IP addresses (DNS lookup); reverse lookup. Resolvers and caching not covered by this page. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.1.05"
+   ]
+  },
+  {
+   "source_id": "SRC-431",
+   "title": "Transport Layer Security (TLS)",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Transport_Layer_Security",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Encryption, integrity, authentication; certificate with signed public key bound to domain; certification authorities; handshake agrees version (1.3 current), cipher suite, optional authentication, secret key; HTTPS. Round-trip counts not on this page. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-432",
+   "title": "The WebSocket API (WebSockets)",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Two-way interactive communication session between browser and server; messages without polling. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-433",
+   "title": "Introducing asynchronous JavaScript",
+   "publisher": "Mozilla (MDN Web Docs)",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS/Introducing",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Long-running synchronous function makes single-threaded program unresponsive; asynchronous programming keeps program responsive; callbacks and callback hell; Promises as modern foundation. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.4.01",
+    "S3.A.4.02"
+   ]
+  },
+  {
+   "source_id": "SRC-434",
+   "title": "Extensible Markup Language (XML) 1.0 (Fifth Edition), W3C Recommendation 26 November 2008",
+   "publisher": "W3C",
+   "url": "https://www.w3.org/TR/xml/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH (first 100k characters). Well-formed definition; valid = associated document type declaration and complies; elements nest properly; exactly one root element; well-formedness violations are fatal errors. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-435",
+   "title": "Namespaces in XML 1.0 (Third Edition), W3C Recommendation 8 December 2009",
+   "publisher": "W3C",
+   "url": "https://www.w3.org/TR/xml-names/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Qualifying element and attribute names to avoid clashes between vocabularies; namespace identified by a URI reference; xmlns or xmlns: attributes. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-436",
+   "title": "W3C XML Schema Definition Language (XSD) 1.1 Part 1: Structures, W3C Recommendation 5 April 2012",
+   "publisher": "W3C",
+   "url": "https://www.w3.org/TR/xmlschema11-1/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH (first 100k characters). Describing the structure and constraining the contents of XML documents; purpose to define and describe a class of XML documents; datatypes in Part 2; schema-validity assessment. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-437",
+   "title": "Protocol Buffers overview",
+   "publisher": "Google (Protocol Buffers project)",
+   "url": "https://protobuf.dev/overview/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Language-neutral, platform-neutral extensible mechanism for serializing structured data; like JSON but smaller and faster, generates native bindings; .proto definitions; not self-describing, need the .proto file. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.05"
+   ]
+  },
+  {
+   "source_id": "SRC-438",
+   "title": "Apache Avro documentation (overview)",
+   "publisher": "Apache Software Foundation",
+   "url": "https://avro.apache.org/docs/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Data serialization system; schemas defined with JSON; compact fast binary format; schema stored with data in files; code generation not required. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.05"
+   ]
+  },
+  {
+   "source_id": "SRC-439",
+   "title": "pickle - Python object serialization",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/pickle.html",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Warning: pickle is not secure; malicious data can execute arbitrary code during unpickling; never unpickle untrusted data; sign with hmac; json safer. Comparison: JSON text, human-readable, interoperable, subset of types; pickle binary, Python-specific; untrusted JSON does not in itself create arbitrary code execution. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.05",
+    "S3.A.3.07"
+   ]
+  },
+  {
+   "source_id": "SRC-440",
+   "title": "json - JSON encoder and decoder",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/json.html",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. dumps/loads; conversion table dict->object, list/tuple->array, str->string, int/float->number, True/False->true/false, None->null; keys always strings; not a framed protocol. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-441",
+   "title": "logging - Logging facility for Python (logging levels)",
+   "publisher": "Python Software Foundation",
+   "url": "https://docs.python.org/3/library/logging.html",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. NOTSET 0, DEBUG 10, INFO 20, WARNING 30, ERROR 40, CRITICAL 50 with descriptions; root logger created with level WARNING. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.04"
+   ]
+  },
+  {
+   "source_id": "SRC-442",
+   "title": "Deserialization Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Serialization/deserialization definitions; native features repurposed on untrusted data; DoS, access control, RCE; avoid native formats, use pure data formats (JSON/XML), stop accepting serialized objects, sign data, class allowlists; Python pickle warning. Not the OWASP Top 10. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.3.05",
+    "S3.A.3.07"
+   ]
+  },
+  {
+   "source_id": "SRC-443",
+   "title": "Logging Cheat Sheet",
+   "publisher": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Record when, where, who and what; interaction identifier links events for one user interaction; remove, mask, sanitize, hash or encrypt session IDs, access tokens, passwords, bank account or payment card holder data, sensitive personal data. Not the OWASP Top 10. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.04"
+   ]
+  },
+  {
+   "source_id": "SRC-444",
+   "title": "Asynchronous Request-Reply pattern",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. API returns 202 with Location to status endpoint and Retry-After; status endpoint returns 200 with state; on completion 303 See Other (302 may replay original method); polling works when callbacks unavailable; alternatives WebSockets, SSE, notification services. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.4.02",
+    "S3.A.4.04"
+   ]
+  },
+  {
+   "source_id": "SRC-445",
+   "title": "Circuit Breaker pattern",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Block access after failures reach a threshold; Closed (count failures), Open (fail immediately, timer), Half-Open (limited trial requests; success closes, failure reopens); Retry expects success, circuit breaker prevents likely failures. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.02"
+   ]
+  },
+  {
+   "source_id": "SRC-446",
+   "title": "Cache-Aside pattern",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Read cache, on miss read store and add to cache; on update write store then invalidate cache; expiration matched to access pattern; no consistency guarantee; local caches inconsistent across instances. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.05"
+   ]
+  },
+  {
+   "source_id": "SRC-447",
+   "title": "Retry pattern",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/retry",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Transient faults (momentary connectivity loss, temporary unavailability, busy timeouts); cancel, retry immediately, retry after delay (incremental or exponential); not for long-lasting or business-logic faults; non-idempotent retries may execute twice (credit card example). VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.02",
+    "S3.A.5.03"
+   ]
+  },
+  {
+   "source_id": "SRC-448",
+   "title": "N-tier architecture style",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Logical layers and physical tiers; higher layer uses lower; tiers on separate machines, scalability and resiliency but added latency; closed vs open layers; three-tier = presentation, optional middle, database. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.1.01",
+    "S3.A.2.02"
+   ]
+  },
+  {
+   "source_id": "SRC-449",
+   "title": "Microservices architecture style",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Small, independent, loosely coupled; separate codebase; deployed independently; own data; bounded context; API gateway entry point; challenges: complexity, network latency, data integrity, correlated logging, testing. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.2.03",
+    "S3.A.2.04",
+    "S3.A.5.04"
+   ]
+  },
+  {
+   "source_id": "SRC-450",
+   "title": "Use API gateways in microservices",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/design/gateway",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Centralized entry point acting as reverse proxy; routing, aggregation, cross-cutting tasks (authentication, SSL termination, mutual TLS, rate limiting); problems without gateway: complex clients, coupling, latency, redundant concerns, attack surface. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.2.05"
+   ]
+  },
+  {
+   "source_id": "SRC-451",
+   "title": "Event-driven architecture style",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Producers, consumers, channels; pub/sub vs event streaming (durable ordered log, replay); producers decoupled from consumers. Used only in the optional enrichment box. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-452",
+   "title": "Health Endpoint Monitoring pattern",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/health-endpoint-monitoring",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Endpoints checked at intervals; shallow liveness (no dependencies) vs deep readiness (dependencies, 200 or 503, timeouts on checks). VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.06"
+   ]
+  },
+  {
+   "source_id": "SRC-453",
+   "title": "Queue-Based Load Leveling pattern",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Queue as buffer between task and service; smooths heavy loads; decouples; service handles messages at its own pace; not suitable when caller needs low-latency synchronous response. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.4.02"
+   ]
+  },
+  {
+   "source_id": "SRC-454",
+   "title": "Pattern: Monolithic Architecture",
+   "publisher": "Chris Richardson (microservices.io)",
+   "url": "https://microservices.io/patterns/monolithic.html",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Single deployable/executable component; local communication, ACID transactions, scale behind load balancer; drawbacks: hard to understand and maintain, slow pipeline, cannot separate scaling/security, single technology stack. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.2.01",
+    "S3.A.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-455",
+   "title": "Pattern: Server-side service discovery",
+   "publisher": "Chris Richardson (microservices.io)",
+   "url": "https://microservices.io/patterns/server-side-discovery.html",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Instance count and locations change dynamically; client calls a router/load balancer at a well-known location which queries a service registry; client-side discovery alternative. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.2.05"
+   ]
+  },
+  {
+   "source_id": "SRC-456",
+   "title": "Pattern: Database per service",
+   "publisher": "Chris Richardson (microservices.io)",
+   "url": "https://microservices.io/patterns/data/database-per-service.html",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Each service data private, accessible only via its API; loose coupling; cross-service transactions and queries harder; saga for eventually consistent transactions. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.2.03",
+    "S3.A.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-457",
+   "title": "Pattern: Saga",
+   "publisher": "Chris Richardson (microservices.io)",
+   "url": "https://microservices.io/patterns/data/saga.html",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Sequence of local transactions; compensating transactions undo completed steps; choreography (events) vs orchestration (orchestrator); cannot use a local ACID transaction across service databases; 2PC not an option. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-458",
+   "title": "Idempotent requests (Stripe API reference)",
+   "publisher": "Stripe",
+   "url": "https://docs.stripe.com/api/idempotent_requests",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Idempotency key for safe retries without performing the operation twice; server saves status code and body of first request and returns it for retries (including 500); V4 UUID suggested; up to 255 chars; keys removable after 24 h; parameter mismatch errors; POST only; avoid sensitive data in keys. VERSIONED (API v1 behaviour). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.03"
+   ]
+  },
+  {
+   "source_id": "SRC-459",
+   "title": "Develop with Redis: get started",
+   "publisher": "Redis",
+   "url": "https://redis.io/docs/latest/develop/get-started/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Redis can be used as a database, cache, streaming engine, message broker and more; in-memory data structure store. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.05"
+   ]
+  },
+  {
+   "source_id": "SRC-460",
+   "title": "EXPIRE command",
+   "publisher": "Redis",
+   "url": "https://redis.io/docs/latest/commands/expire/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Set a timeout on key; after the timeout the key is automatically deleted; keys with timeouts called volatile. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.05"
+   ]
+  },
+  {
+   "source_id": "SRC-461",
+   "title": "GPTCache: semantic cache for LLMs (README)",
+   "publisher": "Zilliz (GPTCache project, GitHub)",
+   "url": "https://github.com/zilliztech/GPTCache",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Semantic cache for storing LLM responses; embeddings and vector store similarity search; similarity evaluator decides hits; lower cost and better performance; false positives on hits and false negatives on misses. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.05"
+   ]
+  },
+  {
+   "source_id": "SRC-462",
+   "title": "Site Reliability Engineering, Chapter 4: Service Level Objectives",
+   "publisher": "Google (Beyer et al., eds.)",
+   "url": "https://sre.google/sre-book/service-level-objectives/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. SLI quantitative measure of service level; SLO target value measured by an SLI; SLA contract with consequences; SLI examples latency, error rate, availability. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.5.06"
+   ]
+  },
+  {
+   "source_id": "SRC-463",
+   "title": "Backpressuring in Streams (Node.js Learn)",
+   "publisher": "OpenJS Foundation (Node.js)",
+   "url": "https://nodejs.org/en/learn/modules/backpressuring-in-streams",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Backpressure = buildup of data behind a buffer when receiver is slower; flow control (Unix pipes, TCP sockets); unchecked buffers can exhaust memory. Used only in the optional enrichment box. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.4.05"
+   ]
+  },
+  {
+   "source_id": "SRC-464",
+   "title": "Streaming Messages (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. stream: true streams incrementally using server-sent events; event types message_start, content_block_start/delta/stop, message_delta, message_stop; streaming useful for large max_tokens to avoid HTTP timeouts. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.4.03"
+   ]
+  },
+  {
+   "source_id": "SRC-465",
+   "title": "Core concepts, architecture and lifecycle (gRPC docs)",
+   "publisher": "gRPC Authors (CNCF)",
+   "url": "https://grpc.io/docs/what-is-grpc/core-concepts/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "M13",
+   "access_method_and_notes": "WEBFETCH. Four kinds of service method: unary, server streaming, client streaming, bidirectional streaming RPC. HTTP/2 not mentioned on this page. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S3.A.4.03"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 29,
+  "items": 61,
+  "sources_cited": 60,
+  "new_sources": 47
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 61,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

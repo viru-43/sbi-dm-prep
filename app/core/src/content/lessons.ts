@@ -1,5 +1,4 @@
 import { type ContentIssue, throwIfIssues } from "./errors.ts";
-import { CONTENT_PATHS } from "./paths.ts";
 import { MICROTOPIC_ID_GLOBAL } from "./vocab.ts";
 
 export const LESSON_BADGES = ["EXPLICIT", "IMPLIED", "SUPPORTING", "OPTIONAL · MANAGER SYLLABUS"] as const;
@@ -40,7 +39,7 @@ export const LESSON_HEADING = /^### (Bridge|Lesson) (\d+)\.(\d+) · (.+)$/;
 const LESSON_LIKE = /^### (Bridge|Lesson) \d/;
 export const UNIT_HEADING = /^## Unit (\d+)\./;
 const SECTION_HEADING = /^(#{1,3}) /;
-const FENCE_OPEN = /^ {0,3}(`{3,}|~{3,})/;
+export const FENCE_OPEN = /^ {0,3}(`{3,}|~{3,})/;
 const SEPARATOR = " · ";
 
 export interface Heading {
@@ -125,12 +124,12 @@ function parseHeadingFields(rest: string, line: number, path: string, issues: Co
 }
 
 /**
- * Parses pilot_learning_notes.md into lessons in teaching (document) order. A lesson is a
+ * Parses a module's learning notes into lessons in teaching (document) order. A lesson is a
  * level-3 heading "### Bridge 0.n · …" or "### Lesson u.v · …" outside a code fence. Other
  * headings starting "### Bridge <digit>" or "### Lesson <digit>" are errors, so a mistyped
  * heading is never dropped silently. "### Bridge self-check" is not a lesson.
  */
-export function parseLessons(markdown: string, path: string = CONTENT_PATHS.learningNotes): Lesson[] {
+export function parseLessons(markdown: string, path: string): Lesson[] {
   const lines = markdown.split(/\r?\n/);
   const issues: ContentIssue[] = [];
   const headings = findHeadings(lines, path, issues);

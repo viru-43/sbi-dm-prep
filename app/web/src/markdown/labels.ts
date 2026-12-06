@@ -9,8 +9,38 @@ export function parseLabel(text: string): { kind: LabelKind; text: string } | nu
   return match ? { kind: match[1] as LabelKind, text: text.trim() } : null;
 }
 
-/** Classification badges from the lesson headings. */
-export const BADGES = ["EXPLICIT", "IMPLIED", "SUPPORTING", "OPTIONAL · MANAGER SYLLABUS", "MANAGER_ADJACENT"] as const;
+/** Classification badges from lesson headings and optional boxes. */
+export const BADGES = ["EXPLICIT", "IMPLIED", "SUPPORTING", "OPTIONAL · MANAGER SYLLABUS", "MANAGER_ADJACENT", "ENRICHMENT"] as const;
+
+/** Badges an optional box can carry; a Beyond-syllabus box is ENRICHMENT even when the badge is left out. */
+export const OPTIONAL_BOX_BADGES = ["ENRICHMENT", "MANAGER_ADJACENT", "OPTIONAL · MANAGER SYLLABUS"] as const;
+
+export interface OptionalBoxTitle {
+  readonly scope: "Beyond syllabus" | "Manager syllabus";
+  readonly microtopicId: string;
+  readonly title: string;
+}
+
+/** Reads the bold opening of an optional box: "Optional · Beyond syllabus · S1.A.1.16 · Iterators …". */
+export function parseOptionalBoxTitle(strongText: string): OptionalBoxTitle | null {
+  const match = /^Optional · (Beyond syllabus|Manager syllabus) · (S[1-4]\.[A-D]\.\d+\.\d{2}) · (.+)$/.exec(strongText.trim());
+  return match ? { scope: match[1] as OptionalBoxTitle["scope"], microtopicId: match[2]!, title: match[3]!.trim() } : null;
+}
+
+/**
+ * Splits the rest of an optional box's header line (" · `ENRICHMENT` · P4 · recognition only") into
+ * its badge and other fields. The badge may be in backticks, plain, or missing: a missing badge on a
+ * Beyond-syllabus box means ENRICHMENT.
+ */
+export function optionalBoxFields(scope: OptionalBoxTitle["scope"], fields: readonly string[]): { badge: string | null; tags: string[] } {
+  let badge: string | null = null;
+  const tags: string[] = [];
+  for (const field of fields.map((f) => f.trim()).filter((f) => f !== "")) {
+    if (badge === null && (OPTIONAL_BOX_BADGES as readonly string[]).includes(field)) badge = field;
+    else tags.push(field);
+  }
+  return { badge: badge ?? (scope === "Beyond syllabus" ? "ENRICHMENT" : null), tags };
+}
 
 export function isBadge(text: string): boolean {
   return (BADGES as readonly string[]).includes(text.trim());

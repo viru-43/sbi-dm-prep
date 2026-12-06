@@ -1,4 +1,5 @@
 import { Link, useParams } from "react-router";
+import { unitPath } from "../api.ts";
 import { ErrorBox, Loading } from "../components/common.tsx";
 import { useApp, useLoad } from "../context.tsx";
 import { Markdown } from "../markdown/Markdown.tsx";
@@ -19,7 +20,7 @@ export function GuidePage() {
       <h1>{data.title}</h1>
       <nav className="toc" aria-label="Units">
         {data.units.map((u) => (
-          <Link key={u.unit} to={`/units/${u.unit}`}>
+          <Link key={u.unit} to={unitPath(data.moduleId, u.unit)}>
             Unit {u.unit}
           </Link>
         ))}

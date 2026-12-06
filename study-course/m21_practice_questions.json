@@ -1,0 +1,1772 @@
+{
+ "dataset": "SBI DM study course - Module M21 practice questions (learner-facing)",
+ "version": "m21-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m21_answer_key.md (separate file). Author records with keys: authoring/m21_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision rules).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M21-U1",
+   "title": "Unit 1: Cloud-computing characteristics; public, private and hybrid cloud; IaaS, PaaS and SaaS",
+   "official_bullet_id": "S4.C.1",
+   "module_id": "M21",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4"
+   ],
+   "item_count": 12,
+   "suggested_time_minutes": 15,
+   "items": [
+    {
+     "item_id": "IT-13310",
+     "position": 1,
+     "microtopic_id": "S4.C.1.01",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which of these is one of the five essential characteristics of cloud computing in the NIST definition?",
+     "options": [
+      "Fixed annual pricing",
+      "Single-tenant hardware",
+      "Guaranteed zero downtime",
+      "Resource pooling",
+      "Provisioning by provider staff"
+     ],
+     "options_4": [
+      "Single-tenant hardware",
+      "Fixed annual pricing",
+      "Provisioning by provider staff",
+      "Resource pooling"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13311",
+     "position": 2,
+     "microtopic_id": "S4.C.1.03",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In which service model does the customer manage the guest operating system?",
+     "options": [
+      "All three equally",
+      "SaaS",
+      "None of the service models",
+      "PaaS",
+      "IaaS"
+     ],
+     "options_4": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "All three equally"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13312",
+     "position": 3,
+     "microtopic_id": "S4.C.1.05",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "Under RBI's 2023 directions on outsourcing of IT services, who remains ultimately responsible for an outsourced IT activity?",
+     "options": [
+      "The bank's Board and senior management",
+      "The RBI as the supervising regulator",
+      "The cloud service provider alone",
+      "The bank's external statutory auditors",
+      "The software vendor that built the system"
+     ],
+     "options_4": [
+      "The bank's external statutory auditors",
+      "The RBI as the supervising regulator",
+      "The bank's Board and senior management",
+      "The cloud service provider alone"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13313",
+     "position": 4,
+     "microtopic_id": "S4.C.1.02",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Cloud infrastructure provisioned for the exclusive use of a single organisation is which deployment model?",
+     "options": [
+      "Public cloud",
+      "Multi-tenant public cloud",
+      "Hybrid cloud",
+      "Community cloud",
+      "Private cloud"
+     ],
+     "options_4": [
+      "Private cloud",
+      "Public cloud",
+      "Hybrid cloud",
+      "Community cloud"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13314",
+     "position": 5,
+     "microtopic_id": "S4.C.1.02",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement about a private cloud is correct?",
+     "options": [
+      "It can be hosted off premises by a third party",
+      "It must combine two distinct infrastructures",
+      "It must be located inside the bank's own building",
+      "It is open for use by the general public",
+      "It is shared by organisations with common concerns"
+     ],
+     "options_4": [
+      "It can be hosted off premises by a third party",
+      "It must combine two distinct infrastructures",
+      "It must be located inside the bank's own building",
+      "It is open for use by the general public"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13315",
+     "position": 6,
+     "microtopic_id": "S4.C.1.03",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Under the shared-responsibility model, what remains the customer's responsibility even for a SaaS application?",
+     "options": [
+      "Its own data, user access and settings",
+      "Maintaining the provider's network hardware",
+      "Physical security of the provider's data centres",
+      "Patching the provider's operating systems and servers",
+      "Writing the application's source code"
+     ],
+     "options_4": [
+      "Its own data, user access and settings",
+      "Physical security of the provider's data centres",
+      "Patching the provider's operating systems and servers",
+      "Maintaining the provider's network hardware"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13316",
+     "position": 7,
+     "microtopic_id": "S4.C.1.01",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A bank rents extra servers for a few hours on salary day and releases them afterwards, paying only for those hours of extra capacity. Which characteristic does this mainly show?",
+     "options": [
+      "Rapid elasticity",
+      "Resource pooling",
+      "Broad network access",
+      "On-demand self-service",
+      "Location independence"
+     ],
+     "options_4": [
+      "Location independence",
+      "Resource pooling",
+      "Broad network access",
+      "Rapid elasticity"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13317",
+     "position": 8,
+     "microtopic_id": "S4.C.1.01",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A data scientist starts a GPU server from a web console within minutes, without raising any request with the provider. Which characteristic is this?",
+     "options": [
+      "Rapid elasticity",
+      "Resource pooling",
+      "On-demand self-service",
+      "Measured service",
+      "Broad network access"
+     ],
+     "options_4": [
+      "Resource pooling",
+      "Broad network access",
+      "Measured service",
+      "On-demand self-service"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13318",
+     "position": 9,
+     "microtopic_id": "S4.C.1.03",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A team deploys its own Python application to a managed platform; the provider patches servers and the OS, and the team controls only the app and its settings. Which model is this?",
+     "options": [
+      "On-premises hosting",
+      "PaaS",
+      "SaaS",
+      "Community cloud",
+      "IaaS"
+     ],
+     "options_4": [
+      "On-premises hosting",
+      "PaaS",
+      "SaaS",
+      "IaaS"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13319",
+     "position": 10,
+     "microtopic_id": "S4.C.1.05",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A payment system provider's cloud setup replicates full payment transaction data to a disaster-recovery region outside India. What is the main regulatory concern?",
+     "options": [
+      "Replication is banned for every kind of bank data",
+      "DR copies must always be kept on tape media",
+      "Only SaaS providers may hold payment data",
+      "DR regions must be more than 1,000 km apart",
+      "Payment-system data must be stored only in India"
+     ],
+     "options_4": [
+      "DR regions must be more than 1,000 km apart",
+      "Replication is banned for every kind of bank data",
+      "Payment-system data must be stored only in India",
+      "DR copies must always be kept on tape media"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13320",
+     "position": 11,
+     "microtopic_id": "S4.C.1.02",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A bank runs core banking on its private cloud and, at month-end, moves risk analytics jobs to a public cloud using tools that let workloads move between the two. Which deployment model is this?",
+     "options": [
+      "Public cloud only",
+      "Hybrid cloud",
+      "Community cloud",
+      "Private cloud only",
+      "Multi-tenant SaaS"
+     ],
+     "options_4": [
+      "Public cloud only",
+      "Private cloud only",
+      "Hybrid cloud",
+      "Community cloud"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13321",
+     "position": 12,
+     "microtopic_id": "S4.C.1.02",
+     "bullet_id": "S4.C.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L5",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank needs tight control of core and payment data, a few days of hundreds of GPUs each month for training on anonymised data, and an email suite. Which overall approach is best justified?",
+     "options": [
+      "All workloads on private cloud, buying GPUs for the monthly peak",
+      "Hybrid: core private, GPU bursts on a public India region, SaaS for email",
+      "Keep everything on premises and avoid all cloud services entirely",
+      "Community cloud for everything, shared with other lenders and fintechs",
+      "All workloads on public cloud, since it is always the cheapest option overall"
+     ],
+     "options_4": [
+      "Community cloud for everything, shared with other lenders and fintechs",
+      "Hybrid: core private, GPU bursts on a public India region, SaaS for email",
+      "All workloads on public cloud, since it is always the cheapest option overall",
+      "All workloads on private cloud, buying GPUs for the monthly peak"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M21-U2",
+   "title": "Unit 2: Virtual machines, containers and Kubernetes basics",
+   "official_bullet_id": "S4.C.2",
+   "module_id": "M21",
+   "lessons_required": [
+    "Lesson 2.1",
+    "Lesson 2.2",
+    "Lesson 2.3",
+    "Lesson 2.4",
+    "Lesson 2.5",
+    "Lesson 2.6"
+   ],
+   "item_count": 17,
+   "suggested_time_minutes": 21,
+   "items": [
+    {
+     "item_id": "IT-13322",
+     "position": 1,
+     "microtopic_id": "S4.C.2.01",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the software layer that creates virtual machines and shares physical resources among them?",
+     "options": [
+      "Compiler",
+      "Load balancer",
+      "Hypervisor",
+      "Container runtime",
+      "Image registry"
+     ],
+     "options_4": [
+      "Container runtime",
+      "Hypervisor",
+      "Compiler",
+      "Load balancer"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13323",
+     "position": 2,
+     "microtopic_id": "S4.C.2.02",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What do containers on the same host share?",
+     "options": [
+      "A separate guest OS for each one",
+      "One process ID for all of them",
+      "A single filesystem with no separation",
+      "The host operating system kernel",
+      "The same hostname and network interface"
+     ],
+     "options_4": [
+      "The host operating system kernel",
+      "A single filesystem with no separation",
+      "A separate guest OS for each one",
+      "One process ID for all of them"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13324",
+     "position": 3,
+     "microtopic_id": "S4.C.2.01",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How does virtualisation differ from dual-booting two operating systems on one PC?",
+     "options": [
+      "There is no practical difference between them",
+      "Virtualisation runs both OSs at the same time",
+      "Dual boot runs both OSs at the same time",
+      "Virtualisation needs two separate physical disks",
+      "Dual boot isolates each OS more cheaply in a cloud"
+     ],
+     "options_4": [
+      "Dual boot isolates each OS more cheaply in a cloud",
+      "Dual boot runs both OSs at the same time",
+      "Virtualisation runs both OSs at the same time",
+      "Virtualisation needs two separate physical disks"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13325",
+     "position": 4,
+     "microtopic_id": "S4.C.2.01",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is a VM image?",
+     "options": [
+      "The hypervisor's own installation file set",
+      "A saved template used to create identical VMs",
+      "A container layer that adds metadata only",
+      "A list of the physical servers in a cluster and their IP addresses",
+      "A screenshot of a running virtual machine"
+     ],
+     "options_4": [
+      "A list of the physical servers in a cluster and their IP addresses",
+      "The hypervisor's own installation file set",
+      "A screenshot of a running virtual machine",
+      "A saved template used to create identical VMs"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13326",
+     "position": 5,
+     "microtopic_id": "S4.C.2.02",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the relationship between a container image and a container?",
+     "options": [
+      "An image runs only inside a virtual machine",
+      "A container stores many images for sharing",
+      "An image is a running instance of a container",
+      "They are two names for the same object",
+      "A container is a running instance of an image"
+     ],
+     "options_4": [
+      "An image is a running instance of a container",
+      "A container is a running instance of an image",
+      "An image runs only inside a virtual machine",
+      "They are two names for the same object"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13327",
+     "position": 6,
+     "microtopic_id": "S4.C.2.02",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Where are container images stored and shared so that servers can pull them?",
+     "options": [
+      "A load balancer pool",
+      "A hypervisor console",
+      "A Kubernetes namespace",
+      "A traceability matrix",
+      "An image registry"
+     ],
+     "options_4": [
+      "An image registry",
+      "A hypervisor console",
+      "A Kubernetes namespace",
+      "A traceability matrix"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13328",
+     "position": 7,
+     "microtopic_id": "S4.C.2.04",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which Kubernetes object ensures that a specified number of identical Pod replicas is running at all times?",
+     "options": [
+      "Ingress",
+      "ReplicaSet",
+      "Namespace",
+      "ConfigMap",
+      "Service"
+     ],
+     "options_4": [
+      "ConfigMap",
+      "Service",
+      "Ingress",
+      "ReplicaSet"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13329",
+     "position": 8,
+     "microtopic_id": "S4.C.2.05",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does a HorizontalPodAutoscaler do when load rises?",
+     "options": [
+      "Moves Pods to a larger single node",
+      "Gives existing Pods more memory",
+      "Adds more Pods to the workload",
+      "Restarts the whole cluster",
+      "Rebuilds the container image"
+     ],
+     "options_4": [
+      "Moves Pods to a larger single node",
+      "Gives existing Pods more memory",
+      "Adds more Pods to the workload",
+      "Rebuilds the container image"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13330",
+     "position": 9,
+     "microtopic_id": "S4.C.2.06",
+     "bullet_id": "S4.C.2",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Oracle VirtualBox running on a developer's Windows laptop is an example of which kind of hypervisor?",
+     "options": [
+      "A container runtime",
+      "Type 2 (hosted)",
+      "A cloud load balancer",
+      "A paravirtualised kernel",
+      "Type 1 (bare-metal)"
+     ],
+     "options_4": [
+      "A paravirtualised kernel",
+      "Type 2 (hosted)",
+      "A container runtime",
+      "Type 1 (bare-metal)"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13331",
+     "position": 10,
+     "microtopic_id": "S4.C.2.06",
+     "bullet_id": "S4.C.2",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What characterises paravirtualisation?",
+     "options": [
+      "Applications must be recompiled to run in the VM",
+      "The hypervisor runs on top of a desktop OS",
+      "The guest OS runs unmodified and unaware of virtualisation",
+      "The guest OS is modified to cooperate with the hypervisor",
+      "Containers replace the guest OS entirely"
+     ],
+     "options_4": [
+      "The guest OS is modified to cooperate with the hypervisor",
+      "The guest OS runs unmodified and unaware of virtualisation",
+      "The hypervisor runs on top of a desktop OS",
+      "Applications must be recompiled to run in the VM"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13332",
+     "position": 11,
+     "microtopic_id": "S4.C.2.04",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A team packages a fraud-scoring API and a log-shipping sidecar so that they always run together on the same machine and share its network. Which Kubernetes object holds them?",
+     "options": [
+      "Pod",
+      "Node",
+      "Namespace",
+      "Cluster",
+      "Deployment"
+     ],
+     "options_4": [
+      "Cluster",
+      "Namespace",
+      "Pod",
+      "Node"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13333",
+     "position": 12,
+     "microtopic_id": "S4.C.2.04",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Pods of a scoring API are created and destroyed over time, so their IP addresses change. How should other services reach the API?",
+     "options": [
+      "Through a ConfigMap",
+      "By opening a node's console",
+      "By hard-coding current Pod IPs",
+      "Through a ReplicaSet",
+      "Through a Kubernetes Service"
+     ],
+     "options_4": [
+      "Through a ConfigMap",
+      "By opening a node's console",
+      "By hard-coding current Pod IPs",
+      "Through a Kubernetes Service"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13334",
+     "position": 13,
+     "microtopic_id": "S4.C.2.03",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Why do containers usually start much faster than virtual machines?",
+     "options": [
+      "They are compiled into the host kernel",
+      "They have stronger isolation than VMs",
+      "They do not use any CPU or memory",
+      "They run on dedicated physical hardware reserved for each container",
+      "They start a process without booting a guest OS"
+     ],
+     "options_4": [
+      "They do not use any CPU or memory",
+      "They have stronger isolation than VMs",
+      "They run on dedicated physical hardware reserved for each container",
+      "They start a process without booting a guest OS"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13335",
+     "position": 14,
+     "microtopic_id": "S4.C.2.04",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A team needs to give Pods a database password without baking it into the container image. Which Kubernetes object fits?",
+     "options": [
+      "A Secret",
+      "An Ingress",
+      "A Namespace",
+      "A node label",
+      "A ReplicaSet"
+     ],
+     "options_4": [
+      "A Namespace",
+      "A Secret",
+      "A ReplicaSet",
+      "An Ingress"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13336",
+     "position": 15,
+     "microtopic_id": "S4.C.2.05",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "One Pod of a payments service stops responding to its health check. What does Kubernetes self-healing do?",
+     "options": [
+      "Waits for an engineer to restart it manually",
+      "Scales the whole Deployment down to zero",
+      "Deletes the Service that points to the Pods",
+      "Rolls back the whole cluster to last month's saved configuration state",
+      "Kills and replaces it, sending no traffic until ready"
+     ],
+     "options_4": [
+      "Rolls back the whole cluster to last month's saved configuration state",
+      "Kills and replaces it, sending no traffic until ready",
+      "Waits for an engineer to restart it manually",
+      "Scales the whole Deployment down to zero"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13337",
+     "position": 16,
+     "microtopic_id": "S4.C.2.02",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A Dockerfile copies all application code before running \"pip install -r requirements.txt\". Every small code change makes the build reinstall all libraries. Why?",
+     "options": [
+      "pip always ignores files that are copied in",
+      "The registry deletes all old image layers after each push, so nothing is cached",
+      "Containers cannot install Python libraries",
+      "The code-copy layer changed, so every later layer is rebuilt",
+      "Docker never caches layers between builds"
+     ],
+     "options_4": [
+      "The code-copy layer changed, so every later layer is rebuilt",
+      "Docker never caches layers between builds",
+      "pip always ignores files that are copied in",
+      "The registry deletes all old image layers after each push, so nothing is cached"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13338",
+     "position": 17,
+     "microtopic_id": "S4.C.2.03",
+     "bullet_id": "S4.C.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L5",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank must host a Windows-only treasury app, 30 Python microservices that scale with mobile traffic, and a third-party tool needing strict separation from other workloads. Which allocation is best justified?",
+     "options": [
+      "Containers for treasury and VMs for the 30 microservices",
+      "VM for treasury, containers for microservices, dedicated VMs for the tool",
+      "One large container hosting all three applications together",
+      "Containers for all three, since containers are always more secure",
+      "VMs for all three, since containers cannot be scaled automatically"
+     ],
+     "options_4": [
+      "VMs for all three, since containers cannot be scaled automatically",
+      "VM for treasury, containers for microservices, dedicated VMs for the tool",
+      "Containers for all three, since containers are always more secure",
+      "One large container hosting all three applications together"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M21-U3",
+   "title": "Unit 3: Continuous Integration and Continuous Delivery/Deployment concepts",
+   "official_bullet_id": "S4.C.3",
+   "module_id": "M21",
+   "lessons_required": [
+    "Lesson 3.1",
+    "Lesson 3.2",
+    "Lesson 3.3",
+    "Lesson 3.4"
+   ],
+   "item_count": 10,
+   "suggested_time_minutes": 12,
+   "items": [
+    {
+     "item_id": "IT-13339",
+     "position": 1,
+     "microtopic_id": "S4.C.3.01",
+     "bullet_id": "S4.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is continuous integration?",
+     "options": [
+      "Copying production data to test servers every night",
+      "Releasing every change straight to customers without any human approval step",
+      "Merging changes often, each verified by an automated build with tests",
+      "Running a monthly integration phase before each release",
+      "Replacing servers gradually with a new software version"
+     ],
+     "options_4": [
+      "Releasing every change straight to customers without any human approval step",
+      "Replacing servers gradually with a new software version",
+      "Merging changes often, each verified by an automated build with tests",
+      "Running a monthly integration phase before each release"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13340",
+     "position": 2,
+     "microtopic_id": "S4.C.3.03",
+     "bullet_id": "S4.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In GitHub Actions, what is a runner?",
+     "options": [
+      "A registry that stores built images",
+      "An event that starts a workflow run",
+      "A step that runs a shell script",
+      "A YAML file in the repository that lists the pipeline stages and jobs",
+      "A server that runs workflows when triggered"
+     ],
+     "options_4": [
+      "A server that runs workflows when triggered",
+      "A step that runs a shell script",
+      "An event that starts a workflow run",
+      "A YAML file in the repository that lists the pipeline stages and jobs"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13341",
+     "position": 3,
+     "microtopic_id": "S4.C.3.02",
+     "bullet_id": "S4.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What distinguishes continuous delivery from continuous deployment?",
+     "options": [
+      "Delivery skips automated testing entirely",
+      "Deployment applies only to mobile apps",
+      "Delivery keeps a manual approval before production",
+      "Deployment keeps a manual approval before production",
+      "They are two names for the same practice"
+     ],
+     "options_4": [
+      "Delivery keeps a manual approval before production",
+      "Delivery skips automated testing entirely",
+      "Deployment applies only to mobile apps",
+      "Deployment keeps a manual approval before production"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 3.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13342",
+     "position": 4,
+     "microtopic_id": "S4.C.3.03",
+     "bullet_id": "S4.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which order of CI/CD pipeline stages is most typical?",
+     "options": [
+      "Test, deploy to production, build, package, staging",
+      "Staging, build, deploy to production, test, package",
+      "Package, deploy to production, build, staging, test",
+      "Build, test, package, deploy to staging, deploy to production",
+      "Deploy to production, build, test, package, staging"
+     ],
+     "options_4": [
+      "Package, deploy to production, build, staging, test",
+      "Deploy to production, build, test, package, staging",
+      "Build, test, package, deploy to staging, deploy to production",
+      "Test, deploy to production, build, package, staging"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13343",
+     "position": 5,
+     "microtopic_id": "S4.C.3.04",
+     "bullet_id": "S4.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A team keeps two identical production environments and releases by switching the router from one to the other. What is this strategy?",
+     "options": [
+      "Big-bang integration",
+      "Continuous integration",
+      "Blue-green deployment",
+      "Rolling update",
+      "Canary release"
+     ],
+     "options_4": [
+      "Big-bang integration",
+      "Canary release",
+      "Rolling update",
+      "Blue-green deployment"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13344",
+     "position": 6,
+     "microtopic_id": "S4.C.3.04",
+     "bullet_id": "S4.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How does a Kubernetes rolling update replace an application version?",
+     "options": [
+      "Gradually scales up new Pods while scaling down old ones",
+      "Copies the new image directly into running containers",
+      "Stops all Pods first, then starts the new version",
+      "Switches all traffic at once to a second environment",
+      "Sends a random sample of users to a separate cluster"
+     ],
+     "options_4": [
+      "Gradually scales up new Pods while scaling down old ones",
+      "Stops all Pods first, then starts the new version",
+      "Switches all traffic at once to a second environment",
+      "Sends a random sample of users to a separate cluster"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13345",
+     "position": 7,
+     "microtopic_id": "S4.C.3.01",
+     "bullet_id": "S4.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "The mainline build fails after a merge at 11 am. Under CI practice, what should happen?",
+     "options": [
+      "Developers keep merging and fix it on Friday",
+      "The failing tests are deleted to make it pass",
+      "Fixing it becomes the team's top priority",
+      "The build server is switched off until release",
+      "Everyone moves work to long-lived branches"
+     ],
+     "options_4": [
+      "The failing tests are deleted to make it pass",
+      "Developers keep merging and fix it on Friday",
+      "Fixing it becomes the team's top priority",
+      "Everyone moves work to long-lived branches"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13346",
+     "position": 8,
+     "microtopic_id": "S4.C.3.04",
+     "bullet_id": "S4.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "After a blue-green switch, errors spike in the new environment. What is the fastest rollback?",
+     "options": [
+      "Restore last night's database backup",
+      "Wait for the canary metrics to settle",
+      "Switch the router back to the old environment",
+      "Scale the new environment to more servers",
+      "Rebuild the old version from source code and redeploy it to the servers"
+     ],
+     "options_4": [
+      "Restore last night's database backup",
+      "Switch the router back to the old environment",
+      "Scale the new environment to more servers",
+      "Rebuild the old version from source code and redeploy it to the servers"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13347",
+     "position": 9,
+     "microtopic_id": "S4.C.3.02",
+     "bullet_id": "S4.C.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank has CI pipelines for an internal analytics dashboard and for its core payments switch. Which release approach fits each best?",
+     "options": [
+      "Both: continuous deployment with no human gate at any step",
+      "Dashboard: continuous deployment; switch: continuous delivery",
+      "Both: manual builds without any automated test stage",
+      "Switch: deploy straight from developer laptops at night",
+      "Dashboard: continuous delivery; switch: continuous deployment"
+     ],
+     "options_4": [
+      "Both: manual builds without any automated test stage",
+      "Both: continuous deployment with no human gate at any step",
+      "Dashboard: continuous delivery; switch: continuous deployment",
+      "Dashboard: continuous deployment; switch: continuous delivery"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 3.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13348",
+     "position": 10,
+     "microtopic_id": "S4.C.3.04",
+     "bullet_id": "S4.C.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A new fraud-scoring model changes which transactions are flagged. The team wants to measure its real impact before all customers are affected. Which strategy fits best?",
+     "options": [
+      "Blue-green: switch all traffic at once, then watch",
+      "Big-bang: deploy to all regions at the same moment",
+      "Rolling: replace every instance within a few minutes",
+      "Canary: send a small share of traffic first and ramp up",
+      "Manual: copy the new model to each server by hand"
+     ],
+     "options_4": [
+      "Rolling: replace every instance within a few minutes",
+      "Blue-green: switch all traffic at once, then watch",
+      "Big-bang: deploy to all regions at the same moment",
+      "Canary: send a small share of traffic first and ramp up"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M21-U4",
+   "title": "Unit 4: Availability, scalability, observability, backup, recovery and production-support fundamentals",
+   "official_bullet_id": "S4.C.4",
+   "module_id": "M21",
+   "lessons_required": [
+    "Lesson 4.1",
+    "Lesson 4.2",
+    "Lesson 4.3",
+    "Lesson 4.4",
+    "Lesson 4.5",
+    "Lesson 4.6"
+   ],
+   "item_count": 19,
+   "suggested_time_minutes": 24,
+   "items": [
+    {
+     "item_id": "IT-13349",
+     "position": 1,
+     "microtopic_id": "S4.C.4.01",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How does an SLA differ from an SLO?",
+     "options": [
+      "An SLA measures latency; an SLO measures cost",
+      "An SLA is an internal engineering goal with no consequences if it is missed",
+      "An SLA is a contract with consequences if missed",
+      "They are two names for the same target",
+      "An SLO is a contract with penalties if missed"
+     ],
+     "options_4": [
+      "An SLA measures latency; an SLO measures cost",
+      "An SLO is a contract with penalties if missed",
+      "An SLA is a contract with consequences if missed",
+      "They are two names for the same target"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13350",
+     "position": 2,
+     "microtopic_id": "S4.C.4.04",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does the 3-2-1 backup rule recommend?",
+     "options": [
+      "Backups every three hours kept for 21 days",
+      "Three servers, two data centres, one cloud region",
+      "Three full backups every two days for one month",
+      "Three incrementals, two differentials, one full",
+      "Three copies, on two media types, one copy off-site"
+     ],
+     "options_4": [
+      "Three full backups every two days for one month",
+      "Three copies, on two media types, one copy off-site",
+      "Backups every three hours kept for 21 days",
+      "Three servers, two data centres, one cloud region"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13351",
+     "position": 3,
+     "microtopic_id": "S4.C.4.06",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "What is the main goal of incident management during an outage?",
+     "options": [
+      "Find and blame the person responsible",
+      "Complete the root-cause analysis first",
+      "Rewrite the affected application",
+      "Restore the service to normal operation",
+      "Approve the next scheduled change"
+     ],
+     "options_4": [
+      "Approve the next scheduled change",
+      "Complete the root-cause analysis first",
+      "Find and blame the person responsible",
+      "Restore the service to normal operation"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13352",
+     "position": 4,
+     "microtopic_id": "S4.C.4.02",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is horizontal scaling?",
+     "options": [
+      "Adding more instances to share the load",
+      "Raising the CPU clock of a server",
+      "Moving a database to faster disks",
+      "Adding more memory to a running Pod",
+      "Upgrading one server to a larger size"
+     ],
+     "options_4": [
+      "Moving a database to faster disks",
+      "Upgrading one server to a larger size",
+      "Adding more instances to share the load",
+      "Adding more memory to a running Pod"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13353",
+     "position": 5,
+     "microtopic_id": "S4.C.4.03",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In observability, what does a trace show?",
+     "options": [
+      "The list of open defects in a release",
+      "The total monthly cloud bill broken down by team and by service",
+      "One event recorded as a line of text",
+      "The path of one request through the services",
+      "A single number sampled every minute"
+     ],
+     "options_4": [
+      "The total monthly cloud bill broken down by team and by service",
+      "A single number sampled every minute",
+      "One event recorded as a line of text",
+      "The path of one request through the services"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13354",
+     "position": 6,
+     "microtopic_id": "S4.C.4.04",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does a differential backup contain?",
+     "options": [
+      "All changes since the last full backup",
+      "Only files deleted since the previous week",
+      "A complete copy of all data every time",
+      "Only the database transaction logs of one day",
+      "Only changes since the last backup of any type"
+     ],
+     "options_4": [
+      "All changes since the last full backup",
+      "Only changes since the last backup of any type",
+      "Only the database transaction logs of one day",
+      "A complete copy of all data every time"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13355",
+     "position": 7,
+     "microtopic_id": "S4.C.4.05",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does the recovery point objective (RPO) describe?",
+     "options": [
+      "The location of the disaster-recovery site",
+      "The point in time to which data can be recovered",
+      "The total outage the business will tolerate",
+      "The number of DR drills held each year",
+      "The maximum time a system may stay unavailable"
+     ],
+     "options_4": [
+      "The maximum time a system may stay unavailable",
+      "The point in time to which data can be recovered",
+      "The location of the disaster-recovery site",
+      "The total outage the business will tolerate"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13356",
+     "position": 8,
+     "microtopic_id": "S4.C.4.05",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which description fits a warm disaster-recovery site?",
+     "options": [
+      "Fully mirrored with real-time data replication and ready to take over at once",
+      "Empty space with power and cooling only",
+      "Partly equipped, with some hardware, software and links",
+      "A tape vault with no computing equipment",
+      "The production data centre itself"
+     ],
+     "options_4": [
+      "Empty space with power and cooling only",
+      "The production data centre itself",
+      "Fully mirrored with real-time data replication and ready to take over at once",
+      "Partly equipped, with some hardware, software and links"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13357",
+     "position": 9,
+     "microtopic_id": "S4.C.4.06",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What makes a postmortem \"blameless\"?",
+     "options": [
+      "It is kept secret from the team involved",
+      "It seeks causes without faulting individuals",
+      "It is held only when no one made a mistake, so no individual can be blamed",
+      "It is written without naming any systems",
+      "It skips root causes to save time"
+     ],
+     "options_4": [
+      "It seeks causes without faulting individuals",
+      "It skips root causes to save time",
+      "It is kept secret from the team involved",
+      "It is written without naming any systems"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13358",
+     "position": 10,
+     "microtopic_id": "S4.C.4.06",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A routine, low-risk certificate renewal follows a documented, pre-approved procedure. Which change type is it?",
+     "options": [
+      "Major incident",
+      "Normal change needing CAB review",
+      "Unauthorised change",
+      "Standard change",
+      "Emergency change"
+     ],
+     "options_4": [
+      "Unauthorised change",
+      "Normal change needing CAB review",
+      "Standard change",
+      "Emergency change"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13359",
+     "position": 11,
+     "microtopic_id": "S4.C.4.06",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is a runbook?",
+     "options": [
+      "A dashboard that shows the four golden signals for every production service",
+      "A contract with a cloud provider",
+      "A record of who caused an outage",
+      "A list of approved cloud regions",
+      "A step-by-step guide for a commonly repeated task"
+     ],
+     "options_4": [
+      "A step-by-step guide for a commonly repeated task",
+      "A record of who caused an outage",
+      "A contract with a cloud provider",
+      "A dashboard that shows the four golden signals for every production service"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13360",
+     "position": 12,
+     "microtopic_id": "S4.C.4.03",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which set lists the four golden signals for monitoring a user-facing system?",
+     "options": [
+      "CPU, disk, memory, temperature",
+      "Severity, priority, owner, status",
+      "Latency, traffic, errors, saturation",
+      "Uptime, cost, users, revenue",
+      "Logs, traces, metrics, baggage"
+     ],
+     "options_4": [
+      "CPU, disk, memory, temperature",
+      "Uptime, cost, users, revenue",
+      "Logs, traces, metrics, baggage",
+      "Latency, traffic, errors, saturation"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13361",
+     "position": 13,
+     "microtopic_id": "S4.C.4.01",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A service targets 99.9% availability over a 365-day year. About how much downtime does that allow?",
+     "options": [
+      "52.56 minutes",
+      "87.6 hours",
+      "43.2 minutes",
+      "8.76 hours",
+      "5.26 minutes"
+     ],
+     "options_4": [
+      "87.6 hours",
+      "52.56 minutes",
+      "8.76 hours",
+      "5.26 minutes"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13362",
+     "position": 14,
+     "microtopic_id": "S4.C.4.04",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A full backup runs on Sunday and incremental backups run Monday, Tuesday and Wednesday nights. The system fails on Thursday morning. How many backup sets are needed to restore it?",
+     "options": [
+      "4",
+      "1",
+      "5",
+      "2",
+      "3"
+     ],
+     "options_4": [
+      "4",
+      "2",
+      "1",
+      "3"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13363",
+     "position": 15,
+     "microtopic_id": "S4.C.4.05",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Backups of a loan system run every 4 hours; the last completed at 08:00. The system fails at 11:30 and is restored at 15:30. What data loss and downtime occurred?",
+     "options": [
+      "7.5 hours of data lost; 4 hours of downtime",
+      "No data lost; 4 hours of downtime",
+      "3.5 hours of data lost; 4 hours of downtime",
+      "4 hours of data lost; 3.5 hours of downtime",
+      "3.5 hours of data lost; 7.5 hours of downtime"
+     ],
+     "options_4": [
+      "7.5 hours of data lost; 4 hours of downtime",
+      "3.5 hours of data lost; 4 hours of downtime",
+      "4 hours of data lost; 3.5 hours of downtime",
+      "3.5 hours of data lost; 7.5 hours of downtime"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13364",
+     "position": 16,
+     "microtopic_id": "S4.C.4.01",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Internet banking runs on six app servers behind two load balancers, all using one database server. Which component is the single point of failure?",
+     "options": [
+      "The pair of load balancers",
+      "The single database server",
+      "The DNS name of the site",
+      "The six application servers",
+      "The customers' browsers"
+     ],
+     "options_4": [
+      "The customers' browsers",
+      "The six application servers",
+      "The single database server",
+      "The pair of load balancers"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13365",
+     "position": 17,
+     "microtopic_id": "S4.C.4.02",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A loan portal stores half-filled forms in each server's memory. When servers are added or removed during a campaign, customers lose their forms. What is the right fix?",
+     "options": [
+      "Move session state to a shared store and make servers stateless",
+      "Add more memory to every server in the web tier",
+      "Stop auto-scaling and buy one much larger server instead",
+      "Pin each customer to one server permanently, so the session is never moved elsewhere",
+      "Ask customers to finish forms in a single sitting"
+     ],
+     "options_4": [
+      "Pin each customer to one server permanently, so the session is never moved elsewhere",
+      "Move session state to a shared store and make servers stateless",
+      "Add more memory to every server in the web tier",
+      "Stop auto-scaling and buy one much larger server instead"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13366",
+     "position": 18,
+     "microtopic_id": "S4.C.4.03",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "An LLM assistant's monthly model bill doubles while request volume stays flat. Which observation would best locate the cause?",
+     "options": [
+      "Tokens per request over time, with traces of each step",
+      "The count of open defects in the tracker",
+      "The number of customer accounts opened that month",
+      "CPU use of the web servers hosting the chat page",
+      "Disk space used by application log files"
+     ],
+     "options_4": [
+      "The number of customer accounts opened that month",
+      "Tokens per request over time, with traces of each step",
+      "CPU use of the web servers hosting the chat page",
+      "Disk space used by application log files"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13367",
+     "position": 19,
+     "microtopic_id": "S4.C.4.05",
+     "bullet_id": "S4.C.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A payments system needs RPO of at most 15 minutes and RTO of at most 1 hour. It now has nightly backups and a cold site. What change best meets the targets?",
+     "options": [
+      "Add more application servers in the same data centre",
+      "Move the nightly backup to 2 am and keep the cold site as it is",
+      "Take weekly full backups instead of nightly incremental backups",
+      "Continuous replication to a hot or warm-standby site, tested in drills",
+      "Write a longer DR document and keep the existing setup"
+     ],
+     "options_4": [
+      "Move the nightly backup to 2 am and keep the cold site as it is",
+      "Continuous replication to a hot or warm-standby site, tested in drills",
+      "Take weekly full backups instead of nightly incremental backups",
+      "Add more application servers in the same data centre"
+     ],
+     "lesson_ref": "m21_learning_notes.md Lesson 4.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 58,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

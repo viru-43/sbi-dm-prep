@@ -1,0 +1,813 @@
+{
+ "dataset": "SBI DM study course - Module M18 practice questions (learner-facing)",
+ "version": "m18-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m18_answer_key.md (separate file). Author records with keys: authoring/m18_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision rules).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M18-U1",
+   "title": "Unit 1: Encryption, hashing, certificates, secrets management and secure data handling",
+   "official_bullet_id": "S4.A.2",
+   "module_id": "M18",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6"
+   ],
+   "item_count": 13,
+   "suggested_time_minutes": 16,
+   "items": [
+    {
+     "item_id": "IT-13160",
+     "position": 1,
+     "microtopic_id": "S4.A.2.04",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does an X.509 certificate bind together?",
+     "options": [
+      "A hash and a salt",
+      "A private key and a web server",
+      "A public key and a subject",
+      "A session and a cookie",
+      "A password and a username"
+     ],
+     "options_4": [
+      "A private key and a web server",
+      "A session and a cookie",
+      "A public key and a subject",
+      "A password and a username"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13161",
+     "position": 2,
+     "microtopic_id": "S4.A.2.05",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Where should an application's database password be kept?",
+     "options": [
+      "In a shared spreadsheet that every developer on the team can open",
+      "Hard-coded in the source code of the application's main module",
+      "In a secrets vault, fetched at runtime with least-privilege access",
+      "In the application's log files so that support staff can find it",
+      "In a container image build file so that it ships with every release"
+     ],
+     "options_4": [
+      "In the application's log files so that support staff can find it",
+      "In a secrets vault, fetched at runtime with least-privilege access",
+      "Hard-coded in the source code of the application's main module",
+      "In a container image build file so that it ships with every release"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13162",
+     "position": 3,
+     "microtopic_id": "S4.A.2.06",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "In card payments, what is tokenisation?",
+     "options": [
+      "Hashing the card number with SHA-256 and printing it on receipts",
+      "Deleting the card number after each payment",
+      "Encrypting the card number with the customer's own private key",
+      "Showing only the last four digits of the card number on screen",
+      "Replacing the PAN with a surrogate value called a token"
+     ],
+     "options_4": [
+      "Showing only the last four digits of the card number on screen",
+      "Replacing the PAN with a surrogate value called a token",
+      "Hashing the card number with SHA-256 and printing it on receipts",
+      "Encrypting the card number with the customer's own private key"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13163",
+     "position": 4,
+     "microtopic_id": "S4.A.2.01",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In public-key encryption, which key does a sender use so that only Bank B can read the message?",
+     "options": [
+      "Bank B's private key",
+      "The sender's private key",
+      "Sender's public key",
+      "Bank B's public key",
+      "A key derived from the message hash"
+     ],
+     "options_4": [
+      "The sender's private key",
+      "Bank B's private key",
+      "Sender's public key",
+      "Bank B's public key"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13164",
+     "position": 5,
+     "microtopic_id": "S4.A.2.02",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does collision resistance of a cryptographic hash function mean?",
+     "options": [
+      "Hashed data can be decrypted later with the original hashing key",
+      "Finding the input from its output is easy only for the holder of the key",
+      "The same input produces a different output each time it is hashed",
+      "Finding two inputs with the same output is computationally infeasible",
+      "The output length grows in proportion to the length of the input data"
+     ],
+     "options_4": [
+      "Finding the input from its output is easy only for the holder of the key",
+      "The output length grows in proportion to the length of the input data",
+      "Finding two inputs with the same output is computationally infeasible",
+      "The same input produces a different output each time it is hashed"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13165",
+     "position": 6,
+     "microtopic_id": "S4.A.2.03",
+     "bullet_id": "S4.A.2",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A bank needs proof, usable later before a third party, that a customer signed a loan agreement. Why is a digital signature suitable but an HMAC not?",
+     "options": [
+      "HMACs cannot detect changes to a document",
+      "Digital signatures are faster to compute than HMACs on long documents",
+      "Digital signatures encrypt the agreement so no third party can read it",
+      "Only the signer holds the private key; an HMAC key is shared",
+      "HMACs need a certificate authority, while signatures need no keys at all"
+     ],
+     "options_4": [
+      "HMACs need a certificate authority, while signatures need no keys at all",
+      "Only the signer holds the private key; an HMAC key is shared",
+      "Digital signatures encrypt the agreement so no third party can read it",
+      "HMACs cannot detect changes to a document"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13166",
+     "position": 7,
+     "microtopic_id": "S4.A.2.04",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A net-banking server's private key is stolen, although its certificate is still within its validity dates. What should happen to the certificate?",
+     "options": [
+      "Nothing, because a certificate stays trustworthy until its notAfter date passes",
+      "The CA revokes it (for example on a CRL) and a new key pair is issued",
+      "Browsers replace their root CA with the bank's",
+      "The bank publishes the stolen private key so that customers can verify it",
+      "The bank extends its notAfter date so that customers are not shown warnings"
+     ],
+     "options_4": [
+      "The CA revokes it (for example on a CRL) and a new key pair is issued",
+      "The bank publishes the stolen private key so that customers can verify it",
+      "The bank extends its notAfter date so that customers are not shown warnings",
+      "Nothing, because a certificate stays trustworthy until its notAfter date passes"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13167",
+     "position": 8,
+     "microtopic_id": "S4.A.2.05",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A developer accidentally pushes a production API key to a shared Git repository and deletes the commit an hour later. What should be done first?",
+     "options": [
+      "Rotate (revoke and replace) the key at once, then check logs for misuse",
+      "Wait for the next scheduled quarterly rotation and replace it then",
+      "Make the repository private, since a private repository makes the key safe",
+      "Nothing more, since deleting the commit has removed every copy of the key",
+      "Rename the key's variable in the code so that attackers cannot recognise it"
+     ],
+     "options_4": [
+      "Rotate (revoke and replace) the key at once, then check logs for misuse",
+      "Make the repository private, since a private repository makes the key safe",
+      "Rename the key's variable in the code so that attackers cannot recognise it",
+      "Nothing more, since deleting the commit has removed every copy of the key"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13168",
+     "position": 9,
+     "microtopic_id": "S4.A.2.06",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A fraud-model team needs card transactions linked by card, but must never see real card numbers. Which handling fits best?",
+     "options": [
+      "Use consistent tokens for PANs, mask names, delete the extract after use",
+      "Keep the extract indefinitely in case the model needs to be rebuilt later",
+      "Show only the last four digits, which uniquely identifies every card for linking",
+      "Base64-encode the PANs so that the team cannot read them in the extract",
+      "Give the team the full PANs, since the model needs exact numbers to link transactions"
+     ],
+     "options_4": [
+      "Base64-encode the PANs so that the team cannot read them in the extract",
+      "Show only the last four digits, which uniquely identifies every card for linking",
+      "Use consistent tokens for PANs, mask names, delete the extract after use",
+      "Give the team the full PANs, since the model needs exact numbers to link transactions"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13169",
+     "position": 10,
+     "microtopic_id": "S4.A.2.02",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A developer says a token is \"encrypted with Base64\" before being stored. What is wrong with this description?",
+     "options": [
+      "Base64 is asymmetric encryption, so it needs the recipient's public key to work",
+      "Base64 is symmetric encryption, so the key must be rotated every ninety days",
+      "Base64 is a one-way hash, so the stored token could never be read back again",
+      "Base64 is a signature proving who made the token",
+      "Base64 is an encoding anyone can reverse; it uses no key, so no secrecy"
+     ],
+     "options_4": [
+      "Base64 is symmetric encryption, so the key must be rotated every ninety days",
+      "Base64 is a one-way hash, so the stored token could never be read back again",
+      "Base64 is asymmetric encryption, so it needs the recipient's public key to work",
+      "Base64 is an encoding anyone can reverse; it uses no key, so no secrecy"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13170",
+     "position": 11,
+     "microtopic_id": "S4.A.2.01",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A group of 50 staff each need a private channel with every other member using only symmetric keys, one key per pair. How many keys are needed?",
+     "options": [
+      "50",
+      "2,450",
+      "100",
+      "12,250",
+      "1,225"
+     ],
+     "options_4": [
+      "2,450",
+      "100",
+      "1,225",
+      "50"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13171",
+     "position": 12,
+     "microtopic_id": "S4.A.2.01",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank sends a nightly loan file to a bureau over HTTPS and also keeps a copy on a shared drive. An auditor flags a gap. What is the gap and the best fix?",
+     "options": [
+      "The file should be Base64-encoded before saving, which makes the stored copy unreadable",
+      "The stored copy is unprotected; encrypt it at rest with AES, keys in a KMS",
+      "The bureau should send the bank its private key",
+      "There is no gap, because HTTPS encryption also covers files after they are saved to disk",
+      "HTTPS is too weak for transfers; encrypt the whole file with RSA instead of using TLS"
+     ],
+     "options_4": [
+      "The stored copy is unprotected; encrypt it at rest with AES, keys in a KMS",
+      "HTTPS is too weak for transfers; encrypt the whole file with RSA instead of using TLS",
+      "The file should be Base64-encoded before saving, which makes the stored copy unreadable",
+      "There is no gap, because HTTPS encryption also covers files after they are saved to disk"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13172",
+     "position": 13,
+     "microtopic_id": "S4.A.2.02",
+     "bullet_id": "S4.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "After a breach, investigators find staff passwords stored as unsalted SHA-256 hashes; 300 accounts share one hash, which attackers cracked in seconds. Which change best addresses the weakness?",
+     "options": [
+      "Store passwords in plain text but restrict database access to admins",
+      "Encrypt the passwords with AES and keep the key on the same database server",
+      "Use a unique salt per password with a slow algorithm such as Argon2id",
+      "Base64-encode each password before hashing it with plain SHA-256",
+      "Switch from SHA-256 to SHA-512, keeping the scheme fast and unsalted"
+     ],
+     "options_4": [
+      "Switch from SHA-256 to SHA-512, keeping the scheme fast and unsalted",
+      "Encrypt the passwords with AES and keep the key on the same database server",
+      "Use a unique salt per password with a slow algorithm such as Argon2id",
+      "Base64-encode each password before hashing it with plain SHA-256"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M18-U2",
+   "title": "Unit 2: Common web and API risks: injection, Cross-Site Scripting, Cross-Site Request Forgery and insecure access control",
+   "official_bullet_id": "S4.A.3",
+   "module_id": "M18",
+   "lessons_required": [
+    "Lesson 2.1",
+    "Lesson 2.2",
+    "Lesson 2.3",
+    "Lesson 2.4",
+    "Lesson 2.5"
+   ],
+   "item_count": 13,
+   "suggested_time_minutes": 16,
+   "items": [
+    {
+     "item_id": "IT-13173",
+     "position": 1,
+     "microtopic_id": "S4.A.3.01",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why does a parameterised query prevent SQL injection?",
+     "options": [
+      "The database encrypts the input before it is placed inside the query string",
+      "The query runs with administrator rights, which blocks malicious statements",
+      "The input is sent only as a data value, so it cannot change the SQL text",
+      "The input is hashed, so the attacker's text never reaches the database",
+      "The input is checked against a list of banned SQL keywords before running"
+     ],
+     "options_4": [
+      "The input is checked against a list of banned SQL keywords before running",
+      "The database encrypts the input before it is placed inside the query string",
+      "The query runs with administrator rights, which blocks malicious statements",
+      "The input is sent only as a data value, so it cannot change the SQL text"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13174",
+     "position": 2,
+     "microtopic_id": "S4.A.3.02",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which description matches stored XSS?",
+     "options": [
+      "The payload is a forged request that uses the victim's session cookie automatically",
+      "The payload is processed only by client-side script and the response never changes",
+      "The payload is SQL text that changes a database query run by the server",
+      "The payload is in a crafted link and is echoed back once in the server's response",
+      "The payload is saved on the server and served to everyone who views that content"
+     ],
+     "options_4": [
+      "The payload is saved on the server and served to everyone who views that content",
+      "The payload is a forged request that uses the victim's session cookie automatically",
+      "The payload is processed only by client-side script and the response never changes",
+      "The payload is in a crafted link and is echoed back once in the server's response"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13175",
+     "position": 3,
+     "microtopic_id": "S4.A.3.03",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why can a CSRF attack succeed against a site that uses session cookies?",
+     "options": [
+      "Session cookies contain the user's password in plain, readable form",
+      "HTTPS connections allow third-party sites to change a request's contents",
+      "The attacker can read the victim's cookies directly from any other website",
+      "The browser attaches the site's cookies even to requests other sites start",
+      "Servers accept requests only from forms that they did not generate"
+     ],
+     "options_4": [
+      "HTTPS connections allow third-party sites to change a request's contents",
+      "The browser attaches the site's cookies even to requests other sites start",
+      "Session cookies contain the user's password in plain, readable form",
+      "The attacker can read the victim's cookies directly from any other website"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13176",
+     "position": 4,
+     "microtopic_id": "S4.A.3.04",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "An admin endpoint is hidden from the menu for ordinary users, but anyone who calls its URL directly can change limits. What kind of flaw is this?",
+     "options": [
+      "An expired TLS certificate",
+      "A missing function-level check",
+      "A cross-site request forgery flaw",
+      "A stored cross-site scripting flaw",
+      "A SQL injection flaw in the endpoint"
+     ],
+     "options_4": [
+      "A SQL injection flaw in the endpoint",
+      "A missing function-level check",
+      "A stored cross-site scripting flaw",
+      "A cross-site request forgery flaw"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13177",
+     "position": 5,
+     "microtopic_id": "S4.A.3.05",
+     "bullet_id": "S4.A.3",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How is the OWASP API Security Top 10 best described?",
+     "options": [
+      "A periodically revised ranking of common API risk categories, used for awareness",
+      "A legally binding regulation that every bank API must certify against each year",
+      "An encryption standard that defines which cipher suites APIs must use",
+      "A list of the ten most popular API products, ranked by market share",
+      "A complete checklist that guarantees an API is secure once every item is ticked"
+     ],
+     "options_4": [
+      "An encryption standard that defines which cipher suites APIs must use",
+      "A legally binding regulation that every bank API must certify against each year",
+      "A periodically revised ranking of common API risk categories, used for awareness",
+      "A complete checklist that guarantees an API is secure once every item is ticked"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13178",
+     "position": 6,
+     "microtopic_id": "S4.A.3.01",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A back-office tool runs the shell command \"ping \" + host, with host typed by the user. Someone enters \"8.8.8.8; cat /etc/passwd\". What is the best fix?",
+     "options": [
+      "Base64-encode the host value before appending it to the shell command",
+      "Avoid the shell; use a library call and allow-list the host",
+      "Run the tool with administrator rights so the command finishes quickly",
+      "Remove semicolons from the input and keep building the shell command",
+      "Log every command for later investigation"
+     ],
+     "options_4": [
+      "Run the tool with administrator rights so the command finishes quickly",
+      "Base64-encode the host value before appending it to the shell command",
+      "Remove semicolons from the input and keep building the shell command",
+      "Avoid the shell; use a library call and allow-list the host"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13179",
+     "position": 7,
+     "microtopic_id": "S4.A.3.02",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A complaint portal shows customer comments to staff by inserting them into the page as HTML. Which change is the primary defence against XSS here?",
+     "options": [
+      "Encode each comment for its output context before rendering it",
+      "Store the comments encrypted at rest in the complaints database",
+      "Require MFA before staff open comments",
+      "Add a Content Security Policy header and keep inserting raw HTML",
+      "Make the session cookie HttpOnly and leave the rendering unchanged"
+     ],
+     "options_4": [
+      "Encode each comment for its output context before rendering it",
+      "Add a Content Security Policy header and keep inserting raw HTML",
+      "Make the session cookie HttpOnly and leave the rendering unchanged",
+      "Require MFA before staff open comments"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13180",
+     "position": 8,
+     "microtopic_id": "S4.A.3.03",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "The add-beneficiary endpoint accepts POST requests authenticated only by the session cookie. Which measure is the primary CSRF defence?",
+     "options": [
+      "Move the endpoint to HTTPS, since encryption blocks forged requests",
+      "Set the cookie to SameSite=None so that it is sent on every cross-site request",
+      "Add a Content Security Policy that restricts the page's scripts",
+      "Change the endpoint to GET so that browsers treat the request as harmless",
+      "Require a per-session anti-CSRF token and reject requests lacking it"
+     ],
+     "options_4": [
+      "Require a per-session anti-CSRF token and reject requests lacking it",
+      "Set the cookie to SameSite=None so that it is sent on every cross-site request",
+      "Change the endpoint to GET so that browsers treat the request as harmless",
+      "Move the endpoint to HTTPS, since encryption blocks forged requests"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13181",
+     "position": 9,
+     "microtopic_id": "S4.A.3.04",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Logged in as customer A, a tester changes the account number in GET /accounts/1001/statement to 1002 and receives customer B's statement. What is the correct fix?",
+     "options": [
+      "Replace account numbers with random UUIDs only",
+      "Add rate limiting so that the tester cannot try many account numbers",
+      "Hide the account number from the URL by moving it into a cookie value",
+      "Check on the server that the account belongs to the logged-in user",
+      "Require MFA at login, since stronger authentication prevents this access"
+     ],
+     "options_4": [
+      "Require MFA at login, since stronger authentication prevents this access",
+      "Check on the server that the account belongs to the logged-in user",
+      "Replace account numbers with random UUIDs only",
+      "Hide the account number from the URL by moving it into a cookie value"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13182",
+     "position": 10,
+     "microtopic_id": "S4.A.3.03",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A bank adds anti-CSRF tokens to its transfer forms. A later test finds a stored XSS flaw on the same site. Why does this matter for CSRF protection?",
+     "options": [
+      "XSS forces the bank to remove HTTPS, which disables the tokens automatically",
+      "Script on the site can read the token and send valid requests",
+      "XSS only affects other websites, so tokens on the bank's own site remain safe",
+      "XSS changes only SameSite settings",
+      "It does not matter, because CSRF tokens also stop any XSS payload from running"
+     ],
+     "options_4": [
+      "It does not matter, because CSRF tokens also stop any XSS payload from running",
+      "XSS forces the bank to remove HTTPS, which disables the tokens automatically",
+      "XSS only affects other websites, so tokens on the bank's own site remain safe",
+      "Script on the site can read the token and send valid requests"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13183",
+     "position": 11,
+     "microtopic_id": "S4.A.3.01",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A team \"fixes\" SQL injection in a loan-search page by blocking the words OR and DROP and the quote character. Customers named O'Brien now cannot search, and testers still find a bypass. Which approach is best?",
+     "options": [
+      "Parameterised queries, allow-listed sort fields, least-privilege DB account",
+      "Add more banned words to the block-list and reject every input containing a space",
+      "Replace the database with a spreadsheet that does not understand SQL commands",
+      "Keep the block-list and add a web page warning customers not to type SQL",
+      "Encrypt the search box contents in the browser before sending them to the server"
+     ],
+     "options_4": [
+      "Encrypt the search box contents in the browser before sending them to the server",
+      "Parameterised queries, allow-listed sort fields, least-privilege DB account",
+      "Keep the block-list and add a web page warning customers not to type SQL",
+      "Add more banned words to the block-list and reject every input containing a space"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13184",
+     "position": 12,
+     "microtopic_id": "S4.A.3.02",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "A page script reads the part of the URL after \"#\" and writes it into the page with innerHTML. Server logs show nothing unusual, but a crafted link runs script in victims' browsers. What type of XSS is this, and what fix fits?",
+     "options": [
+      "DOM-based XSS; write the value with textContent in client code",
+      "SQL injection; switch the page's database queries to parameterised statements",
+      "CSRF; add anti-CSRF tokens to forms",
+      "Stored XSS; clean the database records that hold the attacker's saved script",
+      "Reflected XSS; encode the value in the server's HTML template before sending"
+     ],
+     "options_4": [
+      "SQL injection; switch the page's database queries to parameterised statements",
+      "Stored XSS; clean the database records that hold the attacker's saved script",
+      "Reflected XSS; encode the value in the server's HTML template before sending",
+      "DOM-based XSS; write the value with textContent in client code"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13185",
+     "position": 13,
+     "microtopic_id": "S4.A.3.04",
+     "bullet_id": "S4.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "In one test, a clerk reads another clerk's customer files at the same branch; in another, the clerk approves a loan above their limit by calling the approver API directly. How are these best classified?",
+     "options": [
+      "Both are authentication failures; both are fixed by requiring MFA for clerks",
+      "Both are cross-site scripting; both need output encoding on the customer screens",
+      "Horizontal, then vertical escalation; both need server-side checks per request",
+      "Vertical escalation, then horizontal escalation; both need stronger passwords for clerks",
+      "Both are SQL injection; both are fixed with parameterised queries in the API"
+     ],
+     "options_4": [
+      "Horizontal, then vertical escalation; both need server-side checks per request",
+      "Both are cross-site scripting; both need output encoding on the customer screens",
+      "Both are authentication failures; both are fixed by requiring MFA for clerks",
+      "Vertical escalation, then horizontal escalation; both need stronger passwords for clerks"
+     ],
+     "lesson_ref": "m18_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 25,
+  "draft_items": [],
+  "retired_items": [
+   "IT-13177"
+  ],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

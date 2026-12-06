@@ -4,6 +4,7 @@
  "generated": "2026-12-05",
  "status": "DRAFT_FOR_REVIEW",
  "governing_package": "academic-handoff v1.1.1",
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/). Register history: SRC-087 to SRC-120 appended in v1, SRC-121 to SRC-128 in v1.1; v1.1 metadata corrections to SRC-057, 060, 062, 083, 084, 086, 087, 092.",
  "module_id": "M09",
  "module_title": "Generative AI and LLM fundamentals",
  "section": {
@@ -19,9 +20,9 @@
   "notes": "pilot_learning_notes.md",
   "questions_learner": "pilot_practice_questions.json",
   "answer_key": "pilot_answer_key.md",
-  "item_author_records": "_build/pilot_items_full.json",
+  "item_author_records": "authoring/pilot_items_full.json",
   "validation_report": "pilot_content_validation.md",
-  "source_register": "../academic-handoff/source_register.csv (SRC-087 to SRC-120 appended in v1, SRC-121 to SRC-128 in v1.1; v1.1 metadata corrections to SRC-057, 060, 062, 083, 084, 086, 087, 092)",
+  "source_register": "../academic/source/source_register.csv",
   "changelog": "CHANGELOG.md",
   "source_additions_copy": "source_register_additions.csv"
  },
@@ -488,7 +489,7 @@
      "max_cognitive_level": "L4",
      "est_learning_minutes": 20,
      "notes_section": {
-      "section_heading": "### Lesson 1.5 · S2.A.1.03 · Context window: token limits, truncation, input + output tokens, long-context cost and latency trade-offs · `EXPLICIT` · P1 · max L",
+      "section_heading": "### Lesson 1.5 · S2.A.1.03 · Context window: token limits, truncation, input + output tokens, long-context cost and latency trade-offs · `EXPLICIT` · P1 · max L4",
       "lesson": "1.5",
       "start_line": 475,
       "end_line": 536,
@@ -603,7 +604,7 @@
      "max_cognitive_level": "L3",
      "est_learning_minutes": 15,
      "notes_section": {
-      "section_heading": "### Lesson 1.7 · S2.A.1.05 · Generation parameters: temperature, top-p, top-k, max tokens, stop sequences, frequency and presence penalties · `EXPLICIT` · P1 ·",
+      "section_heading": "### Lesson 1.7 · S2.A.1.05 · Generation parameters: temperature, top-p, top-k, max tokens, stop sequences, frequency and presence penalties · `EXPLICIT` · P1 · max L3",
       "lesson": "1.7",
       "start_line": 575,
       "end_line": 653,
@@ -1263,7 +1264,7 @@
      "max_cognitive_level": "L4",
      "est_learning_minutes": 20,
      "notes_section": {
-      "section_heading": "### Lesson 3.2 · S2.A.3.02 · Hallucination mitigation: grounding with RAG, citations, lower temperature, verification steps, constrained output, abstention · `I",
+      "section_heading": "### Lesson 3.2 · S2.A.3.02 · Hallucination mitigation: grounding with RAG, citations, lower temperature, verification steps, constrained output, abstention · `IMPLIED` · P2 · max L4",
       "lesson": "3.2",
       "start_line": 1181,
       "end_line": 1213,
@@ -1380,7 +1381,7 @@
      "max_cognitive_level": "L4",
      "est_learning_minutes": 20,
      "notes_section": {
-      "section_heading": "### Lesson 3.4 · S2.A.3.04 · Limitations: knowledge cut-off, context limits, arithmetic and reasoning errors, bias, prompt sensitivity, sycophancy · `EXPLICIT`",
+      "section_heading": "### Lesson 3.4 · S2.A.3.04 · Limitations: knowledge cut-off, context limits, arithmetic and reasoning errors, bias, prompt sensitivity, sycophancy · `EXPLICIT` · P1 · max L4",
       "lesson": "3.4",
       "start_line": 1250,
       "end_line": 1274,
@@ -1733,7 +1734,7 @@
      "max_cognitive_level": "L5",
      "est_learning_minutes": 20,
      "notes_section": {
-      "section_heading": "### Lesson 4.3 · S2.A.4.03 · Open vs proprietary trade-offs: data privacy and on-premises deployment, cost, customisation, licensing, support, latency · `IMPLIE",
+      "section_heading": "### Lesson 4.3 · S2.A.4.03 · Open vs proprietary trade-offs: data privacy and on-premises deployment, cost, customisation, licensing, support, latency · `IMPLIED` · P2 · max L5 · banking context",
       "lesson": "4.3",
       "start_line": 1538,
       "end_line": 1576,
@@ -1894,7 +1895,7 @@
      "max_cognitive_level": "L5",
      "est_learning_minutes": 20,
      "notes_section": {
-      "section_heading": "### Lesson 4.6 · S2.A.4.06 · Model selection criteria for a regulated bank: data residency, auditability, vendor lock-in · `IMPLIED` · P2 · max L5 · banking con",
+      "section_heading": "### Lesson 4.6 · S2.A.4.06 · Model selection criteria for a regulated bank: data residency, auditability, vendor lock-in · `IMPLIED` · P2 · max L5 · banking context",
       "lesson": "4.6",
       "start_line": 1641,
       "end_line": 1687,

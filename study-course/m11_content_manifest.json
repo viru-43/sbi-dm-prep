@@ -1,0 +1,1040 @@
+{
+ "manifest": "Module M11 content manifest",
+ "version": "m11-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M11",
+ "module_title": "AI agents, tool calling and human-in-the-loop",
+ "section": {
+  "id": "S2",
+  "questions": 20,
+  "marks": 33,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S2.C",
+ "recommended_sequence_position": 2,
+ "canonical_sequence_position": 11,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m11_learning_notes.md",
+  "questions_learner": "m11_practice_questions.json",
+  "answer_key": "m11_answer_key.md",
+  "item_author_records": "authoring/m11_items_full.json",
+  "validation_report": "m11_content_validation.md",
+  "source_additions": "m11_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S2.C.1": [
+    "S2.A.2"
+   ],
+   "S2.C.2": [
+    "S2.C.1"
+   ]
+  },
+  "handled_by": "S2.A.2 is taught in full in M09, which precedes M11 in both the recommended and canonical sequences; S2.C.1 is Unit 1 of this module. No bridge needed. The notes list the M09 lessons used.",
+  "bridge": null
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M11-U1",
+   "bullet": "S2.C.1",
+   "item_ids": [
+    "IT-10052",
+    "IT-10053",
+    "IT-10054",
+    "IT-10055",
+    "IT-10056",
+    "IT-10057",
+    "IT-10058",
+    "IT-10059",
+    "IT-10060",
+    "IT-10061",
+    "IT-10062",
+    "IT-10063",
+    "IT-10064",
+    "IT-10065",
+    "IT-10066"
+   ]
+  },
+  {
+   "set_id": "PS-M11-U2",
+   "bullet": "S2.C.2",
+   "item_ids": [
+    "IT-10067",
+    "IT-10068",
+    "IT-10069",
+    "IT-10070",
+    "IT-10071",
+    "IT-10072",
+    "IT-10073",
+    "IT-10074",
+    "IT-10075",
+    "IT-10076"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S2.C.1",
+   "text_verbatim": "AI-agent concepts, planning, memory and tool/function calling",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S2.C.1.01",
+     "microtopic": "AI-agent concepts: LLM + tools + control loop; agent vs workflow vs chatbot; autonomy levels",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S2.C.1.01 · AI-agent concepts: LLM + tools + control loop; agent vs workflow vs chatbot; autonomy levels · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.1",
+      "start_line": 92,
+      "end_line": 156,
+      "source_ids_cited": [
+       "SRC-085",
+       "SRC-130",
+       "SRC-135"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10054",
+       "set": "PS-M11-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-085",
+        "SRC-130"
+       ]
+      },
+      {
+       "item_id": "IT-10061",
+       "set": "PS-M11-U1",
+       "position": 10,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-085"
+       ]
+      },
+      {
+       "item_id": "IT-10064",
+       "set": "PS-M11-U1",
+       "position": 13,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-085",
+        "SRC-135"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-085",
+      "SRC-130",
+      "SRC-135"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.1.02",
+     "microtopic": "Planning: task decomposition, ReAct (reason + act), plan-and-execute, reflection/self-critique",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S2.C.1.02 · Planning: task decomposition, ReAct (reason + act), plan-and-execute, reflection/self-critique · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.4",
+      "start_line": 258,
+      "end_line": 298,
+      "source_ids_cited": [
+       "SRC-064",
+       "SRC-085",
+       "SRC-139",
+       "SRC-140"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10053",
+       "set": "PS-M11-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-064"
+       ]
+      },
+      {
+       "item_id": "IT-10056",
+       "set": "PS-M11-U1",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-140",
+        "SRC-064"
+       ]
+      },
+      {
+       "item_id": "IT-10057",
+       "set": "PS-M11-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-139",
+        "SRC-085"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-064",
+      "SRC-085",
+      "SRC-139",
+      "SRC-140"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.1.03",
+     "microtopic": "Memory: short-term (context window), long-term (vector store), episodic vs semantic memory, summarisation",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S2.C.1.03 · Memory: short-term (context window), long-term (vector store), episodic vs semantic memory, summarisation · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.5",
+      "start_line": 299,
+      "end_line": 345,
+      "source_ids_cited": [
+       "SRC-059",
+       "SRC-100",
+       "SRC-136",
+       "SRC-137",
+       "SRC-138"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10058",
+       "set": "PS-M11-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-100",
+        "SRC-138"
+       ]
+      },
+      {
+       "item_id": "IT-10063",
+       "set": "PS-M11-U1",
+       "position": 12,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-138"
+       ]
+      },
+      {
+       "item_id": "IT-10066",
+       "set": "PS-M11-U1",
+       "position": 15,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-136",
+        "SRC-137"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-059",
+      "SRC-100",
+      "SRC-136",
+      "SRC-137",
+      "SRC-138"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.1.04",
+     "microtopic": "Tool/function calling: tool definitions with JSON Schema, model proposes call, application executes, result fed back; parallel calls",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S2.C.1.04 · Tool/function calling: tool definitions with JSON Schema, model proposes call, application executes, result fed back; parallel calls · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.2",
+      "start_line": 157,
+      "end_line": 211,
+      "source_ids_cited": [
+       "SRC-129",
+       "SRC-132",
+       "SRC-134"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10052",
+       "set": "PS-M11-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-129",
+        "SRC-134"
+       ]
+      },
+      {
+       "item_id": "IT-10055",
+       "set": "PS-M11-U1",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-129",
+        "SRC-134",
+        "SRC-135"
+       ]
+      },
+      {
+       "item_id": "IT-10059",
+       "set": "PS-M11-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-132"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-129",
+      "SRC-132",
+      "SRC-134",
+      "SRC-135"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.1.05",
+     "microtopic": "Tool-call error handling and validation of arguments",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S2.C.1.05 · Tool-call error handling and validation of arguments · `IMPLIED` · P2 · max L4",
+      "lesson": "1.3",
+      "start_line": 212,
+      "end_line": 257,
+      "source_ids_cited": [
+       "SRC-131",
+       "SRC-133",
+       "SRC-134",
+       "SRC-135"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10060",
+       "set": "PS-M11-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-131"
+       ]
+      },
+      {
+       "item_id": "IT-10062",
+       "set": "PS-M11-U1",
+       "position": 11,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-133",
+        "SRC-135"
+       ]
+      },
+      {
+       "item_id": "IT-10065",
+       "set": "PS-M11-U1",
+       "position": 14,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-131",
+        "SRC-085"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-085",
+      "SRC-131",
+      "SRC-133",
+      "SRC-134",
+      "SRC-135"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.1.06",
+     "microtopic": "Multi-agent systems and frameworks (LangChain, LangGraph, LlamaIndex) - named only in Manager syllabus",
+     "classification": "MANAGER_ADJACENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Manager syllabus · S2.C.1.06 · Multi-agent systems and frameworks** · `MANAGER_ADJACENT` · P4 · recognition only (max L2)",
+      "lesson": "optional box",
+      "start_line": 346,
+      "end_line": 354,
+      "source_ids_cited": [
+       "SRC-085"
+      ],
+      "labels_used": [
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-085"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S2.C.2",
+   "text_verbatim": "Human-in-the-loop, task completion and guardrails",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S2.C.2.01",
+     "microtopic": "Human-in-the-loop: approval gates, escalation, review queues, maker-checker",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S2.C.2.01 · Human-in-the-loop: approval gates, escalation, review queues, maker-checker · `EXPLICIT` · P1 · max L4 · banking context",
+      "lesson": "2.1",
+      "start_line": 425,
+      "end_line": 466,
+      "source_ids_cited": [
+       "SRC-041",
+       "SRC-085",
+       "SRC-141",
+       "SRC-142"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10067",
+       "set": "PS-M11-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-142"
+       ]
+      },
+      {
+       "item_id": "IT-10071",
+       "set": "PS-M11-U2",
+       "position": 5,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-041",
+        "SRC-085"
+       ]
+      },
+      {
+       "item_id": "IT-10073",
+       "set": "PS-M11-U2",
+       "position": 7,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-041",
+        "SRC-141"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-041",
+      "SRC-085",
+      "SRC-141",
+      "SRC-142"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.2.02",
+     "microtopic": "Human-in-the-loop vs human-on-the-loop vs human-out-of-the-loop",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S2.C.2.02 · Human-in-the-loop vs human-on-the-loop vs human-out-of-the-loop · `IMPLIED` · P2 · max L4",
+      "lesson": "2.2",
+      "start_line": 467,
+      "end_line": 497,
+      "source_ids_cited": [
+       "SRC-141"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10068",
+       "set": "PS-M11-U2",
+       "position": 2,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-141"
+       ]
+      },
+      {
+       "item_id": "IT-10074",
+       "set": "PS-M11-U2",
+       "position": 8,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-141"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-141"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.2.03",
+     "microtopic": "Task completion: success criteria, stopping conditions, max-iteration limits, failure recovery",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S2.C.2.03 · Task completion: success criteria, stopping conditions, max-iteration limits, failure recovery · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.3",
+      "start_line": 498,
+      "end_line": 540,
+      "source_ids_cited": [
+       "SRC-085",
+       "SRC-109",
+       "SRC-130",
+       "SRC-131"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10069",
+       "set": "PS-M11-U2",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-085"
+       ]
+      },
+      {
+       "item_id": "IT-10075",
+       "set": "PS-M11-U2",
+       "position": 9,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-085",
+        "SRC-131"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-085",
+      "SRC-109",
+      "SRC-130",
+      "SRC-131"
+     ]
+    },
+    {
+     "microtopic_id": "S2.C.2.04",
+     "microtopic": "Guardrails: input/output filtering, topic restriction, PII redaction, schema validation, policy and permission checks",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S2.C.2.04 · Guardrails: input/output filtering, topic restriction, PII redaction, schema validation, policy and permission checks · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.4",
+      "start_line": 541,
+      "end_line": 581,
+      "source_ids_cited": [
+       "SRC-040",
+       "SRC-041",
+       "SRC-065",
+       "SRC-085",
+       "SRC-135"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10070",
+       "set": "PS-M11-U2",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-040",
+        "SRC-135"
+       ]
+      },
+      {
+       "item_id": "IT-10072",
+       "set": "PS-M11-U2",
+       "position": 6,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-065"
+       ]
+      },
+      {
+       "item_id": "IT-10076",
+       "set": "PS-M11-U2",
+       "position": 10,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-041",
+        "SRC-135",
+        "SRC-040"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-040",
+      "SRC-041",
+      "SRC-065",
+      "SRC-085",
+      "SRC-135"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-040",
+   "title": "LLM01:2025 Prompt Injection",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Direct vs indirect injection; 7 mitigation headings incl. segregate external content, least privilege, human approval for high-risk actions",
+   "cited_in_microtopics": [
+    "S2.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-041",
+   "title": "LLM06:2025 Excessive Agency",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Root causes: excessive functionality, excessive permissions, excessive autonomy; mitigations incl. minimise extensions and permissions, require user approval, complete mediation",
+   "cited_in_microtopics": [
+    "S2.C.2.01",
+    "S2.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-059",
+   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "publisher": "Lewis et al. (arXiv 2005.11401)",
+   "url": "https://arxiv.org/abs/2005.11401",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "RAG: parametric + non-parametric memory, provenance, updating knowledge",
+   "cited_in_microtopics": [
+    "S2.C.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-064",
+   "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+   "publisher": "Yao et al. (arXiv 2210.03629)",
+   "url": "https://arxiv.org/abs/2210.03629",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Interleaved reasoning traces and actions",
+   "cited_in_microtopics": [
+    "S2.C.1.02"
+   ]
+  },
+  {
+   "source_id": "SRC-065",
+   "title": "LLM02:2025 Sensitive Information Disclosure",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "PII/financial details; sanitisation, redaction, access control",
+   "cited_in_microtopics": [
+    "S2.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-085",
+   "title": "Building effective AI agents (engineering article, 19 Dec 2024)",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "access_status": "ACCESSED_DIAG_V1.2_DRAFT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Agents are LLMs using tools based on environmental feedback in a loop; plan, get ground truth from tool results at each step, decide next action. Used for the general concept only",
+   "cited_in_microtopics": [
+    "S2.C.1.01",
+    "S2.C.1.02",
+    "S2.C.1.05",
+    "S2.C.1.06",
+    "S2.C.2.01",
+    "S2.C.2.03",
+    "S2.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-100",
+   "title": "Context windows (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. Context window = all text the model can reference incl. the response; working memory, distinct from training corpus; accuracy/recall degrade as tokens grow (context rot); current vs earlier-model overflow behaviour. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-109",
+   "title": "Define success criteria and build evaluations (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. Develop test cases incl. edge cases; held-out evals; code-based (exact/string match), human and LLM-based grading with rubrics. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-129",
+   "title": "Tool use with Claude: overview (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "CURL_HTML. Model returns a structured call; client tools run in your application (stop_reason tool_use, tool_use blocks, your code returns tool_result); server tools run on Anthropic infrastructure; tool definitions and blocks count as input tokens plus a tool-use system prompt; strict: true for schema conformance. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.04"
+   ]
+  },
+  {
+   "source_id": "SRC-130",
+   "title": "How tool use works (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "CURL_HTML. Client-side agentic loop is a while loop keyed on stop_reason; exits on end_turn, max_tokens, stop_sequence or refusal; server-side tool loop has an iteration limit. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.01",
+    "S2.C.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-131",
+   "title": "Handle tool calls (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "CURL_HTML. is_error true for tool execution errors and invalid calls (e.g. missing required parameter); model can call again or tell the user; strict tool use eliminates invalid calls. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.05",
+    "S2.C.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-132",
+   "title": "Parallel tool use (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "CURL_HTML. By default multiple tools may be called in one response; independent read-only operations usually safe in parallel for lower latency; can be disabled. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.04"
+   ]
+  },
+  {
+   "source_id": "SRC-133",
+   "title": "Strict tool use (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "CURL_HTML. strict: true guarantees tool inputs match the JSON Schema via grammar-constrained sampling; without it the model might return wrong types or omit required fields. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.05"
+   ]
+  },
+  {
+   "source_id": "SRC-134",
+   "title": "Function calling (OpenAI API docs)",
+   "publisher": "OpenAI",
+   "url": "https://developers.openai.com/api/docs/guides/function-calling",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "WEBFETCH (first 100k characters). Five-step flow: request with tools, receive tool call, execute in application, second request with tool output, final response or more calls; assume several calls per response; strict field enforces strict mode. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.04",
+    "S2.C.1.05"
+   ]
+  },
+  {
+   "source_id": "SRC-135",
+   "title": "Mitigate jailbreaks and prompt injections (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "CURL_HTML. Harmlessness screens with a lightweight model; input validation for known injection patterns; least privilege (no unneeded secrets, sandboxed tools, narrow permissions); continuous monitoring. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.01",
+    "S2.C.1.04",
+    "S2.C.1.05",
+    "S2.C.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-136",
+   "title": "Context editing (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "CURL_HTML. Tool result clearing for agentic workflows; compaction generates a summary and replaces full conversation history. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-137",
+   "title": "Memory tool (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "CURL_HTML. Store and retrieve information across conversations in memory files that persist between sessions, without keeping everything in the context window. Used as one vendor example only. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-138",
+   "title": "Cognitive Architectures for Language Agents (CoALA)",
+   "publisher": "Sumers, Yao, Narasimhan, Griffiths (arXiv 2309.02427; TMLR)",
+   "url": "https://arxiv.org/abs/2309.02427",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "Full PDF via WEBFETCH (section 4.1). Working memory = active information for the current decision cycle; episodic = experience from earlier cycles; semantic = knowledge about the world and itself; procedural = LLM weights and agent code. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.03"
+   ]
+  },
+  {
+   "source_id": "SRC-139",
+   "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+   "publisher": "Shinn et al. (arXiv 2303.11366; NeurIPS 2023)",
+   "url": "https://arxiv.org/abs/2303.11366",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "Abstract page via WEBFETCH. Agents verbally reflect on task feedback and keep reflective text in an episodic memory buffer to improve later trials; no weight updates. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.02"
+   ]
+  },
+  {
+   "source_id": "SRC-140",
+   "title": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+   "publisher": "Wang et al. (arXiv 2305.04091; ACL 2023)",
+   "url": "https://arxiv.org/abs/2305.04091",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "Abstract page via WEBFETCH. Devise a plan dividing the task into subtasks, then carry out the subtasks according to the plan. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.1.02"
+   ]
+  },
+  {
+   "source_id": "SRC-141",
+   "title": "AI agentic addendum: key terms",
+   "publisher": "Australian Government (digital.gov.au; publisher inferred from the domain)",
+   "url": "https://www.digital.gov.au/policy/ai/ai-agentic-addendum-key-terms",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "WEBFETCH. Definitions of human-in-the-loop, human-on-the-loop, human-out-of-the-loop and human oversight. Used for general definitions only; not an Indian or SBI requirement. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.2.01",
+    "S2.C.2.02"
+   ]
+  },
+  {
+   "source_id": "SRC-142",
+   "title": "Master Circular on Customer Service - UCBs (RBI/2015-16/61, DCBR.CO.BPD.(PCB).MC.No.15/12.05.001/2015-16), 1 Jul 2015",
+   "publisher": "Reserve Bank of India",
+   "url": "https://rbi.org.in/commonman/english/scripts/Notification.aspx?Id=1588",
+   "access_status": "ACCESSED_STUDY_M11",
+   "added_in": "M11",
+   "access_method_and_notes": "WEBFETCH (first 100k characters). Annex VI: banks may put in place a maker-checker system for account-number information; branch-requested transactions use a maker-checker process (one employee inputs, another checks). Used only as an example that maker-checker is an established banking control. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S2.C.2.01"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 10,
+  "items": 25,
+  "sources_cited": 23,
+  "new_sources": 14
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 25,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

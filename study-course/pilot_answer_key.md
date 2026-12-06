@@ -4,7 +4,7 @@
 
 **Version:** pilot v1.1 (5 Dec 2026). Changed in v1.1: IT-10002 (provider-aware stem and key; three distractors lengthened so the key is not the longest option), IT-10006 (names the OpenAI API convention), IT-10042 (rationale wording on model capacity), IT-10049 (key and explanation wording on model capacity). Key letters unchanged for every item. All other items are unchanged.
 
-**How to read it.** Each entry gives the keyed answer for the 5-option form and for the 4-option form (`options_4` in the question file), the explanation with source IDs, why each wrong option is wrong, and the lesson to revisit. Source IDs resolve in `academic-handoff/source_register.csv`.
+**How to read it.** Each entry gives the keyed answer for the 5-option form and for the 4-option form (`options_4` in the question file), the explanation with source IDs, why each wrong option is wrong, and the lesson to revisit. Source IDs resolve in the source register (`../academic/source/source_register.csv` in the local app folder; `academic-handoff/source_register.csv` in project files).
 
 **After checking:** tag each miss with one error tag (CONCEPT_GAP, CONFUSION_BETWEEN_SIMILAR_TERMS, MISREAD_QUESTION, CALCULATION_SLIP, TIME_PRESSURE_GUESS, OVERTHINKING_CHANGED_CORRECT, OUT_OF_SYLLABUS_UNKNOWN) and re-read the named lesson before re-trying.
 

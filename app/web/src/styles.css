@@ -343,6 +343,11 @@ kbd {
   color: var(--text);
 }
 
+.badge-enrichment {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
 .badge-supporting,
 .badge-optional-manager-syllabus,
 .badge-manager-adjacent {
@@ -456,6 +461,50 @@ kbd {
   border-left: 4px solid var(--accent);
   background: var(--accent-soft);
   border-radius: 0 8px 8px 0;
+}
+
+/* Optional boxes: beyond-syllabus enrichment and Manager-syllabus topics. Never examined for DM. */
+.markdown .optional-box {
+  margin: 1.5em 0;
+  padding: 0.75rem 1rem;
+  border: 1px dashed var(--border);
+  border-left: 4px solid var(--amber);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: var(--surface);
+}
+
+.markdown .optional-box.optional-manager {
+  border-left-color: var(--muted);
+}
+
+.markdown .optional-box > p:first-child {
+  margin-top: 0;
+}
+
+.optional-box-kicker {
+  display: block;
+  font-style: normal;
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+
+.optional-manager .optional-box-kicker {
+  color: var(--muted);
+}
+
+.optional-box-meta {
+  font-style: normal;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.markdown .optional-box-note {
+  margin-top: -0.4em;
+  font-size: 0.85rem;
+  color: var(--muted);
 }
 
 .table-wrap {
@@ -1222,4 +1271,31 @@ textarea {
   justify-content: flex-end;
   gap: 0.6rem;
   margin-top: 1rem;
+}
+
+.module-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin: 0 0 1.5rem;
+  font-size: 0.85rem;
+}
+
+.module-jump a {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+
+.module h2[id] {
+  scroll-margin-top: calc(var(--banner-h) + 4rem);
+}
+
+.module-filter {
+  display: block;
+  margin: 1.5rem 0 0.5rem;
+  font-size: 0.9rem;
+}
+
+.module-filter select {
+  font: inherit;
+  max-width: 100%;
 }

@@ -1,6 +1,5 @@
 import { type ContentIssue, throwIfIssues } from "./errors.ts";
 import { findHeadings, LESSON_HEADING, UNIT_HEADING } from "./lessons.ts";
-import { CONTENT_PATHS } from "./paths.ts";
 
 /** A titled block of the notes that is not a lesson. */
 export interface NoteSection {
@@ -43,12 +42,12 @@ function trim(lines: readonly string[]): string {
 }
 
 /**
- * Splits pilot_learning_notes.md into the parts that are not lessons: module sections before
+ * Splits a module's learning notes into the parts that are not lessons: module sections before
  * and after the units, and for each unit its preamble, opening sections and closing sections.
  * Headings inside code fences are ignored. A non-lesson section between two lessons of a unit
  * is an error, so no text can be dropped silently.
  */
-export function parseNoteSections(markdown: string, path: string = CONTENT_PATHS.learningNotes): ModuleNotes {
+export function parseNoteSections(markdown: string, path: string): ModuleNotes {
   const lines = markdown.split(/\r?\n/);
   const issues: ContentIssue[] = [];
   const headings = findHeadings(lines, path, issues);

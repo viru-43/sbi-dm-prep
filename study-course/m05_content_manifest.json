@@ -1,0 +1,1918 @@
+{
+ "manifest": "Module M05 content manifest",
+ "version": "m05-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M05",
+ "module_title": "Relational databases, SQL, NoSQL and vector databases",
+ "section": {
+  "id": "S1",
+  "questions": 15,
+  "marks": 25,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S1.B",
+ "recommended_sequence_position": 4,
+ "canonical_sequence_position": 5,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m05_learning_notes.md",
+  "questions_learner": "m05_practice_questions.json",
+  "answer_key": "m05_answer_key.md",
+  "item_author_records": "authoring/m05_items_full.json",
+  "validation_report": "m05_content_validation.md",
+  "source_additions": "m05_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S1.B.2": [],
+   "S1.B.3": [
+    "S1.B.2"
+   ]
+  },
+  "handled_by": "S1.B.2 has no prerequisite; S1.B.3 depends on S1.B.2, which is Unit 1 of this module. Embeddings (used in S1.B.3.13-17) were previewed in M09 Bridge 0.8 and are re-explained briefly. No bridge needed.",
+  "bridge": null
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M05-U1",
+   "bullet": "S1.B.2",
+   "item_ids": [
+    "IT-10103",
+    "IT-10104",
+    "IT-10105",
+    "IT-10106",
+    "IT-10107",
+    "IT-10108",
+    "IT-10109",
+    "IT-10110",
+    "IT-10111",
+    "IT-10112",
+    "IT-10113",
+    "IT-10114",
+    "IT-10115",
+    "IT-10116",
+    "IT-10117",
+    "IT-10118",
+    "IT-10119",
+    "IT-10120"
+   ]
+  },
+  {
+   "set_id": "PS-M05-U2",
+   "bullet": "S1.B.3",
+   "item_ids": [
+    "IT-10121",
+    "IT-10122",
+    "IT-10123",
+    "IT-10124",
+    "IT-10125",
+    "IT-10126",
+    "IT-10127",
+    "IT-10128",
+    "IT-10129",
+    "IT-10130",
+    "IT-10131",
+    "IT-10132",
+    "IT-10133",
+    "IT-10134",
+    "IT-10135",
+    "IT-10136",
+    "IT-10137",
+    "IT-10138",
+    "IT-10139",
+    "IT-10140",
+    "IT-10141",
+    "IT-10142",
+    "IT-10143",
+    "IT-10144",
+    "IT-10145",
+    "IT-10146",
+    "IT-10147"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S1.B.2",
+   "text_verbatim": "Relational databases, ACID properties, keys, indexes, normalization and joins",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.B.2.01",
+     "microtopic": "Relational model: relation, tuple, attribute, domain, schema, degree, cardinality",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S1.B.2.01 · Relational model: relation, tuple, attribute, domain, schema, degree, cardinality · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.1",
+      "start_line": 67,
+      "end_line": 93,
+      "source_ids_cited": [
+       "SRC-169"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10103",
+       "set": "PS-M05-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-169"
+       ]
+      },
+      {
+       "item_id": "IT-10106",
+       "set": "PS-M05-U1",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-169"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-169"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.2.02",
+     "microtopic": "ACID properties: atomicity, consistency, isolation, durability",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S1.B.2.02 · ACID properties: atomicity, consistency, isolation, durability · `EXPLICIT` · P1 · max L2 · banking context",
+      "lesson": "1.8",
+      "start_line": 266,
+      "end_line": 286,
+      "source_ids_cited": [
+       "SRC-053",
+       "SRC-181"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10105",
+       "set": "PS-M05-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-053"
+       ]
+      },
+      {
+       "item_id": "IT-10111",
+       "set": "PS-M05-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-053",
+        "SRC-161"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-053",
+      "SRC-161",
+      "SRC-181"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.2.03",
+     "microtopic": "Transactions: COMMIT, ROLLBACK, SAVEPOINT; concurrency anomalies (dirty read, non-repeatable read, phantom); isolation levels",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.9 · S1.B.2.03 · Transactions: COMMIT, ROLLBACK, SAVEPOINT; concurrency anomalies (dirty read, non-repeatable read, phantom); isolation levels · `IMPLIED` · P2 · max L2",
+      "lesson": "1.9",
+      "start_line": 287,
+      "end_line": 316,
+      "source_ids_cited": [
+       "SRC-053",
+       "SRC-161"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10112",
+       "set": "PS-M05-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-161"
+       ]
+      },
+      {
+       "item_id": "IT-10113",
+       "set": "PS-M05-U1",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-053"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-053",
+      "SRC-161"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.2.04",
+     "microtopic": "Keys: super key, candidate key, primary key, alternate key, foreign key, composite key, surrogate key",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S1.B.2.04 · Keys: super key, candidate key, primary key, alternate key, foreign key, composite key, surrogate key · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.3",
+      "start_line": 110,
+      "end_line": 138,
+      "source_ids_cited": [
+       "SRC-162",
+       "SRC-169"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10104",
+       "set": "PS-M05-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-169"
+       ]
+      },
+      {
+       "item_id": "IT-10115",
+       "set": "PS-M05-U1",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-169"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-162",
+      "SRC-169"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.2.05",
+     "microtopic": "Integrity constraints: entity integrity, referential integrity, ON DELETE CASCADE/SET NULL, NOT NULL, UNIQUE, CHECK",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S1.B.2.05 · Integrity constraints: entity integrity, referential integrity, ON DELETE CASCADE/SET NULL, NOT NULL, UNIQUE, CHECK · `IMPLIED` · P2 · max L3",
+      "lesson": "1.4",
+      "start_line": 139,
+      "end_line": 167,
+      "source_ids_cited": [
+       "SRC-162"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10108",
+       "set": "PS-M05-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-162"
+       ]
+      },
+      {
+       "item_id": "IT-10116",
+       "set": "PS-M05-U1",
+       "position": 14,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-162"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-162"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.2.06",
+     "microtopic": "Indexes: B-tree/B+ tree, hash index, clustered vs non-clustered, composite index, read/write trade-offs",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.10 · S1.B.2.06 · Indexes: B-tree/B+ tree, hash index, clustered vs non-clustered, composite index, read/write trade-offs · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.10",
+      "start_line": 317,
+      "end_line": 346,
+      "source_ids_cited": [
+       "SRC-163",
+       "SRC-164",
+       "SRC-165"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10114",
+       "set": "PS-M05-U1",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-163"
+       ]
+      },
+      {
+       "item_id": "IT-10120",
+       "set": "PS-M05-U1",
+       "position": 18,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-164",
+        "SRC-163",
+        "SRC-165"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-163",
+      "SRC-164",
+      "SRC-165"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.2.07",
+     "microtopic": "Normalization: functional dependencies, closure, 1NF, 2NF, 3NF, BCNF; update/insert/delete anomalies",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S1.B.2.07 · Normalization: functional dependencies, closure, 1NF, 2NF, 3NF, BCNF; update/insert/delete anomalies · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.6",
+      "start_line": 203,
+      "end_line": 243,
+      "source_ids_cited": [
+       "SRC-166",
+       "SRC-167",
+       "SRC-168"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10110",
+       "set": "PS-M05-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-166",
+        "SRC-167"
+       ]
+      },
+      {
+       "item_id": "IT-10118",
+       "set": "PS-M05-U1",
+       "position": 16,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-167"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-166",
+      "SRC-167",
+      "SRC-168"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.2.08",
+     "microtopic": "Denormalization and when to use it (reporting/analytics)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S1.B.2.08 · Denormalization and when to use it (reporting/analytics) · `IMPLIED` · P2 · max L4",
+      "lesson": "1.7",
+      "start_line": 244,
+      "end_line": 265,
+      "source_ids_cited": [
+       "SRC-166",
+       "SRC-168"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10119",
+       "set": "PS-M05-U1",
+       "position": 17,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-168"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-166",
+      "SRC-168"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.2.09",
+     "microtopic": "Joins: inner, left/right/full outer, cross, self, natural; result-cardinality reasoning",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S1.B.2.09 · Joins: inner, left/right/full outer, cross, self, natural; result-cardinality reasoning · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.5",
+      "start_line": 168,
+      "end_line": 202,
+      "source_ids_cited": [
+       "SRC-054"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10109",
+       "set": "PS-M05-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-054"
+       ]
+      },
+      {
+       "item_id": "IT-10117",
+       "set": "PS-M05-U1",
+       "position": 15,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-054"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-054"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.2.10",
+     "microtopic": "ER diagrams: entities, attributes, relationships, cardinality (ER named explicitly only in Manager syllabus)",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S1.B.2.10 · ER diagrams: entities, attributes, relationships, cardinality (ER named explicitly only in Manager syllabus) · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.2",
+      "start_line": 94,
+      "end_line": 109,
+      "source_ids_cited": [
+       "SRC-170"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10107",
+       "set": "PS-M05-U1",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-170"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-170"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.2.11",
+     "microtopic": "Relational algebra and tuple relational calculus",
+     "classification": "ENRICHMENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Beyond syllabus · S1.B.2.11 · Relational algebra and tuple relational calculus** · P4 · recognition only",
+      "lesson": "optional box",
+      "start_line": 347,
+      "end_line": 354,
+      "source_ids_cited": [
+       "SRC-169"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-169"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S1.B.3",
+   "text_verbatim": "SQL basics; NoSQL and vector-database concepts",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.B.3.01",
+     "microtopic": "SQL command categories: DDL (CREATE, ALTER, DROP, TRUNCATE), DML (SELECT, INSERT, UPDATE, DELETE), DCL (GRANT, REVOKE), TCL (COMMIT, ROLLBACK, SAVEPOINT)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S1.B.3.01 · SQL command categories: DDL (CREATE, ALTER, DROP, TRUNCATE), DML (SELECT, INSERT, UPDATE, DELETE), DCL (GRANT, REVOKE), TCL (COMMIT, ROLLBACK, SAVEPOINT) · `EXPLICIT` · P1 · max L3",
+      "lesson": "2.1",
+      "start_line": 415,
+      "end_line": 435,
+      "source_ids_cited": [
+       "SRC-179"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10121",
+       "set": "PS-M05-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-179"
+       ]
+      },
+      {
+       "item_id": "IT-10125",
+       "set": "PS-M05-U2",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-179"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-179"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.02",
+     "microtopic": "SELECT with WHERE, ORDER BY, DISTINCT, LIMIT/TOP, BETWEEN, LIKE, IN",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S1.B.3.02 · SELECT with WHERE, ORDER BY, DISTINCT, LIMIT/TOP, BETWEEN, LIKE, IN · `IMPLIED` · P2 · max L3",
+      "lesson": "2.3",
+      "start_line": 459,
+      "end_line": 484,
+      "source_ids_cited": [
+       "SRC-177",
+       "SRC-178"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10123",
+       "set": "PS-M05-U2",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-178"
+       ]
+      },
+      {
+       "item_id": "IT-10126",
+       "set": "PS-M05-U2",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-177"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-177",
+      "SRC-178"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.03",
+     "microtopic": "Aggregate functions (COUNT, SUM, AVG, MIN, MAX) with GROUP BY and HAVING; WHERE vs HAVING",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.5 · S1.B.3.03 · Aggregate functions (COUNT, SUM, AVG, MIN, MAX) with GROUP BY and HAVING; WHERE vs HAVING · `IMPLIED` · P2 · max L4",
+      "lesson": "2.5",
+      "start_line": 508,
+      "end_line": 531,
+      "source_ids_cited": [
+       "SRC-175"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10128",
+       "set": "PS-M05-U2",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-175"
+       ]
+      },
+      {
+       "item_id": "IT-10143",
+       "set": "PS-M05-U2",
+       "position": 23,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-175"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-175"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.04",
+     "microtopic": "NULL semantics (IS NULL, COUNT(*) vs COUNT(col), three-valued logic)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S1.B.3.04 · NULL semantics (IS NULL, COUNT(*) vs COUNT(col), three-valued logic) · `IMPLIED` · P2 · max L4",
+      "lesson": "2.4",
+      "start_line": 485,
+      "end_line": 507,
+      "source_ids_cited": [
+       "SRC-055",
+       "SRC-173"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10127",
+       "set": "PS-M05-U2",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-173"
+       ]
+      },
+      {
+       "item_id": "IT-10137",
+       "set": "PS-M05-U2",
+       "position": 17,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-173"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-055",
+      "SRC-173"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.05",
+     "microtopic": "Subqueries, correlated subqueries, EXISTS vs IN",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.6 · S1.B.3.05 · Subqueries, correlated subqueries, EXISTS vs IN · `IMPLIED` · P2 · max L4",
+      "lesson": "2.6",
+      "start_line": 532,
+      "end_line": 557,
+      "source_ids_cited": [
+       "SRC-172"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10129",
+       "set": "PS-M05-U2",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-172"
+       ]
+      },
+      {
+       "item_id": "IT-10144",
+       "set": "PS-M05-U2",
+       "position": 24,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-172"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-172"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.06",
+     "microtopic": "DELETE vs TRUNCATE vs DROP",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S1.B.3.06 · DELETE vs TRUNCATE vs DROP · `IMPLIED` · P2 · max L4",
+      "lesson": "2.2",
+      "start_line": 436,
+      "end_line": 458,
+      "source_ids_cited": [
+       "SRC-171",
+       "SRC-179"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10142",
+       "set": "PS-M05-U2",
+       "position": 22,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-171"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-171",
+      "SRC-179"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.07",
+     "microtopic": "Views",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.7 · S1.B.3.07 · Views · `IMPLIED` · P2 · max L2",
+      "lesson": "2.7",
+      "start_line": 558,
+      "end_line": 571,
+      "source_ids_cited": [
+       "SRC-176"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10130",
+       "set": "PS-M05-U2",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-176"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-176"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.08",
+     "microtopic": "Window functions (ROW_NUMBER, RANK, DENSE_RANK, running totals)",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.8 · S1.B.3.08 · Window functions (ROW_NUMBER, RANK, DENSE_RANK, running totals) · `SUPPORTING` · P3 · max L3",
+      "lesson": "2.8",
+      "start_line": 572,
+      "end_line": 594,
+      "source_ids_cited": [
+       "SRC-174"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10138",
+       "set": "PS-M05-U2",
+       "position": 18,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-174"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-174"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.09",
+     "microtopic": "Triggers and cursors - named only in Manager syllabus",
+     "classification": "MANAGER_ADJACENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Manager syllabus · S1.B.3.09 · Triggers and cursors - named only in Manager syllabus** · `OPTIONAL · MANAGER SYLLABUS` · P4 · recognition only",
+      "lesson": "optional box",
+      "start_line": 595,
+      "end_line": 602,
+      "source_ids_cited": [
+       "SRC-171"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-171"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.10",
+     "microtopic": "NoSQL concepts: key-value, document, wide-column, graph stores with examples (Redis, MongoDB, Cassandra, Neo4j)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.9 · S1.B.3.10 · NoSQL concepts: key-value, document, wide-column, graph stores with examples (Redis, MongoDB, Cassandra, Neo4j) · `EXPLICIT` · P1 · max L3",
+      "lesson": "2.9",
+      "start_line": 603,
+      "end_line": 623,
+      "source_ids_cited": [
+       "SRC-180"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10122",
+       "set": "PS-M05-U2",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-180"
+       ]
+      },
+      {
+       "item_id": "IT-10139",
+       "set": "PS-M05-U2",
+       "position": 19,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-180"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-180"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.11",
+     "microtopic": "CAP theorem; BASE vs ACID; eventual consistency; schema-on-read",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.10 · S1.B.3.11 · CAP theorem; BASE vs ACID; eventual consistency; schema-on-read · `IMPLIED` · P2 · max L4",
+      "lesson": "2.10",
+      "start_line": 624,
+      "end_line": 642,
+      "source_ids_cited": [
+       "SRC-181"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10131",
+       "set": "PS-M05-U2",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-181"
+       ]
+      },
+      {
+       "item_id": "IT-10145",
+       "set": "PS-M05-U2",
+       "position": 25,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-181"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-181"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.12",
+     "microtopic": "SQL vs NoSQL selection criteria",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.11 · S1.B.3.12 · SQL vs NoSQL selection criteria · `IMPLIED` · P2 · max L5",
+      "lesson": "2.11",
+      "start_line": 643,
+      "end_line": 661,
+      "source_ids_cited": [
+       "SRC-180"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10146",
+       "set": "PS-M05-U2",
+       "position": 26,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-181",
+        "SRC-180"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-180",
+      "SRC-181"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.13",
+     "microtopic": "Vector-database concepts: storing embeddings with metadata, similarity search, top-k",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.12 · S1.B.3.13 · Vector-database concepts: storing embeddings with metadata, similarity search, top-k · `EXPLICIT` · P1 · max L3",
+      "lesson": "2.12",
+      "start_line": 662,
+      "end_line": 679,
+      "source_ids_cited": [
+       "SRC-125",
+       "SRC-187"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10124",
+       "set": "PS-M05-U2",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-187"
+       ]
+      },
+      {
+       "item_id": "IT-10140",
+       "set": "PS-M05-U2",
+       "position": 20,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-187"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-125",
+      "SRC-187"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.14",
+     "microtopic": "Similarity/distance metrics: cosine similarity, dot product, Euclidean (L2) distance",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.13 · S1.B.3.14 · Similarity/distance metrics: cosine similarity, dot product, Euclidean (L2) distance · `IMPLIED` · P2 · max L3",
+      "lesson": "2.13",
+      "start_line": 680,
+      "end_line": 701,
+      "source_ids_cited": [
+       "SRC-124",
+       "SRC-182"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10132",
+       "set": "PS-M05-U2",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-182"
+       ]
+      },
+      {
+       "item_id": "IT-10136",
+       "set": "PS-M05-U2",
+       "position": 16,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-124"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-124",
+      "SRC-182"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.15",
+     "microtopic": "Approximate nearest neighbour (ANN) indexes: HNSW, IVF, product quantisation; exact vs approximate trade-off",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.14 · S1.B.3.15 · Approximate nearest neighbour (ANN) indexes: HNSW, IVF, product quantisation; exact vs approximate trade-off · `IMPLIED` · P2 · max L4",
+      "lesson": "2.14",
+      "start_line": 702,
+      "end_line": 722,
+      "source_ids_cited": [
+       "SRC-182",
+       "SRC-183",
+       "SRC-184",
+       "SRC-187"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10133",
+       "set": "PS-M05-U2",
+       "position": 13,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-182",
+        "SRC-184"
+       ]
+      },
+      {
+       "item_id": "IT-10147",
+       "set": "PS-M05-U2",
+       "position": 27,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-184",
+        "SRC-182"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-182",
+      "SRC-183",
+      "SRC-184",
+      "SRC-187"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.16",
+     "microtopic": "Vector database examples: FAISS (library), Milvus, Qdrant, Weaviate, Chroma, Pinecone, pgvector, Elasticsearch/OpenSearch k-NN",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.15 · S1.B.3.16 · Vector database examples: FAISS (library), Milvus, Qdrant, Weaviate, Chroma, Pinecone, pgvector, Elasticsearch/OpenSearch k-NN · `IMPLIED` · P2 · max L3",
+      "lesson": "2.15",
+      "start_line": 723,
+      "end_line": 744,
+      "source_ids_cited": [
+       "SRC-180",
+       "SRC-182",
+       "SRC-184",
+       "SRC-185",
+       "SRC-186",
+       "SRC-187"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10134",
+       "set": "PS-M05-U2",
+       "position": 14,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-184",
+        "SRC-187"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-180",
+      "SRC-182",
+      "SRC-184",
+      "SRC-185",
+      "SRC-186",
+      "SRC-187"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.3.17",
+     "microtopic": "Metadata filtering and hybrid (keyword + vector) search support",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.16 · S1.B.3.17 · Metadata filtering and hybrid (keyword + vector) search support · `IMPLIED` · P2 · max L3",
+      "lesson": "2.16",
+      "start_line": 745,
+      "end_line": 761,
+      "source_ids_cited": [
+       "SRC-182",
+       "SRC-185",
+       "SRC-186",
+       "SRC-187"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-10135",
+       "set": "PS-M05-U2",
+       "position": 15,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-185"
+       ]
+      },
+      {
+       "item_id": "IT-10141",
+       "set": "PS-M05-U2",
+       "position": 21,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-185",
+        "SRC-186"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-182",
+      "SRC-185",
+      "SRC-186",
+      "SRC-187"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-053",
+   "title": "Tutorial 3.4 Transactions",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Atomicity all-or-nothing; durability",
+   "cited_in_microtopics": [
+    "S1.B.2.02",
+    "S1.B.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-054",
+   "title": "Tutorial 2.6 Joins Between Tables",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Left outer join null substitution",
+   "cited_in_microtopics": [
+    "S1.B.2.09"
+   ]
+  },
+  {
+   "source_id": "SRC-055",
+   "title": "Aggregate Functions",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "count(*) vs count(expr) non-null",
+   "cited_in_microtopics": [
+    "S1.B.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-124",
+   "title": "Pairwise metrics, affinities and kernels, user guide section 8.8 (cosine similarity)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/metrics.html",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. Cosine similarity k(x, y) = x y^T / (||x|| ||y||), the cosine of the angle between the vectors. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.14"
+   ]
+  },
+  {
+   "source_id": "SRC-125",
+   "title": "Embeddings (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/embeddings",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (re-checked 2026-12-05). Embeddings are lower-dimensional representations of sparse data. Only this definition is cited. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.13"
+   ]
+  },
+  {
+   "source_id": "SRC-161",
+   "title": "Transaction Isolation (PostgreSQL documentation, section 13.2)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Definitions of dirty read, nonrepeatable read, phantom read, serialization anomaly; SQL-standard isolation table; PostgreSQL Read Uncommitted behaves as Read Committed, Repeatable Read prevents phantoms, default Read Committed. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.02",
+    "S1.B.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-162",
+   "title": "Constraints (PostgreSQL documentation, section 5.5)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). CHECK (true or null satisfies), NOT NULL, UNIQUE (nulls not equal by default), PRIMARY KEY (unique and not null, at most one), FOREIGN KEY (referential integrity), ON DELETE NO ACTION/RESTRICT/CASCADE/SET NULL/SET DEFAULT. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.04",
+    "S1.B.2.05"
+   ]
+  },
+  {
+   "source_id": "SRC-163",
+   "title": "Index Types (PostgreSQL documentation, section 11.2)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/indexes-types.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). B-tree handles equality and range (<, <=, =, >=, >, BETWEEN, IN, IS NULL, anchored LIKE); default type; hash indexes only simple equality. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-164",
+   "title": "Multicolumn Indexes (PostgreSQL documentation, section 11.3)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/indexes-multicolumn.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Multicolumn B-tree most efficient with constraints on leading (leftmost) columns; use sparingly. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-165",
+   "title": "Clustered and nonclustered indexes described",
+   "publisher": "Microsoft (SQL Server documentation)",
+   "url": "https://learn.microsoft.com/en-us/sql/relational-databases/indexes/clustered-and-nonclustered-indexes-described",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Index speeds retrieval, keys in B-tree (B+ tree for rowstore); clustered index stores rows in key order, only one per table; nonclustered separate structure with pointers; indexes maintained automatically on data modification. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-166",
+   "title": "Description of the database normalization basics",
+   "publisher": "Microsoft (Office troubleshooting documentation)",
+   "url": "https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Purpose: eliminate redundancy and inconsistent dependency; 1NF/2NF/3NF rules with student example; many small tables may degrade performance. FLAG: the page calls BCNF fourth normal form (non-standard); not used for BCNF. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.07",
+    "S1.B.2.08"
+   ]
+  },
+  {
+   "source_id": "SRC-167",
+   "title": "Chapter 7: Relational Database Design (normalization theory) - lecture slides",
+   "publisher": "Silberschatz, Korth, Sudarshan (Database System Concepts slides, Purdue CS348 Spring 2019)",
+   "url": "https://www.cs.purdue.edu/homes/aref/Spring2019CS348/slides/2019-ch7-DatabaseDesign-NormalizationTheory.pdf",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Atomic domains and 1NF; functional dependency; superkey K -> R and candidate key; trivial FD; attribute closure and superkey test; BCNF and 3NF conditions; BCNF not always dependency preserving. Edition not stated on the slides. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.07"
+   ]
+  },
+  {
+   "source_id": "SRC-168",
+   "title": "Chapter 7: Relational Database Design - lecture slides",
+   "publisher": "Silberschatz, Korth, Sudarshan (Database System Concepts slides, Purdue CS348 Spring 2008)",
+   "url": "https://www.cs.purdue.edu/homes/bb/cs348/www-S08/slides/ch7.pdf",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Insertion anomaly example; repetition of information; denormalized relations cost extra space and extra execution time for updates; lossless-join decomposition test. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.07",
+    "S1.B.2.08"
+   ]
+  },
+  {
+   "source_id": "SRC-169",
+   "title": "Chapter 2: Introduction to the Relational Model - lecture slides",
+   "publisher": "Silberschatz, Korth, Sudarshan (Database System Concepts 7th ed. slides, IIT Kharagpur course copy)",
+   "url": "https://cse.iitkgp.ac.in/~ksrao/pdf/dbms-22/ch2.pdf",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Domain = set of allowed values; atomic attribute values; null member of every domain; database schema vs instance; relations unordered; superkey, candidate key (minimal), primary key chosen from candidate keys, foreign key constraint. Degree and cardinality not defined on the slides. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.01",
+    "S1.B.2.04",
+    "S1.B.2.11"
+   ]
+  },
+  {
+   "source_id": "SRC-170",
+   "title": "Chapter 6: Database Design Using the E-R Model - lecture slides",
+   "publisher": "Silberschatz, Korth, Sudarshan (Database System Concepts 7th ed. slides, IIT Kharagpur course copy)",
+   "url": "https://cse.iitkgp.ac.in/~ksrao/pdf/dbms-22/ch6.pdf",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Entity, entity set, relationship; mapping cardinalities; weak entity set; rectangles = entity sets, diamonds = relationship sets; many-to-many relationship set becomes a schema with the participating primary keys. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.10"
+   ]
+  },
+  {
+   "source_id": "SRC-171",
+   "title": "TRUNCATE (PostgreSQL SQL command reference)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/sql-truncate.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Same effect as unqualified DELETE but faster (no scan), reclaims disk space immediately; no ON DELETE triggers; transaction-safe in PostgreSQL; foreign-key references require truncating referencing tables or CASCADE. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.06",
+    "S1.B.3.09"
+   ]
+  },
+  {
+   "source_id": "SRC-172",
+   "title": "Subquery Expressions (PostgreSQL documentation, section 9.24)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/functions-subquery.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). EXISTS true if at least one row, contents irrelevant; IN/NOT IN semantics including null result when no equal value and a null is present; correlated subqueries refer to outer variables. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.05"
+   ]
+  },
+  {
+   "source_id": "SRC-173",
+   "title": "Comparison Functions and Operators (PostgreSQL documentation, section 9.2)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/functions-comparison.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Comparisons with null yield null (unknown); do not write expression = NULL; IS NULL / IS NOT NULL; IS DISTINCT FROM. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-174",
+   "title": "Window Functions (PostgreSQL tutorial, section 3.5)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Window function computes across related rows without grouping them; OVER, PARTITION BY, ORDER BY; row_number example; default frame with ORDER BY gives running sums. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.08"
+   ]
+  },
+  {
+   "source_id": "SRC-175",
+   "title": "Aggregate Functions (PostgreSQL tutorial, section 2.7)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/tutorial-agg.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). WHERE selects input rows before grouping and aggregation; HAVING selects group rows after; aggregates not allowed in WHERE; GROUP BY example. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-176",
+   "title": "Views (PostgreSQL tutorial, section 3.2)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/tutorial-views.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). A view gives a name to a query usable like a table; encapsulates table structure behind consistent interfaces. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.07"
+   ]
+  },
+  {
+   "source_id": "SRC-177",
+   "title": "LIMIT and OFFSET (PostgreSQL documentation, section 7.6)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/queries-limit.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). LIMIT returns at most n rows; OFFSET skips rows; without ORDER BY the subset is unpredictable. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-178",
+   "title": "Pattern Matching (PostgreSQL documentation, section 9.7)",
+   "publisher": "PostgreSQL Global Development Group",
+   "url": "https://www.postgresql.org/docs/current/functions-matching.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). LIKE: underscore matches any single character, percent any sequence of zero or more; matches entire string; ILIKE is a PostgreSQL extension. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-179",
+   "title": "Types of SQL Statements (Oracle Database 23 SQL Language Reference)",
+   "publisher": "Oracle",
+   "url": "https://docs.oracle.com/en/database/oracle/oracle-database/23/sqlrf/Types-of-SQL-Statements.html",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). DDL incl. CREATE, ALTER, DROP, TRUNCATE, RENAME, GRANT, REVOKE (Oracle groups GRANT/REVOKE under DDL); DML incl. SELECT, INSERT, UPDATE, DELETE, MERGE; transaction control COMMIT, ROLLBACK, SAVEPOINT, SET TRANSACTION; DDL implicitly commits, DML does not. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.01",
+    "S1.B.3.06"
+   ]
+  },
+  {
+   "source_id": "SRC-180",
+   "title": "What is NoSQL? (AWS)",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/nosql/",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Purpose-built databases with flexible schemas that scale out on distributed clusters; key-value, document, graph (fraud detection), in-memory, search (OpenSearch) types; wide-column mentioned via Amazon Keyspaces. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.10",
+    "S1.B.3.12",
+    "S1.B.3.16"
+   ]
+  },
+  {
+   "source_id": "SRC-181",
+   "title": "What is the difference between an ACID and a BASE database? (AWS)",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/compare/the-difference-between-acid-and-base-database/",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). BASE = basically available, soft state, eventually consistent; ACID prioritises consistency, BASE availability; ACID suits banking; CAP theorem: only two of consistency, availability, partition tolerance. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.2.02",
+    "S1.B.3.11",
+    "S1.B.3.12"
+   ]
+  },
+  {
+   "source_id": "SRC-182",
+   "title": "pgvector: Open-source vector similarity search for Postgres (README)",
+   "publisher": "pgvector project (GitHub)",
+   "url": "https://github.com/pgvector/pgvector",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Exact and approximate nearest neighbour search; operators <-> L2, <#> negative inner product, <=> cosine distance, <+> L1; exact by default, approximate index trades recall for speed; HNSW better speed-recall but slower build and more memory; IVFFlat lists, faster build, less memory, create after data; filtering applied after index scan, iterative scans. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.14",
+    "S1.B.3.15",
+    "S1.B.3.16",
+    "S1.B.3.17"
+   ]
+  },
+  {
+   "source_id": "SRC-183",
+   "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+   "publisher": "Malkov and Yashunin (arXiv 1603.09320; IEEE TPAMI)",
+   "url": "https://arxiv.org/abs/1603.09320",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "Abstract page via WEBFETCH. Approximate K-NN search based on navigable small world graphs with controllable hierarchy; multi-layer structure; search from the upper layer; logarithmic complexity scaling. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.15"
+   ]
+  },
+  {
+   "source_id": "SRC-184",
+   "title": "Faiss wiki: home page",
+   "publisher": "Meta AI Research (Faiss wiki, GitHub)",
+   "url": "https://github.com/facebookresearch/faiss/wiki",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Library for efficient similarity search and clustering of dense vectors; C++ with Python wrappers, some GPU algorithms; inverted file is key to non-exhaustive search; product quantization is lossy compression; trade precision for speed (10% error for 10x faster or 10x less memory). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.15",
+    "S1.B.3.16"
+   ]
+  },
+  {
+   "source_id": "SRC-185",
+   "title": "Hybrid search (Weaviate documentation)",
+   "publisher": "Weaviate",
+   "url": "https://docs.weaviate.io/weaviate/search/hybrid",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Hybrid search fuses vector search and keyword (BM25F) results; relative score fusion default from v1.24; alpha 1 = pure vector, 0 = pure keyword; filters narrow results. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.16",
+    "S1.B.3.17"
+   ]
+  },
+  {
+   "source_id": "SRC-186",
+   "title": "Filtering (Qdrant documentation)",
+   "publisher": "Qdrant",
+   "url": "https://qdrant.tech/documentation/concepts/filtering/",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Filtering combines database-style clauses with vector similarity on payload (JSON metadata); must = all, should = at least one, must_not = none; range conditions. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.16",
+    "S1.B.3.17"
+   ]
+  },
+  {
+   "source_id": "SRC-187",
+   "title": "What is a Vector Database & How Does it Work? (Pinecone Learn)",
+   "publisher": "Pinecone",
+   "url": "https://www.pinecone.io/learn/vector-database/",
+   "access_status": "ACCESSED_STUDY_M05",
+   "added_in": "M05",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). Vector database indexes and stores embeddings for fast retrieval and similarity search with CRUD, metadata filtering and horizontal scaling; standalone indexes like FAISS lack database capabilities; product quantization chunks and codebooks; ANN; pre- vs post-filtering. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S1.B.3.13",
+    "S1.B.3.15",
+    "S1.B.3.16",
+    "S1.B.3.17"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 28,
+  "items": 45,
+  "sources_cited": 33,
+  "new_sources": 27
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 45,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

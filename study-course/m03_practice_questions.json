@@ -1,0 +1,624 @@
+{
+ "dataset": "SBI DM study course - Module M03 practice questions (learner-facing)",
+ "version": "m03-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m03_answer_key.md (separate file). Author records with keys: authoring/m03_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision rules).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M03-U1",
+   "title": "Unit 1: Version control and source-code management using Git",
+   "official_bullet_id": "S1.A.4",
+   "module_id": "M03",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8",
+    "Lesson 1.9",
+    "Lesson 1.10"
+   ],
+   "item_count": 20,
+   "suggested_time_minutes": 25,
+   "items": [
+    {
+     "item_id": "IT-11087",
+     "position": 1,
+     "microtopic_id": "S1.A.4.02",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In Git, what does git add do to a modified file?",
+     "options": [
+      "Stages its current content for the next commit",
+      "Uploads it to the remote repository named origin",
+      "Removes it from the working tree after saving it",
+      "Creates a new branch that contains only that file",
+      "Records it permanently in the repository history"
+     ],
+     "options_4": [
+      "Creates a new branch that contains only that file",
+      "Uploads it to the remote repository named origin",
+      "Stages its current content for the next commit",
+      "Records it permanently in the repository history"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11088",
+     "position": 2,
+     "microtopic_id": "S1.A.4.05",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How does git fetch differ from git pull?",
+     "options": [
+      "fetch works on tags only; pull works on branches only",
+      "fetch deletes remote branches; pull creates new branches",
+      "fetch uploads local commits; pull downloads remote commits",
+      "fetch only downloads; pull also merges into the current branch",
+      "fetch merges into the current branch; pull only downloads"
+     ],
+     "options_4": [
+      "fetch uploads local commits; pull downloads remote commits",
+      "fetch works on tags only; pull works on branches only",
+      "fetch merges into the current branch; pull only downloads",
+      "fetch only downloads; pull also merges into the current branch"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11089",
+     "position": 3,
+     "microtopic_id": "S1.A.4.07",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A developer accidentally commits and pushes a file containing a production database password. According to GitHub's guidance, what is the first step?",
+     "options": [
+      "Delete the file in a new commit",
+      "Revoke or rotate the password",
+      "Add the file to .gitignore",
+      "Make the repository private",
+      "Rename the file and push again"
+     ],
+     "options_4": [
+      "Add the file to .gitignore",
+      "Revoke or rotate the password",
+      "Delete the file in a new commit",
+      "Make the repository private"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11090",
+     "position": 4,
+     "microtopic_id": "S1.A.4.08",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "On GitHub, which pull request review outcome signals that the author must address feedback before the change is merged?",
+     "options": [
+      "Fork",
+      "Draft",
+      "Request changes",
+      "Comment",
+      "Approve"
+     ],
+     "options_4": [
+      "Request changes",
+      "Approve",
+      "Comment",
+      "Draft"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11091",
+     "position": 5,
+     "microtopic_id": "S1.A.4.09",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the GitFlow branching model, where does a hotfix branch start, and where is it merged when finished?",
+     "options": [
+      "From master; merged into master and develop",
+      "From master; merged into a release branch only",
+      "From develop; merged into master only",
+      "From a feature branch; merged into develop",
+      "From develop; merged into develop only"
+     ],
+     "options_4": [
+      "From develop; merged into develop only",
+      "From master; merged into master and develop",
+      "From develop; merged into master only",
+      "From a feature branch; merged into develop"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11092",
+     "position": 6,
+     "microtopic_id": "S1.A.4.01",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement correctly distinguishes a distributed version control system such as Git from a centralised one such as Subversion?",
+     "options": [
+      "Only a distributed system can store more than one version of a file",
+      "A centralised system lets developers commit while the server is offline",
+      "A distributed system has no server, so teams cannot share any changes",
+      "Each clone holds the full project history, not just a working copy",
+      "A distributed system records only the latest version of each file"
+     ],
+     "options_4": [
+      "Each clone holds the full project history, not just a working copy",
+      "A centralised system lets developers commit while the server is offline",
+      "Only a distributed system can store more than one version of a file",
+      "A distributed system has no server, so teams cannot share any changes"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11093",
+     "position": 7,
+     "microtopic_id": "S1.A.4.03",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "The main branch has had no new commits since the feature branch was created from it. What happens when feature is merged into main?",
+     "options": [
+      "Git rebases main onto feature and rewrites all the commits on main",
+      "Git deletes the feature branch automatically once the merge is done",
+      "Git fast-forwards main to the feature tip; no merge commit is made",
+      "Git refuses the merge because the two branches have not diverged",
+      "Git creates a merge commit with two parents using a three-way merge"
+     ],
+     "options_4": [
+      "Git fast-forwards main to the feature tip; no merge commit is made",
+      "Git refuses the merge because the two branches have not diverged",
+      "Git rebases main onto feature and rewrites all the commits on main",
+      "Git creates a merge commit with two parents using a three-way merge"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11094",
+     "position": 8,
+     "microtopic_id": "S1.A.4.04",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does git cherry-pick <commit> do?",
+     "options": [
+      "Moves that commit off its original branch and deletes it from there",
+      "Shows the diff of that commit without changing any branch or file",
+      "Replays every commit of the current branch onto that commit as a base",
+      "Applies that commit's change to the current branch as a new commit",
+      "Marks that commit with a tag so it can be found again more quickly"
+     ],
+     "options_4": [
+      "Replays every commit of the current branch onto that commit as a base",
+      "Applies that commit's change to the current branch as a new commit",
+      "Marks that commit with a tag so it can be found again more quickly",
+      "Moves that commit off its original branch and deletes it from there"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11095",
+     "position": 9,
+     "microtopic_id": "S1.A.4.06",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "After git reset --soft HEAD~1, where are the changes from the undone commit?",
+     "options": [
+      "Still staged in the index, ready to be committed again",
+      "Saved automatically onto the stash stack",
+      "Recorded in a new commit that reverses them",
+      "Discarded from both the index and the working tree",
+      "In the working tree only, no longer staged"
+     ],
+     "options_4": [
+      "In the working tree only, no longer staged",
+      "Discarded from both the index and the working tree",
+      "Still staged in the index, ready to be committed again",
+      "Saved automatically onto the stash stack"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11096",
+     "position": 10,
+     "microtopic_id": "S1.A.4.07",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A file config.ini has already been committed. A developer now adds config.ini to .gitignore. What happens to it?",
+     "options": [
+      "Git deletes the file from the working tree on the next commit",
+      "Git moves the file into the staging area and leaves it there",
+      "Git raises an error because tracked files cannot be listed in .gitignore",
+      "Git stops tracking it at once and deletes it from the repository history",
+      "Git keeps tracking it; it must be untracked with git rm --cached first"
+     ],
+     "options_4": [
+      "Git deletes the file from the working tree on the next commit",
+      "Git keeps tracking it; it must be untracked with git rm --cached first",
+      "Git stops tracking it at once and deletes it from the repository history",
+      "Git moves the file into the staging area and leaves it there"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11097",
+     "position": 11,
+     "microtopic_id": "S1.A.4.09",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which description best fits trunk-based development?",
+     "options": [
+      "Every developer keeps a personal branch that is merged only before major releases",
+      "Everyone integrates into one trunk branch; long-lived branches are avoided",
+      "Each release gets its own long-lived develop branch that is merged once a year",
+      "Feature work happens on master, and hotfixes go to a separate develop branch",
+      "Changes are shared by emailing patches, with no central branch at all"
+     ],
+     "options_4": [
+      "Everyone integrates into one trunk branch; long-lived branches are avoided",
+      "Feature work happens on master, and hotfixes go to a separate develop branch",
+      "Every developer keeps a personal branch that is merged only before major releases",
+      "Each release gets its own long-lived develop branch that is merged once a year"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11098",
+     "position": 12,
+     "microtopic_id": "S1.A.4.02",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Before committing, an analyst wants to review the exact line changes that are already staged and will go into the next commit. Which command shows them?",
+     "options": [
+      "git diff",
+      "git fetch --dry-run",
+      "git diff --staged",
+      "git log",
+      "git show HEAD"
+     ],
+     "options_4": [
+      "git diff",
+      "git show HEAD",
+      "git log",
+      "git diff --staged"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11099",
+     "position": 13,
+     "microtopic_id": "S1.A.4.05",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A developer runs git push origin main and the push is rejected because a colleague pushed new commits to main first. What should the developer do?",
+     "options": [
+      "Run git stash, because stashing uploads work that the push missed",
+      "Clone the repository again and copy the local files over the clone",
+      "Fetch the colleague's work, integrate it locally, then push again",
+      "Rename the local branch to origin so that Git accepts the push",
+      "Delete the remote main branch and push the local main in its place"
+     ],
+     "options_4": [
+      "Rename the local branch to origin so that Git accepts the push",
+      "Delete the remote main branch and push the local main in its place",
+      "Fetch the colleague's work, integrate it locally, then push again",
+      "Run git stash, because stashing uploads work that the push missed"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11100",
+     "position": 14,
+     "microtopic_id": "S1.A.4.10",
+     "bullet_id": "S1.A.4",
+     "classification": "SUPPORTING",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A library at version 3.7.2 adds a new optional function without breaking existing callers. Under Semantic Versioning 2.0.0, what should the next version be?",
+     "options": [
+      "3.8.2",
+      "4.7.2",
+      "3.7.3",
+      "4.0.0",
+      "3.8.0"
+     ],
+     "options_4": [
+      "3.8.2",
+      "4.0.0",
+      "3.8.0",
+      "3.7.3"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11101",
+     "position": 15,
+     "microtopic_id": "S1.A.4.06",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A developer has unfinished edits to tracked files and must switch branches for an urgent fix. After git stash, the fix and a switch back, which command restores the edits and removes them from the stash stack?",
+     "options": [
+      "git stash pop",
+      "git stash list",
+      "git stash apply",
+      "git reset --hard",
+      "git revert HEAD"
+     ],
+     "options_4": [
+      "git stash list",
+      "git stash pop",
+      "git reset --hard",
+      "git stash apply"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11102",
+     "position": 16,
+     "microtopic_id": "S1.A.4.03",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A merge stops with a conflict in rates.cfg. The developer edits the file, keeps the correct line and removes the conflict markers. What should come next to complete the merge?",
+     "options": [
+      "Run git stash, then restart the merge",
+      "Run git commit, then git add rates.cfg",
+      "Run git branch -d on the other branch",
+      "Run git add rates.cfg, then git commit",
+      "Run git fetch, then git push --force"
+     ],
+     "options_4": [
+      "Run git commit, then git add rates.cfg",
+      "Run git branch -d on the other branch",
+      "Run git add rates.cfg, then git commit",
+      "Run git fetch, then git push --force"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11103",
+     "position": 17,
+     "microtopic_id": "S1.A.4.01",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A bank's analytics team works from three regional offices with unreliable network links. They must keep recording commits during outages, and they want the project history to survive if the central server is lost. Which approach best meets both needs?",
+     "options": [
+      "Emailing changed files to a coordinator who keeps the master copy up to date",
+      "A distributed system: commits are local and every clone has full history",
+      "A centralised system with nightly backups, because commits can queue while offline",
+      "A centralised system, because one server keeps a single authoritative copy of history",
+      "Shared network folders with dated file names, because they need no special software"
+     ],
+     "options_4": [
+      "Shared network folders with dated file names, because they need no special software",
+      "A centralised system with nightly backups, because commits can queue while offline",
+      "A centralised system, because one server keeps a single authoritative copy of history",
+      "A distributed system: commits are local and every clone has full history"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11104",
+     "position": 18,
+     "microtopic_id": "S1.A.4.03",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Two analysts branch from the same commit. One changes the threshold line in limits.py from 0.40 to 0.35; the other changes the same line to 0.45. Both commit, and the second branch is then merged into the first. What should the team expect, and why?",
+     "options": [
+      "A fast-forward merge, because both branches started from the same commit",
+      "A clean merge keeping 0.35, because Git always prefers the current branch",
+      "A clean merge with both lines kept, one after the other, in limits.py",
+      "A clean merge keeping 0.45, because Git always prefers the branch merged in",
+      "A merge conflict, since both sides changed the same line differently"
+     ],
+     "options_4": [
+      "A clean merge keeping 0.45, because Git always prefers the branch merged in",
+      "A fast-forward merge, because both branches started from the same commit",
+      "A clean merge keeping 0.35, because Git always prefers the current branch",
+      "A merge conflict, since both sides changed the same line differently"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11105",
+     "position": 19,
+     "microtopic_id": "S1.A.4.04",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Five colleagues have pulled the shared release branch and built work on it. It is now behind main, and one developer wants a tidy linear history by rebasing release onto main and force-pushing. What is the best advice?",
+     "options": [
+      "Rebase as planned, because rebasing and merging produce different final file contents",
+      "Merge main into release, since rebasing shared, pushed commits breaks history",
+      "Reset release to main with --hard, then reapply changes by hand",
+      "Cherry-pick every release commit onto main, then delete the release branch",
+      "Rebase as planned, because rebase never changes commit identities, so colleagues are unaffected"
+     ],
+     "options_4": [
+      "Rebase as planned, because rebase never changes commit identities, so colleagues are unaffected",
+      "Cherry-pick every release commit onto main, then delete the release branch",
+      "Rebase as planned, because rebasing and merging produce different final file contents",
+      "Merge main into release, since rebasing shared, pushed commits breaks history"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11106",
+     "position": 20,
+     "microtopic_id": "S1.A.4.06",
+     "bullet_id": "S1.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A commit that changed the interest calculation was pushed to the shared main branch yesterday, and colleagues have since pulled and committed on top of it. It turns out to be wrong. Which way of undoing it is most appropriate?",
+     "options": [
+      "git stash the faulty change, then push the stash to main",
+      "git reset --soft to the commit before it, then push normally",
+      "Delete the commit's files by hand and amend the latest commit",
+      "git reset --hard to the commit before it, then force-push main",
+      "git revert that commit, adding a new commit that undoes it"
+     ],
+     "options_4": [
+      "git revert that commit, adding a new commit that undoes it",
+      "git reset --hard to the commit before it, then force-push main",
+      "git stash the faulty change, then push the stash to main",
+      "git reset --soft to the commit before it, then push normally"
+     ],
+     "lesson_ref": "m03_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 20,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

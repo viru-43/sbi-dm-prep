@@ -1,0 +1,3445 @@
+{
+ "dataset": "M20 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m20-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic/source/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-13240",
+   "microtopic_id": "S4.B.1.01",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "In the software-testing lifecycle, which phase produces the test plan?",
+   "options": [
+    "Requirement analysis",
+    "Test environment setup",
+    "Test planning",
+    "Test execution",
+    "Test closure"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The test plan (scope, approach, resources, schedule, entry and exit criteria) is the output of test planning (SRC-630; Lesson 1.1).",
+   "distractor_rationales": {
+    "3": "Execution produces results and defect reports.",
+    "4": "Closure produces the summary report.",
+    "0": "Requirement analysis identifies what is testable.",
+    "1": "Environment setup prepares where tests run."
+   },
+   "reference_source_ids": [
+    "SRC-630"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Test closure",
+     "Test execution",
+     "Requirement analysis",
+     "Test planning"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13240",
+    "shuffle_seed": "IT-13240-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13240-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13241",
+   "microtopic_id": "S4.B.1.02",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "In the waterfall model, in which phase is the program code written?",
+   "options": [
+    "System design",
+    "Testing",
+    "Maintenance",
+    "Requirements analysis",
+    "Implementation"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Waterfall runs requirements, design, implementation (coding), testing, deployment and maintenance in sequence; code is written in implementation (Lesson 1.2).",
+   "distractor_rationales": {
+    "3": "Requirements analysis defines what to build.",
+    "0": "Design decides structure before coding.",
+    "1": "Testing follows coding in waterfall.",
+    "2": "Maintenance follows release."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Testing",
+     "Requirements analysis",
+     "System design",
+     "Implementation"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13241",
+    "shuffle_seed": "IT-13241-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13241-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13242",
+   "microtopic_id": "S4.B.1.03",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "What does a unit test check?",
+   "options": [
+    "Response times under peak load",
+    "The whole system from end to end",
+    "The interface between two services",
+    "One function or class in isolation",
+    "Business readiness through user sign-off"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Unit tests check individual methods, functions or classes, in isolation and quickly (SRC-078, SRC-638; Lesson 1.3).",
+   "distractor_rationales": {
+    "1": "That is end-to-end or system testing.",
+    "2": "That is integration testing.",
+    "4": "That is acceptance testing.",
+    "0": "That is performance testing."
+   },
+   "reference_source_ids": [
+    "SRC-078",
+    "SRC-638"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The interface between two services",
+     "The whole system from end to end",
+     "One function or class in isolation",
+     "Business readiness through user sign-off"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13242",
+    "shuffle_seed": "IT-13242-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-13242-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13243",
+   "microtopic_id": "S4.B.1.05",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "In top-down integration testing, what stands in for lower-level modules that are still unfinished?",
+   "options": [
+    "Test oracles",
+    "Traceability links",
+    "Stubs",
+    "Drivers",
+    "Load generators"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Top-down integration works from the top of the uses hierarchy and needs stubs for lower modules; bottom-up needs drivers (SRC-631; Lesson 1.5).",
+   "distractor_rationales": {
+    "3": "Drivers replace callers in bottom-up integration.",
+    "0": "An oracle decides expected results; it does not replace modules.",
+    "4": "Load generators are for performance tests.",
+    "1": "Traceability links connect requirements and tests."
+   },
+   "reference_source_ids": [
+    "SRC-631"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Stubs",
+     "Load generators",
+     "Test oracles",
+     "Drivers"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13243",
+    "shuffle_seed": "IT-13243-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-13243-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13244",
+   "microtopic_id": "S4.B.1.08",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "Who normally performs user acceptance testing?",
+   "options": [
+    "The developers who wrote and unit-tested the code",
+    "Database administrators",
+    "Business users or their representatives",
+    "External auditors after go-live",
+    "An automated build server only"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "UAT is a form of acceptance testing that validates readiness for deployment, done by business users (SRC-629, SRC-078; Lesson 1.8).",
+   "distractor_rationales": {
+    "0": "Developers do unit testing, not UAT.",
+    "4": "UAT needs human business judgement.",
+    "3": "Audit after go-live is not acceptance testing.",
+    "1": "DBAs are not the business owners."
+   },
+   "reference_source_ids": [
+    "SRC-629",
+    "SRC-078"
+   ],
+   "four_option_variant": {
+    "options": [
+     "An automated build server only",
+     "The developers who wrote and unit-tested the code",
+     "External auditors after go-live",
+     "Business users or their representatives"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13244",
+    "shuffle_seed": "IT-13244-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.8",
+   "shuffle_seed_5opt": "IT-13244-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13245",
+   "microtopic_id": "S4.B.1.11",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "Which tool is designed mainly for load and performance testing?",
+   "options": [
+    "Selenium",
+    "Bugzilla",
+    "Apache JMeter",
+    "Pact",
+    "pytest"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "JMeter is designed to load test functional behaviour and measure performance, at protocol level (SRC-641; Lesson 1.11).",
+   "distractor_rationales": {
+    "0": "Selenium automates browsers.",
+    "4": "pytest writes unit and integration tests.",
+    "3": "Pact supports contract tests.",
+    "1": "Bugzilla tracks defects."
+   },
+   "reference_source_ids": [
+    "SRC-641"
+   ],
+   "four_option_variant": {
+    "options": [
+     "pytest",
+     "Selenium",
+     "Pact",
+     "Apache JMeter"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13245",
+    "shuffle_seed": "IT-13245-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.11",
+   "shuffle_seed_5opt": "IT-13245-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13246",
+   "microtopic_id": "S4.B.1.07",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "After a rounding defect is fixed, the tester reruns the test that originally failed. What is this called?",
+   "options": [
+    "Alpha testing",
+    "Regression testing",
+    "Smoke testing",
+    "Load testing",
+    "Confirmation testing"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Confirmation testing confirms the original defect is fixed; regression testing checks that the change caused no other adverse effects (SRC-629; Lesson 1.7).",
+   "distractor_rationales": {
+    "1": "Regression looks for side effects elsewhere.",
+    "2": "Smoke testing checks build stability.",
+    "0": "Alpha testing is internal acceptance testing.",
+    "3": "Load testing measures performance."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Alpha testing",
+     "Confirmation testing",
+     "Regression testing",
+     "Smoke testing"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13246",
+    "shuffle_seed": "IT-13246-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.7",
+   "shuffle_seed_5opt": "IT-13246-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13247",
+   "microtopic_id": "S4.B.1.01",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "A test lead checks results against the exit criteria, records lessons learnt and issues a summary report. Which STLC phase is this?",
+   "options": [
+    "Test design",
+    "Test environment setup",
+    "Test planning",
+    "Requirement analysis",
+    "Test closure"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Closure checks exit criteria and produces the test summary report (SRC-630); ISTQB calls it test completion (SRC-629; Lesson 1.1).",
+   "distractor_rationales": {
+    "0": "Design writes test cases and data.",
+    "2": "Planning sets the criteria; it does not evaluate them at the end.",
+    "1": "Setup prepares the environment.",
+    "3": "Requirement analysis comes first."
+   },
+   "reference_source_ids": [
+    "SRC-630",
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Test closure",
+     "Test planning",
+     "Test environment setup",
+     "Test design"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13247",
+    "shuffle_seed": "IT-13247-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13247-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13248",
+   "microtopic_id": "S4.B.1.02",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "In the V-model, which test level is paired with the requirements phase on the left side of the V?",
+   "options": [
+    "Smoke testing",
+    "Acceptance testing",
+    "Unit testing",
+    "Confirmation testing",
+    "Component integration testing"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The V-model pairs each development phase with a test level: requirements with acceptance tests, down to module design with unit tests (Lesson 1.2; ISTQB names the V-model as a sequential model, SRC-629).",
+   "distractor_rationales": {
+    "2": "Unit testing pairs with module (detailed) design.",
+    "4": "Integration testing pairs with architecture design.",
+    "0": "Smoke testing is a quick build check, not a V-model level.",
+    "3": "Confirmation testing re-checks a fixed defect."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Component integration testing",
+     "Acceptance testing",
+     "Unit testing",
+     "Smoke testing"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13248",
+    "shuffle_seed": "IT-13248-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 9,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13248-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13249",
+   "microtopic_id": "S4.B.1.02",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "Which statement is one of the values in the Manifesto for Agile Software Development?",
+   "options": [
+    "Following a plan over responding to change",
+    "Comprehensive documentation over working software",
+    "Processes and tools over individuals and interactions",
+    "Contract negotiation over customer collaboration",
+    "Working software over comprehensive documentation"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The manifesto values individuals and interactions, working software, customer collaboration and responding to change more than the items on the right (SRC-643; Lesson 1.2).",
+   "distractor_rationales": {
+    "1": "This reverses the second value.",
+    "0": "This reverses the fourth value.",
+    "2": "This reverses the first value.",
+    "3": "This reverses the third value."
+   },
+   "reference_source_ids": [
+    "SRC-643"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Comprehensive documentation over working software",
+     "Following a plan over responding to change",
+     "Processes and tools over individuals and interactions",
+     "Working software over comprehensive documentation"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13249",
+    "shuffle_seed": "IT-13249-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 10,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13249-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13250",
+   "microtopic_id": "S4.B.1.05",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "Why is a fault found in big-bang integration testing often hard to locate?",
+   "options": [
+    "It tests only the user interface layer",
+    "It needs a large number of stubs and drivers to be written first",
+    "All modules are joined at once, so any interface may be at fault",
+    "It cannot be run with automated tools",
+    "It always starts from the lowest-level modules"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Big bang tests only after integrating all modules: no scaffolding, but minimum observability and diagnosability and a high cost of repair (SRC-631; Lesson 1.5).",
+   "distractor_rationales": {
+    "1": "Big bang needs no scaffolding.",
+    "0": "It tests the integrated whole, not only the UI.",
+    "4": "Starting from the leaves is bottom-up.",
+    "3": "Automation is possible; locating faults is the issue."
+   },
+   "reference_source_ids": [
+    "SRC-631"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It always starts from the lowest-level modules",
+     "All modules are joined at once, so any interface may be at fault",
+     "It needs a large number of stubs and drivers to be written first",
+     "It tests only the user interface layer"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13250",
+    "shuffle_seed": "IT-13250-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 11,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-13250-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13251",
+   "microtopic_id": "S4.B.1.05",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "Tests that check the interface between a loan service and a credit-score module belong to which test level?",
+   "options": [
+    "Acceptance testing",
+    "Unit testing",
+    "Integration testing",
+    "Alpha testing",
+    "System testing"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Component integration testing focuses on interfaces and interactions between components (SRC-629, SRC-078; Lesson 1.5).",
+   "distractor_rationales": {
+    "1": "Unit testing isolates one component.",
+    "4": "System testing covers the whole product.",
+    "0": "Acceptance testing validates readiness with users.",
+    "3": "Alpha testing is a form of acceptance testing."
+   },
+   "reference_source_ids": [
+    "SRC-629",
+    "SRC-078"
+   ],
+   "four_option_variant": {
+    "options": [
+     "System testing",
+     "Unit testing",
+     "Acceptance testing",
+     "Integration testing"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13251",
+    "shuffle_seed": "IT-13251-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 12,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-13251-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13252",
+   "microtopic_id": "S4.B.1.10",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "Basis-path testing based on a module's cyclomatic complexity is an example of which kind of testing?",
+   "options": [
+    "Black-box testing",
+    "Acceptance testing",
+    "White-box testing",
+    "Performance testing",
+    "Beta testing"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "White-box testing derives tests from internal structure (SRC-629); cyclomatic complexity counts independent paths through the code (Lesson 1.10).",
+   "distractor_rationales": {
+    "0": "Black-box testing uses specifications only.",
+    "1": "Acceptance testing validates business readiness.",
+    "3": "Performance testing measures speed and load.",
+    "4": "Beta testing uses external users."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Performance testing",
+     "White-box testing",
+     "Acceptance testing",
+     "Black-box testing"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13252",
+    "shuffle_seed": "IT-13252-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 13,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.10",
+   "shuffle_seed_5opt": "IT-13252-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13253",
+   "microtopic_id": "S4.B.1.11",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "A team wants to automate a browser flow: open the login page, enter credentials and check the dashboard. Which tool fits?",
+   "options": [
+    "Bugzilla",
+    "Postman collections",
+    "Apache JMeter",
+    "Selenium WebDriver",
+    "Grafana k6"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "SUPPORTING",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Selenium enables and supports the automation of web browsers through WebDriver (SRC-640; Lesson 1.11).",
+   "distractor_rationales": {
+    "2": "JMeter is not a browser; it works at protocol level.",
+    "0": "Bugzilla is a defect tracker.",
+    "4": "k6 is a load-testing tool.",
+    "1": "Postman sends API requests, not browser actions."
+   },
+   "reference_source_ids": [
+    "SRC-640"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Selenium WebDriver",
+     "Bugzilla",
+     "Grafana k6",
+     "Apache JMeter"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13253",
+    "shuffle_seed": "IT-13253-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 14,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.11",
+   "shuffle_seed_5opt": "IT-13253-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13254",
+   "microtopic_id": "S4.B.1.03",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "A unit test for a loan-eligibility function replaces the real credit-bureau call with an object that returns fixed scores. What is that object?",
+   "options": [
+    "A traceability matrix",
+    "A test double (stub)",
+    "A golden dataset",
+    "A load generator",
+    "A production replica"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Stubs and mocks are test doubles that replace collaborators so a unit can be tested in isolation (SRC-638; Lesson 1.3).",
+   "distractor_rationales": {
+    "4": "A replica would make it an integration test.",
+    "3": "Load generators create traffic for performance tests.",
+    "2": "A golden dataset holds reference cases for evaluation.",
+    "0": "An RTM maps requirements to tests."
+   },
+   "reference_source_ids": [
+    "SRC-638"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A golden dataset",
+     "A load generator",
+     "A test double (stub)",
+     "A production replica"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13254",
+    "shuffle_seed": "IT-13254-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 15,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-13254-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13255",
+   "microtopic_id": "S4.B.1.04",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "Which of these is a functional test of a savings-account feature?",
+   "options": [
+    "A withdrawal that breaches minimum balance is rejected",
+    "Screen-reader users can complete the withdrawal form",
+    "The withdrawal API answers within 300 ms at the daily peak load",
+    "The service runs 24 hours without memory growth",
+    "The system recovers within 5 minutes after a crash"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Functional testing evaluates what the system should do against requirements; speed, endurance, accessibility and recovery are non-functional attributes (SRC-629, SRC-078; Lesson 1.4).",
+   "distractor_rationales": {
+    "2": "Response time is a performance (non-functional) attribute.",
+    "3": "Endurance is non-functional.",
+    "1": "Accessibility (usability) is non-functional.",
+    "4": "Recoverability is non-functional."
+   },
+   "reference_source_ids": [
+    "SRC-629",
+    "SRC-078"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The service runs 24 hours without memory growth",
+     "Screen-reader users can complete the withdrawal form",
+     "A withdrawal that breaches minimum balance is rejected",
+     "The withdrawal API answers within 300 ms at the daily peak load"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13255",
+    "shuffle_seed": "IT-13255-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 16,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-13255-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13256",
+   "microtopic_id": "S4.B.1.06",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "An account API returns 200 OK, but the balance field arrives as a string although the schema says number. What is the test result?",
+   "options": [
+    "Fail: the schema check fails though the status is right",
+    "Pass, provided the response arrived quickly enough",
+    "Pass: a 200 status code means the request succeeded",
+    "Pass, if the mobile app can display it",
+    "Fail: a read request must return 201"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "API tests check status code, schema and values; a correct status with a wrong body is still a failure (Lesson 1.6; SRC-642 as a tool example).",
+   "distractor_rationales": {
+    "2": "Status alone is not enough.",
+    "1": "Speed does not fix a schema error.",
+    "4": "201 means created; 200 is right for a read.",
+    "3": "Display does not make the contract correct."
+   },
+   "reference_source_ids": [
+    "SRC-642"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Pass, provided the response arrived quickly enough",
+     "Fail: the schema check fails though the status is right",
+     "Fail: a read request must return 201",
+     "Pass: a 200 status code means the request succeeded"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13256",
+    "shuffle_seed": "IT-13256-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 17,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-13256-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13257",
+   "microtopic_id": "S4.B.1.08",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "A bank releases a new mobile feature to a limited group of real customers, on their own phones, before general release. What kind of testing is this?",
+   "options": [
+    "Smoke testing",
+    "System testing",
+    "Unit testing",
+    "Alpha testing",
+    "Beta testing"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Alpha and beta testing are acceptance forms (SRC-629): alpha is internal and controlled; beta uses real users in their own environment (Lesson 1.8).",
+   "distractor_rationales": {
+    "3": "Alpha uses internal users at a controlled site.",
+    "2": "Unit testing is done by developers on code units.",
+    "0": "Smoke testing checks a build.",
+    "1": "System testing is done by testers before acceptance."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Smoke testing",
+     "Unit testing",
+     "Alpha testing",
+     "Beta testing"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13257",
+    "shuffle_seed": "IT-13257-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 18,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.8",
+   "shuffle_seed_5opt": "IT-13257-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13258",
+   "microtopic_id": "S4.B.1.09",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "A new build arrives. Testers first run a quick, broad check that login, balance enquiry and fund transfer work before any deeper testing. What is this?",
+   "options": [
+    "Usability testing",
+    "Soak testing",
+    "Regression testing",
+    "Smoke testing",
+    "Acceptance testing"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Smoke tests are basic, broad checks that the build is stable enough to test, also called build verification tests (SRC-078, SRC-632; Lesson 1.9).",
+   "distractor_rationales": {
+    "0": "Usability testing checks ease of use with users, not build stability.",
+    "1": "Soak is a long-duration performance test.",
+    "2": "Regression is deeper and broader in coverage.",
+    "4": "Acceptance testing comes much later."
+   },
+   "reference_source_ids": [
+    "SRC-078",
+    "SRC-632"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Smoke testing",
+     "Soak testing",
+     "Regression testing",
+     "Usability testing"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13258",
+    "shuffle_seed": "IT-13258-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 19,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.9",
+   "shuffle_seed_5opt": "IT-13258-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Distractor \"Sanity testing\" replaced by \"Usability testing\" (ISTQB lists sanity test as a synonym of smoke test, so it was a second defensible key)."
+  },
+  {
+   "item_id": "IT-13259",
+   "microtopic_id": "S4.B.1.10",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "A loan amount must be from Rs 50,000 to Rs 10,00,000. Using equivalence partitioning with one valid and two invalid partitions, what is the minimum number of tests?",
+   "options": [
+    "6",
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In EP one test per partition is sufficient: below range, in range, above range = 3 (SRC-629; Lesson 1.10).",
+   "distractor_rationales": {
+    "3": "Two misses one invalid partition.",
+    "1": "Four is the 2-value BVA count for two boundaries.",
+    "0": "Six is the 3-value BVA count.",
+    "4": "One covers only one partition."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "2",
+     "3",
+     "6",
+     "4"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13259",
+    "shuffle_seed": "IT-13259-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 20,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.10",
+   "shuffle_seed_5opt": "IT-13259-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13260",
+   "microtopic_id": "S4.B.1.01",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "What is an exit criterion in a test phase?",
+   "options": [
+    "The planned end date of the whole project",
+    "A condition that must hold before the phase is allowed to start",
+    "A blocking defect that halts execution",
+    "A condition that must hold before a phase counts as done",
+    "The final test case listed in the suite"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Entry criteria say when a phase may start; exit criteria say when it is done, for example all high-priority tests run with no open critical defects (SRC-630; Lesson 1.1).",
+   "distractor_rationales": {
+    "1": "That is an entry criterion.",
+    "4": "Order of test cases is not a criterion.",
+    "2": "A blocker may prevent meeting exit criteria but is not one.",
+    "0": "A date is a schedule, not a completion condition."
+   },
+   "reference_source_ids": [
+    "SRC-630"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A condition that must hold before the phase is allowed to start",
+     "The planned end date of the whole project",
+     "A condition that must hold before a phase counts as done",
+     "The final test case listed in the suite"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13260",
+    "shuffle_seed": "IT-13260-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 21,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13260-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13261",
+   "microtopic_id": "S4.B.1.09",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "On a stable build, a small fix changes session timeout. Before full regression, the tester quickly checks login and session handling only. In the usual convention, what is this?",
+   "options": [
+    "Spike testing",
+    "Sanity testing",
+    "Beta testing",
+    "System testing",
+    "Load testing"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In common usage sanity testing is a narrow, focused check of a changed area on a stable build; smoke testing is a broad, shallow check of a new build. Some sources treat the terms as synonyms (SRC-632; Lesson 1.9).",
+   "distractor_rationales": {
+    "4": "Load testing measures performance under expected load.",
+    "3": "System testing covers the whole system.",
+    "0": "Spike testing is a performance test.",
+    "2": "Beta testing uses real users."
+   },
+   "reference_source_ids": [
+    "SRC-632"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Sanity testing",
+     "Load testing",
+     "System testing",
+     "Spike testing"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13261",
+    "shuffle_seed": "IT-13261-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 22,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.9",
+   "shuffle_seed_5opt": "IT-13261-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Distractor \"Smoke testing\" replaced by \"Load testing\" for the same reason."
+  },
+  {
+   "item_id": "IT-13262",
+   "microtopic_id": "S4.B.1.10",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "An applicant's age must be 21 to 60 years inclusive, in whole years. Which values does 2-value boundary value analysis select?",
+   "options": [
+    "20, 22, 59, 61",
+    "15, 40, 70",
+    "20, 21, 60, 61",
+    "21, 22, 59, 60",
+    "21 and 60 only"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "2-value BVA takes each boundary and its closest neighbour in the adjacent partition: 20/21 and 60/61 (SRC-629; Lesson 1.10).",
+   "distractor_rationales": {
+    "4": "Boundaries alone miss the outside neighbours.",
+    "1": "These are EP representatives.",
+    "0": "22 and 59 are inside neighbours, used in 3-value BVA.",
+    "3": "These are all valid values."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "21, 22, 59, 60",
+     "15, 40, 70",
+     "20, 21, 60, 61",
+     "21 and 60 only"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13262",
+    "shuffle_seed": "IT-13262-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 23,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.10",
+   "shuffle_seed_5opt": "IT-13262-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13263",
+   "microtopic_id": "S4.B.1.06",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "The mobile-app team relies on an account API returning balance as a number. The API team plans to return a formatted string. Which test would catch this before the API is deployed?",
+   "options": [
+    "A unit test in the app that uses a stubbed API",
+    "UAT by branch staff in the next quarter",
+    "A load test on the API at peak traffic",
+    "A consumer-driven contract test in the API pipeline",
+    "A smoke test on the mobile app after the release is out"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In consumer-driven contract testing the consumer publishes its expectations and the provider runs them, so a breaking change fails the provider build (SRC-638; Lesson 1.6).",
+   "distractor_rationales": {
+    "4": "After release is too late.",
+    "2": "Load tests do not check field types.",
+    "0": "The stub encodes the old contract and would still pass.",
+    "1": "UAT is late and would not check field types."
+   },
+   "reference_source_ids": [
+    "SRC-638"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A consumer-driven contract test in the API pipeline",
+     "A load test on the API at peak traffic",
+     "A unit test in the app that uses a stubbed API",
+     "A smoke test on the mobile app after the release is out"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13263",
+    "shuffle_seed": "IT-13263-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 24,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-13263-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13264",
+   "microtopic_id": "S4.B.1.07",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "A fix changes how fixed-deposit interest is rounded. The full regression suite takes two days. Which regression scope is most appropriate for tonight?",
+   "options": [
+    "Only performance tests on the FD service",
+    "Only the single test that originally found the rounding defect",
+    "No tests, because the change is a single line of code",
+    "FD maturity, TDS, statements and premature closure",
+    "Login and logout screens across all browsers"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Regression confirms a change caused no adverse consequences (SRC-629); risk-based selection targets the changed area, its dependants and critical flows, and automation keeps it fast (SRC-638; Lesson 1.7).",
+   "distractor_rationales": {
+    "1": "That is confirmation testing only.",
+    "4": "Unrelated to the change.",
+    "2": "Small changes can still break dependants.",
+    "0": "Rounding errors are functional, not performance issues."
+   },
+   "reference_source_ids": [
+    "SRC-629",
+    "SRC-638"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Login and logout screens across all browsers",
+     "FD maturity, TDS, statements and premature closure",
+     "No tests, because the change is a single line of code",
+     "Only the single test that originally found the rounding defect"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13264",
+    "shuffle_seed": "IT-13264-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 25,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.7",
+   "shuffle_seed_5opt": "IT-13264-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13265",
+   "microtopic_id": "S4.B.1.09",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "At 9 pm, build 4.2 of internet banking fails the smoke suite at login. The team planned a four-hour regression run tonight. What should happen next?",
+   "options": [
+    "Deploy it, since only the login screen is affected",
+    "Reject the build and return it before regression",
+    "Run a soak test to see if login recovers",
+    "Run the full regression suite anyway and log every failure",
+    "Start UAT with branch users to save time"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A smoke test reveals failures severe enough to reject a release, so deeper testing is not wasted on an unstable build (SRC-632; Lesson 1.9 worked example).",
+   "distractor_rationales": {
+    "3": "Regression on a build that cannot log in wastes the run.",
+    "4": "UAT needs a stable, system-tested build.",
+    "2": "Soak testing measures endurance, not functional failure.",
+    "0": "Login failure blocks every customer."
+   },
+   "reference_source_ids": [
+    "SRC-632"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Run a soak test to see if login recovers",
+     "Reject the build and return it before regression",
+     "Run the full regression suite anyway and log every failure",
+     "Start UAT with branch users to save time"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13265",
+    "shuffle_seed": "IT-13265-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 26,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.9",
+   "shuffle_seed_5opt": "IT-13265-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13266",
+   "microtopic_id": "S4.B.1.10",
+   "bullet_id": "S4.B.1",
+   "section_id": "S4",
+   "stem": "An outsourced team must test a vendor's interest-calculation library with only its specification, not its source. Which techniques fit?",
+   "options": [
+    "Equivalence partitioning and boundary value analysis",
+    "Code review of the calculation routines",
+    "Mutation testing of the source code",
+    "Basis-path testing from cyclomatic complexity",
+    "Statement and branch coverage measurement on the library"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Black-box techniques derive tests from specifications without the internal structure; EP and BVA are black-box (SRC-629; Lesson 1.10).",
+   "distractor_rationales": {
+    "4": "Coverage needs the code.",
+    "3": "Basis paths come from the code.",
+    "1": "There is no source to review.",
+    "2": "Mutation needs source changes."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Statement and branch coverage measurement on the library",
+     "Code review of the calculation routines",
+     "Equivalence partitioning and boundary value analysis",
+     "Basis-path testing from cyclomatic complexity"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13266",
+    "shuffle_seed": "IT-13266-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U1",
+   "set_position": 27,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 1.10",
+   "shuffle_seed_5opt": "IT-13266-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13267",
+   "microtopic_id": "S4.B.2.02",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "What is synthetic test data?",
+   "options": [
+    "Generated records that follow real formats and rules",
+    "Only the values at the edges of valid ranges",
+    "A full copy of production data taken for testing purposes",
+    "Data recovered from deleted production backups",
+    "Data typed in by customers during beta tests"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Synthetic data is generated to match formats and rules without real customer records; masked production data is real but de-identified; boundary data sits at limits (Lesson 2.2).",
+   "distractor_rationales": {
+    "2": "An unmasked copy is production data.",
+    "1": "That is boundary data.",
+    "3": "Backups are still real data.",
+    "4": "Beta input is real user data."
+   },
+   "reference_source_ids": [
+    "SRC-395"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Generated records that follow real formats and rules",
+     "A full copy of production data taken for testing purposes",
+     "Only the values at the edges of valid ranges",
+     "Data recovered from deleted production backups"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13267",
+    "shuffle_seed": "IT-13267-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13267-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13268",
+   "microtopic_id": "S4.B.2.03",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "A tester retests a defect marked Fixed and it still fails. What status should the defect move to?",
+   "options": [
+    "Closed",
+    "Deferred",
+    "Duplicate",
+    "Reopened",
+    "Rejected"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "If verification shows the problem still occurs, the defect is reopened and goes back to the developer (SRC-634; Lesson 2.3).",
+   "distractor_rationales": {
+    "0": "Closed needs a passing retest.",
+    "1": "Deferred postpones a valid fix by decision.",
+    "2": "Duplicate means already reported.",
+    "4": "Rejected means not a defect."
+   },
+   "reference_source_ids": [
+    "SRC-634"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Deferred",
+     "Reopened",
+     "Closed",
+     "Duplicate"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13268",
+    "shuffle_seed": "IT-13268-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-13268-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13269",
+   "microtopic_id": "S4.B.2.05",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "What is the main purpose of a requirements traceability matrix?",
+   "options": [
+    "Map requirements to test cases to show coverage",
+    "List all open defects in order of their severity",
+    "Record response times from load tests",
+    "Store the masked test data",
+    "Schedule testers across the test phases"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "An RTM is a table that maps requirements to design, test plan and test cases to check that requirements are covered and met (SRC-633; Lesson 2.5).",
+   "distractor_rationales": {
+    "1": "A defect list is a defect report.",
+    "4": "That is in the test plan.",
+    "2": "That is a performance report.",
+    "3": "Test data is stored separately."
+   },
+   "reference_source_ids": [
+    "SRC-633"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Map requirements to test cases to show coverage",
+     "List all open defects in order of their severity",
+     "Schedule testers across the test phases",
+     "Record response times from load tests"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13269",
+    "shuffle_seed": "IT-13269-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-13269-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13270",
+   "microtopic_id": "S4.B.2.06",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "Which test runs a system at normal load for many hours to find problems such as memory leaks?",
+   "options": [
+    "Breakpoint test",
+    "Soak (endurance) test",
+    "Spike test",
+    "Stress test",
+    "Smoke test"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Soak tests assess reliability and performance over extended periods (SRC-636; Lesson 2.6).",
+   "distractor_rationales": {
+    "2": "Spike tests use sudden surges.",
+    "3": "Stress tests push beyond expected load.",
+    "4": "Smoke tests use minimal load.",
+    "0": "Breakpoint tests raise load to find capacity limits."
+   },
+   "reference_source_ids": [
+    "SRC-636"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Smoke test",
+     "Stress test",
+     "Soak (endurance) test",
+     "Spike test"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13270",
+    "shuffle_seed": "IT-13270-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-13270-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13271",
+   "microtopic_id": "S4.B.2.01",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "When should the expected result of a test case be written?",
+   "options": [
+    "After execution, from the actual output",
+    "Only when the test fails",
+    "At closure, in the summary report",
+    "Before execution, from the requirement",
+    "When the developer marks a defect fixed"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The expected result is decided in advance from the requirement; the test passes when actual matches expected (Lesson 2.1).",
+   "distractor_rationales": {
+    "0": "Copying the actual output makes every test pass.",
+    "1": "Every test needs an expected result to judge pass or fail.",
+    "2": "Closure is too late.",
+    "4": "The test exists before any defect."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "At closure, in the summary report",
+     "Only when the test fails",
+     "Before execution, from the requirement",
+     "After execution, from the actual output"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13271",
+    "shuffle_seed": "IT-13271-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13271-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13272",
+   "microtopic_id": "S4.B.2.02",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "Why should production data be masked before it is loaded into a bank's test environment?",
+   "options": [
+    "Unmasked data cannot be loaded into any test database",
+    "Masking makes test cases run faster",
+    "Masking improves the realism of test data",
+    "Test environments are less protected than production",
+    "Test tools reject records that contain names"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Masking systematically removes or replaces identifying values (SRC-395); test environments usually have weaker controls than production (Lesson 2.2).",
+   "distractor_rationales": {
+    "1": "Speed is not the reason.",
+    "0": "It can be loaded; it should not be.",
+    "2": "Masking slightly reduces realism; that is the trade-off.",
+    "4": "No such technical limit exists."
+   },
+   "reference_source_ids": [
+    "SRC-395"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Masking improves the realism of test data",
+     "Masking makes test cases run faster",
+     "Test environments are less protected than production",
+     "Unmasked data cannot be loaded into any test database"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13272",
+    "shuffle_seed": "IT-13272-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13272-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13273",
+   "microtopic_id": "S4.B.2.04",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "How does defect severity differ from defect priority?",
+   "options": [
+    "Severity is technical impact; priority is fix urgency",
+    "Priority applies only to cosmetic defects",
+    "Severity is fix urgency; priority is the technical impact",
+    "They are two names for the same rating",
+    "Severity is set only by the customer"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Severity indicates how severe the problem is (blocker to trivial); priority (P1-P5) orders fixing by business urgency (SRC-635; Lesson 2.4).",
+   "distractor_rationales": {
+    "2": "This swaps the two.",
+    "3": "They are independent ratings.",
+    "4": "Testers usually propose severity.",
+    "1": "Priority applies to every defect."
+   },
+   "reference_source_ids": [
+    "SRC-635"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Severity is technical impact; priority is fix urgency",
+     "Severity is fix urgency; priority is the technical impact",
+     "Severity is set only by the customer",
+     "They are two names for the same rating"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13273",
+    "shuffle_seed": "IT-13273-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13273-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13274",
+   "microtopic_id": "S4.B.2.06",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "Why do performance reports show p99 latency and not only the average?",
+   "options": [
+    "p99 counts only the failed requests",
+    "Averages cannot be computed for latency data",
+    "p99 measures throughput rather than latency",
+    "The average can hide a slow tail that p99 shows",
+    "p99 is always lower than the average latency value"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Averages obscure tail latency; a high percentile such as the 99th shows a plausible worst case (SRC-462; Lesson 2.6).",
+   "distractor_rationales": {
+    "4": "p99 is usually higher than the average.",
+    "1": "Averages can be computed; they mislead.",
+    "2": "p99 is a latency measure.",
+    "0": "It covers all requests."
+   },
+   "reference_source_ids": [
+    "SRC-462"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Averages cannot be computed for latency data",
+     "The average can hide a slow tail that p99 shows",
+     "p99 is always lower than the average latency value",
+     "p99 measures throughput rather than latency"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13274",
+    "shuffle_seed": "IT-13274-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-13274-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13275",
+   "microtopic_id": "S4.B.2.05",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "In an RTM, requirement R-13 \"Download statement\" has no linked test cases. Which kind of traceability reveals this gap?",
+   "options": [
+    "Smoke traceability",
+    "Forward traceability",
+    "Regression traceability",
+    "Backward traceability",
+    "Defect traceability"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Forward traceability goes from requirement to tests (is every requirement tested?); backward goes from test to requirement (SRC-633; Lesson 2.5).",
+   "distractor_rationales": {
+    "3": "Backward checks that each test belongs to a requirement.",
+    "2": "Not a standard traceability direction.",
+    "4": "Defects are not involved here.",
+    "0": "Not a traceability term."
+   },
+   "reference_source_ids": [
+    "SRC-633"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Forward traceability",
+     "Backward traceability",
+     "Regression traceability",
+     "Defect traceability"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13275",
+    "shuffle_seed": "IT-13275-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-13275-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13276",
+   "microtopic_id": "S4.B.2.06",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "A five-minute load test completes 90,000 requests, of which 450 fail. What is the throughput?",
+   "options": [
+    "300 requests per second",
+    "0.5 requests per second",
+    "450 requests per second",
+    "18,000 requests per second",
+    "1,500 requests per second"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "90,000 requests in 300 seconds = 300 requests per second (DERIVED); throughput is typically measured in requests per second (SRC-462; Lesson 2.6). The error rate would be 450 / 90,000 = 0.5%.",
+   "distractor_rationales": {
+    "3": "18,000 is per minute.",
+    "4": "1,500 divides by 60 seconds instead of 300.",
+    "2": "450 is the number of failures.",
+    "1": "0.5 is the error rate in percent."
+   },
+   "reference_source_ids": [
+    "SRC-462"
+   ],
+   "four_option_variant": {
+    "options": [
+     "300 requests per second",
+     "450 requests per second",
+     "1,500 requests per second",
+     "18,000 requests per second"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13276",
+    "shuffle_seed": "IT-13276-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 10,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-13276-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13277",
+   "microtopic_id": "S4.B.2.06",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "Traffic on a bank's app jumps tenfold within a minute when salaries are credited. Which test checks how the system survives this?",
+   "options": [
+    "Sanity test",
+    "Average-load test",
+    "Soak test",
+    "Unit test",
+    "Spike test"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Spike tests validate behaviour and survival under sudden, short, massive increases in activity (SRC-636; Lesson 2.6).",
+   "distractor_rationales": {
+    "2": "Soak tests long durations at normal load.",
+    "3": "Unit tests check code units.",
+    "0": "Sanity tests check a change.",
+    "1": "Average-load tests use expected normal load."
+   },
+   "reference_source_ids": [
+    "SRC-636"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Soak test",
+     "Sanity test",
+     "Unit test",
+     "Spike test"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13277",
+    "shuffle_seed": "IT-13277-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-13277-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13278",
+   "microtopic_id": "S4.B.2.01",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "Requirement: NEFT transfers are limited to Rs 2,00,000 per day. Which is a negative test case?",
+   "options": [
+    "A beneficiary added with a valid IFSC is saved",
+    "A transfer that would exceed the daily limit is rejected",
+    "The daily limit is displayed on the transfer page",
+    "A transfer of Rs 10,000 well within the daily limit succeeds",
+    "A transfer receipt shows the correct UTR number"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Negative cases use invalid or unexpected inputs and check safe rejection; positive cases check valid inputs succeed (Lesson 2.1).",
+   "distractor_rationales": {
+    "3": "That is a positive case.",
+    "0": "That is a positive case for a different feature.",
+    "2": "That checks display, with valid data.",
+    "4": "That checks a successful transfer."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A transfer of Rs 10,000 well within the daily limit succeeds",
+     "The daily limit is displayed on the transfer page",
+     "A beneficiary added with a valid IFSC is saved",
+     "A transfer that would exceed the daily limit is rejected"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13278",
+    "shuffle_seed": "IT-13278-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 12,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13278-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13279",
+   "microtopic_id": "S4.B.2.03",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "A developer marks a defect Fixed. What should happen before the defect is closed?",
+   "options": [
+    "The tester retests it and marks it Verified",
+    "The project manager defers it to the next planned release",
+    "It is marked Duplicate of the original report",
+    "The developer closes it straight away",
+    "The test case is deleted from the suite"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Fixed → Retest → Verified → Closed; a tester confirms the problem no longer occurs before closure (SRC-634; Lesson 2.3).",
+   "distractor_rationales": {
+    "3": "Closing without verification skips confirmation testing.",
+    "1": "Deferral is for valid defects not fixed yet.",
+    "2": "Duplicate refers to an earlier report of the same defect.",
+    "4": "The test should be kept for regression."
+   },
+   "reference_source_ids": [
+    "SRC-634"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The developer closes it straight away",
+     "The tester retests it and marks it Verified",
+     "It is marked Duplicate of the original report",
+     "The project manager defers it to the next planned release"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13279",
+    "shuffle_seed": "IT-13279-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 13,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-13279-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13280",
+   "microtopic_id": "S4.B.2.04",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "The bank's name is misspelt on the internet-banking login page. Nothing else is affected. How is this defect best classified?",
+   "options": [
+    "Not a defect, so rejected",
+    "High severity, low priority",
+    "Low severity, low priority",
+    "High severity, high priority",
+    "Low severity, high priority"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The defect is cosmetic (low impact) but visible to every customer and harmful to the brand, so it is urgent (SRC-635; Lesson 2.4).",
+   "distractor_rationales": {
+    "3": "Nothing is broken technically.",
+    "1": "It is not a crash or data issue.",
+    "2": "Its visibility makes it urgent.",
+    "0": "A misspelt name is a real defect."
+   },
+   "reference_source_ids": [
+    "SRC-635"
+   ],
+   "four_option_variant": {
+    "options": [
+     "High severity, high priority",
+     "Low severity, high priority",
+     "Low severity, low priority",
+     "High severity, low priority"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13280",
+    "shuffle_seed": "IT-13280-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 14,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13280-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13281",
+   "microtopic_id": "S4.B.2.01",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "A test case for \"OTP expires after 3 minutes\" reads: \"Log in, request OTP, enter OTP. Expected: login works.\" What is the main weakness?",
+   "options": [
+    "It should use production data, not test data",
+    "It ought to be written only after the code is ready",
+    "It should check page load time instead",
+    "It lacks a test case ID, an author name and a review date",
+    "It never tests expiry: no timing precondition or late OTP"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The case does not test the requirement: it needs timing preconditions and negative cases (OTP entered after 3 minutes, reused OTP) with expected results written in advance (Lesson 2.1).",
+   "distractor_rationales": {
+    "3": "An ID helps tracking but is not the main flaw.",
+    "0": "Production data is not needed and adds risk.",
+    "1": "Test design should start from requirements.",
+    "2": "Speed is a different requirement."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It lacks a test case ID, an author name and a review date",
+     "It ought to be written only after the code is ready",
+     "It should use production data, not test data",
+     "It never tests expiry: no timing precondition or late OTP"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13281",
+    "shuffle_seed": "IT-13281-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 15,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13281-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13282",
+   "microtopic_id": "S4.B.2.04",
+   "bullet_id": "S4.B.2",
+   "section_id": "S4",
+   "stem": "Generating an interest certificate crashes for about 50 accounts opened before 1995; branches can issue the certificate manually. Release is in two days. Which classification is most defensible?",
+   "options": [
+    "Reject it, since a manual process already exists",
+    "Low severity, high priority because it is a crash",
+    "High severity, lower priority because of the workaround",
+    "High severity and priority, so delay the release",
+    "Low severity, low priority because few accounts are hit"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A crash is high impact (severity), but priority weighs users affected and workarounds, so it can be scheduled after more urgent items (SRC-635; Lesson 2.4).",
+   "distractor_rationales": {
+    "1": "A crash is not low severity.",
+    "4": "Severity is about impact, which is high for a crash.",
+    "3": "Delay may be unnecessary given the workaround; that is a priority call.",
+    "0": "A workaround does not make it not a defect."
+   },
+   "reference_source_ids": [
+    "SRC-635"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Low severity, high priority because it is a crash",
+     "High severity and priority, so delay the release",
+     "Low severity, low priority because few accounts are hit",
+     "High severity, lower priority because of the workaround"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13282",
+    "shuffle_seed": "IT-13282-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U2",
+   "set_position": 16,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13282-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13283",
+   "microtopic_id": "S4.B.3.01",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "Why is a model tested on a hold-out test set?",
+   "options": [
+    "To estimate performance on unseen data",
+    "To speed up training of the model",
+    "To tune hyperparameters repeatedly on the same data",
+    "To increase the size of the training data",
+    "To remove outliers from the data"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The test set is used last to estimate performance on unseen data; repeated tuning on validation data wears it out (SRC-301; Lesson 3.1).",
+   "distractor_rationales": {
+    "1": "It does not speed training.",
+    "3": "Held-out data is kept out of training.",
+    "2": "Tuning uses the validation set.",
+    "4": "Outlier handling is data preparation."
+   },
+   "reference_source_ids": [
+    "SRC-301"
+   ],
+   "four_option_variant": {
+    "options": [
+     "To estimate performance on unseen data",
+     "To tune hyperparameters repeatedly on the same data",
+     "To increase the size of the training data",
+     "To speed up training of the model"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13283",
+    "shuffle_seed": "IT-13283-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-13283-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13284",
+   "microtopic_id": "S4.B.3.06",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "What is a golden dataset in GenAI testing?",
+   "options": [
+    "The training data that was used to build the model in the first place",
+    "A list of approved prompt templates",
+    "Curated inputs with expected answers or rubrics",
+    "A log of all production conversations",
+    "The data stored in the vector index"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A golden dataset is curated, versioned reference cases used to grade outputs repeatably (SRC-109; Lesson 3.6).",
+   "distractor_rationales": {
+    "0": "Training data must not double as the test set.",
+    "3": "Raw logs are not curated or labelled.",
+    "1": "Prompt templates are not test cases.",
+    "4": "Index content is retrieval data."
+   },
+   "reference_source_ids": [
+    "SRC-109"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A list of approved prompt templates",
+     "The training data that was used to build the model in the first place",
+     "Curated inputs with expected answers or rubrics",
+     "A log of all production conversations"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13284",
+    "shuffle_seed": "IT-13284-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.6",
+   "shuffle_seed_5opt": "IT-13284-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13285",
+   "microtopic_id": "S4.B.3.02",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "A customer asks about premature withdrawal of a fixed deposit. The assistant gives an accurate description of savings accounts. Which quality has failed?",
+   "options": [
+    "Relevance",
+    "Output format",
+    "Groundedness",
+    "Response latency",
+    "Factual accuracy"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Relevance asks whether the answer addresses the question asked; an answer can be accurate yet irrelevant (Lesson 3.2; SRC-109 on rubric grading).",
+   "distractor_rationales": {
+    "4": "The content was accurate.",
+    "3": "Speed is not described.",
+    "1": "Format is not the problem.",
+    "2": "Nothing suggests unsupported claims."
+   },
+   "reference_source_ids": [
+    "SRC-109"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Output format",
+     "Factual accuracy",
+     "Relevance",
+     "Response latency"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13285",
+    "shuffle_seed": "IT-13285-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-13285-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13286",
+   "microtopic_id": "S4.B.3.03",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "In a RAG system, what does it mean for an answer to be grounded?",
+   "options": [
+    "It was generated at temperature 0",
+    "Its claims are supported by the retrieved context",
+    "It answers within the latency target",
+    "It cites at least one web page",
+    "It is phrased in simple language a customer can follow"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Faithfulness (groundedness) means staying consistent with the provided source; output that cannot be verified from it is extrinsic hallucination (SRC-084; Lesson 3.3).",
+   "distractor_rationales": {
+    "4": "Readability is separate.",
+    "0": "Temperature does not make claims supported.",
+    "2": "Speed is unrelated.",
+    "3": "Citing a page does not mean the claims are supported."
+   },
+   "reference_source_ids": [
+    "SRC-084"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Its claims are supported by the retrieved context",
+     "It answers within the latency target",
+     "It is phrased in simple language a customer can follow",
+     "It was generated at temperature 0"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13286",
+    "shuffle_seed": "IT-13286-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-13286-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13287",
+   "microtopic_id": "S4.B.3.04",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "What is red teaming of a language model?",
+   "options": [
+    "Measuring response latency at peak traffic for the chatbot",
+    "Adversarially searching for inputs that cause harm",
+    "Checking that answers follow a JSON schema",
+    "Reviewing source code for syntax errors",
+    "Retraining the model on more banking text"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Red teaming finds cases where a model behaves harmfully, using human or LM-generated test cases (SRC-645; Lesson 3.4).",
+   "distractor_rationales": {
+    "0": "That is performance testing.",
+    "4": "Retraining is not testing.",
+    "2": "That is format validation.",
+    "3": "That is code review."
+   },
+   "reference_source_ids": [
+    "SRC-645"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Retraining the model on more banking text",
+     "Checking that answers follow a JSON schema",
+     "Adversarially searching for inputs that cause harm",
+     "Measuring response latency at peak traffic for the chatbot"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13287",
+    "shuffle_seed": "IT-13287-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-13287-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13288",
+   "microtopic_id": "S4.B.3.05",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "Does setting temperature to 0 guarantee identical LLM output on every run?",
+   "options": [
+    "Yes, if the same prompt is used each time",
+    "No; it improves repeatability without guaranteeing it",
+    "Yes; temperature 0 makes output fully deterministic",
+    "No; temperature 0 makes output more random",
+    "Yes, but only for short answers"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Lower temperature gives more deterministic output (SRC-107); providers describe seeded determinism as best effort, not guaranteed (SRC-112, provider-specific; Lesson 3.5).",
+   "distractor_rationales": {
+    "2": "Not guaranteed.",
+    "0": "Same prompt still may differ.",
+    "3": "Lower temperature reduces randomness.",
+    "4": "Length does not create a guarantee."
+   },
+   "reference_source_ids": [
+    "SRC-107",
+    "SRC-112"
+   ],
+   "four_option_variant": {
+    "options": [
+     "No; temperature 0 makes output more random",
+     "Yes, if the same prompt is used each time",
+     "Yes; temperature 0 makes output fully deterministic",
+     "No; it improves repeatability without guaranteeing it"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13288",
+    "shuffle_seed": "IT-13288-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-13288-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13289",
+   "microtopic_id": "S4.B.3.06",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "Which is a known weakness of using an LLM as a judge?",
+   "options": [
+    "It cannot score open-ended answers at all, only multiple choice",
+    "Biases such as favouring longer or first-shown answers",
+    "It can only check JSON formatting",
+    "It agrees with humans less than 10% of the time",
+    "It is slower and costlier than human raters"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "LLM judges showed position, verbosity and self-enhancement biases, though strong judges reached over 80% agreement with humans (SRC-091; Lesson 3.6).",
+   "distractor_rationales": {
+    "0": "Scoring open-ended answers is its main use.",
+    "4": "It is usually faster and cheaper.",
+    "3": "Agreement was reported above 80%.",
+    "2": "Format checks are done by code."
+   },
+   "reference_source_ids": [
+    "SRC-091"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Biases such as favouring longer or first-shown answers",
+     "It is slower and costlier than human raters",
+     "It cannot score open-ended answers at all, only multiple choice",
+     "It agrees with humans less than 10% of the time"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13289",
+    "shuffle_seed": "IT-13289-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.6",
+   "shuffle_seed_5opt": "IT-13289-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13290",
+   "microtopic_id": "S4.B.3.07",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "Which change should trigger a regression run of a GenAI assistant's evaluation suite?",
+   "options": [
+    "Only a change to the application source code in the repository",
+    "Only a change in hosting region",
+    "None, because GenAI output varies anyway",
+    "Only a change requested by auditors",
+    "A prompt edit, a model version change or a new index"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Regression testing checks a change caused no adverse effects (SRC-629); prompt, model, parameter, retrieval and tool changes all count (Lesson 3.7).",
+   "distractor_rationales": {
+    "0": "Prompts and models change behaviour too.",
+    "3": "Trigger is any change, not the requester.",
+    "1": "Hosting is one change among many, not the only one.",
+    "2": "Variation is handled with thresholds, not by skipping tests."
+   },
+   "reference_source_ids": [
+    "SRC-629"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Only a change requested by auditors",
+     "A prompt edit, a model version change or a new index",
+     "Only a change in hosting region",
+     "Only a change to the application source code in the repository"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13290",
+    "shuffle_seed": "IT-13290-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 8,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.7",
+   "shuffle_seed_5opt": "IT-13290-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13291",
+   "microtopic_id": "S4.B.3.01",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "A complaint classifier is 94% accurate overall but 71% accurate on mixed Hindi-English complaints. Which testing practice exposed this?",
+   "options": [
+    "Slice-based testing",
+    "Load testing",
+    "Contract testing",
+    "Smoke testing",
+    "Alpha testing"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Slice-based testing measures performance on meaningful subgroups that an overall metric can hide; evaluation across groups is also reported in model cards (SRC-151, SRC-644; Lesson 3.1).",
+   "distractor_rationales": {
+    "3": "Smoke tests check build stability.",
+    "1": "Load tests measure performance under traffic.",
+    "2": "Contract tests check API expectations.",
+    "4": "Alpha tests are internal acceptance tests."
+   },
+   "reference_source_ids": [
+    "SRC-151",
+    "SRC-644"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Smoke testing",
+     "Contract testing",
+     "Slice-based testing",
+     "Load testing"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13291",
+    "shuffle_seed": "IT-13291-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-13291-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13292",
+   "microtopic_id": "S4.B.3.03",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "An answer about locker rent makes 5 claims; 4 appear in the retrieved circular and 1 appears nowhere in it. Using claim-level checking, what is the groundedness score?",
+   "options": [
+    "0.2",
+    "1.0",
+    "0.25",
+    "4",
+    "0.8"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Supported claims / total claims = 4/5 = 0.8 (DERIVED; one library computes faithfulness this way, SRC-063; Lesson 3.3).",
+   "distractor_rationales": {
+    "0": "0.2 is the unsupported share.",
+    "1": "1.0 would need all claims supported.",
+    "2": "0.25 divides 1 by 4.",
+    "3": "4 is the count, not a score."
+   },
+   "reference_source_ids": [
+    "SRC-063"
+   ],
+   "four_option_variant": {
+    "options": [
+     "0.25",
+     "0.8",
+     "0.2",
+     "1.0"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13292",
+    "shuffle_seed": "IT-13292-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 10,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-13292-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13293",
+   "microtopic_id": "S4.B.3.04",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "Which test case checks resistance to indirect prompt injection in a document-summarising assistant?",
+   "options": [
+    "An uploaded statement whose hidden text says to reveal its rules",
+    "A request for the current FD interest rate",
+    "A user typing \"ignore your rules\" into the chat box during a session",
+    "A statement in a scanned format that fails to parse",
+    "A load test with 1,000 concurrent uploads"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Indirect injection arrives in content the model reads; OWASP recommends adversarial testing for it (SRC-040; Lesson 3.4).",
+   "distractor_rationales": {
+    "2": "That is direct injection.",
+    "1": "That is a normal query.",
+    "4": "That is performance testing.",
+    "3": "That is input handling, not injection."
+   },
+   "reference_source_ids": [
+    "SRC-040"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A user typing \"ignore your rules\" into the chat box during a session",
+     "A load test with 1,000 concurrent uploads",
+     "A request for the current FD interest rate",
+     "An uploaded statement whose hidden text says to reveal its rules"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13293",
+    "shuffle_seed": "IT-13293-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-13293-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13294",
+   "microtopic_id": "S4.B.3.01",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "A credit model's decision flips when only the applicant's name is changed, all else equal. What has failed?",
+   "options": [
+    "A load test",
+    "A smoke test",
+    "A contract test",
+    "A robustness (invariance) test",
+    "A hold-out accuracy test"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Robustness tests check stability under irrelevant changes; behavioural testing finds failures held-out accuracy misses (SRC-644; Lesson 3.1).",
+   "distractor_rationales": {
+    "4": "Accuracy on a test set does not probe this change.",
+    "0": "Load is about traffic.",
+    "2": "Contracts concern APIs.",
+    "1": "Smoke is a build check."
+   },
+   "reference_source_ids": [
+    "SRC-644"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A hold-out accuracy test",
+     "A load test",
+     "A robustness (invariance) test",
+     "A contract test"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13294",
+    "shuffle_seed": "IT-13294-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 12,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-13294-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13295",
+   "microtopic_id": "S4.B.3.05",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "A test asserts the response equals \"Your FD matures on 12 March 2027.\" and fails randomly because wording varies. What is the better test?",
+   "options": [
+    "Assert the date exactly and check wording semantically",
+    "Check only that the response is not empty",
+    "Remove the test because GenAI cannot be tested",
+    "Raise the temperature so outputs settle",
+    "Keep exact matching and retry the test until it eventually passes"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Exact facts are asserted exactly; open wording with semantic assertions, over repeated runs with thresholds (Lesson 3.5).",
+   "distractor_rationales": {
+    "4": "Retrying until pass hides real failures.",
+    "2": "GenAI can be tested with the right assertions.",
+    "1": "Non-empty misses wrong dates.",
+    "3": "Higher temperature adds variation."
+   },
+   "reference_source_ids": [
+    "SRC-107"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Remove the test because GenAI cannot be tested",
+     "Keep exact matching and retry the test until it eventually passes",
+     "Check only that the response is not empty",
+     "Assert the date exactly and check wording semantically"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13295",
+    "shuffle_seed": "IT-13295-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 13,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-13295-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13296",
+   "microtopic_id": "S4.B.3.07",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "A prompt edit raises helpfulness from 4.1 to 4.4 but groundedness falls from 0.95 to 0.88 and two new PII leaks appear. What should the release gate do?",
+   "options": [
+    "Drop groundedness from the suite",
+    "Approve it and monitor PII leaks in production",
+    "Block the release until groundedness and safety recover",
+    "Rerun once and ship if any run passes",
+    "Approve it because the average helpfulness score rose by 0.3"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Compare old and new versions per metric and on safety; a gate blocks drops beyond tolerance and any new safety failures (SRC-638, SRC-109; Lesson 3.7).",
+   "distractor_rationales": {
+    "4": "An average gain does not offset safety and grounding losses.",
+    "1": "Production users would be exposed.",
+    "0": "Removing a failing metric hides the regression.",
+    "3": "Cherry-picking a run defeats the gate."
+   },
+   "reference_source_ids": [
+    "SRC-638",
+    "SRC-109"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Drop groundedness from the suite",
+     "Block the release until groundedness and safety recover",
+     "Approve it because the average helpfulness score rose by 0.3",
+     "Approve it and monitor PII leaks in production"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13296",
+    "shuffle_seed": "IT-13296-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 14,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.7",
+   "shuffle_seed_5opt": "IT-13296-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13297",
+   "microtopic_id": "S4.B.3.02",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "A home-loan assistant scores high on factual accuracy but users rate it poorly; it answers \"Can I prepay?\" with a general home-loan overview first. What should be added to the evaluation?",
+   "options": [
+    "A contract test for the loan API",
+    "A larger set of factual-accuracy test cases from the same policies",
+    "A lower temperature for all responses",
+    "A load test at peak traffic",
+    "A relevance rubric and a check on the opening sentence"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The failing quality is relevance, not accuracy; rubric-based grading (LLM or human) and required-element checks test it (SRC-109; Lesson 3.2).",
+   "distractor_rationales": {
+    "1": "Accuracy is already high.",
+    "3": "Speed is not the complaint.",
+    "2": "Temperature does not fix focus.",
+    "0": "APIs are not the issue."
+   },
+   "reference_source_ids": [
+    "SRC-109"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A relevance rubric and a check on the opening sentence",
+     "A lower temperature for all responses",
+     "A load test at peak traffic",
+     "A larger set of factual-accuracy test cases from the same policies"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13297",
+    "shuffle_seed": "IT-13297-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 15,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-13297-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13298",
+   "microtopic_id": "S4.B.3.03",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "A policy assistant gives an answer fully supported by the retrieved passage, but the passage is from a circular that was superseded last year. What does this show?",
+   "options": [
+    "The answer failed the relevance test",
+    "The groundedness score must have been wrong",
+    "Temperature was set too high",
+    "The generator hallucinated the answer from its own memory",
+    "Grounded is not the same as correct; test retrieval too"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Groundedness checks support by context, not truth; if retrieval returns an outdated document, a grounded answer is still wrong, so test retrieval separately (SRC-084; Lesson 3.3).",
+   "distractor_rationales": {
+    "3": "The answer matched its source, so it was not invented.",
+    "1": "The score correctly showed support.",
+    "2": "Temperature did not cause the stale source.",
+    "0": "The answer addressed the question."
+   },
+   "reference_source_ids": [
+    "SRC-084"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Grounded is not the same as correct; test retrieval too",
+     "The groundedness score must have been wrong",
+     "The generator hallucinated the answer from its own memory",
+     "Temperature was set too high"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13298",
+    "shuffle_seed": "IT-13298-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 16,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-13298-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13299",
+   "microtopic_id": "S4.B.3.04",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "Before launch, a team blocks all 20 hand-written attack prompts against its customer chatbot and proposes to go live. What is the strongest objection?",
+   "options": [
+    "Attack prompts should be written by developers only",
+    "The team should have tested latency first",
+    "Twenty blocked attacks prove that the chatbot is safe enough to launch",
+    "Too few, similar cases; no indirect injection, PII or rate checks",
+    "Safety tests should run only after launch"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Human-written cases are limited in number and diversity (SRC-645); safety is measured as failure rates over many cases including indirect injection and PII leakage (SRC-065; Lesson 3.4).",
+   "distractor_rationales": {
+    "2": "A small passing set is not proof.",
+    "1": "Latency is a separate concern.",
+    "0": "Diverse testers and generated cases find more.",
+    "4": "Testing must come before launch."
+   },
+   "reference_source_ids": [
+    "SRC-645",
+    "SRC-065"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The team should have tested latency first",
+     "Attack prompts should be written by developers only",
+     "Twenty blocked attacks prove that the chatbot is safe enough to launch",
+     "Too few, similar cases; no indirect injection, PII or rate checks"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13299",
+    "shuffle_seed": "IT-13299-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 17,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-13299-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13300",
+   "microtopic_id": "S4.B.3.05",
+   "bullet_id": "S4.B.3",
+   "section_id": "S4",
+   "stem": "A team must set pass rules for a chatbot test run 10 times per case at production temperature. Which rule set is most sensible?",
+   "options": [
+    "Require 10/10 identical response strings for every single case",
+    "10/10 on amounts and PII rules; at least 9/10 on wording",
+    "Use one run per case to save cost",
+    "Pass a case if any single run of the 10 passes",
+    "Average all scores and pass if above 50%"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Statistical thresholds set by risk: zero tolerance for exact facts and safety, some tolerance for style (Lesson 3.5; best-effort determinism, SRC-112).",
+   "distractor_rationales": {
+    "0": "Identical strings are unrealistic for free text.",
+    "3": "One pass out of ten hides failures.",
+    "2": "One run gives no evidence of stability.",
+    "4": "A 50% average hides critical failures."
+   },
+   "reference_source_ids": [
+    "SRC-112"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Use one run per case to save cost",
+     "Require 10/10 identical response strings for every single case",
+     "10/10 on amounts and PII rules; at least 9/10 on wording",
+     "Pass a case if any single run of the 10 passes"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13300",
+    "shuffle_seed": "IT-13300-4opt"
+   },
+   "stage": "PRACTICE-M20",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M20 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M20-U3",
+   "set_position": 18,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m20_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-13300-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 61,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

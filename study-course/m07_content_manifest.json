@@ -1,0 +1,2470 @@
+{
+ "manifest": "Module M07 content manifest",
+ "version": "module-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "module_id": "M07",
+ "module_title": "Machine-learning core: learning types, validation and metrics",
+ "section": {
+  "id": "S1",
+  "questions": 15,
+  "marks": 25,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": [
+  "S1.C"
+ ],
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m07_learning_notes.md",
+  "questions_learner": "m07_practice_questions.json",
+  "answer_key": "m07_answer_key.md",
+  "item_author_records": "authoring/m07_items_full.json",
+  "validation_report": "m07_content_validation.md",
+  "source_additions": "m07_source_additions.csv (SRC IDs to be merged into academic-handoff/source_register.csv by the register thread; not appended here)",
+  "build_scripts": "_build_modules/build_module.py, items_m07.py, sources_m07.py, validate_module.py"
+ },
+ "prerequisites": {
+  "bullets_D03": [
+   "S1.B.1"
+  ],
+  "transitive_D03": [],
+  "handled_by": "S1.C.1 depends on S1.B.1 (data preprocessing, M04). Only three ideas are used (rows/features, different scales, missing/extreme values); each is explained where it is used (Lessons 1.5, 1.10, 2.8, 3.8). S1.C.2 and S1.C.3 depend on S1.C.1, which is Unit 1 of this module.",
+  "recommended_sequence_position": "Phase 2 (course_structure.md §5.2)",
+  "canonical_sequence_position": 7,
+  "forward_pointers_only": [
+   "M04 (data preprocessing, feature scaling)",
+   "M08 (neural networks)",
+   "M09 (Bridge 0.1 and 0.3 previews)"
+  ]
+ },
+ "notes_line_count": 1624,
+ "practice_sets": [
+  {
+   "set_id": "PS-M07-U1",
+   "bullet": "S1.C.1",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8",
+    "Lesson 1.9",
+    "Lesson 1.10",
+    "Lesson 1.11"
+   ],
+   "item_ids": [
+    "IT-12100",
+    "IT-12101",
+    "IT-12102",
+    "IT-12103",
+    "IT-12104",
+    "IT-12105",
+    "IT-12106",
+    "IT-12107",
+    "IT-12108",
+    "IT-12109",
+    "IT-12110",
+    "IT-12111",
+    "IT-12112",
+    "IT-12113",
+    "IT-12114",
+    "IT-12115",
+    "IT-12116",
+    "IT-12117",
+    "IT-12118",
+    "IT-12119",
+    "IT-12120",
+    "IT-12121",
+    "IT-12122",
+    "IT-12123",
+    "IT-12124",
+    "IT-12125",
+    "IT-12126",
+    "IT-12127",
+    "IT-12128",
+    "IT-12129"
+   ]
+  },
+  {
+   "set_id": "PS-M07-U2",
+   "bullet": "S1.C.2",
+   "lessons_required": [
+    "Lesson 2.1",
+    "Lesson 2.2",
+    "Lesson 2.3",
+    "Lesson 2.4",
+    "Lesson 2.5",
+    "Lesson 2.6",
+    "Lesson 2.7",
+    "Lesson 2.8"
+   ],
+   "item_ids": [
+    "IT-12130",
+    "IT-12131",
+    "IT-12132",
+    "IT-12133",
+    "IT-12134",
+    "IT-12135",
+    "IT-12136",
+    "IT-12137",
+    "IT-12138",
+    "IT-12139",
+    "IT-12140",
+    "IT-12141",
+    "IT-12142",
+    "IT-12143",
+    "IT-12144",
+    "IT-12145",
+    "IT-12146",
+    "IT-12147",
+    "IT-12148",
+    "IT-12149",
+    "IT-12150",
+    "IT-12151",
+    "IT-12152"
+   ]
+  },
+  {
+   "set_id": "PS-M07-U3",
+   "bullet": "S1.C.3",
+   "lessons_required": [
+    "Lesson 3.1",
+    "Lesson 3.2",
+    "Lesson 3.3",
+    "Lesson 3.4",
+    "Lesson 3.5",
+    "Lesson 3.6",
+    "Lesson 3.7",
+    "Lesson 3.8",
+    "Lesson 3.9",
+    "Lesson 3.10"
+   ],
+   "item_ids": [
+    "IT-12153",
+    "IT-12154",
+    "IT-12155",
+    "IT-12156",
+    "IT-12157",
+    "IT-12158",
+    "IT-12159",
+    "IT-12160",
+    "IT-12161",
+    "IT-12162",
+    "IT-12163",
+    "IT-12164",
+    "IT-12165",
+    "IT-12166",
+    "IT-12167",
+    "IT-12168",
+    "IT-12169",
+    "IT-12170",
+    "IT-12171",
+    "IT-12172",
+    "IT-12173",
+    "IT-12174"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S1.C.1",
+   "text_verbatim": "Supervised and unsupervised learning; regression, classification and clustering",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.C.1.01",
+     "microtopic": "Supervised vs unsupervised learning; semi-supervised and self-supervised awareness",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S1.C.1.01 · Supervised vs unsupervised learning; semi-supervised and self-supervised awareness · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.1",
+      "start_line": 101,
+      "end_line": 161,
+      "source_ids_cited": [
+       "SRC-107",
+       "SRC-126",
+       "SRC-309",
+       "SRC-310"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12107",
+       "set": "PS-M07-U1",
+       "position": 8,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-126"
+       ]
+      },
+      {
+       "item_id": "IT-12108",
+       "set": "PS-M07-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-107"
+       ]
+      },
+      {
+       "item_id": "IT-12121",
+       "set": "PS-M07-U1",
+       "position": 22,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-309"
+       ]
+      }
+     ],
+     "bridge_preview_in": "M09 BR-M09",
+     "source_ids": [
+      "SRC-107",
+      "SRC-126",
+      "SRC-309",
+      "SRC-310"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.03",
+     "microtopic": "Regression: simple and multiple linear regression, least squares, assumptions, polynomial regression",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S1.C.1.03 · Regression: simple and multiple linear regression, least squares, assumptions, polynomial regression · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.2",
+      "start_line": 162,
+      "end_line": 216,
+      "source_ids_cited": [
+       "SRC-052",
+       "SRC-311"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12100",
+       "set": "PS-M07-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-052"
+       ]
+      },
+      {
+       "item_id": "IT-12109",
+       "set": "PS-M07-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-052"
+       ]
+      },
+      {
+       "item_id": "IT-12118",
+       "set": "PS-M07-U1",
+       "position": 19,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-311"
+       ]
+      },
+      {
+       "item_id": "IT-12122",
+       "set": "PS-M07-U1",
+       "position": 23,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-052"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-052",
+      "SRC-311"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.04",
+     "microtopic": "Classification: concept (binary vs multi-class), decision threshold; logistic regression (sigmoid, log-loss) as baseline classifier",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S1.C.1.04 · Classification: concept (binary vs multi-class), decision threshold; logistic regression (sigmoid, log-loss) as baseline classifier · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.4",
+      "start_line": 276,
+      "end_line": 324,
+      "source_ids_cited": [
+       "SRC-052",
+       "SRC-284"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12110",
+       "set": "PS-M07-U1",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-052"
+       ]
+      },
+      {
+       "item_id": "IT-12123",
+       "set": "PS-M07-U1",
+       "position": 24,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-284"
+       ]
+      },
+      {
+       "item_id": "IT-12126",
+       "set": "PS-M07-U1",
+       "position": 27,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-284"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-052",
+      "SRC-284"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.05",
+     "microtopic": "Classification algorithms: k-nearest neighbours, Naive Bayes, decision trees (Gini, entropy, information gain), SVM (margin, kernels)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S1.C.1.05 · Classification algorithms: k-nearest neighbours, Naive Bayes, decision trees (Gini, entropy, information gain), SVM (margin, kernels) · `IMPLIED` · P2 · max L3",
+      "lesson": "1.5",
+      "start_line": 325,
+      "end_line": 377,
+      "source_ids_cited": [
+       "SRC-288",
+       "SRC-289",
+       "SRC-290",
+       "SRC-291"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12102",
+       "set": "PS-M07-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-289"
+       ]
+      },
+      {
+       "item_id": "IT-12111",
+       "set": "PS-M07-U1",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-290"
+       ]
+      },
+      {
+       "item_id": "IT-12120",
+       "set": "PS-M07-U1",
+       "position": 21,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-291"
+       ]
+      },
+      {
+       "item_id": "IT-12124",
+       "set": "PS-M07-U1",
+       "position": 25,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-288"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-288",
+      "SRC-289",
+      "SRC-290",
+      "SRC-291"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.06",
+     "microtopic": "Ensemble methods: bagging, random forest, boosting (AdaBoost, gradient boosting, XGBoost/LightGBM)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S1.C.1.06 · Ensemble methods: bagging, random forest, boosting (AdaBoost, gradient boosting, XGBoost/LightGBM) · `IMPLIED` · P2 · max L2 · banking context",
+      "lesson": "1.6",
+      "start_line": 378,
+      "end_line": 422,
+      "source_ids_cited": [
+       "SRC-285"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12103",
+       "set": "PS-M07-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-285"
+       ]
+      },
+      {
+       "item_id": "IT-12112",
+       "set": "PS-M07-U1",
+       "position": 13,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-285"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-285"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.07",
+     "microtopic": "Clustering: k-means (algorithm steps, choice of k, elbow, silhouette), k-medoids",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S1.C.1.07 · Clustering: k-means (algorithm steps, choice of k, elbow, silhouette), k-medoids · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.7",
+      "start_line": 423,
+      "end_line": 472,
+      "source_ids_cited": [
+       "SRC-051",
+       "SRC-305"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12113",
+       "set": "PS-M07-U1",
+       "position": 14,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-051"
+       ]
+      },
+      {
+       "item_id": "IT-12125",
+       "set": "PS-M07-U1",
+       "position": 26,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-051"
+       ]
+      },
+      {
+       "item_id": "IT-12128",
+       "set": "PS-M07-U1",
+       "position": 29,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-305"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-051",
+      "SRC-305"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.08",
+     "microtopic": "Hierarchical clustering (agglomerative/divisive; single, complete, average linkage) and DBSCAN",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S1.C.1.08 · Hierarchical clustering (agglomerative/divisive; single, complete, average linkage) and DBSCAN · `IMPLIED` · P2 · max L2",
+      "lesson": "1.8",
+      "start_line": 473,
+      "end_line": 508,
+      "source_ids_cited": [
+       "SRC-051"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12114",
+       "set": "PS-M07-U1",
+       "position": 15,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-051"
+       ]
+      },
+      {
+       "item_id": "IT-12115",
+       "set": "PS-M07-U1",
+       "position": 16,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-051"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-051"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.09",
+     "microtopic": "Dimensionality reduction: PCA (variance, principal components) - overview",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.9 · S1.C.1.09 · Dimensionality reduction: PCA (variance, principal components) - overview · `IMPLIED` · P2 · max L2",
+      "lesson": "1.9",
+      "start_line": 509,
+      "end_line": 540,
+      "source_ids_cited": [
+       "SRC-292"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12104",
+       "set": "PS-M07-U1",
+       "position": 5,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-292"
+       ]
+      },
+      {
+       "item_id": "IT-12116",
+       "set": "PS-M07-U1",
+       "position": 17,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-292"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-292"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.10",
+     "microtopic": "Anomaly detection basics (isolation forest, statistical methods)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.10 · S1.C.1.10 · Anomaly detection basics (isolation forest, statistical methods) · `IMPLIED` · P2 · max L2 · banking context",
+      "lesson": "1.10",
+      "start_line": 541,
+      "end_line": 577,
+      "source_ids_cited": [
+       "SRC-286"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12105",
+       "set": "PS-M07-U1",
+       "position": 6,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-286"
+       ]
+      },
+      {
+       "item_id": "IT-12117",
+       "set": "PS-M07-U1",
+       "position": 18,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-286"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-286"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.12",
+     "microtopic": "Choosing regression vs classification vs clustering for a business problem",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.11 · S1.C.1.12 · Choosing regression vs classification vs clustering for a business problem · `IMPLIED` · P2 · max L5 · banking context",
+      "lesson": "1.11",
+      "start_line": 578,
+      "end_line": 623,
+      "source_ids_cited": [
+       "SRC-126",
+       "SRC-310"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12127",
+       "set": "PS-M07-U1",
+       "position": 28,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-310"
+       ]
+      },
+      {
+       "item_id": "IT-12129",
+       "set": "PS-M07-U1",
+       "position": 30,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-126",
+        "SRC-310"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-126",
+      "SRC-310"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.11",
+     "microtopic": "Loss functions (MSE, cross-entropy) and gradient descent, learning rate",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S1.C.1.11 · Loss functions (MSE, cross-entropy) and gradient descent, learning rate · `SUPPORTING` · P3 · max L3",
+      "lesson": "1.3",
+      "start_line": 217,
+      "end_line": 275,
+      "source_ids_cited": [
+       "SRC-123",
+       "SRC-287",
+       "SRC-303"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12101",
+       "set": "PS-M07-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-123",
+        "SRC-287"
+       ]
+      },
+      {
+       "item_id": "IT-12106",
+       "set": "PS-M07-U1",
+       "position": 7,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-303"
+       ]
+      },
+      {
+       "item_id": "IT-12119",
+       "set": "PS-M07-U1",
+       "position": 20,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-123"
+       ]
+      }
+     ],
+     "question_policy": "SUPPORT_AS_NEEDED: taught as background; items allowed (at most 5% of full-mock items)",
+     "bridge_preview_in": "M09 BR-M09",
+     "source_ids": [
+      "SRC-123",
+      "SRC-287",
+      "SRC-303"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.1.02",
+     "microtopic": "Reinforcement learning - named only in Manager syllabus",
+     "classification": "MANAGER_ADJACENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Manager syllabus · S1.C.1.02 · Reinforcement learning** · `MANAGER_ADJACENT` · P4 · recognition only (max L2)",
+      "lesson": "optional box (Manager syllabus)",
+      "start_line": 152,
+      "end_line": 158,
+      "source_ids_cited": [],
+      "labels_used": [
+       "EXPLANATION",
+       "FLAG"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": []
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S1.C.2",
+   "text_verbatim": "Training, validation and testing; cross-validation, overfitting and regularization",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.C.2.01",
+     "microtopic": "Training, validation and test sets: purpose and typical splits",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S1.C.2.01 · Training, validation and test sets: purpose and typical splits · `EXPLICIT` · P1 · max L3",
+      "lesson": "2.1",
+      "start_line": 715,
+      "end_line": 750,
+      "source_ids_cited": [
+       "SRC-050",
+       "SRC-295",
+       "SRC-301"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12130",
+       "set": "PS-M07-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-301"
+       ]
+      },
+      {
+       "item_id": "IT-12133",
+       "set": "PS-M07-U2",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-295"
+       ]
+      },
+      {
+       "item_id": "IT-12141",
+       "set": "PS-M07-U2",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-301"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-050",
+      "SRC-295",
+      "SRC-301"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.2.02",
+     "microtopic": "Cross-validation: k-fold, stratified k-fold, leave-one-out, time-series (forward-chaining) split",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S1.C.2.02 · Cross-validation: k-fold, stratified k-fold, leave-one-out, time-series (forward-chaining) split · `EXPLICIT` · P1 · max L3",
+      "lesson": "2.2",
+      "start_line": 751,
+      "end_line": 799,
+      "source_ids_cited": [
+       "SRC-050"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12131",
+       "set": "PS-M07-U2",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-050"
+       ]
+      },
+      {
+       "item_id": "IT-12140",
+       "set": "PS-M07-U2",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-050"
+       ]
+      },
+      {
+       "item_id": "IT-12142",
+       "set": "PS-M07-U2",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-050"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-050"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.2.03",
+     "microtopic": "Overfitting vs underfitting; symptoms on train vs validation error",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S1.C.2.03 · Overfitting vs underfitting; symptoms on train vs validation error · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.3",
+      "start_line": 800,
+      "end_line": 840,
+      "source_ids_cited": [
+       "SRC-299",
+       "SRC-302"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12134",
+       "set": "PS-M07-U2",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-302"
+       ]
+      },
+      {
+       "item_id": "IT-12143",
+       "set": "PS-M07-U2",
+       "position": 14,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-299"
+       ]
+      },
+      {
+       "item_id": "IT-12149",
+       "set": "PS-M07-U2",
+       "position": 20,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-299"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-299",
+      "SRC-302"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.2.04",
+     "microtopic": "Bias-variance trade-off; learning curves",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S1.C.2.04 · Bias-variance trade-off; learning curves · `IMPLIED` · P2 · max L4",
+      "lesson": "2.4",
+      "start_line": 841,
+      "end_line": 877,
+      "source_ids_cited": [
+       "SRC-299"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12135",
+       "set": "PS-M07-U2",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-299"
+       ]
+      },
+      {
+       "item_id": "IT-12148",
+       "set": "PS-M07-U2",
+       "position": 19,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-299"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-299"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.2.05",
+     "microtopic": "Regularization: L1 (Lasso, sparsity), L2 (Ridge, weight shrinkage), Elastic Net; effect of lambda",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.5 · S1.C.2.05 · Regularization: L1 (Lasso, sparsity), L2 (Ridge, weight shrinkage), Elastic Net; effect of lambda · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.5",
+      "start_line": 878,
+      "end_line": 924,
+      "source_ids_cited": [
+       "SRC-052",
+       "SRC-296"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12136",
+       "set": "PS-M07-U2",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-052"
+       ]
+      },
+      {
+       "item_id": "IT-12144",
+       "set": "PS-M07-U2",
+       "position": 15,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-296",
+        "SRC-052"
+       ]
+      },
+      {
+       "item_id": "IT-12150",
+       "set": "PS-M07-U2",
+       "position": 21,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-296"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-052",
+      "SRC-296"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.2.06",
+     "microtopic": "Regularization in deep learning: dropout, early stopping, weight decay, data augmentation",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.6 · S1.C.2.06 · Regularization in deep learning: dropout, early stopping, weight decay, data augmentation · `IMPLIED` · P2 · max L4",
+      "lesson": "2.6",
+      "start_line": 925,
+      "end_line": 969,
+      "source_ids_cited": [
+       "SRC-294",
+       "SRC-296",
+       "SRC-306",
+       "SRC-307"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12137",
+       "set": "PS-M07-U2",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-294"
+       ]
+      },
+      {
+       "item_id": "IT-12138",
+       "set": "PS-M07-U2",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-306"
+       ]
+      },
+      {
+       "item_id": "IT-12145",
+       "set": "PS-M07-U2",
+       "position": 16,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-307"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-294",
+      "SRC-296",
+      "SRC-306",
+      "SRC-307"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.2.07",
+     "microtopic": "Hyperparameters vs parameters; grid search, random search",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.7 · S1.C.2.07 · Hyperparameters vs parameters; grid search, random search · `IMPLIED` · P2 · max L4",
+      "lesson": "2.7",
+      "start_line": 970,
+      "end_line": 1018,
+      "source_ids_cited": [
+       "SRC-297",
+       "SRC-300",
+       "SRC-303"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12132",
+       "set": "PS-M07-U2",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-303"
+       ]
+      },
+      {
+       "item_id": "IT-12146",
+       "set": "PS-M07-U2",
+       "position": 17,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-300"
+       ]
+      },
+      {
+       "item_id": "IT-12151",
+       "set": "PS-M07-U2",
+       "position": 22,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-297"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-297",
+      "SRC-300",
+      "SRC-303"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.2.08",
+     "microtopic": "Data leakage during validation (scaling before split, target leakage)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.8 · S1.C.2.08 · Data leakage during validation (scaling before split, target leakage) · `IMPLIED` · P2 · max L4 · banking context",
+      "lesson": "2.8",
+      "start_line": 1019,
+      "end_line": 1063,
+      "source_ids_cited": [
+       "SRC-048",
+       "SRC-050"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12139",
+       "set": "PS-M07-U2",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-048",
+        "SRC-050"
+       ]
+      },
+      {
+       "item_id": "IT-12147",
+       "set": "PS-M07-U2",
+       "position": 18,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-050",
+        "SRC-048"
+       ]
+      },
+      {
+       "item_id": "IT-12152",
+       "set": "PS-M07-U2",
+       "position": 23,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-048"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-048",
+      "SRC-050"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S1.C.3",
+   "text_verbatim": "Common evaluation metrics: accuracy, precision, recall, F1 score, ROC-AUC and RMSE",
+   "unit": "Unit 3",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.C.3.01",
+     "microtopic": "Confusion matrix: TP, FP, TN, FN; Type I vs Type II error",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.1 · S1.C.3.01 · Confusion matrix: TP, FP, TN, FN; Type I vs Type II error · `IMPLIED` · P2 · max L4",
+      "lesson": "3.1",
+      "start_line": 1150,
+      "end_line": 1196,
+      "source_ids_cited": [
+       "SRC-049",
+       "SRC-284"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12154",
+       "set": "PS-M07-U3",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-284"
+       ]
+      },
+      {
+       "item_id": "IT-12161",
+       "set": "PS-M07-U3",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-284"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-049",
+      "SRC-284"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.3.02",
+     "microtopic": "Accuracy and why it misleads on imbalanced data",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.2 · S1.C.3.02 · Accuracy and why it misleads on imbalanced data · `EXPLICIT` · P1 · max L4 · banking context",
+      "lesson": "3.2",
+      "start_line": 1197,
+      "end_line": 1231,
+      "source_ids_cited": [
+       "SRC-049",
+       "SRC-284",
+       "SRC-304"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12162",
+       "set": "PS-M07-U3",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-304"
+       ]
+      },
+      {
+       "item_id": "IT-12171",
+       "set": "PS-M07-U3",
+       "position": 19,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-304"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-049",
+      "SRC-284",
+      "SRC-304"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.3.03",
+     "microtopic": "Precision",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 3.3 · S1.C.3.03 · Precision · `EXPLICIT` · P1 · max L3",
+      "lesson": "3.3",
+      "start_line": 1232,
+      "end_line": 1260,
+      "source_ids_cited": [
+       "SRC-049",
+       "SRC-304"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12153",
+       "set": "PS-M07-U3",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-049"
+       ]
+      },
+      {
+       "item_id": "IT-12166",
+       "set": "PS-M07-U3",
+       "position": 14,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-049",
+        "SRC-304"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-049",
+      "SRC-304"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.3.04",
+     "microtopic": "Recall (sensitivity, true positive rate); specificity",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 3.4 · S1.C.3.04 · Recall (sensitivity, true positive rate); specificity · `EXPLICIT` · P1 · max L3",
+      "lesson": "3.4",
+      "start_line": 1261,
+      "end_line": 1304,
+      "source_ids_cited": [
+       "SRC-049",
+       "SRC-304"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12156",
+       "set": "PS-M07-U3",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-049",
+        "SRC-304"
+       ]
+      },
+      {
+       "item_id": "IT-12163",
+       "set": "PS-M07-U3",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-049",
+        "SRC-304"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-049",
+      "SRC-304"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.3.05",
+     "microtopic": "F1 score (harmonic mean); F-beta",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 3.5 · S1.C.3.05 · F1 score (harmonic mean); F-beta · `EXPLICIT` · P1 · max L3",
+      "lesson": "3.5",
+      "start_line": 1305,
+      "end_line": 1340,
+      "source_ids_cited": [
+       "SRC-049",
+       "SRC-304"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12157",
+       "set": "PS-M07-U3",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-049"
+       ]
+      },
+      {
+       "item_id": "IT-12164",
+       "set": "PS-M07-U3",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-304"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-049",
+      "SRC-304"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.3.06",
+     "microtopic": "ROC curve (TPR vs FPR) and ROC-AUC interpretation; threshold selection",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.7 · S1.C.3.06 · ROC curve (TPR vs FPR) and ROC-AUC interpretation; threshold selection · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.7",
+      "start_line": 1380,
+      "end_line": 1422,
+      "source_ids_cited": [
+       "SRC-293"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12158",
+       "set": "PS-M07-U3",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-293"
+       ]
+      },
+      {
+       "item_id": "IT-12165",
+       "set": "PS-M07-U3",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-293"
+       ]
+      },
+      {
+       "item_id": "IT-12168",
+       "set": "PS-M07-U3",
+       "position": 16,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-293"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-293"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.3.07",
+     "microtopic": "Precision-recall curve and PR-AUC for imbalanced data",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.8 · S1.C.3.07 · Precision-recall curve and PR-AUC for imbalanced data · `IMPLIED` · P2 · max L4",
+      "lesson": "3.8",
+      "start_line": 1423,
+      "end_line": 1455,
+      "source_ids_cited": [
+       "SRC-049",
+       "SRC-298"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12159",
+       "set": "PS-M07-U3",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-298",
+        "SRC-049"
+       ]
+      },
+      {
+       "item_id": "IT-12172",
+       "set": "PS-M07-U3",
+       "position": 20,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-298"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-049",
+      "SRC-298"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.3.08",
+     "microtopic": "RMSE; MAE, MSE, R-squared; effect of outliers on RMSE vs MAE",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.9 · S1.C.3.08 · RMSE; MAE, MSE, R-squared; effect of outliers on RMSE vs MAE · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.9",
+      "start_line": 1456,
+      "end_line": 1496,
+      "source_ids_cited": [
+       "SRC-287",
+       "SRC-308"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12160",
+       "set": "PS-M07-U3",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-308"
+       ]
+      },
+      {
+       "item_id": "IT-12169",
+       "set": "PS-M07-U3",
+       "position": 17,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-287"
+       ]
+      },
+      {
+       "item_id": "IT-12173",
+       "set": "PS-M07-U3",
+       "position": 21,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-287"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-287",
+      "SRC-308"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.3.09",
+     "microtopic": "Metric choice by business cost (fraud detection, loan default, AML)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L5",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.10 · S1.C.3.09 · Metric choice by business cost (fraud detection, loan default, AML) · `IMPLIED` · P2 · max L5 · banking context",
+      "lesson": "3.10",
+      "start_line": 1497,
+      "end_line": 1541,
+      "source_ids_cited": [
+       "SRC-293",
+       "SRC-298",
+       "SRC-304"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12170",
+       "set": "PS-M07-U3",
+       "position": 18,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-304",
+        "SRC-293"
+       ]
+      },
+      {
+       "item_id": "IT-12174",
+       "set": "PS-M07-U3",
+       "position": 22,
+       "difficulty": "D4",
+       "cognitive_level": "L5",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-304"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-293",
+      "SRC-298",
+      "SRC-304"
+     ]
+    },
+    {
+     "microtopic_id": "S1.C.3.10",
+     "microtopic": "Hand computation of metrics from counts without a calculator",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 3.6 · S1.C.3.10 · Hand computation of metrics from counts without a calculator · `SUPPORTING` · P3 · max L3",
+      "lesson": "3.6",
+      "start_line": 1341,
+      "end_line": 1379,
+      "source_ids_cited": [
+       "SRC-001"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "DESIGN",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12155",
+       "set": "PS-M07-U3",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-049"
+       ]
+      },
+      {
+       "item_id": "IT-12167",
+       "set": "PS-M07-U3",
+       "position": 15,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-049"
+       ]
+      }
+     ],
+     "question_policy": "SUPPORT_AS_NEEDED: taught as background; items allowed (at most 5% of full-mock items)",
+     "source_ids": [
+      "SRC-001",
+      "SRC-049"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.3.10"
+   ],
+   "access_method_and_notes": "Existing ACCESSED register entry (official advertisement); exam facts reused from the package, not re-fetched."
+  },
+  {
+   "source_id": "SRC-048",
+   "title": "Common pitfalls and recommended practices (data leakage)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.2.08"
+   ],
+   "access_method_and_notes": "Re-accessed 2026-12-05 via WEBFETCH extract for M07: data-leakage definition (information not available at prediction time); fit preprocessing on the training split only; pipelines. Register row unchanged."
+  },
+  {
+   "source_id": "SRC-049",
+   "title": "Metrics and scoring (model evaluation)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.3.01",
+    "S1.C.3.02",
+    "S1.C.3.03",
+    "S1.C.3.04",
+    "S1.C.3.05",
+    "S1.C.3.07",
+    "S1.C.3.10"
+   ],
+   "access_method_and_notes": "Re-accessed 2026-12-05 via WEBFETCH extract for M07 (truncated page): confusion_matrix convention (rows true, columns predicted; other references differ); balanced accuracy; precision, recall, F-beta; precision-recall curve and average precision. The regression-metrics section was not in the extract (R2 is cited to SRC-308 instead). Register row unchanged."
+  },
+  {
+   "source_id": "SRC-050",
+   "title": "Cross-validation: evaluating estimator performance",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.2.01",
+    "S1.C.2.02",
+    "S1.C.2.08"
+   ],
+   "access_method_and_notes": "Re-accessed 2026-12-05 via WEBFETCH extract for M07: testing on training data is a methodological mistake; k-fold, stratified k-fold, leave-one-out (n models), time-series split; preprocessing learnt from the training set. Register row unchanged."
+  },
+  {
+   "source_id": "SRC-051",
+   "title": "Clustering (k-means)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/clustering.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.1.07",
+    "S1.C.1.08"
+   ],
+   "access_method_and_notes": "Re-accessed 2026-12-05 via WEBFETCH extract (read in two parts using an offset) for M07: k-means (inertia, needs k, assign/update), hierarchical clustering linkages (single, complete, average, Ward), DBSCAN (core samples, eps, min_samples, noise), silhouette coefficient (-1 to 1). Register row unchanged."
+  },
+  {
+   "source_id": "SRC-052",
+   "title": "Linear models (OLS, Ridge, Lasso)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.1.03",
+    "S1.C.1.04",
+    "S1.C.2.05"
+   ],
+   "access_method_and_notes": "Re-accessed 2026-12-05 via WEBFETCH extract (read in two parts using an offset) for M07: OLS least squares, Ridge (L2 shrinkage), Lasso (L1, sparse coefficients), logistic regression, polynomial features (model stays linear in coefficients). Register row unchanged."
+  },
+  {
+   "source_id": "SRC-107",
+   "title": "Glossary (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/about-claude/glossary",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.1.01"
+   ],
+   "access_method_and_notes": "Existing ACCESSED register entry (M09 pilot); cited only for LLM pre-training as next-token prediction on unlabelled text. Not re-fetched."
+  },
+  {
+   "source_id": "SRC-123",
+   "title": "Neural network models (supervised), user guide section 1.17",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/neural_networks_supervised.html",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.1.11"
+   ],
+   "access_method_and_notes": "Existing ACCESSED register entry; cited only for gradient-based training with cross-entropy loss for classification. Not re-fetched."
+  },
+  {
+   "source_id": "SRC-126",
+   "title": "Supervised learning (Introduction to Machine Learning)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/intro-to-ml/supervised",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.C.1.01",
+    "S1.C.1.12"
+   ],
+   "access_method_and_notes": "Re-accessed 2026-12-05 via WEBFETCH extract for M07: supervised learning uses labelled data (features and label); regression vs classification models. Register row unchanged."
+  },
+  {
+   "source_id": "SRC-270",
+   "title": "Windows (Flink DataStream API documentation, master)",
+   "publisher": "Apache Software Foundation",
+   "url": "https://ci.apache.org/projects/flink/flink-docs-master/docs/dev/datastream/operators/windows/",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "Existing ACCESSED register entry; not re-fetched in this pass."
+  },
+  {
+   "source_id": "SRC-284",
+   "title": "Classification: Thresholds and the confusion matrix (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/classification/thresholding",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.04",
+    "S1.C.3.01",
+    "S1.C.3.02"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: classification threshold converts a probability to a class; four outcomes TP/FP/TN/FN; confusion matrix drawn with predictions in rows and ground truth in columns; imbalanced dataset definition; effect of raising/lowering the threshold. Fetched with an ?authuser query parameter (same page)."
+  },
+  {
+   "source_id": "SRC-285",
+   "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking (user guide)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.06"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: ensemble goal (combine base estimators to improve generalisability/robustness); bagging on random subsets reduces variance; random forest = bagging of trees plus random feature subsets at splits; boosting builds estimators sequentially, each correcting predecessors. Library-specific parameters not used."
+  },
+  {
+   "source_id": "SRC-286",
+   "title": "Novelty and outlier detection (user guide)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.10"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: outlier vs novelty detection; Isolation Forest (random feature, random split value; path length short for anomalies); elliptic envelope / robust covariance with Mahalanobis distance; Local Outlier Factor (density) mentioned. Benchmarks not used."
+  },
+  {
+   "source_id": "SRC-287",
+   "title": "Linear regression: Loss (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/loss",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.11",
+    "S1.C.3.08"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: L1 loss, L2 loss, MAE (average of L1), MSE (average of L2), RMSE (square root of MSE); MSE penalises large errors (outliers) more than MAE."
+  },
+  {
+   "source_id": "SRC-288",
+   "title": "Decision trees (user guide)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/tree.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: definition (non-parametric supervised method, simple decision rules); advantages (interpretable, little preparation) and disadvantages (overfitting, instability); impurity criteria Gini and entropy (log loss). Library implementation details (CART) noted only as library-specific."
+  },
+  {
+   "source_id": "SRC-289",
+   "title": "Naive Bayes (user guide)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/naive_bayes.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: Bayes theorem with the naive conditional-independence assumption; Gaussian, multinomial and Bernoulli variants; works well in document classification and spam filtering; fast; probability outputs poorly calibrated. Fetched via a %5F-encoded URL (same page)."
+  },
+  {
+   "source_id": "SRC-290",
+   "title": "Support vector machines (user guide)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/svm.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: maximum-margin hyperplane; support vectors (subset of training points in the decision function); kernels (linear, polynomial, RBF, sigmoid); C trades margin against misclassification; effective in high dimensions."
+  },
+  {
+   "source_id": "SRC-291",
+   "title": "Nearest neighbors (user guide, version 1.4)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/1.4/modules/neighbors.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: instance-based / non-generalizing learning (stores training instances); classification by majority vote of k nearest neighbours; choice of k (larger k suppresses noise, less distinct boundaries); uniform vs distance weights. Version 1.4 page; concept is version-independent."
+  },
+  {
+   "source_id": "SRC-292",
+   "title": "Decomposing signals in components: PCA (user guide)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/decomposition.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.09"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: PCA section only: successive orthogonal components explaining maximum variance; explained_variance_ratio_; centring (and the note that scaling matters). Other decomposition methods not read."
+  },
+  {
+   "source_id": "SRC-293",
+   "title": "Classification: ROC and AUC (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.3.06",
+    "S1.C.3.09"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: ROC curve plots TPR vs FPR at all thresholds; AUC = probability a random positive is ranked above a random negative; AUC 0.5 = random, 1.0 = perfect; choosing a threshold depends on the relative cost of false positives and false negatives; PR curves suggested for imbalanced data."
+  },
+  {
+   "source_id": "SRC-294",
+   "title": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
+   "publisher": "Srivastava, Hinton, Krizhevsky, Sutskever, Salakhutdinov (JMLR 15)",
+   "url": "https://jmlr.org/papers/v15/srivastava14a.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.2.06"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: abstract page only: randomly drop units (with connections) during training; prevents co-adaptation; at test time a single unthinned network with smaller weights approximates averaging. Full paper body not read."
+  },
+  {
+   "source_id": "SRC-295",
+   "title": "Training, testing, and evaluating different models",
+   "publisher": "University of Edinburgh, School of Informatics (MLPR course notes, 2023; author not named on the page)",
+   "url": "https://mlpr.inf.ed.ac.uk/2023/notes/w2a_train_test_val.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.2.01"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: training/validation/test roles; test set held out from all procedures that make choices about a model; validation used to choose hyperparameters/models; reporting test error once."
+  },
+  {
+   "source_id": "SRC-296",
+   "title": "Overfitting: L2 regularization (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/overfitting/regularization",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.2.05",
+    "S1.C.2.06"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: L2 regularization term = sum of squared weights; regularization rate lambda (higher = simpler model, weights near zero); early stopping as regularization without a complexity penalty (stop when validation loss starts to rise)."
+  },
+  {
+   "source_id": "SRC-297",
+   "title": "Random Search for Hyper-Parameter Optimization",
+   "publisher": "Bergstra and Bengio (JMLR 13)",
+   "url": "https://jmlr.org/papers/v13/bergstra12a.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.2.07"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: abstract page only: randomly chosen trials more efficient than grid trials; only a few hyperparameters matter for most datasets; grid search allocates too many trials to unimportant dimensions."
+  },
+  {
+   "source_id": "SRC-298",
+   "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+   "publisher": "Saito and Rehmsmeier (PLoS ONE 10(3): e0118432)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4349800/",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.3.07",
+    "S1.C.3.09"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read via PubMed Central (redirected URL): abstract and summary of conclusions: ROC visual interpretability can be deceptive on imbalanced data; PR plots more informative; PR baseline = P/(P+N). Simulation details not read."
+  },
+  {
+   "source_id": "SRC-299",
+   "title": "Validation curves: plotting scores to evaluate models (user guide)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/learning_curve.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.2.03",
+    "S1.C.2.04"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: generalization error decomposes into bias, variance and noise; validation curve (training and validation score vs a hyperparameter): both low = underfitting, training high and validation low = overfitting; learning curve vs number of training samples shows whether more data helps (variance) or not (bias)."
+  },
+  {
+   "source_id": "SRC-300",
+   "title": "Tuning the hyper-parameters of an estimator (user guide)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.2.07"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: hyper-parameters are not directly learnt within estimators (examples C, kernel, gamma, alpha); exhaustive grid search over all combinations; randomized search with a fixed budget of samples; evaluation by cross-validation."
+  },
+  {
+   "source_id": "SRC-301",
+   "title": "Datasets: Dividing the original dataset (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.2.01"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: training, validation and test sets and their roles; repeated tuning on the validation set wears it out; test set used last; sets should be large enough and statistically similar; duplicates between sets are a problem."
+  },
+  {
+   "source_id": "SRC-302",
+   "title": "Overfitting: Interpreting loss curves (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/overfitting/interpreting-loss-curves",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.2.03"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: loss-curve patterns: oscillating loss (learning rate too high), validation loss rising after some steps while training loss falls (overfitting), loss stuck (underfit / bad data). Fetched with an ?authuser query parameter (same page)."
+  },
+  {
+   "source_id": "SRC-303",
+   "title": "Linear regression: Hyperparameters (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.11",
+    "S1.C.2.07"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: hyperparameters vs parameters (weights and bias calculated in training); learning rate (too low slow, too high diverges/oscillates); batch size (full batch, SGD, mini-batch); epochs. Fetched with an ?authuser query parameter (same page)."
+  },
+  {
+   "source_id": "SRC-304",
+   "title": "Classification: Accuracy, recall, precision, and related metrics (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.3.02",
+    "S1.C.3.03",
+    "S1.C.3.04",
+    "S1.C.3.05",
+    "S1.C.3.09"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: accuracy formula and why it misleads on imbalanced data; recall (TPR) = TP/(TP+FN); FPR = FP/(FP+TN); precision = TP/(TP+FP); when to use each; F1 = harmonic mean of precision and recall. Fetched at the short path classification/accuracy (?authuser), which serves this page."
+  },
+  {
+   "source_id": "SRC-305",
+   "title": "Clustering with KMedoids (scikit-learn-extra documentation)",
+   "publisher": "scikit-learn-extra contributors",
+   "url": "https://scikit-learn-extra.readthedocs.io/en/stable/modules/cluster.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.07"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: KMedoids section: medoid is an actual data point with least total distance to its cluster members; more robust to noise/outliers than k-means; works with arbitrary distance metrics; higher cost. CLARA/CommonNN sections not used."
+  },
+  {
+   "source_id": "SRC-306",
+   "title": "Weight decay (d2l.ai, linear neural networks chapter)",
+   "publisher": "Zhang, Lipton, Li, Smola (Dive into Deep Learning)",
+   "url": "https://d2l.ai/chapter_linear-regression/weight-decay.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.2.06"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read via the en-v2 source file (en-v2.d2l.ai/_sources/chapter_linear-regression/weight-decay.rst.txt): weight decay = L2 regularization; adds lambda/2 times squared norm to the loss; with minibatch SGD it shrinks weights each step; lambda controls the trade-off."
+  },
+  {
+   "source_id": "SRC-307",
+   "title": "Image augmentation (d2l.ai, computer vision chapter)",
+   "publisher": "Zhang, Lipton, Li, Smola (Dive into Deep Learning)",
+   "url": "https://d2l.ai/chapter_computer-vision/image-augmentation.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.2.06"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read (after redirect): image augmentation generates similar but distinct examples by random changes (flipping, cropping, colour); enlarges the training set and improves generalization; applied to training data, not test data in the example."
+  },
+  {
+   "source_id": "SRC-308",
+   "title": "sklearn.metrics.r2_score (API reference)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.3.08"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: R2 coefficient of determination; best possible score 1.0; can be negative (arbitrarily worse); a constant model predicting the mean scores 0.0. Parameter details not used."
+  },
+  {
+   "source_id": "SRC-309",
+   "title": "Semi-supervised learning (user guide, version 1.8 source)",
+   "publisher": "scikit-learn",
+   "url": "https://scikit-learn.org/1.8/modules/semi_supervised.html",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.01"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read via the 1.8 source text (scikit-learn.org/1.8/_sources/modules/semi_supervised.rst.txt): semi-supervised = some training samples unlabelled; uses unlabelled data to better capture the input distribution; self-training and label propagation named."
+  },
+  {
+   "source_id": "SRC-310",
+   "title": "What is clustering? (Clustering course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/clustering/overview",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.01",
+    "S1.C.1.12"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: clustering = unsupervised grouping of unlabeled examples by similarity; example uses (market segmentation, anomaly detection, compression); similarity measure needed."
+  },
+  {
+   "source_id": "SRC-311",
+   "title": "17.8: Assumptions and model diagnostics for simple linear regression",
+   "publisher": "Michael R. Dohm (LibreTexts Statistics, Mike's Biostatistics Book)",
+   "url": "https://stats.libretexts.org/Bookshelves/Applied_Statistics/Mikes_Biostatistics_Book_(Dohm)/17%3A_Linear_Regression/17.8%3A_Assumptions_and_model_diagnostics_for_simple_linear_regression",
+   "access_status": "ACCESSED_STUDY_M07",
+   "new_in_module": true,
+   "added_in": "M07 v1 (m07_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.C.1.03"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: assumptions of simple linear regression (linearity, independence, normality of residuals, equal variance/homoscedasticity) and residual-plot diagnostics. The LINE mnemonic is used in the notes; the page lists the four assumptions. Penn State STAT 501 was blocked to the fetch tool, so not used. Year of page revision not confirmed [FLAG]."
+  }
+ ],
+ "counts": {
+  "microtopics": 30,
+  "lessons_with_heading": 29,
+  "optional_boxes": 1,
+  "items": 75,
+  "sources_cited": 38,
+  "new_sources": 28
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 75,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

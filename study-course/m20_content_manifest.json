@@ -1,0 +1,2051 @@
+{
+ "manifest": "Module M20 content manifest",
+ "version": "m20-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "effective_policy": "policy/revision_rules_effective.json (SC-RR-OVERRIDE-1)",
+ "module_id": "M20",
+ "module_title": "Software testing and testing AI/GenAI outputs: lifecycle, levels and types, test cases, defects, performance, ML and GenAI evaluation",
+ "section": {
+  "id": "S4",
+  "questions": 10,
+  "marks": 17,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": "S4.B",
+ "recommended_sequence_position": 20,
+ "canonical_sequence_position": 20,
+ "path_basis": "Paths are relative to the study-course folder. In the local app folder the package lives at ../academic/source/ (project files: ../academic-handoff/).",
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m20_learning_notes.md",
+  "questions_learner": "m20_practice_questions.json",
+  "answer_key": "m20_answer_key.md",
+  "item_author_records": "authoring/m20_items_full.json",
+  "validation_report": "m20_content_validation.md",
+  "source_additions": "m20_source_additions.csv",
+  "source_register": "../academic/source/source_register.csv (new rows pending merge from m20_source_additions.csv)",
+  "changelog": "CHANGELOG.md"
+ },
+ "prerequisites": {
+  "bullets_D03": {
+   "S4.B.1": [],
+   "S4.B.2": [],
+   "S4.B.3": []
+  },
+  "handled_by": "The package lists no prerequisite bullets for S4.B. The notes restate the ideas used (APIs and status codes, hold-out test sets and metrics, temperature, RAG and groundedness, prompt injection and PII) in a prerequisites recap.",
+  "recommended_sequence_position": 20,
+  "canonical_sequence_position": 20
+ },
+ "practice_sets": [
+  {
+   "set_id": "PS-M20-U1",
+   "bullet": "S4.B.1",
+   "item_ids": [
+    "IT-13240",
+    "IT-13241",
+    "IT-13242",
+    "IT-13243",
+    "IT-13244",
+    "IT-13245",
+    "IT-13246",
+    "IT-13247",
+    "IT-13248",
+    "IT-13249",
+    "IT-13250",
+    "IT-13251",
+    "IT-13252",
+    "IT-13253",
+    "IT-13254",
+    "IT-13255",
+    "IT-13256",
+    "IT-13257",
+    "IT-13258",
+    "IT-13259",
+    "IT-13260",
+    "IT-13261",
+    "IT-13262",
+    "IT-13263",
+    "IT-13264",
+    "IT-13265",
+    "IT-13266"
+   ]
+  },
+  {
+   "set_id": "PS-M20-U2",
+   "bullet": "S4.B.2",
+   "item_ids": [
+    "IT-13267",
+    "IT-13268",
+    "IT-13269",
+    "IT-13270",
+    "IT-13271",
+    "IT-13272",
+    "IT-13273",
+    "IT-13274",
+    "IT-13275",
+    "IT-13276",
+    "IT-13277",
+    "IT-13278",
+    "IT-13279",
+    "IT-13280",
+    "IT-13281",
+    "IT-13282"
+   ]
+  },
+  {
+   "set_id": "PS-M20-U3",
+   "bullet": "S4.B.3",
+   "item_ids": [
+    "IT-13283",
+    "IT-13284",
+    "IT-13285",
+    "IT-13286",
+    "IT-13287",
+    "IT-13288",
+    "IT-13289",
+    "IT-13290",
+    "IT-13291",
+    "IT-13292",
+    "IT-13293",
+    "IT-13294",
+    "IT-13295",
+    "IT-13296",
+    "IT-13297",
+    "IT-13298",
+    "IT-13299",
+    "IT-13300"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S4.B.1",
+   "text_verbatim": "Software-testing lifecycle; unit, functional, integration, API, regression and User Acceptance Testing",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.B.1.01",
+     "microtopic": "Software-testing lifecycle phases: requirement analysis, test planning, test design, environment setup, execution, closure",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S4.B.1.01 · Software-testing lifecycle phases: requirement analysis, test planning, test design, environment setup, execution, closure · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.1",
+      "start_line": 103,
+      "end_line": 138,
+      "source_ids_cited": [
+       "SRC-629",
+       "SRC-630"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13240",
+       "set": "PS-M20-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-630"
+       ]
+      },
+      {
+       "item_id": "IT-13247",
+       "set": "PS-M20-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-630",
+        "SRC-629"
+       ]
+      },
+      {
+       "item_id": "IT-13260",
+       "set": "PS-M20-U1",
+       "position": 21,
+       "difficulty": "D3",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-630"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-629",
+      "SRC-630"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.1.02",
+     "microtopic": "SDLC models (waterfall, V-model, agile) and where testing fits",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S4.B.1.02 · SDLC models (waterfall, V-model, agile) and where testing fits · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.2",
+      "start_line": 139,
+      "end_line": 172,
+      "source_ids_cited": [
+       "SRC-629",
+       "SRC-643"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13241",
+       "set": "PS-M20-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      },
+      {
+       "item_id": "IT-13248",
+       "set": "PS-M20-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      },
+      {
+       "item_id": "IT-13249",
+       "set": "PS-M20-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-643"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-629",
+      "SRC-643"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.1.03",
+     "microtopic": "Unit testing",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S4.B.1.03 · Unit testing · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.3",
+      "start_line": 173,
+      "end_line": 214,
+      "source_ids_cited": [
+       "SRC-078",
+       "SRC-638"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13242",
+       "set": "PS-M20-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-078",
+        "SRC-638"
+       ]
+      },
+      {
+       "item_id": "IT-13254",
+       "set": "PS-M20-U1",
+       "position": 15,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-638"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-078",
+      "SRC-638"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.1.04",
+     "microtopic": "Functional testing",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S4.B.1.04 · Functional testing · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.4",
+      "start_line": 215,
+      "end_line": 240,
+      "source_ids_cited": [
+       "SRC-078",
+       "SRC-629"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13255",
+       "set": "PS-M20-U1",
+       "position": 16,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-629",
+        "SRC-078"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-078",
+      "SRC-629"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.1.05",
+     "microtopic": "Integration testing (big-bang, top-down, bottom-up)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S4.B.1.05 · Integration testing (big-bang, top-down, bottom-up) · `EXPLICIT` · P1 · max L2",
+      "lesson": "1.5",
+      "start_line": 241,
+      "end_line": 280,
+      "source_ids_cited": [
+       "SRC-078",
+       "SRC-629",
+       "SRC-631"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13243",
+       "set": "PS-M20-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-631"
+       ]
+      },
+      {
+       "item_id": "IT-13250",
+       "set": "PS-M20-U1",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-631"
+       ]
+      },
+      {
+       "item_id": "IT-13251",
+       "set": "PS-M20-U1",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-629",
+        "SRC-078"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-078",
+      "SRC-629",
+      "SRC-631"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.1.06",
+     "microtopic": "API testing (status codes, schema, contract tests)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S4.B.1.06 · API testing (status codes, schema, contract tests) · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.6",
+      "start_line": 281,
+      "end_line": 318,
+      "source_ids_cited": [
+       "SRC-638",
+       "SRC-642"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13256",
+       "set": "PS-M20-U1",
+       "position": 17,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-642"
+       ]
+      },
+      {
+       "item_id": "IT-13263",
+       "set": "PS-M20-U1",
+       "position": 24,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-638"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-638",
+      "SRC-642"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.1.07",
+     "microtopic": "Regression testing",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S4.B.1.07 · Regression testing · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.7",
+      "start_line": 319,
+      "end_line": 344,
+      "source_ids_cited": [
+       "SRC-629",
+       "SRC-638"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13246",
+       "set": "PS-M20-U1",
+       "position": 7,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      },
+      {
+       "item_id": "IT-13264",
+       "set": "PS-M20-U1",
+       "position": 25,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-629",
+        "SRC-638"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-629",
+      "SRC-638"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.1.08",
+     "microtopic": "User Acceptance Testing (alpha/beta)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S4.B.1.08 · User Acceptance Testing (alpha/beta) · `EXPLICIT` · P1 · max L2 · banking context",
+      "lesson": "1.8",
+      "start_line": 345,
+      "end_line": 379,
+      "source_ids_cited": [
+       "SRC-078",
+       "SRC-629"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13244",
+       "set": "PS-M20-U1",
+       "position": 5,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-629",
+        "SRC-078"
+       ]
+      },
+      {
+       "item_id": "IT-13257",
+       "set": "PS-M20-U1",
+       "position": 18,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-078",
+      "SRC-629"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.1.09",
+     "microtopic": "Smoke vs sanity testing; system testing",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.9 · S4.B.1.09 · Smoke vs sanity testing; system testing · `IMPLIED` · P2 · max L4",
+      "lesson": "1.9",
+      "start_line": 380,
+      "end_line": 417,
+      "source_ids_cited": [
+       "SRC-078",
+       "SRC-629",
+       "SRC-632"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "FLAG",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13258",
+       "set": "PS-M20-U1",
+       "position": 19,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-078",
+        "SRC-632"
+       ]
+      },
+      {
+       "item_id": "IT-13261",
+       "set": "PS-M20-U1",
+       "position": 22,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-632"
+       ]
+      },
+      {
+       "item_id": "IT-13265",
+       "set": "PS-M20-U1",
+       "position": 26,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-632"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-078",
+      "SRC-629",
+      "SRC-632"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.1.10",
+     "microtopic": "Black-box vs white-box testing; equivalence partitioning, boundary value analysis",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.10 · S4.B.1.10 · Black-box vs white-box testing; equivalence partitioning, boundary value analysis · `IMPLIED` · P2 · max L4",
+      "lesson": "1.10",
+      "start_line": 418,
+      "end_line": 451,
+      "source_ids_cited": [
+       "SRC-629"
+      ],
+      "labels_used": [
+       "DERIVED",
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13252",
+       "set": "PS-M20-U1",
+       "position": 13,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      },
+      {
+       "item_id": "IT-13259",
+       "set": "PS-M20-U1",
+       "position": 20,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      },
+      {
+       "item_id": "IT-13262",
+       "set": "PS-M20-U1",
+       "position": 23,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      },
+      {
+       "item_id": "IT-13266",
+       "set": "PS-M20-U1",
+       "position": 27,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-629"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.1.11",
+     "microtopic": "Test automation tool awareness (PyTest, Selenium, Postman, JMeter) - named in Manager syllabus",
+     "classification": "SUPPORTING",
+     "priority_tier": "P3",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.11 · S4.B.1.11 · Test automation tool awareness (PyTest, Selenium, Postman, JMeter) - named in Manager syllabus · `SUPPORTING` · P3 · max L2",
+      "lesson": "1.11",
+      "start_line": 452,
+      "end_line": 481,
+      "source_ids_cited": [
+       "SRC-636",
+       "SRC-639",
+       "SRC-640",
+       "SRC-641",
+       "SRC-642"
+      ],
+      "labels_used": [
+       "DESIGN",
+       "FACT",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13245",
+       "set": "PS-M20-U1",
+       "position": 6,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-641"
+       ]
+      },
+      {
+       "item_id": "IT-13253",
+       "set": "PS-M20-U1",
+       "position": 14,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-640"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-636",
+      "SRC-639",
+      "SRC-640",
+      "SRC-641",
+      "SRC-642"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S4.B.2",
+   "text_verbatim": "Test cases, test data, defect lifecycle and basic performance testing",
+   "unit": "Unit 2",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.B.2.01",
+     "microtopic": "Test cases: ID, preconditions, steps, test data, expected vs actual result; positive vs negative cases",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.1 · S4.B.2.01 · Test cases: ID, preconditions, steps, test data, expected vs actual result; positive vs negative cases · `EXPLICIT` · P1 · max L4",
+      "lesson": "2.1",
+      "start_line": 559,
+      "end_line": 599,
+      "source_ids_cited": [
+       "SRC-629"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13271",
+       "set": "PS-M20-U2",
+       "position": 5,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      },
+      {
+       "item_id": "IT-13278",
+       "set": "PS-M20-U2",
+       "position": 12,
+       "difficulty": "D2",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      },
+      {
+       "item_id": "IT-13281",
+       "set": "PS-M20-U2",
+       "position": 15,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-629"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.2.02",
+     "microtopic": "Test data: synthetic data, masked production data, boundary data",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.2 · S4.B.2.02 · Test data: synthetic data, masked production data, boundary data · `EXPLICIT` · P1 · max L2 · banking context",
+      "lesson": "2.2",
+      "start_line": 600,
+      "end_line": 629,
+      "source_ids_cited": [
+       "SRC-395",
+       "SRC-629"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13267",
+       "set": "PS-M20-U2",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-395"
+       ]
+      },
+      {
+       "item_id": "IT-13272",
+       "set": "PS-M20-U2",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-395"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-395",
+      "SRC-629"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.2.03",
+     "microtopic": "Defect lifecycle: new, assigned, open, fixed, retest, verified, closed, reopened, deferred, rejected/duplicate",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 2.3 · S4.B.2.03 · Defect lifecycle: new, assigned, open, fixed, retest, verified, closed, reopened, deferred, rejected/duplicate · `EXPLICIT` · P1 · max L3",
+      "lesson": "2.3",
+      "start_line": 630,
+      "end_line": 676,
+      "source_ids_cited": [
+       "SRC-634",
+       "SRC-635"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13268",
+       "set": "PS-M20-U2",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-634"
+       ]
+      },
+      {
+       "item_id": "IT-13279",
+       "set": "PS-M20-U2",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-634"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-634",
+      "SRC-635"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.2.04",
+     "microtopic": "Severity vs priority",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 2.4 · S4.B.2.04 · Severity vs priority · `IMPLIED` · P2 · max L4",
+      "lesson": "2.4",
+      "start_line": 677,
+      "end_line": 707,
+      "source_ids_cited": [
+       "SRC-635"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13273",
+       "set": "PS-M20-U2",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-635"
+       ]
+      },
+      {
+       "item_id": "IT-13280",
+       "set": "PS-M20-U2",
+       "position": 14,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-635"
+       ]
+      },
+      {
+       "item_id": "IT-13282",
+       "set": "PS-M20-U2",
+       "position": 16,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-635"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-635"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.2.05",
+     "microtopic": "Requirements traceability matrix",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.5 · S4.B.2.05 · Requirements traceability matrix · `IMPLIED` · P2 · max L2",
+      "lesson": "2.5",
+      "start_line": 708,
+      "end_line": 740,
+      "source_ids_cited": [
+       "SRC-629",
+       "SRC-633"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13269",
+       "set": "PS-M20-U2",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-633"
+       ]
+      },
+      {
+       "item_id": "IT-13275",
+       "set": "PS-M20-U2",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-633"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-629",
+      "SRC-633"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.2.06",
+     "microtopic": "Basic performance testing: load, stress, spike, soak/endurance; response time, p95/p99 latency, throughput, error rate",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 2.6 · S4.B.2.06 · Basic performance testing: load, stress, spike, soak/endurance; response time, p95/p99 latency, throughput, error rate · `EXPLICIT` · P1 · max L2",
+      "lesson": "2.6",
+      "start_line": 741,
+      "end_line": 784,
+      "source_ids_cited": [
+       "SRC-079",
+       "SRC-462",
+       "SRC-636"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13270",
+       "set": "PS-M20-U2",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-636"
+       ]
+      },
+      {
+       "item_id": "IT-13274",
+       "set": "PS-M20-U2",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-462"
+       ]
+      },
+      {
+       "item_id": "IT-13276",
+       "set": "PS-M20-U2",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-462"
+       ]
+      },
+      {
+       "item_id": "IT-13277",
+       "set": "PS-M20-U2",
+       "position": 11,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-636"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-079",
+      "SRC-462",
+      "SRC-636"
+     ]
+    }
+   ]
+  },
+  {
+   "official_bullet_id": "S4.B.3",
+   "text_verbatim": "Testing AI/ML and GenAI outputs for quality, relevance, groundedness, safety and non-determinism",
+   "unit": "Unit 3",
+   "microtopics": [
+    {
+     "microtopic_id": "S4.B.3.01",
+     "microtopic": "Testing AI/ML outputs for quality: accuracy on hold-out data, slice-based testing, robustness",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 3.1 · S4.B.3.01 · Testing AI/ML outputs for quality: accuracy on hold-out data, slice-based testing, robustness · `EXPLICIT` · P1 · max L3",
+      "lesson": "3.1",
+      "start_line": 858,
+      "end_line": 895,
+      "source_ids_cited": [
+       "SRC-151",
+       "SRC-301",
+       "SRC-644"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13283",
+       "set": "PS-M20-U3",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-301"
+       ]
+      },
+      {
+       "item_id": "IT-13291",
+       "set": "PS-M20-U3",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-151",
+        "SRC-644"
+       ]
+      },
+      {
+       "item_id": "IT-13294",
+       "set": "PS-M20-U3",
+       "position": 12,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-644"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-151",
+      "SRC-301",
+      "SRC-644"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.3.02",
+     "microtopic": "Testing GenAI outputs for relevance",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.2 · S4.B.3.02 · Testing GenAI outputs for relevance · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.2",
+      "start_line": 896,
+      "end_line": 929,
+      "source_ids_cited": [
+       "SRC-109",
+       "SRC-196"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13285",
+       "set": "PS-M20-U3",
+       "position": 3,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-109"
+       ]
+      },
+      {
+       "item_id": "IT-13297",
+       "set": "PS-M20-U3",
+       "position": 15,
+       "difficulty": "D3",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-109"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-109",
+      "SRC-196"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.3.03",
+     "microtopic": "Testing GenAI outputs for groundedness (RAG)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.3 · S4.B.3.03 · Testing GenAI outputs for groundedness (RAG) · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.3",
+      "start_line": 930,
+      "end_line": 968,
+      "source_ids_cited": [
+       "SRC-063",
+       "SRC-084"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13286",
+       "set": "PS-M20-U3",
+       "position": 4,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-084"
+       ]
+      },
+      {
+       "item_id": "IT-13292",
+       "set": "PS-M20-U3",
+       "position": 10,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-063"
+       ]
+      },
+      {
+       "item_id": "IT-13298",
+       "set": "PS-M20-U3",
+       "position": 16,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-084"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-063",
+      "SRC-084"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.3.04",
+     "microtopic": "Testing GenAI outputs for safety: toxicity, PII leakage, prompt-injection resistance, red-team prompts",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.4 · S4.B.3.04 · Testing GenAI outputs for safety: toxicity, PII leakage, prompt-injection resistance, red-team prompts · `EXPLICIT` · P1 · max L4 · banking context",
+      "lesson": "3.4",
+      "start_line": 969,
+      "end_line": 1010,
+      "source_ids_cited": [
+       "SRC-040",
+       "SRC-065",
+       "SRC-155",
+       "SRC-156",
+       "SRC-645"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13287",
+       "set": "PS-M20-U3",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-645"
+       ]
+      },
+      {
+       "item_id": "IT-13293",
+       "set": "PS-M20-U3",
+       "position": 11,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-040"
+       ]
+      },
+      {
+       "item_id": "IT-13299",
+       "set": "PS-M20-U3",
+       "position": 17,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-645",
+        "SRC-065"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-040",
+      "SRC-065",
+      "SRC-155",
+      "SRC-156",
+      "SRC-645"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.3.05",
+     "microtopic": "Handling non-determinism in tests: repeated runs, temperature 0, semantic-similarity assertions, statistical pass thresholds",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 3.5 · S4.B.3.05 · Handling non-determinism in tests: repeated runs, temperature 0, semantic-similarity assertions, statistical pass thresholds · `EXPLICIT` · P1 · max L4",
+      "lesson": "3.5",
+      "start_line": 1011,
+      "end_line": 1049,
+      "source_ids_cited": [
+       "SRC-107",
+       "SRC-112",
+       "SRC-113"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13288",
+       "set": "PS-M20-U3",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-107",
+        "SRC-112"
+       ]
+      },
+      {
+       "item_id": "IT-13295",
+       "set": "PS-M20-U3",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-107"
+       ]
+      },
+      {
+       "item_id": "IT-13300",
+       "set": "PS-M20-U3",
+       "position": 18,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-112"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-107",
+      "SRC-112",
+      "SRC-113"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.3.06",
+     "microtopic": "Golden datasets, LLM-as-a-judge and human evaluation in testing",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 3.6 · S4.B.3.06 · Golden datasets, LLM-as-a-judge and human evaluation in testing · `IMPLIED` · P2 · max L2",
+      "lesson": "3.6",
+      "start_line": 1050,
+      "end_line": 1082,
+      "source_ids_cited": [
+       "SRC-091",
+       "SRC-109"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13284",
+       "set": "PS-M20-U3",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-109"
+       ]
+      },
+      {
+       "item_id": "IT-13289",
+       "set": "PS-M20-U3",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-091"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-091",
+      "SRC-109"
+     ]
+    },
+    {
+     "microtopic_id": "S4.B.3.07",
+     "microtopic": "Regression testing of prompts and models after changes",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 3.7 · S4.B.3.07 · Regression testing of prompts and models after changes · `IMPLIED` · P2 · max L3",
+      "lesson": "3.7",
+      "start_line": 1083,
+      "end_line": 1117,
+      "source_ids_cited": [
+       "SRC-109",
+       "SRC-629",
+       "SRC-638"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-13290",
+       "set": "PS-M20-U3",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-629"
+       ]
+      },
+      {
+       "item_id": "IT-13296",
+       "set": "PS-M20-U3",
+       "position": 14,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-638",
+        "SRC-109"
+       ]
+      }
+     ],
+     "question_policy": "At least one practice item",
+     "source_ids": [
+      "SRC-109",
+      "SRC-629",
+      "SRC-638"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "v1.1: official SBI URL replaces the v1.0 mirror (bankersadda.com, same file, now only a fallback). Apply link https://ibpsreg.ibps.in/sbifteoct26/. No corrigendum listed as of 4 Dec 2026.",
+   "cited_in_microtopics": []
+  },
+  {
+   "source_id": "SRC-040",
+   "title": "LLM01:2025 Prompt Injection",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Direct vs indirect injection; 7 mitigation headings incl. segregate external content, least privilege, human approval for high-risk actions",
+   "cited_in_microtopics": [
+    "S4.B.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-063",
+   "title": "Faithfulness metric",
+   "publisher": "Ragas",
+   "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Supported claims / total claims (one library's metric, not a universal standard)",
+   "cited_in_microtopics": [
+    "S4.B.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-065",
+   "title": "LLM02:2025 Sensitive Information Disclosure",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "PII/financial details; sanitisation, redaction, access control",
+   "cited_in_microtopics": [
+    "S4.B.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-078",
+   "title": "The different types of software testing",
+   "publisher": "Atlassian",
+   "url": "https://www.atlassian.com/continuous-delivery/software-testing/types-of-software-testing",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Unit, integration, functional, acceptance, performance. ISTQB glossary (JS app) was not retrievable.",
+   "cited_in_microtopics": [
+    "S4.B.1.03",
+    "S4.B.1.04",
+    "S4.B.1.05",
+    "S4.B.1.08",
+    "S4.B.1.09"
+   ]
+  },
+  {
+   "source_id": "SRC-079",
+   "title": "Performance testing recommendations",
+   "publisher": "Microsoft (Azure Well-Architected)",
+   "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/performance-test",
+   "access_status": "ACCESSED_V1.1.1",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Load vs stress vs endurance",
+   "cited_in_microtopics": [
+    "S4.B.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-084",
+   "title": "Survey of Hallucination in Natural Language Generation",
+   "publisher": "Ji et al. (ACM Computing Surveys; arXiv 2202.03629)",
+   "url": "https://arxiv.org/abs/2202.03629",
+   "access_status": "ACCESSED_DIAG_V1.2_DRAFT",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Framework-neutral: faithfulness = staying consistent and truthful to the provided source; extrinsic hallucination = output that cannot be verified from the source; no single faithfulness metric (statistical, model-based, human evaluation) | Re-accessed 2026-12-05 for study course M09 v1.1: full text via WEBFETCH, sections 2.1 (intrinsic/extrinsic; extrinsic not always erroneous), 2.2 (source = world knowledge in generative QA), 2.3 (faithfulness vs factuality depend on what serves as the fact).",
+   "cited_in_microtopics": [
+    "S4.B.3.03"
+   ]
+  },
+  {
+   "source_id": "SRC-091",
+   "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+   "publisher": "Zheng et al. (arXiv 2306.05685)",
+   "url": "https://arxiv.org/abs/2306.05685",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Abstract page via WEBFETCH. Position, verbosity and self-enhancement biases; strong judges >80% agreement with humans. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.06"
+   ]
+  },
+  {
+   "source_id": "SRC-107",
+   "title": "Glossary (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/about-claude/glossary",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. Definitions of context window, pretraining (next-word prediction on unlabeled corpus; not inherently instruction-following), RLHF, temperature, tokens (chars per token vary by model and language), latency, TTFT. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.05"
+   ]
+  },
+  {
+   "source_id": "SRC-109",
+   "title": "Define success criteria and build evaluations (Claude Platform docs)",
+   "publisher": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "CURL_HTML. Develop test cases incl. edge cases; held-out evals; code-based (exact/string match), human and LLM-based grading with rubrics. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.02",
+    "S4.B.3.06",
+    "S4.B.3.07"
+   ]
+  },
+  {
+   "source_id": "SRC-112",
+   "title": "Chat Completions: create (API reference)",
+   "publisher": "OpenAI",
+   "url": "https://developers.openai.com/api/reference/python/resources/chat/subresources/completions/methods/create",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (two passes). temperature 0-2, alter temperature or top_p not both; top_p mass example; frequency/presence penalty -2 to 2 definitions; seed best effort, determinism not guaranteed, system_fingerprint; stop up to 4; usage field names; finish_reason example \"stop\". VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.05"
+   ]
+  },
+  {
+   "source_id": "SRC-113",
+   "title": "Chat parameters (Together AI docs)",
+   "publisher": "Together AI",
+   "url": "https://docs.together.ai/docs/inference/chat/parameters",
+   "access_status": "ACCESSED_STUDY_PILOT_M09",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. top_k (k=1 greedy), top_p smallest set exceeding p, repetition/presence/frequency penalties, seed best-effort. Used as a second, provider-neutral confirmation. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.05"
+   ]
+  },
+  {
+   "source_id": "SRC-151",
+   "title": "Model Cards for Model Reporting",
+   "publisher": "Mitchell et al. (arXiv 1810.03993; FAT* 2019)",
+   "url": "https://arxiv.org/abs/1810.03993",
+   "access_status": "ACCESSED_STUDY_M12",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Abstract page via WEBFETCH. Short documents accompanying trained models; benchmarked evaluation across conditions and demographic groups; intended use contexts; evaluation procedures. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-155",
+   "title": "Moderation (OpenAI API docs)",
+   "publisher": "OpenAI",
+   "url": "https://developers.openai.com/api/docs/guides/moderation",
+   "access_status": "ACCESSED_STUDY_M12",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH (page converted and quoted by the fetch tool). omni-moderation-latest identifies harmful content in text and images; output flagged, categories, category_scores 0-1; categories harassment, hate, illicit, self-harm, sexual, violence with subcategories; endpoint free. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-156",
+   "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+   "publisher": "Inan et al. (Meta; arXiv 2312.06674)",
+   "url": "https://arxiv.org/abs/2312.06674",
+   "access_status": "ACCESSED_STUDY_M12",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "Abstract page via WEBFETCH. LLM-based input-output safeguard model; safety risk taxonomy used to classify prompts and responses. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.04"
+   ]
+  },
+  {
+   "source_id": "SRC-196",
+   "title": "Response Relevancy (Ragas documentation)",
+   "publisher": "Ragas",
+   "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/answer_relevance/",
+   "access_status": "ACCESSED_STUDY_M10",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. LLM generates questions the response could answer; cosine similarity of their embeddings with the user input averaged; measures match to intent without evaluating factual accuracy. One library implementation. VERSIONED. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.02"
+   ]
+  },
+  {
+   "source_id": "SRC-301",
+   "title": "Datasets: Dividing the original dataset (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+   "access_status": "ACCESSED_STUDY_M07",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: training, validation and test sets and their roles; repeated tuning on the validation set wears it out; test set used last; sets should be large enough and statistically similar; duplicates between sets are a problem.",
+   "cited_in_microtopics": [
+    "S4.B.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-395",
+   "title": "Glossary: masking",
+   "publisher": "NIST CSRC",
+   "url": "https://csrc.nist.gov/glossary/term/masking",
+   "access_status": "ACCESSED_STUDY_M18",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Systematically removing a field or replacing it with a value that does not preserve analytic utility, e.g. phone number with asterisks. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.2.02"
+   ]
+  },
+  {
+   "source_id": "SRC-462",
+   "title": "Site Reliability Engineering, Chapter 4: Service Level Objectives",
+   "publisher": "Google (Beyer et al., eds.)",
+   "url": "https://sre.google/sre-book/service-level-objectives/",
+   "access_status": "ACCESSED_STUDY_M13",
+   "added_in": "earlier pass",
+   "access_method_and_notes": "WEBFETCH. SLI quantitative measure of service level; SLO target value measured by an SLI; SLA contract with consequences; SLI examples latency, error rate, availability. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-629",
+   "title": "Certified Tester Foundation Level (CTFL) Syllabus v4.0.1",
+   "publisher": "ISTQB (International Software Testing Qualifications Board)",
+   "url": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Read in two passes (0-100k and 100k-120k chars; the tool stopped at 120k, so the defect-management chapter was not reached). Test process groups; test levels; functional vs non-functional; black-box vs white-box; confirmation vs regression; EP; 2- and 3-value BVA; sequential vs iterative models, V-model, shift left; traceability. Released 15.09.2024. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.01",
+    "S4.B.1.02",
+    "S4.B.1.04",
+    "S4.B.1.05",
+    "S4.B.1.07",
+    "S4.B.1.08",
+    "S4.B.1.09",
+    "S4.B.1.10",
+    "S4.B.2.01",
+    "S4.B.2.02",
+    "S4.B.2.05",
+    "S4.B.3.07"
+   ]
+  },
+  {
+   "source_id": "SRC-630",
+   "title": "A Detailed Guide on the Software Testing Life Cycle",
+   "publisher": "BrowserStack",
+   "url": "https://www.browserstack.com/guide/what-is-software-testing-lifecycle",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Phase flow from requirements and strategy (test plan) to test cases, execution, defect tracking and test summary report; entry/exit criteria table; RTM as exit criterion of requirement analysis. Headings inconsistent (says 7 phases, lists 6). Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.01"
+   ]
+  },
+  {
+   "source_id": "SRC-631",
+   "title": "Integration and Component-based Software Testing (Chapter 21 slides)",
+   "publisher": "Pezze and Young (slides adapted by S. Anderson, University of Edinburgh)",
+   "url": "https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/st/2023/pezzeyoung-updated-ch21-integration.pdf",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Big bang, top-down (stubs), bottom-up (drivers), sandwich; stub and driver roles; pros and cons. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.05"
+   ]
+  },
+  {
+   "source_id": "SRC-632",
+   "title": "Smoke testing (software)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smoke_testing_(software)",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Preliminary testing to reveal simple failures; subset covering most important functionality; BVT and sanity testing listed as other names. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.09"
+   ]
+  },
+  {
+   "source_id": "SRC-633",
+   "title": "Traceability matrix",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Traceability_matrix",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Table for completeness of a many-to-many relationship; RTM checks requirements are met; backward and forward traceability; maps requirements to design, test plan and test cases. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.2.05"
+   ]
+  },
+  {
+   "source_id": "SRC-634",
+   "title": "Bug Life Cycle",
+   "publisher": "WebKit project",
+   "url": "https://webkit.org/bug-life-cycle",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). UNCONFIRMED, NEW, ASSIGNED, REOPENED, FIXED, VERIFIED, CLOSED; resolutions DUPLICATE, WORKSFORME, INVALID, WONTFIX. One project's workflow. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.2.03"
+   ]
+  },
+  {
+   "source_id": "SRC-635",
+   "title": "Understanding a Bug (Bugzilla 5.2 documentation)",
+   "publisher": "Bugzilla project",
+   "url": "https://bugzilla.readthedocs.io/en/latest/using/understanding.html",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Severity (blocker to trivial); Priority default P1-P5; statuses define the state of the bug; installations document their own values. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.2.03",
+    "S4.B.2.04"
+   ]
+  },
+  {
+   "source_id": "SRC-636",
+   "title": "k6 documentation: Load test types",
+   "publisher": "Grafana Labs",
+   "url": "https://grafana.com/docs/k6/latest/testing-guides/test-types/",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Smoke, average-load, stress, soak, spike, breakpoint definitions; no consensus on names. k6 v2.4.x. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.11",
+    "S4.B.2.06"
+   ]
+  },
+  {
+   "source_id": "SRC-638",
+   "title": "The Practical Test Pyramid",
+   "publisher": "Ham Vocke (martinfowler.com)",
+   "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Pyramid layers; fast unit tests; mocks and stubs as test doubles; integration tests; consumer-driven contract tests and Pact; UI/end-to-end; automated regression tests; fast pipeline feedback. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.03",
+    "S4.B.1.06",
+    "S4.B.1.07",
+    "S4.B.3.07"
+   ]
+  },
+  {
+   "source_id": "SRC-639",
+   "title": "pytest documentation (home page)",
+   "publisher": "pytest project",
+   "url": "https://docs.pytest.org/en/stable/",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). \"makes it easy to write small, readable tests\"; test_ functions with assert. pytest 9.x. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.11"
+   ]
+  },
+  {
+   "source_id": "SRC-640",
+   "title": "Selenium documentation (overview)",
+   "publisher": "Selenium project",
+   "url": "https://www.selenium.dev/documentation/",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Umbrella project for web browser automation; WebDriver and W3C WebDriver spec; Grid for parallel runs; IDE record and replay. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.11"
+   ]
+  },
+  {
+   "source_id": "SRC-641",
+   "title": "Apache JMeter (project home page)",
+   "publisher": "Apache Software Foundation",
+   "url": "https://jmeter.apache.org/",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Designed to load test functional behaviour and measure performance; protocols; not a browser, works at protocol level. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.11"
+   ]
+  },
+  {
+   "source_id": "SRC-642",
+   "title": "Write scripts to test API response data (Postman Learning Center)",
+   "publisher": "Postman",
+   "url": "https://learning.postman.com/docs/tests-and-scripts/write-scripts/test-scripts/",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). pm.test; status 200 check; validating response data; collection runner results; Postman CLI in CI/CD. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.06",
+    "S4.B.1.11"
+   ]
+  },
+  {
+   "source_id": "SRC-643",
+   "title": "Manifesto for Agile Software Development",
+   "publisher": "Beck et al.",
+   "url": "https://agilemanifesto.org/",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Four value statements and closing sentence quoted. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.1.02"
+   ]
+  },
+  {
+   "source_id": "SRC-644",
+   "title": "Beyond Accuracy: Behavioral Testing of NLP models with CheckList",
+   "publisher": "Ribeiro, Wu, Guestrin, Singh (arXiv 2005.04118)",
+   "url": "https://arxiv.org/abs/2005.04118",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Abstract page: held-out accuracy often overestimates NLP model performance; behavioural testing inspired by software engineering; capabilities x test types matrix. Test-type names not read. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.01"
+   ]
+  },
+  {
+   "source_id": "SRC-645",
+   "title": "Red Teaming Language Models with Language Models",
+   "publisher": "Perez et al. (arXiv 2202.03286)",
+   "url": "https://arxiv.org/abs/2202.03286",
+   "access_status": "ACCESSED_STUDY_M20",
+   "added_in": "M20",
+   "access_method_and_notes": "WEBFETCH extract (page converted and quoted by the fetch tool; summary-level access, raw page not read). Abstract page: red teaming finds harmful behaviour; human annotation expensive; LM-generated test cases with classifier; offensive replies and leakage of phone numbers and private training data found. Accessed 2026-12-05.",
+   "cited_in_microtopics": [
+    "S4.B.3.04"
+   ]
+  }
+ ],
+ "counts": {
+  "microtopics": 24,
+  "items": 61,
+  "sources_cited": 35,
+  "new_sources": 16
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 61,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

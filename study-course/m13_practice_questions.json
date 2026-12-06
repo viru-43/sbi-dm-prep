@@ -1,0 +1,1878 @@
+{
+ "dataset": "SBI DM study course - Module M13 practice questions (learner-facing)",
+ "version": "m13-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m13_answer_key.md (separate file). Author records with keys: authoring/m13_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision rules).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M13-U1",
+   "title": "Unit 1: Client-server architecture and web-application concepts",
+   "official_bullet_id": "S3.A.1",
+   "module_id": "M13",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5"
+   ],
+   "item_count": 12,
+   "suggested_time_minutes": 15,
+   "items": [
+    {
+     "item_id": "IT-10196",
+     "position": 1,
+     "microtopic_id": "S3.A.1.02",
+     "bullet_id": "S3.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In a web application, which component runs the business logic that builds a dynamic response, such as an EMI calculation?",
+     "options": [
+      "The CSS stylesheet",
+      "The application server",
+      "The browser cache",
+      "The TLS certificate",
+      "The DNS resolver"
+     ],
+     "options_4": [
+      "The DNS resolver",
+      "The TLS certificate",
+      "The application server",
+      "The browser cache"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10197",
+     "position": 2,
+     "microtopic_id": "S3.A.1.05",
+     "bullet_id": "S3.A.1",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the URL https://bank.example.in/loans?type=home#rates, which part is never sent to the server?",
+     "options": [
+      "/loans",
+      "#rates",
+      "https",
+      "type=home",
+      "bank.example.in"
+     ],
+     "options_4": [
+      "/loans",
+      "bank.example.in",
+      "#rates",
+      "type=home"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10198",
+     "position": 3,
+     "microtopic_id": "S3.A.1.01",
+     "bullet_id": "S3.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the client-server model used on the web, which statement is correct?",
+     "options": [
+      "Clients exchange data directly with each other and need no server",
+      "Client and server share one process and call each other locally",
+      "The server pushes every page before any client has asked for it",
+      "The server sends requests and each browser answers them in turn",
+      "The client sends a request and the server returns a response"
+     ],
+     "options_4": [
+      "The client sends a request and the server returns a response",
+      "The server sends requests and each browser answers them in turn",
+      "Clients exchange data directly with each other and need no server",
+      "The server pushes every page before any client has asked for it"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10199",
+     "position": 4,
+     "microtopic_id": "S3.A.1.01",
+     "bullet_id": "S3.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "Which description best fits a thick (fat) client compared with a thin client?",
+     "options": [
+      "Almost all logic runs on the server, and the device only shows the results",
+      "It needs no network connection at all, because it never talks to a server",
+      "It is always a web browser page, so it can run on any device unchanged",
+      "It stores the bank's whole database locally in place of a database server",
+      "Much logic runs on the user's device, so updates go to every device"
+     ],
+     "options_4": [
+      "It needs no network connection at all, because it never talks to a server",
+      "Almost all logic runs on the server, and the device only shows the results",
+      "It is always a web browser page, so it can run on any device unchanged",
+      "Much logic runs on the user's device, so updates go to every device"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10200",
+     "position": 5,
+     "microtopic_id": "S3.A.1.02",
+     "bullet_id": "S3.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the usual role of the web server in front of an application server?",
+     "options": [
+      "Accept HTTP connections, serve static files, forward dynamic requests",
+      "Render HTML inside the user's browser by executing downloaded JavaScript",
+      "Translate domain names into IP addresses for every connected browser",
+      "Store customer records permanently and run SQL queries for every request",
+      "Issue TLS certificates to browsers that connect to the banking site"
+     ],
+     "options_4": [
+      "Accept HTTP connections, serve static files, forward dynamic requests",
+      "Render HTML inside the user's browser by executing downloaded JavaScript",
+      "Store customer records permanently and run SQL queries for every request",
+      "Translate domain names into IP addresses for every connected browser"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10201",
+     "position": 6,
+     "microtopic_id": "S3.A.1.05",
+     "bullet_id": "S3.A.1",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the main job of DNS when a customer types the bank's domain name into a browser?",
+     "options": [
+      "Encrypt the connection between the browser and the server",
+      "Choose which application server runs the business logic",
+      "Compress the web page so that it downloads more quickly",
+      "Store the customer's login session between page requests",
+      "Translate the domain name into the server's IP address"
+     ],
+     "options_4": [
+      "Store the customer's login session between page requests",
+      "Translate the domain name into the server's IP address",
+      "Encrypt the connection between the browser and the server",
+      "Choose which application server runs the business logic"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10202",
+     "position": 7,
+     "microtopic_id": "S3.A.1.03",
+     "bullet_id": "S3.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What defines a single-page application (SPA)?",
+     "options": [
+      "It loads one document and updates content with JavaScript",
+      "It runs without JavaScript so that search engines can read it",
+      "It has only one page of content and cannot show other screens",
+      "It is limited to static content that never changes for users",
+      "Its server builds a full new HTML page for every user click"
+     ],
+     "options_4": [
+      "It loads one document and updates content with JavaScript",
+      "Its server builds a full new HTML page for every user click",
+      "It runs without JavaScript so that search engines can read it",
+      "It has only one page of content and cannot show other screens"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10203",
+     "position": 8,
+     "microtopic_id": "S3.A.1.04",
+     "bullet_id": "S3.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "HTTP is stateless. How do web applications usually keep a user logged in across requests?",
+     "options": [
+      "The TCP connection stays open for the whole session and identifies the user",
+      "The URL fragment carries the password so that every request is signed in",
+      "The server remembers the user's IP address and trusts it for all requests",
+      "The server sets a session cookie that the browser sends back each time",
+      "The browser cache stores the account pages so no server check is needed"
+     ],
+     "options_4": [
+      "The server sets a session cookie that the browser sends back each time",
+      "The TCP connection stays open for the whole session and identifies the user",
+      "The browser cache stores the account pages so no server check is needed",
+      "The server remembers the user's IP address and trusts it for all requests"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10204",
+     "position": 9,
+     "microtopic_id": "S3.A.1.04",
+     "bullet_id": "S3.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A net-banking session cookie must not be readable by any JavaScript running on the page, to limit damage from cross-site scripting. Which cookie attribute does this?",
+     "options": [
+      "Path=/",
+      "Max-Age",
+      "HttpOnly",
+      "Secure",
+      "SameSite=None"
+     ],
+     "options_4": [
+      "HttpOnly",
+      "Max-Age",
+      "Secure",
+      "SameSite=None"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10205",
+     "position": 10,
+     "microtopic_id": "S3.A.1.03",
+     "bullet_id": "S3.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A public page listing deposit rates must show content quickly on low-end phones and be easy for search engines and link previews to read. Which rendering approach fits best?",
+     "options": [
+      "A thick desktop client installed on each customer's device",
+      "A PDF download that customers must open in a separate viewer",
+      "A WebSocket connection that streams the rates as raw JSON",
+      "A client-rendered SPA that builds every element in JavaScript",
+      "Server-side rendering or static pages, so HTML arrives ready"
+     ],
+     "options_4": [
+      "Server-side rendering or static pages, so HTML arrives ready",
+      "A WebSocket connection that streams the rates as raw JSON",
+      "A client-rendered SPA that builds every element in JavaScript",
+      "A thick desktop client installed on each customer's device"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10206",
+     "position": 11,
+     "microtopic_id": "S3.A.1.01",
+     "bullet_id": "S3.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A reporting tool lets 3,000 desktop clients connect directly to the core database with stored credentials, and connection limits are hit at month-end. Which change addresses both the security and the scaling problem?",
+     "options": [
+      "Give each client its own copy of the database for month-end",
+      "Raise the database connection limit to 10,000 connections",
+      "Ask users to run their reports at different times of the day",
+      "Move the stored credentials into a hidden file on each desktop",
+      "Add an application tier between the clients and the database"
+     ],
+     "options_4": [
+      "Move the stored credentials into a hidden file on each desktop",
+      "Give each client its own copy of the database for month-end",
+      "Raise the database connection limit to 10,000 connections",
+      "Add an application tier between the clients and the database"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10207",
+     "position": 12,
+     "microtopic_id": "S3.A.1.04",
+     "bullet_id": "S3.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Net banking runs on six servers behind a load balancer, each keeping sessions in its own memory. After two servers restart, about a third of users are logged out. Which design change prevents this?",
+     "options": [
+      "Add two more servers so that each one holds fewer user sessions",
+      "Turn off HTTPS so that requests are routed between servers faster",
+      "Disable the load balancer and send all users to a single server",
+      "Keep sessions in a shared store so any server handles any request",
+      "Make the session cookies permanent with a one-year Max-Age value"
+     ],
+     "options_4": [
+      "Make the session cookies permanent with a one-year Max-Age value",
+      "Turn off HTTPS so that requests are routed between servers faster",
+      "Keep sessions in a shared store so any server handles any request",
+      "Add two more servers so that each one holds fewer user sessions"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M13-U2",
+   "title": "Unit 2: Monolithic, layered and microservices architectures",
+   "official_bullet_id": "S3.A.2",
+   "module_id": "M13",
+   "lessons_required": [
+    "Lesson 2.1",
+    "Lesson 2.2",
+    "Lesson 2.3",
+    "Lesson 2.4",
+    "Lesson 2.5"
+   ],
+   "item_count": 11,
+   "suggested_time_minutes": 14,
+   "items": [
+    {
+     "item_id": "IT-10208",
+     "position": 1,
+     "microtopic_id": "S3.A.2.01",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the defining feature of a monolithic architecture?",
+     "options": [
+      "Each module is written in a different programming language",
+      "The application is built and deployed as one single unit",
+      "Every feature runs as a separately deployed network service",
+      "All data must be stored in a NoSQL document database",
+      "The user interface is always a single-page application"
+     ],
+     "options_4": [
+      "Every feature runs as a separately deployed network service",
+      "The user interface is always a single-page application",
+      "The application is built and deployed as one single unit",
+      "All data must be stored in a NoSQL document database"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10209",
+     "position": 2,
+     "microtopic_id": "S3.A.2.02",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In a layered application, which layer applies rules such as loan eligibility and EMI calculation?",
+     "options": [
+      "Network transport layer",
+      "Presentation layer",
+      "Data access layer",
+      "Business logic layer",
+      "Browser cache layer"
+     ],
+     "options_4": [
+      "Presentation layer",
+      "Business logic layer",
+      "Network transport layer",
+      "Data access layer"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10210",
+     "position": 3,
+     "microtopic_id": "S3.A.2.03",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which practice is characteristic of microservices?",
+     "options": [
+      "Each service owns its data, reached only through its API",
+      "Each service must expose a graphical user interface",
+      "Services call each other only through shared memory",
+      "All services must be released together on the same day",
+      "All services read and write one shared central database"
+     ],
+     "options_4": [
+      "Each service owns its data, reached only through its API",
+      "All services read and write one shared central database",
+      "All services must be released together on the same day",
+      "Each service must expose a graphical user interface"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10211",
+     "position": 4,
+     "microtopic_id": "S3.A.2.05",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which component gives external clients one entry point and can handle authentication and rate limiting for many microservices?",
+     "options": [
+      "A DNS resolver",
+      "An API gateway",
+      "A service registry",
+      "A CSS framework",
+      "A message queue"
+     ],
+     "options_4": [
+      "A message queue",
+      "An API gateway",
+      "A DNS resolver",
+      "A service registry"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10212",
+     "position": 5,
+     "microtopic_id": "S3.A.2.01",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which is a genuine advantage of a monolith over microservices?",
+     "options": [
+      "Calls between parts are local, and ACID transactions are straightforward",
+      "Teams can deploy their own features without redeploying the others",
+      "Different parts can use different languages and databases freely",
+      "Each feature can be scaled independently according to its own load",
+      "A failure in one feature can never affect the rest of the system"
+     ],
+     "options_4": [
+      "Teams can deploy their own features without redeploying the others",
+      "Calls between parts are local, and ACID transactions are straightforward",
+      "Different parts can use different languages and databases freely",
+      "Each feature can be scaled independently according to its own load"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10213",
+     "position": 6,
+     "microtopic_id": "S3.A.2.02",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the difference between a layer and a tier in n-tier architecture?",
+     "options": [
+      "A tier is a database table, while a layer is a column within that table",
+      "A layer is a physical server; a tier is a folder of source code files",
+      "Layers and tiers are two names for exactly the same idea in practice",
+      "A layer is a logical separation; a tier is a physical machine boundary",
+      "Layers apply only to microservices, while tiers apply only to monoliths"
+     ],
+     "options_4": [
+      "Layers and tiers are two names for exactly the same idea in practice",
+      "Layers apply only to microservices, while tiers apply only to monoliths",
+      "A layer is a physical server; a tier is a folder of source code files",
+      "A layer is a logical separation; a tier is a physical machine boundary"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10214",
+     "position": 7,
+     "microtopic_id": "S3.A.2.03",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "In microservices design, what is a bounded context?",
+     "options": [
+      "The time limit after which a request to a service is cancelled",
+      "The list of IP addresses that may call a service in production",
+      "A business area with an explicit boundary for its own domain model",
+      "The maximum memory a service may use before it is restarted",
+      "The set of database tables shared by every service in the bank"
+     ],
+     "options_4": [
+      "A business area with an explicit boundary for its own domain model",
+      "The maximum memory a service may use before it is restarted",
+      "The time limit after which a request to a service is cancelled",
+      "The list of IP addresses that may call a service in production"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10215",
+     "position": 8,
+     "microtopic_id": "S3.A.2.04",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which is a well-known cost of moving from a monolith to microservices?",
+     "options": [
+      "The system can no longer be scaled beyond a single physical server",
+      "Every feature must now be written in the same programming language",
+      "More network calls, harder data consistency and harder tracing",
+      "Teams can no longer deploy features independently of each other",
+      "Services lose the ability to use HTTP to talk to one another"
+     ],
+     "options_4": [
+      "The system can no longer be scaled beyond a single physical server",
+      "Teams can no longer deploy features independently of each other",
+      "Every feature must now be written in the same programming language",
+      "More network calls, harder data consistency and harder tracing"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10216",
+     "position": 9,
+     "microtopic_id": "S3.A.2.05",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why do microservices need service discovery?",
+     "options": [
+      "Browsers need to discover which CSS files belong to each microservice",
+      "Each service must find out which programming language others are using",
+      "Instance counts and addresses change; callers must find current ones",
+      "Discovery replaces authentication, so no tokens need to be checked",
+      "Databases must discover the tables that belong to every other service"
+     ],
+     "options_4": [
+      "Browsers need to discover which CSS files belong to each microservice",
+      "Each service must find out which programming language others are using",
+      "Instance counts and addresses change; callers must find current ones",
+      "Databases must discover the tables that belong to every other service"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10217",
+     "position": 10,
+     "microtopic_id": "S3.A.2.04",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A loan disbursement spans three services, each with its own database: Loan, Ledger and Payments. The Payments step fails after Ledger has debited the loan account. How should a saga restore consistency?",
+     "options": [
+      "Run compensating transactions that reverse the completed Ledger and Loan steps",
+      "Ignore the failure, since eventual consistency will correct the balances itself",
+      "Retry the Ledger debit until the Payments service starts to accept requests",
+      "Delete the customer's loan record from every service to remove the mismatch",
+      "Roll back all three databases with a single ACID transaction across services"
+     ],
+     "options_4": [
+      "Ignore the failure, since eventual consistency will correct the balances itself",
+      "Run compensating transactions that reverse the completed Ledger and Loan steps",
+      "Delete the customer's loan record from every service to remove the mismatch",
+      "Roll back all three databases with a single ACID transaction across services"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10218",
+     "position": 11,
+     "microtopic_id": "S3.A.2.04",
+     "bullet_id": "S3.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A team of four is building a new internal tool whose features and boundaries are still changing weekly. Load is modest and strong transactional consistency is needed. Which architecture is most sensible now?",
+     "options": [
+      "A microservice per database table, all coordinated by sagas from the start",
+      "A well-structured layered monolith, splitting services out later if needed",
+      "A serverless function for every screen, with no shared data store at all",
+      "Two identical monoliths running different versions for different branches",
+      "Fifteen microservices, one per feature, each with its own separate database"
+     ],
+     "options_4": [
+      "A well-structured layered monolith, splitting services out later if needed",
+      "A microservice per database table, all coordinated by sagas from the start",
+      "A serverless function for every screen, with no shared data store at all",
+      "Fifteen microservices, one per feature, each with its own separate database"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M13-U3",
+   "title": "Unit 3: HTTP/HTTPS, JSON, XML and data-serialization concepts",
+   "official_bullet_id": "S3.A.3",
+   "module_id": "M13",
+   "lessons_required": [
+    "Lesson 3.1",
+    "Lesson 3.2",
+    "Lesson 3.3",
+    "Lesson 3.4",
+    "Lesson 3.5",
+    "Lesson 3.6",
+    "Lesson 3.7"
+   ],
+   "item_count": 16,
+   "suggested_time_minutes": 20,
+   "items": [
+    {
+     "item_id": "IT-10219",
+     "position": 1,
+     "microtopic_id": "S3.A.3.06",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A client sends a JSON body to an API. Which request header tells the server the format of that body?",
+     "options": [
+      "Accept: application/json",
+      "Retry-After: 10",
+      "Cache-Control: no-store",
+      "Content-Type: application/json",
+      "Accept-Language: en"
+     ],
+     "options_4": [
+      "Accept: application/json",
+      "Accept-Language: en",
+      "Content-Type: application/json",
+      "Cache-Control: no-store"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10220",
+     "position": 2,
+     "microtopic_id": "S3.A.3.02",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which three protections does TLS give a connection?",
+     "options": [
+      "Encryption, integrity and authentication",
+      "Compression, caching and load balancing",
+      "Routing, discovery and failover",
+      "Logging, monitoring and alerting",
+      "Validation, rate limiting and retries"
+     ],
+     "options_4": [
+      "Validation, rate limiting and retries",
+      "Compression, caching and load balancing",
+      "Logging, monitoring and alerting",
+      "Encryption, integrity and authentication"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10221",
+     "position": 3,
+     "microtopic_id": "S3.A.3.03",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which of these is valid JSON?",
+     "options": [
+      "{'id': 7, 'active': true}",
+      "{\"id\": 7, \"active\": true}",
+      "{\"id\": 7, \"active\": true,}",
+      "{\"id\": 7, \"active\": True}",
+      "{id: 7, active: true}"
+     ],
+     "options_4": [
+      "{\"id\": 7, \"active\": True}",
+      "{\"id\": 7, \"active\": true}",
+      "{'id': 7, 'active': true}",
+      "{\"id\": 7, \"active\": true,}"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10222",
+     "position": 4,
+     "microtopic_id": "S3.A.3.01",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which HTTP method is NOT guaranteed to be idempotent?",
+     "options": [
+      "DELETE",
+      "POST",
+      "HEAD",
+      "PUT",
+      "GET"
+     ],
+     "options_4": [
+      "DELETE",
+      "PUT",
+      "GET",
+      "POST"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10223",
+     "position": 5,
+     "microtopic_id": "S3.A.3.01",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A client calls an API without any login credentials and receives an error. Which status code means the request lacks valid authentication?",
+     "options": [
+      "401",
+      "403",
+      "404",
+      "500",
+      "409"
+     ],
+     "options_4": [
+      "401",
+      "404",
+      "409",
+      "403"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10224",
+     "position": 6,
+     "microtopic_id": "S3.A.3.06",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A client asks for Accept: application/xml, but the API can only produce JSON. Which response does content negotiation allow?",
+     "options": [
+      "304 Not Modified",
+      "202 Accepted",
+      "406 Not Acceptable",
+      "201 Created",
+      "301 Moved Permanently"
+     ],
+     "options_4": [
+      "406 Not Acceptable",
+      "201 Created",
+      "304 Not Modified",
+      "301 Moved Permanently"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10225",
+     "position": 7,
+     "microtopic_id": "S3.A.3.02",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A bank site uses HTTPS with a valid certificate. Which statement is correct?",
+     "options": [
+      "Data is protected in transit; stored data needs separate care",
+      "Clients must also present certificates on every single request",
+      "The certificate proves that the site's business is trustworthy",
+      "HTTPS removes the need for passwords or any other authentication",
+      "All data stored in the bank's databases is now encrypted as well"
+     ],
+     "options_4": [
+      "The certificate proves that the site's business is trustworthy",
+      "Clients must also present certificates on every single request",
+      "Data is protected in transit; stored data needs separate care",
+      "All data stored in the bank's databases is now encrypted as well"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10226",
+     "position": 8,
+     "microtopic_id": "S3.A.3.04",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the difference between a well-formed and a valid XML document?",
+     "options": [
+      "Valid XML must be smaller than 1 MB, while well-formed XML has no limit",
+      "Valid follows XML syntax; well-formed also conforms to a DTD or schema",
+      "Well-formed follows XML syntax; valid also conforms to a DTD or schema",
+      "Well-formed documents use namespaces, while valid ones never do so",
+      "There is no difference: both terms mean the parser read it successfully"
+     ],
+     "options_4": [
+      "Valid XML must be smaller than 1 MB, while well-formed XML has no limit",
+      "Well-formed follows XML syntax; valid also conforms to a DTD or schema",
+      "Valid follows XML syntax; well-formed also conforms to a DTD or schema",
+      "Well-formed documents use namespaces, while valid ones never do so"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10227",
+     "position": 9,
+     "microtopic_id": "S3.A.3.05",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement about Protocol Buffers is correct?",
+     "options": [
+      "A compression algorithm applied to JSON after it has been written",
+      "An XML dialect that is validated against an XSD before sending",
+      "Text-based and self-describing, so it needs no schema to be decoded",
+      "Binary and compact; reading a message needs its .proto schema",
+      "A Python-only format that can store any arbitrary Python object"
+     ],
+     "options_4": [
+      "An XML dialect that is validated against an XSD before sending",
+      "A Python-only format that can store any arbitrary Python object",
+      "Binary and compact; reading a message needs its .proto schema",
+      "Text-based and self-describing, so it needs no schema to be decoded"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10228",
+     "position": 10,
+     "microtopic_id": "S3.A.3.07",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "An API lets users upload a \".pkl\" file that the server loads with pickle.load. What is the main risk?",
+     "options": [
+      "The file will be too large for the server to store in its database",
+      "Browsers will refuse to send files whose extension is not .json",
+      "The upload will be slower than an equivalent JSON file of that size",
+      "A crafted file can execute arbitrary code on the server when loaded",
+      "Pickle files cannot hold numbers, so all values will be lost on load"
+     ],
+     "options_4": [
+      "The upload will be slower than an equivalent JSON file of that size",
+      "A crafted file can execute arbitrary code on the server when loaded",
+      "The file will be too large for the server to store in its database",
+      "Pickle files cannot hold numbers, so all values will be lost on load"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10229",
+     "position": 11,
+     "microtopic_id": "S3.A.3.03",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "In Python, d = {1: \"a\", \"b\": 2}. What does json.loads(json.dumps(d)) return?",
+     "options": [
+      "{1: 'a', 'b': 2}",
+      "[1, 'a', 'b', 2]",
+      "It raises a TypeError",
+      "{'1': 'a', 'b': 2}",
+      "{'1': 'a', 'b': '2'}"
+     ],
+     "options_4": [
+      "{'1': 'a', 'b': '2'}",
+      "{'1': 'a', 'b': 2}",
+      "[1, 'a', 'b', 2]",
+      "{1: 'a', 'b': 2}"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10230",
+     "position": 12,
+     "microtopic_id": "S3.A.3.04",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which XML fragment is NOT well-formed?",
+     "options": [
+      "<Txn><Amt/></Txn>",
+      "<Txn><Amt>100</Txn></Amt>",
+      "<Txn id=\"7\"><Amt>100</Amt></Txn>",
+      "<Txn><Amt>100</Amt></Txn>",
+      "<Txn><!-- note --></Txn>"
+     ],
+     "options_4": [
+      "<Txn><Amt/></Txn>",
+      "<Txn><Amt>100</Txn></Amt>",
+      "<Txn><Amt>100</Amt></Txn>",
+      "<Txn id=\"7\"><Amt>100</Amt></Txn>"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10231",
+     "position": 13,
+     "microtopic_id": "S3.A.3.01",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A transfer API receives well-formed JSON with all required fields, but the amount breaks the customer's daily limit. Which response is most appropriate?",
+     "options": [
+      "404 Not Found, because no valid transfer could be located",
+      "400 Bad Request, because the JSON body could not be parsed",
+      "500 Internal Server Error, because the transfer did not happen",
+      "201 Created, with a note in the body saying it was refused",
+      "422 Unprocessable Content, with an error code and message"
+     ],
+     "options_4": [
+      "400 Bad Request, because the JSON body could not be parsed",
+      "422 Unprocessable Content, with an error code and message",
+      "500 Internal Server Error, because the transfer did not happen",
+      "201 Created, with a note in the body saying it was refused"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10232",
+     "position": 14,
+     "microtopic_id": "S3.A.3.01",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "A mobile app loads many small API resources from one server over a lossy mobile network. With HTTP/2, one lost packet stalls all streams on the connection. What does HTTP/3 change to reduce this?",
+     "options": [
+      "It removes multiplexing, so each request waits for the one before it",
+      "It returns to plain text headers, which are easier to retransmit quickly",
+      "It opens six separate TCP connections per origin for every single page",
+      "It runs streams over QUIC on UDP, so a loss blocks only its own stream",
+      "It disables TLS so that lost packets need no decryption when resent"
+     ],
+     "options_4": [
+      "It opens six separate TCP connections per origin for every single page",
+      "It removes multiplexing, so each request waits for the one before it",
+      "It returns to plain text headers, which are easier to retransmit quickly",
+      "It runs streams over QUIC on UDP, so a loss blocks only its own stream"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10233",
+     "position": 15,
+     "microtopic_id": "S3.A.3.04",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Two partners send XML that both use an element named <Account>, with different meanings, and the bank must combine them in one document. Which XML feature prevents the name clash?",
+     "options": [
+      "A single DTD that renames one partner's element whenever it is parsed",
+      "Converting both feeds to JSON, which avoids any need for element names",
+      "Attributes in place of elements, since attribute names can never clash",
+      "CDATA sections, which hide the element names from the XML parser",
+      "Namespaces, declared with xmlns, to qualify each partner's element names"
+     ],
+     "options_4": [
+      "Attributes in place of elements, since attribute names can never clash",
+      "A single DTD that renames one partner's element whenever it is parsed",
+      "Namespaces, declared with xmlns, to qualify each partner's element names",
+      "CDATA sections, which hide the element names from the XML parser"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10234",
+     "position": 16,
+     "microtopic_id": "S3.A.3.05",
+     "bullet_id": "S3.A.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A Python scoring service must send results to a Java loan system and a JavaScript dashboard, and staff sometimes read the messages while debugging. Which format fits best?",
+     "options": [
+      "Plain CSV text with no header row, separated by commas and semicolons",
+      "JSON, a readable text format that every one of these languages supports",
+      "Python pickle, because it can store any Python object without conversion",
+      "Protocol Buffers without sharing the .proto files with the other teams",
+      "A custom binary layout written by hand for this one particular service"
+     ],
+     "options_4": [
+      "Protocol Buffers without sharing the .proto files with the other teams",
+      "A custom binary layout written by hand for this one particular service",
+      "Python pickle, because it can store any Python object without conversion",
+      "JSON, a readable text format that every one of these languages supports"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 3.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M13-U4",
+   "title": "Unit 4: Synchronous, asynchronous and streaming communication",
+   "official_bullet_id": "S3.A.4",
+   "module_id": "M13",
+   "lessons_required": [
+    "Lesson 4.1",
+    "Lesson 4.2",
+    "Lesson 4.3",
+    "Lesson 4.4"
+   ],
+   "item_count": 8,
+   "suggested_time_minutes": 10,
+   "items": [
+    {
+     "item_id": "IT-10235",
+     "position": 1,
+     "microtopic_id": "S3.A.4.04",
+     "bullet_id": "S3.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "An API starts a long report job and returns at once with a link to check progress. Which status code fits this first response?",
+     "options": [
+      "202 Accepted",
+      "303 See Other",
+      "200 OK",
+      "204 No Content",
+      "201 Created"
+     ],
+     "options_4": [
+      "204 No Content",
+      "200 OK",
+      "303 See Other",
+      "202 Accepted"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 4.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10236",
+     "position": 2,
+     "microtopic_id": "S3.A.4.03",
+     "bullet_id": "S3.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which technology gives a two-way, long-lived channel between browser and server, suited to live chat?",
+     "options": [
+      "A 202 status code",
+      "DNS lookup",
+      "HTTP polling",
+      "Server-Sent Events",
+      "WebSocket"
+     ],
+     "options_4": [
+      "DNS lookup",
+      "HTTP polling",
+      "Server-Sent Events",
+      "WebSocket"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 4.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10237",
+     "position": 3,
+     "microtopic_id": "S3.A.4.01",
+     "bullet_id": "S3.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What characterises synchronous request-response communication?",
+     "options": [
+      "Both sides send messages freely over a long-lived two-way channel",
+      "Messages are stored in a queue until a consumer is ready to read",
+      "The caller continues at once and is notified later by a callback",
+      "The server pushes updates to the client without being asked first",
+      "The caller waits until the response arrives or a timeout occurs"
+     ],
+     "options_4": [
+      "The caller continues at once and is notified later by a callback",
+      "Messages are stored in a queue until a consumer is ready to read",
+      "The caller waits until the response arrives or a timeout occurs",
+      "The server pushes updates to the client without being asked first"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 4.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10238",
+     "position": 4,
+     "microtopic_id": "S3.A.4.02",
+     "bullet_id": "S3.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How does a webhook differ from polling for learning that a long job has finished?",
+     "options": [
+      "Webhooks guarantee each event arrives exactly once without any retries",
+      "With a webhook the server calls the client's URL when the job is done",
+      "Webhooks work only inside one process, while polling crosses a network",
+      "With a webhook the client asks the server every few seconds for status",
+      "Polling needs a public HTTPS endpoint on the client, but webhooks do not"
+     ],
+     "options_4": [
+      "With a webhook the server calls the client's URL when the job is done",
+      "With a webhook the client asks the server every few seconds for status",
+      "Webhooks work only inside one process, while polling crosses a network",
+      "Polling needs a public HTTPS endpoint on the client, but webhooks do not"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 4.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10239",
+     "position": 5,
+     "microtopic_id": "S3.A.4.04",
+     "bullet_id": "S3.A.4",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the asynchronous request-reply pattern, what does the Retry-After header in the 202 response help with?",
+     "options": [
+      "It sets how long the browser may cache the finished report file",
+      "It tells the server how many times it may retry the failed job",
+      "It tells polling clients roughly when to check again, reducing load",
+      "It marks the job as failed if it is not complete by that time",
+      "It forces the client to repeat the original POST request later"
+     ],
+     "options_4": [
+      "It sets how long the browser may cache the finished report file",
+      "It tells polling clients roughly when to check again, reducing load",
+      "It forces the client to repeat the original POST request later",
+      "It tells the server how many times it may retry the failed job"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 4.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10240",
+     "position": 6,
+     "microtopic_id": "S3.A.4.03",
+     "bullet_id": "S3.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Many LLM APIs stream generated text to the user as it is produced. What is the main benefit, and which mechanism does one provider's API use?",
+     "options": [
+      "The model generates faster; the API sends one large file at the end",
+      "Answers become more accurate; the API resends each token three times",
+      "Text appears sooner; Anthropic's API streams it as server-sent events",
+      "It removes the need for HTTPS; the API sends tokens over plain DNS",
+      "It cuts the token cost in half; the API uses a nightly batch job"
+     ],
+     "options_4": [
+      "It removes the need for HTTPS; the API sends tokens over plain DNS",
+      "The model generates faster; the API sends one large file at the end",
+      "It cuts the token cost in half; the API uses a nightly batch job",
+      "Text appears sooner; Anthropic's API streams it as server-sent events"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 4.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10241",
+     "position": 7,
+     "microtopic_id": "S3.A.4.02",
+     "bullet_id": "S3.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "At month-end, statement requests spike to ten times normal and the PDF service crashes under the load. Customers can receive statements a few minutes later. Which design helps most?",
+     "options": [
+      "Return 500 to every request whenever the PDF service starts to slow down",
+      "Ask customers to refresh the page repeatedly until a PDF finally appears",
+      "Put requests on a queue the PDF service works through at its own pace",
+      "Call the PDF service synchronously and make each customer wait for the PDF",
+      "Remove all timeouts so that every request eventually gets its own response"
+     ],
+     "options_4": [
+      "Return 500 to every request whenever the PDF service starts to slow down",
+      "Put requests on a queue the PDF service works through at its own pace",
+      "Remove all timeouts so that every request eventually gets its own response",
+      "Call the PDF service synchronously and make each customer wait for the PDF"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 4.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10242",
+     "position": 8,
+     "microtopic_id": "S3.A.4.02",
+     "bullet_id": "S3.A.4",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Payment settlement takes seconds to hours. A large aggregator with a secure server wants to know when each payment settles, and today it polls millions of times a day. Which change is best?",
+     "options": [
+      "Email a daily spreadsheet of settlements and remove the status endpoint itself",
+      "Ask the aggregator to poll more often, so that results arrive a little sooner",
+      "Return 200 OK at once and state that every payment has already been settled",
+      "Hold each original HTTP request open for up to several hours until it settles",
+      "Send signed webhook calls on settlement, with retries, and keep polling as fallback"
+     ],
+     "options_4": [
+      "Send signed webhook calls on settlement, with retries, and keep polling as fallback",
+      "Hold each original HTTP request open for up to several hours until it settles",
+      "Ask the aggregator to poll more often, so that results arrive a little sooner",
+      "Email a daily spreadsheet of settlements and remove the status endpoint itself"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 4.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M13-U5",
+   "title": "Unit 5: Input validation, error handling, logging, caching and application monitoring",
+   "official_bullet_id": "S3.A.5",
+   "module_id": "M13",
+   "lessons_required": [
+    "Lesson 5.1",
+    "Lesson 5.2",
+    "Lesson 5.3",
+    "Lesson 5.4",
+    "Lesson 5.5",
+    "Lesson 5.6"
+   ],
+   "item_count": 14,
+   "suggested_time_minutes": 18,
+   "items": [
+    {
+     "item_id": "IT-10243",
+     "position": 1,
+     "microtopic_id": "S3.A.5.04",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In Python's standard logging levels, which level means something unexpected happened but the software is still working as expected?",
+     "options": [
+      "ERROR",
+      "INFO",
+      "CRITICAL",
+      "WARNING",
+      "DEBUG"
+     ],
+     "options_4": [
+      "INFO",
+      "ERROR",
+      "WARNING",
+      "DEBUG"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10244",
+     "position": 2,
+     "microtopic_id": "S3.A.5.06",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In site reliability terms, which statement correctly relates SLI and SLO?",
+     "options": [
+      "An SLO is the name of the logging library used by a service",
+      "SLI and SLO are two names for the uptime of the database",
+      "An SLI is a legal contract with penalties paid to customers",
+      "An SLI is a target set by management, measured by the SLO",
+      "An SLO is a target for a level of service an SLI measures"
+     ],
+     "options_4": [
+      "An SLI is a target set by management, measured by the SLO",
+      "An SLI is a legal contract with penalties paid to customers",
+      "An SLO is a target for a level of service an SLI measures",
+      "An SLO is the name of the logging library used by a service"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10245",
+     "position": 3,
+     "microtopic_id": "S3.A.5.01",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why must input be validated on the server even when the web page already checks it in JavaScript?",
+     "options": [
+      "JavaScript validation is always slower than validation done on the server",
+      "Browsers delete form values before they are sent if they fail any checks",
+      "Client-side checks can be bypassed by sending requests straight to the API",
+      "Server-side checks make client-side checks illegal under web standards",
+      "Servers cannot read data that has already been validated by a browser"
+     ],
+     "options_4": [
+      "Client-side checks can be bypassed by sending requests straight to the API",
+      "Servers cannot read data that has already been validated by a browser",
+      "Browsers delete form values before they are sent if they fail any checks",
+      "JavaScript validation is always slower than validation done on the server"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10246",
+     "position": 4,
+     "microtopic_id": "S3.A.5.02",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why is jitter added to exponential backoff when many clients retry a failed service?",
+     "options": [
+      "It spreads retries out so clients do not all retry at the same moment",
+      "It makes every retry happen at exactly the same fixed interval as before",
+      "It removes the need for a timeout on each outbound network request",
+      "It guarantees that the failed request will succeed on the next attempt",
+      "It converts non-idempotent operations into idempotent ones safely"
+     ],
+     "options_4": [
+      "It guarantees that the failed request will succeed on the next attempt",
+      "It makes every retry happen at exactly the same fixed interval as before",
+      "It removes the need for a timeout on each outbound network request",
+      "It spreads retries out so clients do not all retry at the same moment"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10247",
+     "position": 5,
+     "microtopic_id": "S3.A.5.03",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "Why do payment APIs ask clients to send an idempotency key with a POST that creates a payment?",
+     "options": [
+      "So a retry with the same key returns the first result, not a second payment",
+      "So GET requests for the payment can be cached by the browser for longer",
+      "So the payment is processed faster than a request without any key attached",
+      "So the server can encrypt the payment amount before storing it in a database",
+      "So the client never needs to handle errors returned by the payment server"
+     ],
+     "options_4": [
+      "So GET requests for the payment can be cached by the browser for longer",
+      "So the server can encrypt the payment amount before storing it in a database",
+      "So the payment is processed faster than a request without any key attached",
+      "So a retry with the same key returns the first result, not a second payment"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10248",
+     "position": 6,
+     "microtopic_id": "S3.A.5.04",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A request passes through an API gateway and four services. Which practice lets the team find every log line for one customer's request?",
+     "options": [
+      "Use a different log level in each service so that the services stand out",
+      "Write all logs as free text paragraphs, which are easier to read by hand",
+      "Disable logging in three of the services to reduce the number of lines",
+      "Log the customer's full card number in each service so lines can be joined",
+      "Pass a correlation ID from the entry point and write it in every log line"
+     ],
+     "options_4": [
+      "Use a different log level in each service so that the services stand out",
+      "Log the customer's full card number in each service so lines can be joined",
+      "Pass a correlation ID from the entry point and write it in every log line",
+      "Write all logs as free text paragraphs, which are easier to read by hand"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10249",
+     "position": 7,
+     "microtopic_id": "S3.A.5.05",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does the HTTP directive Cache-Control: no-cache mean?",
+     "options": [
+      "The response may be reused for a week without checking the server",
+      "No cache may store the response anywhere, under any circumstances",
+      "The response must be compressed before it is placed in any cache",
+      "A cache may store the response but must revalidate it before reuse",
+      "Only CDNs may cache the response, while browsers must never store it"
+     ],
+     "options_4": [
+      "No cache may store the response anywhere, under any circumstances",
+      "The response may be reused for a week without checking the server",
+      "A cache may store the response but must revalidate it before reuse",
+      "Only CDNs may cache the response, while browsers must never store it"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10250",
+     "position": 8,
+     "microtopic_id": "S3.A.5.06",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A readiness endpoint checks the database and a required service. What should it return when the database check fails?",
+     "options": [
+      "302 Found, redirecting the caller to another health page",
+      "503 Service Unavailable, so traffic is not sent to this instance",
+      "201 Created, because a new health record has been written",
+      "404 Not Found, because the database could not be located",
+      "200 OK, because the process itself is still able to respond"
+     ],
+     "options_4": [
+      "201 Created, because a new health record has been written",
+      "200 OK, because the process itself is still able to respond",
+      "404 Not Found, because the database could not be located",
+      "503 Service Unavailable, so traffic is not sent to this instance"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10251",
+     "position": 9,
+     "microtopic_id": "S3.A.5.02",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A circuit breaker is in the Open state. What happens to new calls, and what happens when its time-out expires?",
+     "options": [
+      "Calls fail at once; after the time-out it lets a few trial calls through",
+      "Calls pass normally; after the time-out it starts counting new failures",
+      "Calls queue until the service recovers; after the time-out they all run",
+      "Calls are retried endlessly; after the time-out it shuts the service down",
+      "Calls are sent to a random service; after the time-out it alerts users"
+     ],
+     "options_4": [
+      "Calls pass normally; after the time-out it starts counting new failures",
+      "Calls fail at once; after the time-out it lets a few trial calls through",
+      "Calls are retried endlessly; after the time-out it shuts the service down",
+      "Calls queue until the service recovers; after the time-out they all run"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10252",
+     "position": 10,
+     "microtopic_id": "S3.A.5.05",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "With the cache-aside pattern, what should the application do when a branch's details are updated?",
+     "options": [
+      "Update only the cache, and let the data store catch up some time later",
+      "Leave the cache unchanged, since the entry will expire on its own anyway",
+      "Write the change to the data store, then invalidate that cache entry",
+      "Invalidate the cache entry first, then write the change to the data store",
+      "Clear the entire cache for every key whenever any record is updated"
+     ],
+     "options_4": [
+      "Write the change to the data store, then invalidate that cache entry",
+      "Leave the cache unchanged, since the entry will expire on its own anyway",
+      "Invalidate the cache entry first, then write the change to the data store",
+      "Update only the cache, and let the data store catch up some time later"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10253",
+     "position": 11,
+     "microtopic_id": "S3.A.5.01",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "An IFSC code field is checked by rejecting a list of \"dangerous\" characters. New attack strings keep getting through. Which approach is more robust?",
+     "options": [
+      "Strip all vowels from the input before it is used anywhere",
+      "Allow-list: accept only input matching the defined IFSC pattern",
+      "Validate only in the browser so attackers see the rules early",
+      "Extend the deny-list every time a new attack string is reported",
+      "Log the bad input and process it anyway to avoid user complaints"
+     ],
+     "options_4": [
+      "Extend the deny-list every time a new attack string is reported",
+      "Validate only in the browser so attackers see the rules early",
+      "Allow-list: accept only input matching the defined IFSC pattern",
+      "Strip all vowels from the input before it is used anywhere"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10254",
+     "position": 12,
+     "microtopic_id": "S3.A.5.02",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "The credit-bureau API is down for 10 minutes. Each loan request waits 30 seconds and retries three times, threads run out, and the whole loan portal fails. Which combination fixes this best?",
+     "options": [
+      "Remove the bureau check entirely and approve every loan application at once",
+      "Retry immediately in a tight loop, without any delay between the attempts",
+      "Short timeouts, a circuit breaker and a \"check pending\" fallback for loans",
+      "Longer timeouts and ten retries, so that each call eventually gets through",
+      "Restart the loan portal every minute until the bureau service recovers"
+     ],
+     "options_4": [
+      "Remove the bureau check entirely and approve every loan application at once",
+      "Short timeouts, a circuit breaker and a \"check pending\" fallback for loans",
+      "Restart the loan portal every minute until the bureau service recovers",
+      "Longer timeouts and ten retries, so that each call eventually gets through"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10255",
+     "position": 13,
+     "microtopic_id": "S3.A.5.03",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A mobile app generates a new idempotency key on every retry of the same transfer. Customers report occasional double debits after network timeouts. What is the fix?",
+     "options": [
+      "Retry faster, so that the first request has no time to complete at all",
+      "Switch the transfer endpoint from POST to GET so it becomes idempotent",
+      "Remove idempotency keys and rely on the network not to drop any responses",
+      "Generate one key per user action and reuse it on every retry of that action",
+      "Use the customer's mobile number as the idempotency key for all transfers"
+     ],
+     "options_4": [
+      "Use the customer's mobile number as the idempotency key for all transfers",
+      "Remove idempotency keys and rely on the network not to drop any responses",
+      "Switch the transfer endpoint from POST to GET so it becomes idempotent",
+      "Generate one key per user action and reuse it on every retry of that action"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-10256",
+     "position": 14,
+     "microtopic_id": "S3.A.5.05",
+     "bullet_id": "S3.A.5",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A chatbot uses a semantic cache. \"FD rate for 1 year?\" is cached, and \"FD rate for 1 year for senior citizens?\" now returns the general rate. What is the best response?",
+     "options": [
+      "Tighten the similarity threshold and include key parameters in the cache key",
+      "Remove the TTL so that cached answers are kept for as long as possible",
+      "Turn off the language model and answer every question from the cache only",
+      "Lower the threshold further so that more questions hit the existing cache",
+      "Cache answers containing customers' personal details to raise the hit rate"
+     ],
+     "options_4": [
+      "Tighten the similarity threshold and include key parameters in the cache key",
+      "Cache answers containing customers' personal details to raise the hit rate",
+      "Remove the TTL so that cached answers are kept for as long as possible",
+      "Lower the threshold further so that more questions hit the existing cache"
+     ],
+     "lesson_ref": "m13_learning_notes.md Lesson 5.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 61,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

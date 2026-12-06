@@ -140,3 +140,40 @@ export async function verifyContent(source: ContentSource): Promise<VerifiedCont
     },
   };
 }
+
+export const CONTENT_MANIFEST_DESCRIPTION =
+  "SHA-256 of every file under academic/ and study-course/ (read-only inputs), hashed as raw bytes.";
+
+/**
+ * Builds the content-manifest.json object for the given input files: sorted by path, each with
+ * its size and SHA-256 of the raw bytes. Pure: the caller reads the files and writes the result.
+ * Every path must be under a content root; an empty file or a duplicate path is refused, because
+ * verifyContent would reject the manifest anyway.
+ */
+export async function buildContentManifest(
+  files: readonly { readonly path: string; readonly bytes: Uint8Array }[],
+  generated: string,
+): Promise<ContentManifest & { description: string; generated: string }> {
+  const issues: ContentIssue[] = [];
+  const seen = new Set<string>();
+  for (const { path, bytes } of files) {
+    const entry = manifestEntrySchema.shape.path.safeParse(path);
+    if (!entry.success) issues.push({ code: "MANIFEST_INVALID", path, message: entry.error.issues[0]?.message ?? "invalid path" });
+    if (seen.has(path)) issues.push({ code: "MANIFEST_INVALID", path, message: "is listed twice" });
+    if (bytes.length === 0) issues.push({ code: "FILE_EMPTY", path, message: "is empty (0 bytes)" });
+    seen.add(path);
+  }
+  if (files.length === 0) issues.push({ code: "MANIFEST_INVALID", path: CONTENT_MANIFEST_PATH, message: "no input files to list" });
+  throwIfIssues(issues);
+
+  const sorted = [...files].sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0));
+  const entries = await Promise.all(sorted.map(async ({ path, bytes }) => ({ path, bytes: bytes.length, sha256: await sha256Hex(bytes) })));
+  return {
+    description: CONTENT_MANIFEST_DESCRIPTION,
+    generated,
+    algorithm: "sha256",
+    roots: [...CONTENT_ROOTS],
+    file_count: entries.length,
+    files: entries,
+  };
+}

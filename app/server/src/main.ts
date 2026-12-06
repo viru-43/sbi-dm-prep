@@ -1,5 +1,5 @@
 // Starts the local study API: node src/main.ts (or npm start at the repo root).
-import { ContentLoadError, loadContent } from "@sbi-dm/core";
+import { buildContentReport, ContentLoadError, loadContent } from "@sbi-dm/core";
 import { createFsSource } from "@sbi-dm/core/node";
 import { buildApp } from "./app.ts";
 import { loadConfig } from "./config.ts";
@@ -22,6 +22,11 @@ try {
   console.log(`URL:  http://${config.host}:${config.port}`);
   console.log(`Data: ${config.dbPath}${applied.length > 0 ? ` (applied ${applied.join(", ")})` : ""}`);
   console.log(`Exam date: ${config.examDate ?? "not set (no exam-date compression)"}`);
+  const report = buildContentReport(content);
+  console.log(
+    `Content: ${report.modules.length} modules, ${report.lessonTotal} lessons, ${report.itemTotal} items ` +
+      `(${report.servable[config.mode]} servable in ${config.mode} mode)`,
+  );
 } catch (error) {
   console.error(error instanceof ContentLoadError || error instanceof Error ? error.message : String(error));
   process.exitCode = 1;

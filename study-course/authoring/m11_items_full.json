@@ -1,0 +1,1435 @@
+{
+ "dataset": "M11 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m11-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic/source/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-10052",
+   "microtopic_id": "S2.C.1.04",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "In LLM tool (function) calling with tools defined by the developer, who actually executes the tool?",
+   "options": [
+    "The application, after the model proposes a structured call",
+    "The vector database, which runs every function automatically",
+    "The tokenizer, before the prompt is passed to the model",
+    "The model itself, inside its own weights during generation",
+    "The end user, by copying the call into another system"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The model returns a structured tool call; for client tools your code runs the operation and sends back the result (SRC-129). OpenAI describes the same flow: receive the tool call, execute code on the application side, send the output back (SRC-134).",
+   "distractor_rationales": {
+    "3": "The model only outputs a request; it does not run code.",
+    "4": "The application executes calls programmatically; users do not relay them.",
+    "2": "The tokenizer only splits text into tokens.",
+    "1": "A vector database stores embeddings; it does not execute tools."
+   },
+   "reference_source_ids": [
+    "SRC-129",
+    "SRC-134"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The end user, by copying the call into another system",
+     "The model itself, inside its own weights during generation",
+     "The vector database, which runs every function automatically",
+     "The application, after the model proposes a structured call"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10052",
+    "shuffle_seed": "IT-10052-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-10052-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10053",
+   "microtopic_id": "S2.C.1.02",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "What is the core idea of the ReAct pattern for LLM agents?",
+   "options": [
+    "Running every possible action in parallel and then picking the one whose output scored best overall",
+    "Interleaving reasoning steps with actions, and using each observed result to decide the next step",
+    "Refusing to act until a human has typed the exact sequence of steps to follow",
+    "Reacting to the user's tone by changing the style of the reply to match the emotion",
+    "Retraining the model's weights after every action so that the next action is better"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "ReAct generates reasoning traces and task actions in an interleaved manner, so the model can reason about what it observes and act again (SRC-064). The name stands for reason + act, not emotional reaction.",
+   "distractor_rationales": {
+    "3": "ReAct is about reasoning and acting, not matching the user's emotion.",
+    "4": "No weights are updated; reasoning happens in the prompt context.",
+    "0": "ReAct proceeds step by step, not by exhaustive parallel trial.",
+    "2": "The model decides the steps itself; a human script is not required."
+   },
+   "reference_source_ids": [
+    "SRC-064"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Reacting to the user's tone by changing the style of the reply to match the emotion",
+     "Retraining the model's weights after every action so that the next action is better",
+     "Interleaving reasoning steps with actions, and using each observed result to decide the next step",
+     "Running every possible action in parallel and then picking the one whose output scored best overall"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10053",
+    "shuffle_seed": "IT-10053-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-10053-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10054",
+   "microtopic_id": "S2.C.1.01",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "Which statement best distinguishes an AI agent from an LLM workflow?",
+   "options": [
+    "A workflow answers one message at a time, while an agent cannot hold a conversation with a user",
+    "An agent always uses a larger model, while a workflow is restricted to small language models",
+    "A workflow can call external tools, while an agent can only produce text replies for the user",
+    "An agent needs no application code at all, while a workflow must be written in a programming language",
+    "In an agent the model chooses its steps and tools at run time; a workflow follows fixed code paths"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Workflows orchestrate LLMs and tools through predefined code paths; agents are systems where the LLM dynamically directs its own process and tool usage (SRC-085). Model size and the presence of code are not the distinction.",
+   "distractor_rationales": {
+    "1": "Model size does not define the difference; both can use any model.",
+    "2": "Both can call tools; agents are defined by using tools in a loop.",
+    "3": "Agents need application code: the control loop that executes tools (SRC-130).",
+    "0": "Agents can converse; the distinction is who decides the steps."
+   },
+   "reference_source_ids": [
+    "SRC-085",
+    "SRC-130"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A workflow can call external tools, while an agent can only produce text replies for the user",
+     "An agent always uses a larger model, while a workflow is restricted to small language models",
+     "An agent needs no application code at all, while a workflow must be written in a programming language",
+     "In an agent the model chooses its steps and tools at run time; a workflow follows fixed code paths"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10054",
+    "shuffle_seed": "IT-10054-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10054-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10055",
+   "microtopic_id": "S2.C.1.04",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "What does a tool definition sent to a model normally contain?",
+   "options": [
+    "A name, a plain-language description and a JSON Schema for the input parameters",
+    "Only a numeric tool ID, because models cannot read plain-language descriptions of tools",
+    "The full source code of the tool, which the model compiles before calling it",
+    "A list of past answers the tool returned, used instead of calling the tool",
+    "The tool's database password, so the model can connect to the data directly"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Tools are described by name, description and an input schema; these definitions are sent with each request and count as input tokens (SRC-129). OpenAI function definitions likewise carry a JSON Schema of parameters (SRC-134).",
+   "distractor_rationales": {
+    "2": "The model never receives or compiles tool code; the application runs it.",
+    "4": "Secrets must never be given to the model (least privilege, SRC-135).",
+    "1": "Descriptions are essential; the model chooses tools from them.",
+    "3": "Cached answers are not a tool definition."
+   },
+   "reference_source_ids": [
+    "SRC-129",
+    "SRC-134",
+    "SRC-135"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A name, a plain-language description and a JSON Schema for the input parameters",
+     "Only a numeric tool ID, because models cannot read plain-language descriptions of tools",
+     "The full source code of the tool, which the model compiles before calling it",
+     "The tool's database password, so the model can connect to the data directly"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10055",
+    "shuffle_seed": "IT-10055-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-10055-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10056",
+   "microtopic_id": "S2.C.1.02",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "How does a plan-and-execute approach differ from a ReAct-style approach?",
+   "options": [
+    "It writes the full list of subtasks first and then executes them in order",
+    "It can only handle a single step, whereas ReAct can handle several steps",
+    "It updates the model's weights before running each planned subtask",
+    "It lets a human write the plan, whereas ReAct lets the model write the plan",
+    "It never uses tools, whereas ReAct relies on tools for every step it takes"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Plan-and-Solve devises a plan dividing the task into smaller subtasks and then carries them out according to the plan (SRC-140); ReAct interleaves reasoning with actions and observations, deciding step by step (SRC-064).",
+   "distractor_rationales": {
+    "4": "Plan-and-execute agents also use tools to carry out the steps.",
+    "3": "In both approaches the model can produce the plan.",
+    "2": "Neither approach changes weights at run time.",
+    "1": "Plan-and-execute exists precisely to handle multi-step tasks."
+   },
+   "reference_source_ids": [
+    "SRC-140",
+    "SRC-064"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It updates the model's weights before running each planned subtask",
+     "It writes the full list of subtasks first and then executes them in order",
+     "It lets a human write the plan, whereas ReAct lets the model write the plan",
+     "It never uses tools, whereas ReAct relies on tools for every step it takes"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10056",
+    "shuffle_seed": "IT-10056-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-10056-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10057",
+   "microtopic_id": "S2.C.1.02",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "In agent design, what does \"reflection\" (self-critique) refer to?",
+   "options": [
+    "The agent mirrors the user's question back before answering it, to confirm it",
+    "The agent reduces its temperature setting to zero after each failed step",
+    "The developer fine-tunes the model on its mistakes every night, producing new weights each morning",
+    "The agent critiques a previous attempt in text and uses that critique to improve its next attempt",
+    "The agent copies its previous answer word for word to keep its replies consistent"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In Reflexion, agents verbally reflect on task feedback and keep the reflective text in memory to make better decisions in later trials, without updating weights (SRC-139). The evaluator-optimizer workflow similarly pairs generation with evaluation feedback in a loop (SRC-085).",
+   "distractor_rationales": {
+    "4": "Repeating an answer is not critique and cannot fix errors.",
+    "2": "Reflection works through text feedback, not weight updates (SRC-139).",
+    "0": "Echoing the question is a confirmation step, not self-critique.",
+    "1": "Changing temperature alters randomness, not the agent's reasoning about its errors."
+   },
+   "reference_source_ids": [
+    "SRC-139",
+    "SRC-085"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The developer fine-tunes the model on its mistakes every night, producing new weights each morning",
+     "The agent reduces its temperature setting to zero after each failed step",
+     "The agent critiques a previous attempt in text and uses that critique to improve its next attempt",
+     "The agent copies its previous answer word for word to keep its replies consistent"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10057",
+    "shuffle_seed": "IT-10057-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-10057-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10058",
+   "microtopic_id": "S2.C.1.03",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "In an LLM agent, what usually serves as short-term (working) memory?",
+   "options": [
+    "The tool definitions, which store the facts the user has mentioned",
+    "A vector store that keeps every past conversation for many years",
+    "The model's weights, which are updated after every message in the session",
+    "The provider's training data, which includes the user's earlier chats",
+    "The context window: the messages and tool results in the current request"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The context window is all the text the model can reference when responding and acts as its working memory, distinct from training data (SRC-100). CoALA defines working memory as information kept active for the current decision cycle (SRC-138).",
+   "distractor_rationales": {
+    "2": "Weights do not change during a conversation.",
+    "1": "A long-lived vector store is long-term memory, not short-term.",
+    "3": "Training data is fixed before deployment and does not hold the session.",
+    "0": "Tool definitions describe tools; they do not record the conversation."
+   },
+   "reference_source_ids": [
+    "SRC-100",
+    "SRC-138"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The context window: the messages and tool results in the current request",
+     "The provider's training data, which includes the user's earlier chats",
+     "A vector store that keeps every past conversation for many years",
+     "The model's weights, which are updated after every message in the session"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10058",
+    "shuffle_seed": "IT-10058-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-10058-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10059",
+   "microtopic_id": "S2.C.1.04",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "Which customer request is best suited to parallel tool calls in a single model response?",
+   "options": [
+    "\"Check my loan status and, depending on it, schedule a call\"",
+    "\"Find my last transaction and then raise a dispute about that one\"",
+    "\"Block my card, and after it is blocked, order a replacement card\"",
+    "\"Show the balances of my savings account and my current account\"",
+    "\"Transfer ₹5,000 to my sister only if my balance is above ₹10,000\""
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Independent, read-only operations are usually safe to run in parallel for lower latency (SRC-132). The two balance lookups do not depend on each other; every other request has a step that depends on an earlier result.",
+   "distractor_rationales": {
+    "4": "The transfer depends on the balance result, so the calls are sequential.",
+    "2": "Ordering a replacement depends on the block completing first.",
+    "1": "The dispute needs the transaction found in the first step.",
+    "0": "Scheduling depends on the loan status returned first."
+   },
+   "reference_source_ids": [
+    "SRC-132"
+   ],
+   "four_option_variant": {
+    "options": [
+     "\"Show the balances of my savings account and my current account\"",
+     "\"Transfer ₹5,000 to my sister only if my balance is above ₹10,000\"",
+     "\"Block my card, and after it is blocked, order a replacement card\"",
+     "\"Find my last transaction and then raise a dispute about that one\""
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10059",
+    "shuffle_seed": "IT-10059-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 8,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-10059-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10060",
+   "microtopic_id": "S2.C.1.05",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "A tool that the agent called fails because the external service returns HTTP 500. What should the application do with this failure?",
+   "options": [
+    "Delete the tool from the definitions list for every future request",
+    "Restart the conversation from the beginning without telling the model",
+    "Hide the error and send an empty success result to keep the loop running",
+    "Return the error to the model as the tool result, flagged as an error",
+    "Invent a plausible result so the user is not shown an error message"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "When a tool fails, send a tool result containing the error (Anthropic: is_error true); the model can then call the tool again or tell the user what happened (SRC-131). Hiding or faking results leads to wrong answers.",
+   "distractor_rationales": {
+    "2": "A fake success misleads the model into reporting a result that does not exist.",
+    "4": "Invented data is a fabricated result, which is unacceptable.",
+    "1": "Restarting loses progress and the model never learns what went wrong.",
+    "0": "One transient failure is no reason to remove the tool permanently."
+   },
+   "reference_source_ids": [
+    "SRC-131"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Invent a plausible result so the user is not shown an error message",
+     "Return the error to the model as the tool result, flagged as an error",
+     "Hide the error and send an empty success result to keep the loop running",
+     "Restart the conversation from the beginning without telling the model"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10060",
+    "shuffle_seed": "IT-10060-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-10060-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10061",
+   "microtopic_id": "S2.C.1.01",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "Every evening a bank must classify the day's branch complaints and produce a summary per category in a fixed format. The steps never change. Which design is most appropriate?",
+   "options": [
+    "A multi-agent system in which separate agents negotiate the order of the steps each night",
+    "A chatbot that waits for a staff member to ask about each complaint one by one",
+    "A workflow that chains fixed steps: classify each complaint, then summarise per category",
+    "A fully autonomous agent that decides its own steps and tools for each evening run",
+    "An agent with write access to the complaints system so it can close cases as it goes"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "When a task decomposes cleanly into fixed subtasks, a prompt-chaining workflow gives predictability and consistency; agents suit open-ended tasks whose steps cannot be predicted, at higher cost and risk (SRC-085). The guidance recommends the simplest solution that works.",
+   "distractor_rationales": {
+    "3": "Autonomy adds cost and compounding-error risk without benefit when the steps are fixed.",
+    "0": "Multiple negotiating agents add complexity to a fixed, repeatable task.",
+    "1": "A chatbot needs a person to drive it and does not produce the nightly report.",
+    "4": "Write access is not required for a summary and adds unnecessary risk."
+   },
+   "reference_source_ids": [
+    "SRC-085"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A workflow that chains fixed steps: classify each complaint, then summarise per category",
+     "A multi-agent system in which separate agents negotiate the order of the steps each night",
+     "An agent with write access to the complaints system so it can close cases as it goes",
+     "A fully autonomous agent that decides its own steps and tools for each evening run"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10061",
+    "shuffle_seed": "IT-10061-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 10,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10061-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10062",
+   "microtopic_id": "S2.C.1.05",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "A \"transfer_funds\" tool uses schema-constrained (strict) arguments, so every call has a valid account number and a numeric amount. Which check must the application still perform before executing?",
+   "options": [
+    "That the account number field is present in the arguments that the model has generated for the call",
+    "That the tool name in the call matches one of the tools in the definitions",
+    "That the amount argument is a number rather than a text string like \"two\"",
+    "That the source account belongs to the signed-in customer and the amount is within limits",
+    "That the arguments are valid JSON that can be parsed by the application"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Strict tool use guarantees that inputs match the JSON Schema: required fields present, correct types, valid tool name (SRC-133). It cannot know business rules, so ownership, limits and permissions must still be checked in code (SRC-135: scope permissions narrowly).",
+   "distractor_rationales": {
+    "0": "Presence of required fields is what the schema already guarantees.",
+    "2": "Correct types are guaranteed by schema conformance (SRC-133).",
+    "1": "A valid tool name is among the strict-mode guarantees (SRC-133).",
+    "4": "Schema-conformant output is already valid JSON."
+   },
+   "reference_source_ids": [
+    "SRC-133",
+    "SRC-135"
+   ],
+   "four_option_variant": {
+    "options": [
+     "That the tool name in the call matches one of the tools in the definitions",
+     "That the account number field is present in the arguments that the model has generated for the call",
+     "That the amount argument is a number rather than a text string like \"two\"",
+     "That the source account belongs to the signed-in customer and the amount is within limits"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10062",
+    "shuffle_seed": "IT-10062-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-10062-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10063",
+   "microtopic_id": "S2.C.1.03",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "An assistant stores the note \"On 2 December this customer disputed a duplicate card charge, which was reversed.\" Which type of memory is this?",
+   "options": [
+    "Procedural memory: the code that runs the agent",
+    "Episodic memory: a record of a specific past event",
+    "Semantic memory: general knowledge about banking",
+    "Working memory: the current request's context only",
+    "Parametric memory: a fact learned during pre-training"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Episodic memory stores experience from earlier decision cycles, while semantic memory stores knowledge about the world (SRC-138). A dated record of what happened with this customer is an event, so it is episodic.",
+   "distractor_rationales": {
+    "2": "Semantic memory holds general facts, such as policy rules, not one customer's history.",
+    "0": "Procedural memory is how the agent acts (weights and code), not records of events.",
+    "3": "The note is stored for later sessions, beyond the current context.",
+    "4": "Pre-training cannot contain a specific customer's recent dispute."
+   },
+   "reference_source_ids": [
+    "SRC-138"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Procedural memory: the code that runs the agent",
+     "Episodic memory: a record of a specific past event",
+     "Working memory: the current request's context only",
+     "Parametric memory: a fact learned during pre-training"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10063",
+    "shuffle_seed": "IT-10063-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 12,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-10063-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10064",
+   "microtopic_id": "S2.C.1.01",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "An operations analyst asks, \"Why did failed UPI transactions spike between 2 and 4 pm?\" Which logs and systems to check depends on what each query reveals. The tool must not change any system. Which design best fits?",
+   "options": [
+    "A prompt chain that summarises yesterday's report and sends it as the answer to the analyst",
+    "An agent with write access to the payment switch so that it can restart components it suspects",
+    "An agent with read-only query tools, a step limit, and its findings reported to the analyst",
+    "A plain chatbot that answers from its training data without querying any system",
+    "A fixed workflow that runs the same five queries for every question, whatever the earlier results show"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Steps that cannot be predicted in advance suit an agent, because the model decides each next query from the previous result (SRC-085). The requirement not to change systems calls for read-only tools (least privilege), and a step limit keeps control (SRC-085, SRC-135).",
+   "distractor_rationales": {
+    "4": "A fixed sequence cannot adapt to what each query reveals.",
+    "1": "Write access violates the requirement and least privilege (SRC-135).",
+    "3": "Training data cannot know today's logs.",
+    "0": "Yesterday's report does not answer a question about today's spike."
+   },
+   "reference_source_ids": [
+    "SRC-085",
+    "SRC-135"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A fixed workflow that runs the same five queries for every question, whatever the earlier results show",
+     "An agent with write access to the payment switch so that it can restart components it suspects",
+     "A plain chatbot that answers from its training data without querying any system",
+     "An agent with read-only query tools, a step limit, and its findings reported to the analyst"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10064",
+    "shuffle_seed": "IT-10064-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 13,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-10064-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10065",
+   "microtopic_id": "S2.C.1.05",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "An agent's \"block_card\" tool kept failing because the model sent the card number with spaces. The application caught each error but told the model nothing, and the agent repeated the same call until the run hit its token limit. Which change best fixes both problems?",
+   "options": [
+    "Raise the token limit so the agent has more room to keep trying the same call",
+    "Increase the temperature so the model produces more varied card number formats",
+    "Return a clear error result describing the format, and cap retries before escalating to staff",
+    "Remove the schema pattern so that any card number format at all is accepted and executed straight away",
+    "Hide the tool from the model after the first failure without telling the user"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Feeding the error back lets the model correct its input (SRC-131); a retry cap and escalation stop a loop that is not making progress (SRC-085: stopping conditions such as maximum iterations maintain control).",
+   "distractor_rationales": {
+    "0": "More tokens only prolong a loop that cannot succeed without feedback.",
+    "3": "Dropping validation risks acting on malformed or wrong card numbers.",
+    "1": "Randomness does not tell the model what the correct format is.",
+    "4": "Silently removing the tool leaves the task unfinished and the user uninformed."
+   },
+   "reference_source_ids": [
+    "SRC-131",
+    "SRC-085"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Raise the token limit so the agent has more room to keep trying the same call",
+     "Increase the temperature so the model produces more varied card number formats",
+     "Return a clear error result describing the format, and cap retries before escalating to staff",
+     "Remove the schema pattern so that any card number format at all is accepted and executed straight away"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10065",
+    "shuffle_seed": "IT-10065-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 14,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-10065-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10066",
+   "microtopic_id": "S2.C.1.03",
+   "bullet_id": "S2.C.1",
+   "section_id": "S2",
+   "stem": "A long customer-support session is compacted into a summary to save tokens. Later the agent cannot find the dispute reference number it was given earlier, and asks the customer again. What is the best fix?",
+   "options": [
+    "Ask the model to memorise the reference number permanently in its weights",
+    "Raise the temperature so the model is more likely to recall the number",
+    "Turn off summarisation completely and let the context keep growing until the session is cut off",
+    "Delete the earlier messages without any summary so the context stays short",
+    "Keep exact facts such as reference numbers in explicit memory; summarise the rest"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Compaction generates a summary and replaces the full history (SRC-136), so exact details can be lost. Facts that must survive should be stored explicitly, for example in a memory store that persists outside the context window (SRC-137).",
+   "distractor_rationales": {
+    "2": "Unlimited growth eventually exceeds the context window and raises cost.",
+    "0": "Models do not learn into their weights during a session.",
+    "1": "Temperature changes randomness, not access to lost information.",
+    "3": "Dropping history without a summary loses even more information."
+   },
+   "reference_source_ids": [
+    "SRC-136",
+    "SRC-137"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Raise the temperature so the model is more likely to recall the number",
+     "Turn off summarisation completely and let the context keep growing until the session is cut off",
+     "Keep exact facts such as reference numbers in explicit memory; summarise the rest",
+     "Ask the model to memorise the reference number permanently in its weights"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10066",
+    "shuffle_seed": "IT-10066-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U1",
+   "set_position": 15,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m11_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-10066-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10067",
+   "microtopic_id": "S2.C.2.01",
+   "bullet_id": "S2.C.2",
+   "section_id": "S2",
+   "stem": "In banking operations, what does a maker-checker control mean?",
+   "options": [
+    "The same officer prepares a transaction and then confirms it a second time",
+    "One party prepares a transaction and a different party verifies and authorises it",
+    "Customers check their own statements once a month for any errors",
+    "An auditor reviews a random sample of transactions once each year",
+    "A computer checks the spelling of a transaction before an officer reads it"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Under maker-checker, one person inputs a transaction and another checks it (SRC-142, RBI master circular). With agents, the agent can be the maker but the checker must be independent, typically an authorised officer.",
+   "distractor_rationales": {
+    "0": "Self-checking by the same person defeats the purpose of separation.",
+    "4": "A spell-check is not independent authorisation.",
+    "2": "Customer statement review is a separate, after-the-fact control.",
+    "3": "Annual sampling is audit, not the per-transaction maker-checker control."
+   },
+   "reference_source_ids": [
+    "SRC-142"
+   ],
+   "four_option_variant": {
+    "options": [
+     "One party prepares a transaction and a different party verifies and authorises it",
+     "A computer checks the spelling of a transaction before an officer reads it",
+     "Customers check their own statements once a month for any errors",
+     "The same officer prepares a transaction and then confirms it a second time"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10067",
+    "shuffle_seed": "IT-10067-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10067-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10068",
+   "microtopic_id": "S2.C.2.02",
+   "bullet_id": "S2.C.2",
+   "section_id": "S2",
+   "stem": "Which description matches \"human-on-the-loop\" oversight of an AI system?",
+   "options": [
+    "The system acts with no human involvement at any time while operating",
+    "The system acts on its own while a human supervises and can intervene",
+    "The system acts only during office hours when a human is at work",
+    "A human performs the task and the system only records the results",
+    "A human approves every decision before the system is allowed to act"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Human-on-the-loop allows the system to operate autonomously while supervised by a human; human-in-the-loop has a human actively participating in each decision; human-out-of-the-loop operates without human interaction (SRC-141).",
+   "distractor_rationales": {
+    "4": "Approving each decision is human-in-the-loop.",
+    "0": "No human involvement is human-out-of-the-loop.",
+    "3": "A human doing the task is not autonomous AI operation.",
+    "2": "Operating hours do not define the oversight mode."
+   },
+   "reference_source_ids": [
+    "SRC-141"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A human approves every decision before the system is allowed to act",
+     "The system acts with no human involvement at any time while operating",
+     "The system acts on its own while a human supervises and can intervene",
+     "A human performs the task and the system only records the results"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10068",
+    "shuffle_seed": "IT-10068-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-10068-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10069",
+   "microtopic_id": "S2.C.2.03",
+   "bullet_id": "S2.C.2",
+   "section_id": "S2",
+   "stem": "Why do agent designers add a maximum-iteration limit to the agent loop?",
+   "options": [
+    "To stop runaway loops and cost when the agent is not reaching its goal",
+    "To increase the size of the model's context window during the run",
+    "To let the agent call tools that it has not been given permission for",
+    "To guarantee that the task always finishes successfully in time",
+    "To make the model more accurate on each individual step it takes"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Tasks often end on completion, but stopping conditions such as a maximum number of iterations are added to maintain control (SRC-085). A limit prevents endless loops; it does not make the task succeed.",
+   "distractor_rationales": {
+    "4": "A limit caps the number of steps; it does not improve each step.",
+    "3": "A limit can end a run before success; it guarantees termination, not success.",
+    "1": "The context window is fixed by the model, not by the loop limit.",
+    "2": "Iteration limits have nothing to do with tool permissions."
+   },
+   "reference_source_ids": [
+    "SRC-085"
+   ],
+   "four_option_variant": {
+    "options": [
+     "To stop runaway loops and cost when the agent is not reaching its goal",
+     "To guarantee that the task always finishes successfully in time",
+     "To increase the size of the model's context window during the run",
+     "To make the model more accurate on each individual step it takes"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10069",
+    "shuffle_seed": "IT-10069-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-10069-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10070",
+   "microtopic_id": "S2.C.2.04",
+   "bullet_id": "S2.C.2",
+   "section_id": "S2",
+   "stem": "Why is a system-prompt instruction such as \"never transfer money without approval\" not enough on its own as a guardrail?",
+   "options": [
+    "The model can be manipulated or err, so the rule must also be enforced in code outside the model",
+    "Approval rules can only be written in the user message and not anywhere else",
+    "The rule is too short, and longer, more detailed system prompts are always obeyed in full by the model",
+    "System prompts are ignored by every model and are never read during generation",
+    "Instructions only work when they are written in capital letters and repeated"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Prompt injection can override instructions; mitigations include least privilege and human approval for high-risk actions (SRC-040). Anthropic recommends scoping permissions narrowly so that a successful injection does minimal damage (SRC-135). The payment tool itself should refuse unapproved transfers.",
+   "distractor_rationales": {
+    "3": "System prompts do guide behaviour; they are just not a guarantee.",
+    "4": "Formatting does not turn guidance into enforcement.",
+    "2": "Length does not guarantee obedience.",
+    "1": "Where the instruction sits does not make it enforceable."
+   },
+   "reference_source_ids": [
+    "SRC-040",
+    "SRC-135"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Approval rules can only be written in the user message and not anywhere else",
+     "The model can be manipulated or err, so the rule must also be enforced in code outside the model",
+     "The rule is too short, and longer, more detailed system prompts are always obeyed in full by the model",
+     "Instructions only work when they are written in capital letters and repeated"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10070",
+    "shuffle_seed": "IT-10070-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U2",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m11_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10070-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10071",
+   "microtopic_id": "S2.C.2.01",
+   "bullet_id": "S2.C.2",
+   "section_id": "S2",
+   "stem": "A branch-service agent can perform the actions below. Which one most needs a human approval gate before it is executed?",
+   "options": [
+    "Looking up the branch's working hours",
+    "Changing the customer's registered mobile number",
+    "Drafting a reply that an officer will edit and send",
+    "Summarising a policy document for the officer",
+    "Displaying the customer's last five transactions"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Approval gates belong on consequential actions that are hard to reverse or prone to fraud; changing the registered mobile number redirects OTPs and is a common fraud target. OWASP lists human approval for high-impact actions as a mitigation for excessive agency (SRC-041); agents can pause for human feedback at checkpoints (SRC-085).",
+   "distractor_rationales": {
+    "4": "Read-only display of the customer's own data is low risk; access is logged instead.",
+    "2": "The officer already reviews the draft before it is sent.",
+    "0": "Public information carries no transaction risk.",
+    "3": "A summary for staff is informational and reviewed by the officer."
+   },
+   "reference_source_ids": [
+    "SRC-041",
+    "SRC-085"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Changing the customer's registered mobile number",
+     "Drafting a reply that an officer will edit and send",
+     "Looking up the branch's working hours",
+     "Displaying the customer's last five transactions"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-10071",
+    "shuffle_seed": "IT-10071-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U2",
+   "set_position": 5,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m11_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10071-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10072",
+   "microtopic_id": "S2.C.2.04",
+   "bullet_id": "S2.C.2",
+   "section_id": "S2",
+   "stem": "A bank's support agent writes full conversation transcripts to its logs, and customers sometimes type card and PAN numbers. Which guardrail addresses this most directly?",
+   "options": [
+    "Raise the model's temperature so the numbers are less likely to be repeated",
+    "Store the logs on a larger server so that nothing is ever truncated",
+    "Switch to a model with a longer context window for the conversations",
+    "Add a line to the system prompt asking customers not to type such numbers",
+    "Detect and mask card and PAN numbers before transcripts are logged or sent onward"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Sensitive information such as PII and financial details should be protected through sanitisation, redaction and access control (SRC-065). Redaction acts on the data itself; asking users or changing model settings does not stop numbers reaching the logs.",
+   "distractor_rationales": {
+    "0": "Temperature does not control what the customer types or what is logged.",
+    "3": "Customers may still type numbers; the logging path remains exposed.",
+    "1": "Storage size does not protect sensitive data.",
+    "2": "Context length is unrelated to logging of sensitive data."
+   },
+   "reference_source_ids": [
+    "SRC-065"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Raise the model's temperature so the numbers are less likely to be repeated",
+     "Detect and mask card and PAN numbers before transcripts are logged or sent onward",
+     "Store the logs on a larger server so that nothing is ever truncated",
+     "Add a line to the system prompt asking customers not to type such numbers"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10072",
+    "shuffle_seed": "IT-10072-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U2",
+   "set_position": 6,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m11_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10072-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10073",
+   "microtopic_id": "S2.C.2.01",
+   "bullet_id": "S2.C.2",
+   "section_id": "S2",
+   "stem": "Officers must approve every action of a service agent, about 400 a day, most of them low-value and reversible. Audits show many approvals take under two seconds. What is the best redesign?",
+   "options": [
+    "Remove all approvals so that the agent acts alone on every type of request",
+    "Keep gating every action and add a second officer to approve each one as well, for extra safety",
+    "Gate only irreversible, high-value or fraud-prone actions; sample-review low-risk ones",
+    "Let the agent approve its own low-value actions in place of the officers",
+    "Hide the action details from officers so that approvals become even faster"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Placing gates by risk keeps human attention for the actions where mistakes are costly; low-risk actions can run within limits under monitoring and sampled review (human-on-the-loop). OWASP recommends human approval for high-impact actions (SRC-041); human oversight means involvement in supervising, approving or auditing AI actions (SRC-141).",
+   "distractor_rationales": {
+    "1": "Doubling approvals worsens fatigue without restoring real review.",
+    "0": "Removing all approvals leaves high-impact actions uncontrolled.",
+    "3": "An agent approving itself breaks maker-checker separation.",
+    "4": "Reviewers need to see what will happen; hiding details defeats the control."
+   },
+   "reference_source_ids": [
+    "SRC-041",
+    "SRC-141"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Remove all approvals so that the agent acts alone on every type of request",
+     "Let the agent approve its own low-value actions in place of the officers",
+     "Keep gating every action and add a second officer to approve each one as well, for extra safety",
+     "Gate only irreversible, high-value or fraud-prone actions; sample-review low-risk ones"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10073",
+    "shuffle_seed": "IT-10073-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U2",
+   "set_position": 7,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m11_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-10073-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10074",
+   "microtopic_id": "S2.C.2.02",
+   "bullet_id": "S2.C.2",
+   "section_id": "S2",
+   "stem": "A bank wants cards blocked immediately when an agent's fraud score is very high, because waiting for an analyst lets fraud continue. Blocking is reversible. Which oversight design fits best?",
+   "options": [
+    "Human-out-of-the-loop: block and unblock cards automatically with no analyst involvement",
+    "No automation: analysts review every transaction themselves before the card is used",
+    "Human-in-the-loop: wait for an analyst to approve each block before the card is blocked",
+    "Human-on-the-loop: auto-block above a high threshold, alert analysts who can unblock quickly",
+    "Block every card with any fraud score and let customers phone in to unblock them"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The mode should match risk and reversibility. A reversible, protective action that loses value with delay suits autonomous operation under human supervision with the ability to intervene, which is human-on-the-loop (SRC-141). Higher-impact actions such as unblocking stay with humans.",
+   "distractor_rationales": {
+    "2": "Waiting for approval allows the fraud to continue, which defeats the purpose.",
+    "0": "Unblocking without people removes oversight of a sensitive action.",
+    "1": "Reviewing every transaction manually is not feasible at scale.",
+    "4": "Blocking on any score would disrupt many genuine customers."
+   },
+   "reference_source_ids": [
+    "SRC-141"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Human-out-of-the-loop: block and unblock cards automatically with no analyst involvement",
+     "Human-on-the-loop: auto-block above a high threshold, alert analysts who can unblock quickly",
+     "Human-in-the-loop: wait for an analyst to approve each block before the card is blocked",
+     "No automation: analysts review every transaction themselves before the card is used"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-10074",
+    "shuffle_seed": "IT-10074-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U2",
+   "set_position": 8,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m11_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-10074-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10075",
+   "microtopic_id": "S2.C.2.03",
+   "bullet_id": "S2.C.2",
+   "section_id": "S2",
+   "stem": "A reconciliation agent ran 140 tool calls overnight and produced no report. Logs show it re-queried the same ledger page after every timeout. Which set of controls was missing?",
+   "options": [
+    "A longer summary of the conversation so that the agent can remember more",
+    "Parallel tool calls so the same ledger page is queried many times at once",
+    "A step limit, a repeated-failure rule and escalation to a person with progress recorded",
+    "A larger model and a higher temperature so the agent keeps finding new approaches until one works",
+    "Removal of the timeout so that each query waits as long as it needs"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Stopping conditions such as a maximum number of iterations maintain control (SRC-085). Returning errors lets the model try another route or report the failure (SRC-131); after repeated identical failures, the agent should stop and escalate.",
+   "distractor_rationales": {
+    "3": "Bigger or more random models do not stop a failing loop.",
+    "1": "Parallel duplicate queries multiply the problem.",
+    "0": "Memory was not the problem; the agent never stopped repeating.",
+    "4": "Unlimited waits can hang the run indefinitely."
+   },
+   "reference_source_ids": [
+    "SRC-085",
+    "SRC-131"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A longer summary of the conversation so that the agent can remember more",
+     "A larger model and a higher temperature so the agent keeps finding new approaches until one works",
+     "Parallel tool calls so the same ledger page is queried many times at once",
+     "A step limit, a repeated-failure rule and escalation to a person with progress recorded"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-10075",
+    "shuffle_seed": "IT-10075-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U2",
+   "set_position": 9,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m11_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-10075-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-10076",
+   "microtopic_id": "S2.C.2.04",
+   "bullet_id": "S2.C.2",
+   "section_id": "S2",
+   "stem": "A customer-service agent has a generic \"send_email(to, body)\" tool. A test shows that text hidden in an uploaded document makes the agent email account details to an outside address. Which change best reduces this risk?",
+   "options": [
+    "Keep the generic tool but raise the model's temperature to make attacks less reliable",
+    "Give the agent more tools so that it has alternatives to sending email",
+    "Allow the email tool to send only during office hours so staff can watch it",
+    "Add a sentence to the system prompt telling the model never to follow instructions hidden in web pages or emails",
+    "Replace it with a tool that emails only the customer's registered address, and check permissions in code"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Excessive agency stems from excessive functionality, permissions or autonomy; minimising tools and permissions is the mitigation (SRC-041). Least privilege limits the damage of a successful injection (SRC-135), and segregating external content and limiting privileges are OWASP prompt-injection mitigations (SRC-040).",
+   "distractor_rationales": {
+    "3": "Instructions alone can be overridden by the injected text.",
+    "0": "Randomness does not remove the dangerous capability.",
+    "2": "Time windows do not stop the exfiltration itself.",
+    "1": "More tools widen the attack surface."
+   },
+   "reference_source_ids": [
+    "SRC-041",
+    "SRC-135",
+    "SRC-040"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Keep the generic tool but raise the model's temperature to make attacks less reliable",
+     "Add a sentence to the system prompt telling the model never to follow instructions hidden in web pages or emails",
+     "Replace it with a tool that emails only the customer's registered address, and check permissions in code",
+     "Allow the email tool to send only during office hours so staff can watch it"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-10076",
+    "shuffle_seed": "IT-10076-4opt"
+   },
+   "stage": "PRACTICE-M11",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M11 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M11-U2",
+   "set_position": 10,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m11_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-10076-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 25,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

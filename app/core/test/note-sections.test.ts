@@ -119,7 +119,7 @@ describe("parseNoteSections", () => {
 describe("note sections of the real pilot notes", () => {
   it("are loaded with the content and match the lesson units", async () => {
     const content = await loadContent(createFsSource(defaultRepoRoot));
-    const n = content.noteSections;
+    const n = content.modules.find((m) => m.pilot)!.noteSections;
     expect(n.title).toMatch(/^Module M09: Generative AI and LLM Fundamentals/);
     expect(n.before.map((s) => s.title)).toEqual(["How to use these notes", "Module map"]);
     expect(n.after.map((s) => s.title)).toEqual(["Module M09 final revision sheet (one page)", "Sources cited in this module"]);

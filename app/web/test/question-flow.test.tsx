@@ -137,7 +137,7 @@ describe("review screen", () => {
     expect(within(review).getByText(/Alpha is right because of/)).toBeInTheDocument();
     expect(within(review).getByLabelText("label FACT · SRC-107")).toBeInTheDocument();
     expect(within(review).getByText("That option confuses size with quality.")).toBeInTheDocument();
-    expect(within(review).getByRole("link", { name: "Lesson 1.2: Model size" })).toHaveAttribute("href", "/lessons/1.2");
+    expect(within(review).getByRole("link", { name: "Lesson 1.2: Model size" })).toHaveAttribute("href", "/lessons/M09-1.2");
     expect(within(review).getByTestId("grade")).toHaveTextContent("0 of 4");
   });
 

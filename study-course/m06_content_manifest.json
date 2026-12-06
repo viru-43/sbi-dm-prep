@@ -1,0 +1,795 @@
+{
+ "manifest": "Module M06 content manifest",
+ "version": "module-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "governing_package": "academic-handoff v1.1.1",
+ "module_id": "M06",
+ "module_title": "Batch and real-time data processing",
+ "section": {
+  "id": "S1",
+  "questions": 15,
+  "marks": 25,
+  "basis": "SRC-001 (FACT)"
+ },
+ "subsection": [
+  "S1.B"
+ ],
+ "files": {
+  "course_structure": "course_structure.md",
+  "learning_priority_plan": "learning_priority_plan.csv",
+  "notes": "m06_learning_notes.md",
+  "questions_learner": "m06_practice_questions.json",
+  "answer_key": "m06_answer_key.md",
+  "item_author_records": "authoring/m06_items_full.json",
+  "validation_report": "m06_content_validation.md",
+  "source_additions": "m06_source_additions.csv (SRC IDs to be merged into academic-handoff/source_register.csv by the register thread; not appended here)",
+  "build_scripts": "_build_modules/build_module.py, items_m06.py, sources_m06.py, validate_module.py"
+ },
+ "prerequisites": {
+  "bullets_D03": [],
+  "transitive_D03": [],
+  "handled_by": "None needed: S1.B.4 has no prerequisite edge in D-03. Terms such as transaction, log, model and feature are defined where used.",
+  "recommended_sequence_position": "Phase 2 (course_structure.md §5.2)",
+  "canonical_sequence_position": 6,
+  "forward_pointers_only": [
+   "M05 (SQL, databases)",
+   "M07 (model training)"
+  ]
+ },
+ "notes_line_count": 607,
+ "practice_sets": [
+  {
+   "set_id": "PS-M06-U1",
+   "bullet": "S1.B.4",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8"
+   ],
+   "item_ids": [
+    "IT-12000",
+    "IT-12001",
+    "IT-12002",
+    "IT-12003",
+    "IT-12004",
+    "IT-12005",
+    "IT-12006",
+    "IT-12007",
+    "IT-12008",
+    "IT-12009",
+    "IT-12010",
+    "IT-12011",
+    "IT-12012",
+    "IT-12013",
+    "IT-12014",
+    "IT-12015",
+    "IT-12016",
+    "IT-12017"
+   ]
+  }
+ ],
+ "official_bullets": [
+  {
+   "official_bullet_id": "S1.B.4",
+   "text_verbatim": "Batch and real-time data-processing concepts",
+   "unit": "Unit 1",
+   "microtopics": [
+    {
+     "microtopic_id": "S1.B.4.01",
+     "microtopic": "Batch processing: ETL vs ELT, scheduled jobs, high throughput/high latency",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.2 · S1.B.4.01 · Batch processing: ETL vs ELT, scheduled jobs, high throughput/high latency · `EXPLICIT` · P1 · max L4",
+      "lesson": "1.2",
+      "start_line": 168,
+      "end_line": 221,
+      "source_ids_cited": [
+       "SRC-056",
+       "SRC-283"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12003",
+       "set": "PS-M06-U1",
+       "position": 4,
+       "difficulty": "D1",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-283",
+        "SRC-280"
+       ]
+      },
+      {
+       "item_id": "IT-12004",
+       "set": "PS-M06-U1",
+       "position": 5,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-056"
+       ]
+      },
+      {
+       "item_id": "IT-12014",
+       "set": "PS-M06-U1",
+       "position": 15,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-056",
+        "SRC-283"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-056",
+      "SRC-280",
+      "SRC-283"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.4.02",
+     "microtopic": "Real-time / stream processing: events, low latency, windowing (tumbling, sliding, session)",
+     "classification": "OFFICIAL_EXPLICIT",
+     "priority_tier": "P1",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L3",
+     "est_learning_minutes": 15,
+     "notes_section": {
+      "section_heading": "### Lesson 1.3 · S1.B.4.02 · Real-time / stream processing: events, low latency, windowing (tumbling, sliding, session) · `EXPLICIT` · P1 · max L3",
+      "lesson": "1.3",
+      "start_line": 222,
+      "end_line": 284,
+      "source_ids_cited": [
+       "SRC-270",
+       "SRC-272",
+       "SRC-280"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12000",
+       "set": "PS-M06-U1",
+       "position": 1,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-270"
+       ]
+      },
+      {
+       "item_id": "IT-12010",
+       "set": "PS-M06-U1",
+       "position": 11,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "APPLICATION",
+       "reference_source_ids": [
+        "SRC-270"
+       ]
+      },
+      {
+       "item_id": "IT-12011",
+       "set": "PS-M06-U1",
+       "position": 12,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-270"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-270",
+      "SRC-272",
+      "SRC-280"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.4.03",
+     "microtopic": "Micro-batch vs true streaming",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.4 · S1.B.4.03 · Micro-batch vs true streaming · `IMPLIED` · P2 · max L4",
+      "lesson": "1.4",
+      "start_line": 285,
+      "end_line": 333,
+      "source_ids_cited": [
+       "SRC-271",
+       "SRC-280"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE",
+       "VERSIONED"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12005",
+       "set": "PS-M06-U1",
+       "position": 6,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-271"
+       ]
+      },
+      {
+       "item_id": "IT-12015",
+       "set": "PS-M06-U1",
+       "position": 16,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-271"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-271",
+      "SRC-280"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.4.04",
+     "microtopic": "Lambda vs Kappa architecture",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.6 · S1.B.4.04 · Lambda vs Kappa architecture · `IMPLIED` · P2 · max L4",
+      "lesson": "1.6",
+      "start_line": 376,
+      "end_line": 428,
+      "source_ids_cited": [
+       "SRC-274",
+       "SRC-283"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12007",
+       "set": "PS-M06-U1",
+       "position": 8,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-283"
+       ]
+      },
+      {
+       "item_id": "IT-12016",
+       "set": "PS-M06-U1",
+       "position": 17,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-283",
+        "SRC-274"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-274",
+      "SRC-283"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.4.05",
+     "microtopic": "Tool awareness: Apache Spark, Apache Kafka, Apache Flink, Apache Airflow",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.7 · S1.B.4.05 · Tool awareness: Apache Spark, Apache Kafka, Apache Flink, Apache Airflow · `IMPLIED` · P2 · max L2",
+      "lesson": "1.7",
+      "start_line": 429,
+      "end_line": 474,
+      "source_ids_cited": [
+       "SRC-271",
+       "SRC-272",
+       "SRC-273",
+       "SRC-280",
+       "SRC-282"
+      ],
+      "labels_used": [
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12002",
+       "set": "PS-M06-U1",
+       "position": 3,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-273"
+       ]
+      },
+      {
+       "item_id": "IT-12008",
+       "set": "PS-M06-U1",
+       "position": 9,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-272"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-271",
+      "SRC-272",
+      "SRC-273",
+      "SRC-280",
+      "SRC-282"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.4.06",
+     "microtopic": "OLTP vs OLAP; data warehouse vs data lake vs lakehouse",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.1 · S1.B.4.06 · OLTP vs OLAP; data warehouse vs data lake vs lakehouse · `IMPLIED` · P2 · max L4",
+      "lesson": "1.1",
+      "start_line": 98,
+      "end_line": 167,
+      "source_ids_cited": [
+       "SRC-275",
+       "SRC-276",
+       "SRC-279",
+       "SRC-281"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12009",
+       "set": "PS-M06-U1",
+       "position": 10,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-275"
+       ]
+      },
+      {
+       "item_id": "IT-12017",
+       "set": "PS-M06-U1",
+       "position": 18,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-276",
+        "SRC-279"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-275",
+      "SRC-276",
+      "SRC-279",
+      "SRC-281"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.4.07",
+     "microtopic": "Batch scoring vs real-time (online) inference (e.g., overnight credit scoring vs real-time fraud scoring)",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L4",
+     "est_learning_minutes": 20,
+     "notes_section": {
+      "section_heading": "### Lesson 1.8 · S1.B.4.07 · Batch scoring vs real-time (online) inference (e.g., overnight credit scoring vs real-time fraud scoring) · `IMPLIED` · P2 · max L4 · banking context",
+      "lesson": "1.8",
+      "start_line": 475,
+      "end_line": 527,
+      "source_ids_cited": [
+       "SRC-277"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12012",
+       "set": "PS-M06-U1",
+       "position": 13,
+       "difficulty": "D3",
+       "cognitive_level": "L3",
+       "question_type": "SCENARIO",
+       "reference_source_ids": [
+        "SRC-277"
+       ]
+      },
+      {
+       "item_id": "IT-12013",
+       "set": "PS-M06-U1",
+       "position": 14,
+       "difficulty": "D4",
+       "cognitive_level": "L4",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-277"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-277"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.4.08",
+     "microtopic": "Change data capture (CDC) concept",
+     "classification": "OFFICIAL_IMPLIED",
+     "priority_tier": "P2",
+     "in_dm_official_scope": "Y",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 10,
+     "notes_section": {
+      "section_heading": "### Lesson 1.5 · S1.B.4.08 · Change data capture (CDC) concept · `IMPLIED` · P2 · max L2",
+      "lesson": "1.5",
+      "start_line": 334,
+      "end_line": 375,
+      "source_ids_cited": [
+       "SRC-278"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT",
+       "ILLUSTRATIVE"
+      ]
+     },
+     "practice_items": [
+      {
+       "item_id": "IT-12001",
+       "set": "PS-M06-U1",
+       "position": 2,
+       "difficulty": "D1",
+       "cognitive_level": "L1",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-278"
+       ]
+      },
+      {
+       "item_id": "IT-12006",
+       "set": "PS-M06-U1",
+       "position": 7,
+       "difficulty": "D2",
+       "cognitive_level": "L2",
+       "question_type": "CONCEPTUAL",
+       "reference_source_ids": [
+        "SRC-278"
+       ]
+      }
+     ],
+     "source_ids": [
+      "SRC-278"
+     ]
+    },
+    {
+     "microtopic_id": "S1.B.4.09",
+     "microtopic": "Data warehouse schemas (star, snowflake), OLAP operations (roll-up, drill-down, slice, dice, pivot)",
+     "classification": "ENRICHMENT",
+     "priority_tier": "P4",
+     "in_dm_official_scope": "N",
+     "max_cognitive_level": "L2",
+     "est_learning_minutes": 6,
+     "notes_section": {
+      "section_heading": "**Optional · Beyond syllabus · S1.B.4.09 · Data warehouse schemas (star, snowflake) and OLAP operations** · `ENRICHMENT` · P4 · recognition only (max L2)",
+      "lesson": "optional box (Beyond syllabus)",
+      "start_line": 158,
+      "end_line": 164,
+      "source_ids_cited": [
+       "SRC-281"
+      ],
+      "labels_used": [
+       "EXPLANATION",
+       "FACT"
+      ]
+     },
+     "practice_items": [],
+     "question_policy": "No DM practice items: MANAGER_ADJACENT/ENRICHMENT are BP-BEYOND only and excluded from readiness",
+     "source_ids": [
+      "SRC-281"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "title": "Advertisement CRPD/SCO/2026-27/31 - Specialist Cadre Officers (Data Scientist posts)",
+   "publisher": "SBI",
+   "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+   "access_status": "ACCESSED_FULL_TEXT",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [],
+   "access_method_and_notes": "Existing ACCESSED register entry (official advertisement); exam facts reused from the package, not re-fetched."
+  },
+  {
+   "source_id": "SRC-056",
+   "title": "The difference between ETL and ELT",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/compare/the-difference-between-etl-and-elt/",
+   "access_status": "ACCESSED_V1.1.1",
+   "new_in_module": false,
+   "added_in": "existing register entry",
+   "cited_in_microtopics": [
+    "S1.B.4.01"
+   ],
+   "access_method_and_notes": "Re-accessed 2026-12-05 via WEBFETCH extract for M06: ETL transforms on a secondary processing server; ELT loads raw into warehouse or lake and transforms in the target; ELT faster; ETL suited to structured data; ETL often masks PII. Register row unchanged (not edited by this thread)."
+  },
+  {
+   "source_id": "SRC-270",
+   "title": "Windows (Flink DataStream API documentation, master)",
+   "publisher": "Apache Software Foundation",
+   "url": "https://ci.apache.org/projects/flink/flink-docs-master/docs/dev/datastream/operators/windows/",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.02"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: tumbling, sliding (slide parameter, overlap when slide < size), session (no fixed start/end, inactivity gap), global windows; keyed vs non-keyed streams. \"Windows are at the heart of processing infinite streams.\""
+  },
+  {
+   "source_id": "SRC-271",
+   "title": "Structured Streaming Programming Guide (Apache Spark, latest)",
+   "publisher": "Apache Software Foundation",
+   "url": "https://spark.apache.org/docs/latest/streaming/",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.03",
+    "S1.B.4.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: overview section only. Micro-batch default, end-to-end latency as low as 100 ms with exactly-once; Continuous Processing since Spark 2.3, as low as 1 ms with at-least-once. Window/watermark sections NOT read (not in the extract)."
+  },
+  {
+   "source_id": "SRC-272",
+   "title": "Introduction (Apache Kafka documentation)",
+   "publisher": "Apache Software Foundation",
+   "url": "https://kafka.apache.org/intro",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.02",
+    "S1.B.4.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: event streaming definition, three capabilities (publish/subscribe, durable storage, processing), event = key/value/timestamp/headers, producers and consumers decoupled, topics, partitions, per-partition ordering, events not deleted after consumption, retention."
+  },
+  {
+   "source_id": "SRC-273",
+   "title": "What is Airflow? (Apache Airflow 3.1.7 documentation)",
+   "publisher": "Apache Software Foundation",
+   "url": "https://airflow.apache.org/docs/apache-airflow/3.1.7/",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: platform for developing, scheduling and monitoring batch-oriented workflows; Dag definition; workflows defined in Python; \"not intended for continuously running, event-driven, or streaming workloads\". Version-specific page (3.1.7)."
+  },
+  {
+   "source_id": "SRC-274",
+   "title": "Questioning the Lambda Architecture",
+   "publisher": "Jay Kreps (O'Reilly Radar)",
+   "url": "https://www.oreilly.com/radar/questioning-the-lambda-architecture/",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.04"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: Lambda as batch and stream systems fed in parallel, merged at query time; criticism of maintaining the same logic in two distributed systems; reprocessing by replaying a retained Kafka log with a second job and switching tables; \"Maybe we could call this the Kappa Architecture\". The essay does not use the terms batch/speed layer."
+  },
+  {
+   "source_id": "SRC-275",
+   "title": "What's the Difference Between OLAP and OLTP?",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/compare/the-difference-between-olap-and-oltp",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.06"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: definitions; differences in purpose, data source, structure, model (star/snowflake vs normalised), volume, response time (seconds-minutes vs milliseconds), update frequency, query types. Vendor page: concept statements only used."
+  },
+  {
+   "source_id": "SRC-276",
+   "title": "Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics",
+   "publisher": "Armbrust, Ghodsi, Xin, Zaharia (CIDR 2021)",
+   "url": "https://www.cs.cmu.edu/~15721-f24/papers/Lakehouse.pdf",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.06"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read via a course-hosted PDF copy (CMU 15-721); official listing https://vldb.org/cidrdb/2021/lakehouse-a-new-generation-of-open-platforms-that-unify-data-warehousing-and-advanced-analytics.html. Read: lakehouse definition, schema-on-write warehouses, schema-on-read lakes, two-tier problems (consistency, staleness, complexity), transactional metadata layer, Delta Lake. Authors are Databricks founders (vendor-affiliated)."
+  },
+  {
+   "source_id": "SRC-277",
+   "title": "Production ML systems: Static versus dynamic inference (Machine Learning Crash Course)",
+   "publisher": "Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/static-vs-dynamic-inference",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.07"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: definitions of static (offline) and dynamic (online) inference and their listed advantages and disadvantages (cost, post-verification, cached-only coverage, update latency hours/days; long tail, compute-intensive, latency-sensitive, monitoring)."
+  },
+  {
+   "source_id": "SRC-278",
+   "title": "High level overview of Debezium (Red Hat build of Debezium 2.1.4 user guide, ch. 1)",
+   "publisher": "Red Hat",
+   "url": "https://docs.redhat.com/en/documentation/red_hat_build_of_debezium/2.1.4/html/debezium_user_guide/high-level-overview-of-debezium",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.08"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: sections 1.1 and 1.2 via the first 100,000 characters. Debezium = source connectors for Kafka Connect; row-level change event records; MySQL binlog / PostgreSQL logical replication; advantages of log-based CDC over polling and dual writes. Section 1.1 does not define CDC itself; the CDC definition in the notes is labelled EXPLANATION. A German-UI copy (3.2.7) returned no body text."
+  },
+  {
+   "source_id": "SRC-279",
+   "title": "What's the Difference Between a Data Warehouse, Data Lake, and Data Mart?",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/compare/the-difference-between-a-data-warehouse-data-lake-and-data-mart",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.06"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: definitions of warehouse, data mart and data lake; differences in data type, schema (schema-on-read for lakes), users, cost, data quality."
+  },
+  {
+   "source_id": "SRC-280",
+   "title": "What is Apache Flink? Architecture",
+   "publisher": "Apache Software Foundation",
+   "url": "https://flink.apache.org/flink-architecture.html",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.01",
+    "S1.B.4.02",
+    "S1.B.4.03",
+    "S1.B.4.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: Flink definition (stateful computations over unbounded and bounded streams); unbounded vs bounded streams (bounded = batch); in-memory local state, checkpoints, exactly-once state consistency; very low processing latency. The page does not use the term \"event time\"."
+  },
+  {
+   "source_id": "SRC-281",
+   "title": "Understand star schema and the importance for Power BI",
+   "publisher": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/power-bi/guidance/star-schema",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.06",
+    "S1.B.4.09"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: star schema classifies tables as dimension or fact; fact tables (observations/events, keys and measures); dimension tables (business entities); snowflake dimension = normalised tables for one entity. Used only in the optional enrichment box (S1.B.4.09)."
+  },
+  {
+   "source_id": "SRC-282",
+   "title": "Apache Spark home page (\"What is Apache Spark?\")",
+   "publisher": "Apache Software Foundation",
+   "url": "https://spark.apache.org",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.05"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: definition (multi-language engine for data engineering, data science and ML on single nodes or clusters); unified batch and streaming; distributed ANSI SQL; ML scaling. Performance claims on the page not used."
+  },
+  {
+   "source_id": "SRC-283",
+   "title": "Big data architectures",
+   "publisher": "Microsoft Learn (Azure Architecture Center)",
+   "url": "https://learn.microsoft.com/azure/architecture/data-guide/big-data",
+   "access_status": "ACCESSED_STUDY_M06",
+   "new_in_module": true,
+   "added_in": "M06 v1 (m06_source_additions.csv)",
+   "cited_in_microtopics": [
+    "S1.B.4.01",
+    "S1.B.4.04"
+   ],
+   "access_method_and_notes": "WEBFETCH extract on 2026-12-05 (tool returns quoted passages and a summary, not a line-by-line full read). Read: workload types (batch on data at rest, real-time on data in motion); batch processing component; Lambda (batch layer/cold path, speed layer/hot path, serving layer, immutable raw data, complexity drawback); Kappa (single stream path, unified log, replay to recompute)."
+  }
+ ],
+ "counts": {
+  "microtopics": 9,
+  "lessons_with_heading": 8,
+  "optional_boxes": 1,
+  "items": 18,
+  "sources_cited": 16,
+  "new_sources": 14
+ },
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 18,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

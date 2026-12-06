@@ -1,0 +1,1907 @@
+{
+ "dataset": "SBI DM study course - Module M01 practice questions (learner-facing)",
+ "version": "m01-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m01_answer_key.md (separate file). Author records with keys: authoring/m01_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision rules).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M01-U1",
+   "title": "Unit 1: Programming concepts, data types, operators, control structures, functions and exception handling",
+   "official_bullet_id": "S1.A.1",
+   "module_id": "M01",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8",
+    "Lesson 1.9",
+    "Lesson 1.10",
+    "Lesson 1.11",
+    "Lesson 1.12",
+    "Lesson 1.13",
+    "Lesson 1.14",
+    "Lesson 1.15"
+   ],
+   "item_count": 30,
+   "suggested_time_minutes": 38,
+   "items": [
+    {
+     "item_id": "IT-11000",
+     "position": 1,
+     "microtopic_id": "S1.A.1.01",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement about how CPython runs a .py file is correct?",
+     "options": [
+      "It translates the source to a native executable that must be built before each run",
+      "It sends the source to a remote compiler service and runs the returned machine code",
+      "It reads each line as plain text and never translates it into any other form at all",
+      "It converts the source to Java bytecode and runs it on the Java virtual machine",
+      "It compiles the source to bytecode, which the Python virtual machine then executes"
+     ],
+     "options_4": [
+      "It converts the source to Java bytecode and runs it on the Java virtual machine",
+      "It translates the source to a native executable that must be built before each run",
+      "It reads each line as plain text and never translates it into any other form at all",
+      "It compiles the source to bytecode, which the Python virtual machine then executes"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11001",
+     "position": 2,
+     "microtopic_id": "S1.A.1.02",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which of these Python values is treated as false in an if condition?",
+     "options": [
+      "[0]",
+      "\"False\"",
+      "0.0",
+      "\" \"",
+      "\"0\""
+     ],
+     "options_4": [
+      "[0]",
+      "\"0\"",
+      "0.0",
+      "\" \""
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11002",
+     "position": 3,
+     "microtopic_id": "S1.A.1.10",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In def f(*args, **kwargs), what types do args and kwargs have when f(1, 2, a=3) is called?",
+     "options": [
+      "args is a list [1, 2] and kwargs is a dict {\"a\": 3}",
+      "args is a dict {0: 1, 1: 2} and kwargs is a tuple (\"a\", 3)",
+      "args is a tuple (1, 2, 3) and kwargs is empty",
+      "args is a tuple (1, 2) and kwargs is a dict {\"a\": 3}",
+      "args is a set {1, 2} and kwargs is a list [\"a\", 3]"
+     ],
+     "options_4": [
+      "args is a dict {0: 1, 1: 2} and kwargs is a tuple (\"a\", 3)",
+      "args is a tuple (1, 2) and kwargs is a dict {\"a\": 3}",
+      "args is a tuple (1, 2, 3) and kwargs is empty",
+      "args is a list [1, 2] and kwargs is a dict {\"a\": 3}"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11003",
+     "position": 4,
+     "microtopic_id": "S1.A.1.13",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the role of the base case in a recursive function?",
+     "options": [
+      "It returns a result without a further recursive call, so the recursion can stop",
+      "It sets the maximum recursion depth that the interpreter allows",
+      "It converts the recursive function into an equivalent loop",
+      "It stores the results of earlier calls so they are not computed again",
+      "It is the first recursive call, which splits the problem into two halves"
+     ],
+     "options_4": [
+      "It stores the results of earlier calls so they are not computed again",
+      "It returns a result without a further recursive call, so the recursion can stop",
+      "It sets the maximum recursion depth that the interpreter allows",
+      "It is the first recursive call, which splits the problem into two halves"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.13",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11004",
+     "position": 5,
+     "microtopic_id": "S1.A.1.15",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In a try statement, when does the else clause run?",
+     "options": [
+      "Only when the try clause completes without raising an exception",
+      "Only when an exception is raised that no except clause matches",
+      "Only after an except clause has handled an exception",
+      "Before the try clause, to set up the values that it will use",
+      "Always, whether or not an exception occurred, as the last step"
+     ],
+     "options_4": [
+      "Only when the try clause completes without raising an exception",
+      "Only when an exception is raised that no except clause matches",
+      "Always, whether or not an exception occurred, as the last step",
+      "Only after an except clause has handled an exception"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.15",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11005",
+     "position": 6,
+     "microtopic_id": "S1.A.1.04",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Running \"3\" + 4 in Python raises TypeError, and the same variable can refer to an int and later to a str. How is Python's typing usually described?",
+     "options": [
+      "Statically and weakly typed",
+      "Dynamically and strongly typed",
+      "Statically and strongly typed",
+      "Dynamically and weakly typed",
+      "Untyped, because values carry no type"
+     ],
+     "options_4": [
+      "Statically and strongly typed",
+      "Dynamically and strongly typed",
+      "Statically and weakly typed",
+      "Dynamically and weakly typed"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11006",
+     "position": 7,
+     "microtopic_id": "S1.A.1.05",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "After a = [1, 2] and b = [1, 2], what are the values of a == b and a is b?",
+     "options": [
+      "True and an error",
+      "True and True",
+      "False and False",
+      "True and False",
+      "False and True"
+     ],
+     "options_4": [
+      "True and True",
+      "True and False",
+      "False and True",
+      "False and False"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11007",
+     "position": 8,
+     "microtopic_id": "S1.A.1.07",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What do the Python expressions 0 or \"x\" and 5 and 6 evaluate to, in that order?",
+     "options": [
+      "False and 5",
+      "0 and 6",
+      "True and True",
+      "\"x\" and 6",
+      "\"x\" and True"
+     ],
+     "options_4": [
+      "\"x\" and 6",
+      "False and 5",
+      "True and True",
+      "\"x\" and True"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11008",
+     "position": 9,
+     "microtopic_id": "S1.A.1.08",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "When does the else clause attached to a Python for loop run?",
+     "options": [
+      "Each time the loop condition is false during an iteration",
+      "When the loop finishes without executing break",
+      "After every iteration, just before the next one starts",
+      "Only when the iterable is empty and the body never runs",
+      "Only when the loop is ended by a break statement"
+     ],
+     "options_4": [
+      "Only when the iterable is empty and the body never runs",
+      "When the loop finishes without executing break",
+      "Only when the loop is ended by a break statement",
+      "Each time the loop condition is false during an iteration"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11009",
+     "position": 10,
+     "microtopic_id": "S1.A.1.14",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In Python 3, what does map(lambda x: x + 1, [1, 2]) return before it is converted with list()?",
+     "options": [
+      "A dictionary {1: 2, 2: 3} pairing inputs with results",
+      "The list [2, 3], built immediately in memory",
+      "An iterator that yields the results when requested",
+      "The number 5, which is the sum of the two results",
+      "The tuple (2, 3), built immediately in memory"
+     ],
+     "options_4": [
+      "A dictionary {1: 2, 2: 3} pairing inputs with results",
+      "The list [2, 3], built immediately in memory",
+      "An iterator that yields the results when requested",
+      "The tuple (2, 3), built immediately in memory"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.14",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11010",
+     "position": 11,
+     "microtopic_id": "S1.A.1.15",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A handler is written as except LookupError:. Which exception raised in the try block would it catch?",
+     "options": [
+      "TypeError from adding a str and an int",
+      "ZeroDivisionError from dividing by zero",
+      "KeyError from a missing dictionary key",
+      "ValueError from int(\"abc\")",
+      "KeyboardInterrupt from the user pressing Ctrl+C"
+     ],
+     "options_4": [
+      "ZeroDivisionError from dividing by zero",
+      "KeyError from a missing dictionary key",
+      "TypeError from adding a str and an int",
+      "KeyboardInterrupt from the user pressing Ctrl+C"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.15",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11011",
+     "position": 12,
+     "microtopic_id": "S1.A.1.01",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A function converts a list of transaction amounts into rupees and returns a new list. It reads no global variables, changes none, and gives the same output for the same input. Which paradigm does this style most closely follow?",
+     "options": [
+      "Functional: a pure function that maps inputs to outputs without side effects",
+      "Object-oriented: the list is an object whose internal state the function modifies",
+      "Event-driven: the function runs only when a user interface event is triggered",
+      "Procedural: the defining feature is a global variable updated step by step",
+      "Declarative: the function states the result and a query engine decides how to compute it"
+     ],
+     "options_4": [
+      "Object-oriented: the list is an object whose internal state the function modifies",
+      "Procedural: the defining feature is a global variable updated step by step",
+      "Declarative: the function states the result and a query engine decides how to compute it",
+      "Functional: a pure function that maps inputs to outputs without side effects"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11012",
+     "position": 13,
+     "microtopic_id": "S1.A.1.03",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\na = [1, 2]\nb = a\nb.append(3)\ns = \"ab\"\nt = s\nt = t + \"c\"\nprint(a, s)",
+     "options": [
+      "[1, 2, 3, 3] ab",
+      "[1, 2, 3] abc",
+      "[1, 2] abc",
+      "[1, 2, 3] ab",
+      "[1, 2] ab"
+     ],
+     "options_4": [
+      "[1, 2] ab",
+      "[1, 2] abc",
+      "[1, 2, 3] ab",
+      "[1, 2, 3] abc"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11013",
+     "position": 14,
+     "microtopic_id": "S1.A.1.05",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does print(6 & 3, 6 | 3, 6 ^ 3, 6 >> 1) output?",
+     "options": [
+      "9 7 5 12",
+      "2 7 5 3",
+      "2 9 5 3",
+      "2 7 216 3",
+      "3 7 5 12"
+     ],
+     "options_4": [
+      "2 9 5 3",
+      "2 7 216 3",
+      "2 7 5 3",
+      "3 7 5 12"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11014",
+     "position": 15,
+     "microtopic_id": "S1.A.1.09",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "How many times does count += 1 run?\n\ncount = 0\nfor i in range(4):\n    for j in range(i, 4):\n        count += 1",
+     "options": [
+      "10",
+      "16",
+      "6",
+      "12",
+      "8"
+     ],
+     "options_4": [
+      "10",
+      "16",
+      "6",
+      "12"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11015",
+     "position": 16,
+     "microtopic_id": "S1.A.1.14",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\nfrom functools import reduce\nsq = [x * x for x in range(6) if x % 2 == 1]\nprint(sq, reduce(lambda a, b: a * 10 + b, [3, 0, 7]))",
+     "options": [
+      "[1, 9, 25] 703",
+      "[1, 9, 25] 10",
+      "[1, 4, 9, 16, 25] 307",
+      "[0, 4, 16] 307",
+      "[1, 9, 25] 307"
+     ],
+     "options_4": [
+      "[0, 4, 16] 307",
+      "[1, 9, 25] 10",
+      "[1, 9, 25] 307",
+      "[1, 4, 9, 16, 25] 307"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.14",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11016",
+     "position": 17,
+     "microtopic_id": "S1.A.1.02",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this Python code print?\n\nx = True + True\ny = type(3 + 4j).__name__\nprint(x, y)",
+     "options": [
+      "An error, because a bool cannot be added",
+      "2 complex",
+      "2 float",
+      "TrueTrue complex",
+      "True complex"
+     ],
+     "options_4": [
+      "2 float",
+      "An error, because a bool cannot be added",
+      "2 complex",
+      "True complex"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11017",
+     "position": 18,
+     "microtopic_id": "S1.A.1.04",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\nprint(int(-3.9), 3 + 2.0, int(\"42\") + 1)",
+     "options": [
+      "-3 5.0 421",
+      "-4 5.0 43",
+      "-4 5 421",
+      "-3 5 43",
+      "-3 5.0 43"
+     ],
+     "options_4": [
+      "-4 5.0 43",
+      "-3 5 43",
+      "-3 5.0 43",
+      "-4 5 421"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11018",
+     "position": 19,
+     "microtopic_id": "S1.A.1.06",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "In Python, what does print(-7 // 2, -7 % 2, 2 ** 3 ** 2) output?",
+     "options": [
+      "-4 1 64",
+      "-4 1 512",
+      "-4 -1 512",
+      "-3 -1 512",
+      "-3 1 64"
+     ],
+     "options_4": [
+      "-4 1 512",
+      "-3 -1 512",
+      "-3 1 64",
+      "-4 1 64"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11019",
+     "position": 20,
+     "microtopic_id": "S1.A.1.06",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What is the value of the Python expression 3 + 4 * 2 ** 2 - -2 ** 2?",
+     "options": [
+      "32",
+      "19",
+      "23",
+      "15",
+      "71"
+     ],
+     "options_4": [
+      "15",
+      "71",
+      "23",
+      "32"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11020",
+     "position": 21,
+     "microtopic_id": "S1.A.1.08",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\nfor i in range(1, 6):\n    if i == 2:\n        continue\n    if i == 4:\n        pass\n    if i == 5:\n        break\n    print(i, end=\" \")",
+     "options": [
+      "1 3 4",
+      "1 3 4 5",
+      "1 2 3 4",
+      "1 3",
+      "1 3 5"
+     ],
+     "options_4": [
+      "1 3 5",
+      "1 3 4",
+      "1 3",
+      "1 2 3 4"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11021",
+     "position": 22,
+     "microtopic_id": "S1.A.1.09",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "How many lines does this code print?\n\nfor i in range(3):\n    for j in range(4):\n        if j == 2:\n            break\n        print(i, j)",
+     "options": [
+      "6",
+      "9",
+      "2",
+      "3",
+      "12"
+     ],
+     "options_4": [
+      "12",
+      "6",
+      "2",
+      "3"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11022",
+     "position": 23,
+     "microtopic_id": "S1.A.1.10",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Given def fee(amount, rate=2, flat=10): return amount * rate // 100 + flat, which call returns 30?",
+     "options": [
+      "fee(rate=2, 1000)",
+      "fee(1000, 3)",
+      "fee(1000, 2, 0)",
+      "fee(500, flat=15)",
+      "fee(1000, flat=10)"
+     ],
+     "options_4": [
+      "fee(rate=2, 1000)",
+      "fee(1000, 3)",
+      "fee(1000, flat=10)",
+      "fee(500, flat=15)"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11023",
+     "position": 24,
+     "microtopic_id": "S1.A.1.11",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What happens when update() is called?\n\nrate = 5\ndef update():\n    rate = rate + 1\n    return rate",
+     "options": [
+      "It returns 6 and the global rate stays 5",
+      "It returns 5, because the global value is read and the assignment is ignored",
+      "NameError is raised, because rate is not defined anywhere in the module",
+      "UnboundLocalError is raised, because the assignment makes rate local to update",
+      "It returns 6 and the global rate also becomes 6"
+     ],
+     "options_4": [
+      "NameError is raised, because rate is not defined anywhere in the module",
+      "It returns 6 and the global rate stays 5",
+      "UnboundLocalError is raised, because the assignment makes rate local to update",
+      "It returns 6 and the global rate also becomes 6"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11024",
+     "position": 25,
+     "microtopic_id": "S1.A.1.11",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\ndef make_acc(start):\n    total = start\n    def add(x):\n        nonlocal total\n        total += x\n        return total\n    return add\np = make_acc(10)\nq = make_acc(100)\nprint(p(5), p(5), q(1))",
+     "options": [
+      "10 15 100",
+      "15 20 101",
+      "15 15 101",
+      "15 20 116",
+      "15 20 21"
+     ],
+     "options_4": [
+      "15 20 21",
+      "15 20 101",
+      "15 20 116",
+      "15 15 101"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11025",
+     "position": 26,
+     "microtopic_id": "S1.A.1.12",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\ndef log(msg, history=[]):\n    history.append(msg)\n    return len(history)\nprint(log(\"a\"), log(\"b\"), log(\"c\", []), log(\"d\"))",
+     "options": [
+      "1 1 1 1",
+      "1 2 1 2",
+      "1 2 1 1",
+      "1 2 1 3",
+      "1 2 3 4"
+     ],
+     "options_4": [
+      "1 2 3 4",
+      "1 1 1 1",
+      "1 2 1 1",
+      "1 2 1 3"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.12",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11026",
+     "position": 27,
+     "microtopic_id": "S1.A.1.13",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "How many calls to g are made in total, including the first, when g(4) runs?\n\ndef g(n):\n    if n <= 1:\n        return 1\n    return g(n - 1) + g(n - 1)",
+     "options": [
+      "8",
+      "15",
+      "16",
+      "4",
+      "7"
+     ],
+     "options_4": [
+      "8",
+      "16",
+      "7",
+      "15"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.13",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11027",
+     "position": 28,
+     "microtopic_id": "S1.A.1.13",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does t(5) print?\n\ndef t(n):\n    if n > 0:\n        print(n, end=\" \")\n        t(n - 2)\n        print(n, end=\" \")",
+     "options": [
+      "5 3 1 -1 -1 1 3 5",
+      "1 3 5 5 3 1",
+      "5 3 1",
+      "5 3 1 5 3 1",
+      "5 3 1 1 3 5"
+     ],
+     "options_4": [
+      "1 3 5 5 3 1",
+      "5 3 1",
+      "5 3 1 5 3 1",
+      "5 3 1 1 3 5"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.13",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11028",
+     "position": 29,
+     "microtopic_id": "S1.A.1.15",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\nrates = {\"SB\": 3}\nfor code in (\"FD\", \"SB\"):\n    try:\n        r = rates[code]\n    except KeyError:\n        print(\"missing\", end=\" \")\n    else:\n        print(r, end=\" \")\n    finally:\n        print(\"|\", end=\" \")",
+     "options": [
+      "missing 3 |",
+      "missing | 3 |",
+      "missing | missing |",
+      "missing | 3",
+      "| 3 |"
+     ],
+     "options_4": [
+      "missing 3 |",
+      "| 3 |",
+      "missing | 3 |",
+      "missing | 3"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.15",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11029",
+     "position": 30,
+     "microtopic_id": "S1.A.1.03",
+     "bullet_id": "S1.A.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A developer wants a dictionary that maps a (branch_code, product_codes) pair to a monthly target. She tries the key (\"PUN01\", [\"SB\", \"FD\"]) and gets an error. Which change fixes it while keeping both pieces of information in the key?",
+     "options": [
+      "Use {\"PUN01\": [\"SB\", \"FD\"]} as the key, because a dict can be a dictionary key",
+      "Use (\"PUN01\", (\"SB\", \"FD\")), because a tuple of strings is hashable",
+      "Keep the key but call hash() on it first, because hashing makes any value usable",
+      "Use [\"PUN01\", [\"SB\", \"FD\"]], because lists are allowed as keys when nested",
+      "Keep the key and convert the dictionary to a set so duplicates are removed"
+     ],
+     "options_4": [
+      "Use [\"PUN01\", [\"SB\", \"FD\"]], because lists are allowed as keys when nested",
+      "Use (\"PUN01\", (\"SB\", \"FD\")), because a tuple of strings is hashable",
+      "Keep the key but call hash() on it first, because hashing makes any value usable",
+      "Keep the key and convert the dictionary to a set so duplicates are removed"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M01-U2",
+   "title": "Unit 2: Object-Oriented Programming concepts and basic data structures",
+   "official_bullet_id": "S1.A.2",
+   "module_id": "M01",
+   "lessons_required": [
+    "Lesson 2.1",
+    "Lesson 2.2",
+    "Lesson 2.3",
+    "Lesson 2.4",
+    "Lesson 2.5",
+    "Lesson 2.6",
+    "Lesson 2.7",
+    "Lesson 2.8",
+    "Lesson 2.9",
+    "Lesson 2.10",
+    "Lesson 2.11",
+    "Lesson 2.12",
+    "Lesson 2.13",
+    "Lesson 2.14",
+    "Lesson 2.15",
+    "Lesson 2.16",
+    "Lesson 2.17",
+    "Lesson 2.18",
+    "Lesson 2.19"
+   ],
+   "item_count": 33,
+   "suggested_time_minutes": 41,
+   "items": [
+    {
+     "item_id": "IT-11030",
+     "position": 1,
+     "microtopic_id": "S1.A.2.04",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Class C inherits from B, and B inherits from A. What type of inheritance is this?",
+     "options": [
+      "Multiple",
+      "Multilevel",
+      "Hierarchical",
+      "Single",
+      "Hybrid"
+     ],
+     "options_4": [
+      "Multiple",
+      "Hybrid",
+      "Hierarchical",
+      "Multilevel"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11031",
+     "position": 2,
+     "microtopic_id": "S1.A.2.01",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In a Python class, what is the difference between a class attribute and an instance attribute?",
+     "options": [
+      "A class attribute can be read only by class methods; an instance attribute only by __init__",
+      "A class attribute must be a constant; an instance attribute must be a mutable value",
+      "A class attribute is shared by all instances; an instance attribute belongs to one object",
+      "A class attribute exists only after the first object is created; an instance attribute exists before",
+      "A class attribute is private to the class; an instance attribute is always public"
+     ],
+     "options_4": [
+      "A class attribute is shared by all instances; an instance attribute belongs to one object",
+      "A class attribute can be read only by class methods; an instance attribute only by __init__",
+      "A class attribute must be a constant; an instance attribute must be a mutable value",
+      "A class attribute is private to the class; an instance attribute is always public"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11032",
+     "position": 3,
+     "microtopic_id": "S1.A.2.07",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "\"A loan account has a repayment schedule.\" Which design does this relationship suggest?",
+     "options": [
+      "Name mangling of the schedule attribute inside the account",
+      "Operator overloading of + between accounts and schedules",
+      "Composition: the account object holds a schedule object",
+      "Inheritance: LoanAccount should subclass RepaymentSchedule",
+      "Multiple inheritance from Account and RepaymentSchedule"
+     ],
+     "options_4": [
+      "Inheritance: LoanAccount should subclass RepaymentSchedule",
+      "Composition: the account object holds a schedule object",
+      "Operator overloading of + between accounts and schedules",
+      "Multiple inheritance from Account and RepaymentSchedule"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11033",
+     "position": 4,
+     "microtopic_id": "S1.A.2.17",
+     "bullet_id": "S1.A.2",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which list orders these growth rates from slowest-growing to fastest-growing?",
+     "options": [
+      "O(log n), O(1), O(n), O(n²), O(n log n)",
+      "O(1), O(log n), O(n log n), O(n), O(n²)",
+      "O(1), O(n), O(log n), O(n²), O(n log n)",
+      "O(1), O(log n), O(n), O(n log n), O(n²)",
+      "O(n), O(1), O(log n), O(n log n), O(n²)"
+     ],
+     "options_4": [
+      "O(1), O(log n), O(n), O(n log n), O(n²)",
+      "O(1), O(n), O(log n), O(n²), O(n log n)",
+      "O(1), O(log n), O(n log n), O(n), O(n²)",
+      "O(log n), O(1), O(n), O(n²), O(n log n)"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11034",
+     "position": 5,
+     "microtopic_id": "S1.A.2.11",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why does the Python documentation recommend collections.deque rather than a list for a FIFO queue?",
+     "options": [
+      "A list cannot store more than a fixed number of elements, while a deque can keep growing without any limit",
+      "Lists are immutable, so each dequeue must build a brand-new list in memory",
+      "Removing from the front of a list shifts every element, while a deque pops from either end in about O(1)",
+      "A deque keeps its elements sorted automatically, so the smallest is always served first",
+      "A deque removes duplicate entries, which a queue of requests should never contain"
+     ],
+     "options_4": [
+      "A deque keeps its elements sorted automatically, so the smallest is always served first",
+      "Removing from the front of a list shifts every element, while a deque pops from either end in about O(1)",
+      "A list cannot store more than a fixed number of elements, while a deque can keep growing without any limit",
+      "Lists are immutable, so each dequeue must build a brand-new list in memory"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.12",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11035",
+     "position": 6,
+     "microtopic_id": "S1.A.2.14",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which traversal of a binary search tree visits the keys in ascending order?",
+     "options": [
+      "Inorder",
+      "Level order",
+      "Reverse level order",
+      "Postorder",
+      "Preorder"
+     ],
+     "options_4": [
+      "Preorder",
+      "Postorder",
+      "Level order",
+      "Inorder"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.15",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11036",
+     "position": 7,
+     "microtopic_id": "S1.A.2.02",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Loan derives from abc.ABC and declares interest() with @abstractmethod. HomeLoan(Loan) does not override interest(). What happens on HomeLoan()?",
+     "options": [
+      "TypeError, because an abstract method is still not overridden",
+      "An object is created, but only after a warning is printed to the console",
+      "An object is created, and calling interest() later returns None",
+      "A SyntaxError is reported when the class definition is first compiled",
+      "An object is created, and Loan's interest() body runs when it is called"
+     ],
+     "options_4": [
+      "TypeError, because an abstract method is still not overridden",
+      "An object is created, and calling interest() later returns None",
+      "A SyntaxError is reported when the class definition is first compiled",
+      "An object is created, and Loan's interest() body runs when it is called"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11037",
+     "position": 8,
+     "microtopic_id": "S1.A.2.03",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Inside class Acct, __init__ sets self.__bal = 100. Outside the class, a.__bal raises AttributeError. Why?",
+     "options": [
+      "Python enforces private access, so the value cannot be reached from outside",
+      "A leading double underscore makes the attribute a class attribute instead",
+      "The name is mangled to _Acct__bal, so a.__bal does not exist under that name",
+      "Attributes with two leading underscores are deleted when __init__ returns",
+      "Double underscores mark a read-only constant that is stored inside the method"
+     ],
+     "options_4": [
+      "Python enforces private access, so the value cannot be reached from outside",
+      "Attributes with two leading underscores are deleted when __init__ returns",
+      "A leading double underscore makes the attribute a class attribute instead",
+      "The name is mangled to _Acct__bal, so a.__bal does not exist under that name"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11038",
+     "position": 9,
+     "microtopic_id": "S1.A.2.05",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How does Python handle \"method overloading\" in the Java sense (several methods with the same name but different parameter lists in one class)?",
+     "options": [
+      "No dispatch by signature; one method uses default or variable arguments",
+      "It picks the method whose parameter count matches the call at run time",
+      "It picks the method whose parameter types match the arguments at compile time",
+      "It merges the bodies of all methods with that name and runs them in order",
+      "It raises SyntaxError if two methods in a class share the same name"
+     ],
+     "options_4": [
+      "It picks the method whose parameter count matches the call at run time",
+      "It merges the bodies of all methods with that name and runs them in order",
+      "It picks the method whose parameter types match the arguments at compile time",
+      "No dispatch by signature; one method uses default or variable arguments"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11039",
+     "position": 10,
+     "microtopic_id": "S1.A.2.05",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A function calls obj.speak() on whatever it receives. Classes Duck and Robot are unrelated but both define speak(), and the function works with both. What is this style called?",
+     "options": [
+      "Method overloading",
+      "Name mangling",
+      "Multiple inheritance",
+      "Encapsulation",
+      "Duck typing"
+     ],
+     "options_4": [
+      "Method overloading",
+      "Encapsulation",
+      "Multiple inheritance",
+      "Duck typing"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11040",
+     "position": 11,
+     "microtopic_id": "S1.A.2.09",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Compared with an array, which operation is typically cheaper in a singly linked list?",
+     "options": [
+      "Reading the element at position k",
+      "Moving backwards from a node to its predecessor",
+      "Inserting a new element at the head of the list",
+      "Finding the length without a stored counter",
+      "Binary search for a value in sorted order"
+     ],
+     "options_4": [
+      "Finding the length without a stored counter",
+      "Binary search for a value in sorted order",
+      "Inserting a new element at the head of the list",
+      "Reading the element at position k"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11041",
+     "position": 12,
+     "microtopic_id": "S1.A.2.12",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "According to the CPython documentation, what is the cost of looking up a key in a dict?",
+     "options": [
+      "O(1) in every case, because hashing removes every possible collision",
+      "O(n log n), because the keys are sorted again before each lookup",
+      "O(log n), because the keys are kept in a balanced binary search tree",
+      "O(1) on average; O(n) in the worst case, when all keys collide",
+      "O(n) on average, because each stored key must be compared in turn"
+     ],
+     "options_4": [
+      "O(1) on average; O(n) in the worst case, when all keys collide",
+      "O(n) on average, because each stored key must be compared in turn",
+      "O(log n), because the keys are kept in a balanced binary search tree",
+      "O(1) in every case, because hashing removes every possible collision"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.13",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11042",
+     "position": 13,
+     "microtopic_id": "S1.A.2.15",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement about Python's heapq module is correct?",
+     "options": [
+      "It allows reading any item by priority in O(1) time, not only the smallest",
+      "It keeps a max-heap in a list, so heap[0] is always the largest item",
+      "It stores items in a binary search tree, so inorder gives sorted output",
+      "It keeps a min-heap in a list, so heap[0] is always the smallest item",
+      "It keeps the list fully sorted after every push and pop"
+     ],
+     "options_4": [
+      "It keeps a min-heap in a list, so heap[0] is always the smallest item",
+      "It keeps a max-heap in a list, so heap[0] is always the largest item",
+      "It keeps the list fully sorted after every push and pop",
+      "It stores items in a binary search tree, so inorder gives sorted output"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.16",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11043",
+     "position": 14,
+     "microtopic_id": "S1.A.2.16",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A graph of transfers has 1,000,000 accounts but each account sends money to only a few others. Which representation is more suitable, and why?",
+     "options": [
+      "Either one, because both use memory proportional to the vertices only",
+      "An adjacency list, because it stores only the edges that exist",
+      "An adjacency list, because it gives O(1) checks for any edge",
+      "An adjacency matrix, because listing a vertex's neighbours is fastest",
+      "An adjacency matrix, because it needs less memory for few edges"
+     ],
+     "options_4": [
+      "An adjacency matrix, because listing a vertex's neighbours is fastest",
+      "An adjacency matrix, because it needs less memory for few edges",
+      "An adjacency list, because it gives O(1) checks for any edge",
+      "An adjacency list, because it stores only the edges that exist"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.17",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11044",
+     "position": 15,
+     "microtopic_id": "S1.A.2.19",
+     "bullet_id": "S1.A.2",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which sorting algorithm has a worst-case running time of Θ(n²) but typically runs in O(n log n)?",
+     "options": [
+      "Merge sort",
+      "Selection sort",
+      "Bubble sort on reverse-sorted input",
+      "Timsort",
+      "Quick sort"
+     ],
+     "options_4": [
+      "Bubble sort on reverse-sorted input",
+      "Merge sort",
+      "Quick sort",
+      "Selection sort"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.19",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11045",
+     "position": 16,
+     "microtopic_id": "S1.A.2.04",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "class A defines hi() returning \"A\". class B(A) defines nothing. class C(A) defines hi() returning \"C\". class D(B, C) defines nothing. What does D().hi() return?",
+     "options": [
+      "It raises TypeError for the diamond",
+      "It raises AttributeError",
+      "\"A\"",
+      "\"B\"",
+      "\"C\""
+     ],
+     "options_4": [
+      "\"A\"",
+      "\"B\"",
+      "It raises AttributeError",
+      "\"C\""
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11046",
+     "position": 17,
+     "microtopic_id": "S1.A.2.06",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Class Wallet defines __str__ returning \"My wallet\" and __repr__ returning \"Wallet(3)\". For w = Wallet(...), what do print(w) and print([w]) display?",
+     "options": [
+      "My wallet and an error",
+      "My wallet and [Wallet(3)]",
+      "My wallet and [My wallet]",
+      "Wallet(3) and [Wallet(3)]",
+      "Wallet(3) and [My wallet]"
+     ],
+     "options_4": [
+      "Wallet(3) and [Wallet(3)]",
+      "Wallet(3) and [My wallet]",
+      "My wallet and [My wallet]",
+      "My wallet and [Wallet(3)]"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11047",
+     "position": 18,
+     "microtopic_id": "S1.A.2.13",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "For A = {2, 4, 6, 8} and B = {4, 8, 12}, what is A ^ B?",
+     "options": [
+      "{2, 4, 6, 8, 12}",
+      "{2, 6}",
+      "{2, 6, 12}",
+      "{4, 8}",
+      "{12}"
+     ],
+     "options_4": [
+      "{2, 6, 12}",
+      "{2, 4, 6, 8, 12}",
+      "{2, 6}",
+      "{4, 8}"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.14",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11048",
+     "position": 19,
+     "microtopic_id": "S1.A.2.17",
+     "bullet_id": "S1.A.2",
+     "classification": "SUPPORTING",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What is the time complexity of this loop in terms of n?\n\ni = n\nwhile i > 1:\n    i = i // 2",
+     "options": [
+      "O(1)",
+      "O(n / 2)",
+      "O(log n)",
+      "O(n)",
+      "O(n²)"
+     ],
+     "options_4": [
+      "O(n / 2)",
+      "O(n)",
+      "O(n²)",
+      "O(log n)"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11049",
+     "position": 20,
+     "microtopic_id": "S1.A.2.08",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "For x = [10, 20, 30, 40, 50, 60], what does print(x[1:5:2], x[-3:-1], x[10:]) output?",
+     "options": [
+      "[20, 40, 60] [40, 50, 60] []",
+      "[20, 30] [40, 50] IndexError",
+      "[20, 40] [50, 60] []",
+      "[10, 30] [40, 50] []",
+      "[20, 40] [40, 50] []"
+     ],
+     "options_4": [
+      "[20, 30] [40, 50] IndexError",
+      "[20, 40] [40, 50] []",
+      "[20, 40] [50, 60] []",
+      "[20, 40, 60] [40, 50, 60] []"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11050",
+     "position": 21,
+     "microtopic_id": "S1.A.2.10",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Using a stack, what is the value of the postfix expression 8 2 3 * - ?",
+     "options": [
+      "18",
+      "30",
+      "-2",
+      "14",
+      "2"
+     ],
+     "options_4": [
+      "2",
+      "30",
+      "18",
+      "-2"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11051",
+     "position": 22,
+     "microtopic_id": "S1.A.2.01",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What does this code print?\n\nclass Branch:\n    region = \"West\"\n    def __init__(self, code):\n        self.code = code\nb1 = Branch(\"P1\")\nb2 = Branch(\"P2\")\nb1.region = \"North\"\nBranch.region = \"South\"\nprint(b1.region, b2.region)",
+     "options": [
+      "West South",
+      "North South",
+      "South South",
+      "North West",
+      "North North"
+     ],
+     "options_4": [
+      "North West",
+      "North South",
+      "North North",
+      "South South"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11052",
+     "position": 23,
+     "microtopic_id": "S1.A.2.10",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What is the postfix form of the infix expression A * B + C / D?",
+     "options": [
+      "* A B / C D +",
+      "A B * C + D /",
+      "A B + C D * /",
+      "A B * C D / +",
+      "A B C D * + /"
+     ],
+     "options_4": [
+      "A B * C D / +",
+      "* A B / C D +",
+      "A B * C + D /",
+      "A B C D * + /"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11053",
+     "position": 24,
+     "microtopic_id": "S1.A.2.11",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A circular queue has capacity 6 (indices 0 to 5). rear is at index 5 and front is at index 3 after some dequeues. At which index is the next element enqueued?",
+     "options": [
+      "4",
+      "2",
+      "0",
+      "3",
+      "6"
+     ],
+     "options_4": [
+      "4",
+      "3",
+      "0",
+      "6"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.12",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11054",
+     "position": 25,
+     "microtopic_id": "S1.A.2.12",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A hash table has 10 slots (0 to 9), uses h(k) = k mod 10 and linear probing. Keys 23, 43, 13 and 27 are inserted in that order. In which slot is 13 stored?",
+     "options": [
+      "5",
+      "7",
+      "6",
+      "4",
+      "3"
+     ],
+     "options_4": [
+      "5",
+      "7",
+      "3",
+      "4"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.13",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11055",
+     "position": 26,
+     "microtopic_id": "S1.A.2.14",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Keys 40, 25, 60, 10, 30, 50 are inserted in that order into an empty binary search tree. What is the postorder traversal?",
+     "options": [
+      "10, 30, 50, 25, 60, 40",
+      "10, 25, 30, 40, 50, 60",
+      "40, 25, 10, 30, 60, 50",
+      "40, 25, 60, 10, 30, 50",
+      "10, 30, 25, 50, 60, 40"
+     ],
+     "options_4": [
+      "10, 30, 25, 50, 60, 40",
+      "40, 25, 10, 30, 60, 50",
+      "10, 25, 30, 40, 50, 60",
+      "10, 30, 50, 25, 60, 40"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.15",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11056",
+     "position": 27,
+     "microtopic_id": "S1.A.2.15",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Values 7, 4, 9, 2, 6 are pushed in that order into an empty list with heapq.heappush. What is the list afterwards?",
+     "options": [
+      "[2, 6, 9, 7, 4]",
+      "[7, 4, 9, 2, 6]",
+      "[2, 4, 9, 7, 6]",
+      "[2, 4, 6, 7, 9]",
+      "[9, 7, 4, 2, 6]"
+     ],
+     "options_4": [
+      "[2, 4, 6, 7, 9]",
+      "[2, 4, 9, 7, 6]",
+      "[9, 7, 4, 2, 6]",
+      "[2, 6, 9, 7, 4]"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.16",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11057",
+     "position": 28,
+     "microtopic_id": "S1.A.2.18",
+     "bullet_id": "S1.A.2",
+     "classification": "SUPPORTING",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Binary search (mid = (lo + hi) // 2) runs on [2, 5, 9, 14, 20, 27, 33] for the value 27. How many elements are compared with 27?",
+     "options": [
+      "2",
+      "4",
+      "1",
+      "3",
+      "6"
+     ],
+     "options_4": [
+      "2",
+      "1",
+      "3",
+      "6"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.18",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11058",
+     "position": 29,
+     "microtopic_id": "S1.A.2.19",
+     "bullet_id": "S1.A.2",
+     "classification": "SUPPORTING",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "One pass of bubble sort (compare adjacent pairs left to right, swap if out of order) is applied to [6, 2, 8, 1, 5]. What is the list after this first pass?",
+     "options": [
+      "[2, 6, 1, 5, 8]",
+      "[2, 6, 8, 1, 5]",
+      "[2, 1, 6, 5, 8]",
+      "[1, 2, 5, 6, 8]",
+      "[1, 6, 2, 8, 5]"
+     ],
+     "options_4": [
+      "[2, 6, 8, 1, 5]",
+      "[2, 6, 1, 5, 8]",
+      "[1, 6, 2, 8, 5]",
+      "[1, 2, 5, 6, 8]"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.19",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11059",
+     "position": 30,
+     "microtopic_id": "S1.A.2.08",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A teller system must (1) find a customer instantly by account number and (2) serve waiting customers strictly in arrival order. Which pair of structures fits best?",
+     "options": [
+      "A linked list of customers, and a heap ordered by account number",
+      "A binary tree of arrival times, and a dictionary for the queue",
+      "A set of account numbers, and a list using insert(0, x) and pop()",
+      "A dictionary keyed by account number, and a deque used as a FIFO queue",
+      "A sorted list searched linearly, and a stack for the waiting customers"
+     ],
+     "options_4": [
+      "A linked list of customers, and a heap ordered by account number",
+      "A set of account numbers, and a list using insert(0, x) and pop()",
+      "A dictionary keyed by account number, and a deque used as a FIFO queue",
+      "A sorted list searched linearly, and a stack for the waiting customers"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11060",
+     "position": 31,
+     "microtopic_id": "S1.A.2.03",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Many modules already set loan.rate = value directly. A new rule requires rates between 0 and 36 percent. The team wants to enforce it without editing every caller. Which change best achieves this?",
+     "options": [
+      "Add a get_rate() and set_rate() pair and ask callers to switch to them",
+      "Make rate a class attribute so that one value is shared by all loans",
+      "Rename the attribute to __rate so that callers can no longer set it",
+      "Turn rate into a @property with a setter that validates the value",
+      "Add a comment above the attribute stating the allowed range of rates"
+     ],
+     "options_4": [
+      "Turn rate into a @property with a setter that validates the value",
+      "Add a get_rate() and set_rate() pair and ask callers to switch to them",
+      "Rename the attribute to __rate so that callers can no longer set it",
+      "Make rate a class attribute so that one value is shared by all loans"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11061",
+     "position": 32,
+     "microtopic_id": "S1.A.2.07",
+     "bullet_id": "S1.A.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Customers receive alerts by SMS, e-mail or app push, may switch channel at any time, and some want two channels. Designer X proposes SMSCustomer(Customer), EmailCustomer(Customer) and so on. Designer Y proposes that Customer holds a list of notifier objects, each with send(). Which assessment is best?",
+     "options": [
+      "Y is better: channels are things a customer has and changes at run time, so composition fits",
+      "Neither works: Python cannot store objects of different classes in one list",
+      "X is better: inheritance is always preferred because it reuses the most code from the base class",
+      "X is better: switching channel by changing an object's class is simple and safe",
+      "Both are equivalent: the choice between them has no effect on flexibility"
+     ],
+     "options_4": [
+      "X is better: switching channel by changing an object's class is simple and safe",
+      "X is better: inheritance is always preferred because it reuses the most code from the base class",
+      "Both are equivalent: the choice between them has no effect on flexibility",
+      "Y is better: channels are things a customer has and changes at run time, so composition fits"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-11062",
+     "position": 33,
+     "microtopic_id": "S1.A.2.19",
+     "bullet_id": "S1.A.2",
+     "classification": "SUPPORTING",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "A list of the day's transactions is already sorted by time. An analyst sorts it by amount and needs transactions with equal amounts to stay in time order. Using Python, what is the right approach?",
+     "options": [
+      "Use selection sort, since it makes the fewest swaps and so preserves order",
+      "Use quick sort, since its partitioning keeps equal items in order",
+      "Sort by amount, then sort again by time to restore the original ties",
+      "Shuffle the list first so that ties are broken fairly before sorting",
+      "Call sorted() with key=amount, since Python's sort is guaranteed stable"
+     ],
+     "options_4": [
+      "Sort by amount, then sort again by time to restore the original ties",
+      "Use quick sort, since its partitioning keeps equal items in order",
+      "Call sorted() with key=amount, since Python's sort is guaranteed stable",
+      "Use selection sort, since it makes the fewest swaps and so preserves order"
+     ],
+     "lesson_ref": "m01_learning_notes.md Lesson 2.19",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 63,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

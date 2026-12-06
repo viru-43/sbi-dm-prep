@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { itemSchema, parsePilotItems, pilotItemSchema } from "../src/index.ts";
+import { itemSchema, parseItemRecords, parseLearnerItemIds, studyItemSchema } from "../src/index.ts";
 import { validItem } from "./helpers.ts";
 
 function messages(item: unknown): string[] {
@@ -152,12 +152,12 @@ describe("itemSchema (item_schema of mock_blueprints.json)", () => {
   });
 });
 
-describe("pilotItemSchema and parsePilotItems", () => {
+describe("studyItemSchema and parseItemRecords", () => {
   it("requires practice-set placement and a lesson_ref", () => {
     const item = validItem();
-    expect(pilotItemSchema.safeParse(item).success).toBe(true);
-    for (const [field, value] of [["practice_set_id", "SET-1"], ["set_position", 0], ["lesson_ref", "Lesson 1.2"]] as const) {
-      expect(pilotItemSchema.safeParse({ ...item, [field]: value }).success).toBe(false);
+    expect(studyItemSchema.safeParse(item).success).toBe(true);
+    for (const [field, value] of [["practice_set_id", "SET-1"], ["set_position", 0], ["lesson_ref", "Lesson 1.2"], ["lesson_ref", "notes.txt Lesson 1.2"], ["practice_set_id", "PS-X-U1"]] as const) {
+      expect(studyItemSchema.safeParse({ ...item, [field]: value }).success).toBe(false);
     }
   });
 
@@ -165,9 +165,30 @@ describe("pilotItemSchema and parsePilotItems", () => {
     const a = validItem();
     const b = { ...validItem(), status: "PUBLISHED" };
     const file = (items: unknown[]) => JSON.stringify({ status: "DRAFT_FOR_REVIEW", items });
-    expect(parsePilotItems(file([a]), "items.json", 1)).toHaveLength(1);
-    expect(() => parsePilotItems(file([a]), "items.json", 2)).toThrow("has 1 items, expected 2");
-    expect(() => parsePilotItems(file([a, a]), "items.json", 2)).toThrow("duplicate item_id IT-10001");
-    expect(() => parsePilotItems(file([a, b]), "items.json", 2)).toThrow(/items\.json: IT-10001 status:/);
+    expect(parseItemRecords(file([a]), "items.json", 1)).toHaveLength(1);
+    expect(() => parseItemRecords(file([a]), "items.json", 2)).toThrow("has 1 items, expected 2");
+    expect(() => parseItemRecords(file([a, a]), "items.json", 2)).toThrow("duplicate item_id IT-10001");
+    expect(() => parseItemRecords(file([a, b]), "items.json", 2)).toThrow(/items\.json: IT-10001 status:/);
+  });
+});
+
+describe("module author records", () => {
+  it("accept any module's notes file in lesson_ref", () => {
+    const item = { ...validItem(), lesson_ref: "m06_learning_notes.md Lesson 1.3", practice_set_id: "PS-M06-U1", status: "APPROVED" };
+    expect(studyItemSchema.safeParse(item).success).toBe(true);
+  });
+
+  it("take each item's status from the item, never from the file's top-level status", () => {
+    const file = JSON.stringify({ status: "REVIEWED (see review block)", items: [{ ...validItem(), status: "RETIRED" }] });
+    expect(parseItemRecords(file, "items.json", 1)[0]!.status).toBe("RETIRED");
+  });
+});
+
+describe("parseLearnerItemIds", () => {
+  it("reads the item_ids of every set and refuses duplicates", () => {
+    const file = (ids: string[][]) => JSON.stringify({ sets: ids.map((items, i) => ({ set_id: `PS-M06-U${i + 1}`, items: items.map((item_id) => ({ item_id, status: "DRAFT_FOR_REVIEW" })) })) });
+    expect(parseLearnerItemIds(file([["IT-12000", "IT-12001"], ["IT-12002"]]), "q.json")).toEqual(["IT-12000", "IT-12001", "IT-12002"]);
+    expect(() => parseLearnerItemIds(file([["IT-12000"], ["IT-12000"]]), "q.json")).toThrow("duplicate item_id IT-12000");
+    expect(() => parseLearnerItemIds("{}", "q.json")).toThrow(/q\.json/);
   });
 });

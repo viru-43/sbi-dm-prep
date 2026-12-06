@@ -5,7 +5,7 @@
  "status": "DRAFT_FOR_REVIEW",
  "active": false,
  "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
- "answers_location": "pilot_answer_key.md (separate file). Author records with keys: _build/pilot_items_full.json",
+ "answers_location": "pilot_answer_key.md (separate file). Author records with keys: authoring/pilot_items_full.json",
  "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision_rules.json).",
  "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
  "sets": [

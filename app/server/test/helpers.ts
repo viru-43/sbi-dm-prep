@@ -71,7 +71,7 @@ export async function answerNext(
 ): Promise<{ question: any; result: any }> {
   const question = (await t.get(`/api/practice-sets/${setId}/next${answer.options ? `?options=${answer.options}` : ""}`)).body;
   if (question.done) throw new Error(`no question: ${question.reason}`);
-  const item = t.content.pilotItems.find((i) => i.item_id === question.itemId)!;
+  const item = t.content.items.find((i) => i.item_id === question.itemId)!;
   const key = item.options[item.answer_index];
   const keyIndex = question.options.indexOf(key);
   const chosen = answer.correct ? keyIndex : keyIndex === 0 ? 1 : 0;

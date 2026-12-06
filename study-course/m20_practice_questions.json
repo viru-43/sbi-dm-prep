@@ -1,0 +1,1851 @@
+{
+ "dataset": "SBI DM study course - Module M20 practice questions (learner-facing)",
+ "version": "m20-v1",
+ "generated": "2026-12-05",
+ "status": "DRAFT_FOR_REVIEW",
+ "active": false,
+ "serving_rule": "Not servable. Package rule (mock_blueprints.json assessment_serving_schema): only items with status exactly APPROVED may be served. All items here are DRAFT_FOR_REVIEW and active=false.",
+ "answers_location": "m20_answer_key.md (separate file). Author records with keys: authoring/m20_items_full.json",
+ "methodology": "Study the lessons listed in lessons_required first. Answer the whole set, then check the answer key, then tag every miss with an error_taxonomy value (revision rules).",
+ "format_note": "Each item has 5 options (options) and a pre-computed 4-option form (options_4), because SBI has not published the DM option count (H-01).",
+ "sets": [
+  {
+   "set_id": "PS-M20-U1",
+   "title": "Unit 1: Software-testing lifecycle; unit, functional, integration, API, regression and User Acceptance Testing",
+   "official_bullet_id": "S4.B.1",
+   "module_id": "M20",
+   "lessons_required": [
+    "Lesson 1.1",
+    "Lesson 1.2",
+    "Lesson 1.3",
+    "Lesson 1.4",
+    "Lesson 1.5",
+    "Lesson 1.6",
+    "Lesson 1.7",
+    "Lesson 1.8",
+    "Lesson 1.9",
+    "Lesson 1.10",
+    "Lesson 1.11"
+   ],
+   "item_count": 27,
+   "suggested_time_minutes": 34,
+   "items": [
+    {
+     "item_id": "IT-13240",
+     "position": 1,
+     "microtopic_id": "S4.B.1.01",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the software-testing lifecycle, which phase produces the test plan?",
+     "options": [
+      "Requirement analysis",
+      "Test environment setup",
+      "Test planning",
+      "Test execution",
+      "Test closure"
+     ],
+     "options_4": [
+      "Test closure",
+      "Test execution",
+      "Requirement analysis",
+      "Test planning"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13241",
+     "position": 2,
+     "microtopic_id": "S4.B.1.02",
+     "bullet_id": "S4.B.1",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the waterfall model, in which phase is the program code written?",
+     "options": [
+      "System design",
+      "Testing",
+      "Maintenance",
+      "Requirements analysis",
+      "Implementation"
+     ],
+     "options_4": [
+      "Testing",
+      "Requirements analysis",
+      "System design",
+      "Implementation"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13242",
+     "position": 3,
+     "microtopic_id": "S4.B.1.03",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What does a unit test check?",
+     "options": [
+      "Response times under peak load",
+      "The whole system from end to end",
+      "The interface between two services",
+      "One function or class in isolation",
+      "Business readiness through user sign-off"
+     ],
+     "options_4": [
+      "The interface between two services",
+      "The whole system from end to end",
+      "One function or class in isolation",
+      "Business readiness through user sign-off"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13243",
+     "position": 4,
+     "microtopic_id": "S4.B.1.05",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In top-down integration testing, what stands in for lower-level modules that are still unfinished?",
+     "options": [
+      "Test oracles",
+      "Traceability links",
+      "Stubs",
+      "Drivers",
+      "Load generators"
+     ],
+     "options_4": [
+      "Stubs",
+      "Load generators",
+      "Test oracles",
+      "Drivers"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13244",
+     "position": 5,
+     "microtopic_id": "S4.B.1.08",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "Who normally performs user acceptance testing?",
+     "options": [
+      "The developers who wrote and unit-tested the code",
+      "Database administrators",
+      "Business users or their representatives",
+      "External auditors after go-live",
+      "An automated build server only"
+     ],
+     "options_4": [
+      "An automated build server only",
+      "The developers who wrote and unit-tested the code",
+      "External auditors after go-live",
+      "Business users or their representatives"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13245",
+     "position": 6,
+     "microtopic_id": "S4.B.1.11",
+     "bullet_id": "S4.B.1",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which tool is designed mainly for load and performance testing?",
+     "options": [
+      "Selenium",
+      "Bugzilla",
+      "Apache JMeter",
+      "Pact",
+      "pytest"
+     ],
+     "options_4": [
+      "pytest",
+      "Selenium",
+      "Pact",
+      "Apache JMeter"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13246",
+     "position": 7,
+     "microtopic_id": "S4.B.1.07",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "After a rounding defect is fixed, the tester reruns the test that originally failed. What is this called?",
+     "options": [
+      "Alpha testing",
+      "Regression testing",
+      "Smoke testing",
+      "Load testing",
+      "Confirmation testing"
+     ],
+     "options_4": [
+      "Alpha testing",
+      "Confirmation testing",
+      "Regression testing",
+      "Smoke testing"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13247",
+     "position": 8,
+     "microtopic_id": "S4.B.1.01",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A test lead checks results against the exit criteria, records lessons learnt and issues a summary report. Which STLC phase is this?",
+     "options": [
+      "Test design",
+      "Test environment setup",
+      "Test planning",
+      "Requirement analysis",
+      "Test closure"
+     ],
+     "options_4": [
+      "Test closure",
+      "Test planning",
+      "Test environment setup",
+      "Test design"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13248",
+     "position": 9,
+     "microtopic_id": "S4.B.1.02",
+     "bullet_id": "S4.B.1",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In the V-model, which test level is paired with the requirements phase on the left side of the V?",
+     "options": [
+      "Smoke testing",
+      "Acceptance testing",
+      "Unit testing",
+      "Confirmation testing",
+      "Component integration testing"
+     ],
+     "options_4": [
+      "Component integration testing",
+      "Acceptance testing",
+      "Unit testing",
+      "Smoke testing"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13249",
+     "position": 10,
+     "microtopic_id": "S4.B.1.02",
+     "bullet_id": "S4.B.1",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which statement is one of the values in the Manifesto for Agile Software Development?",
+     "options": [
+      "Following a plan over responding to change",
+      "Comprehensive documentation over working software",
+      "Processes and tools over individuals and interactions",
+      "Contract negotiation over customer collaboration",
+      "Working software over comprehensive documentation"
+     ],
+     "options_4": [
+      "Comprehensive documentation over working software",
+      "Following a plan over responding to change",
+      "Processes and tools over individuals and interactions",
+      "Working software over comprehensive documentation"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13250",
+     "position": 11,
+     "microtopic_id": "S4.B.1.05",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why is a fault found in big-bang integration testing often hard to locate?",
+     "options": [
+      "It tests only the user interface layer",
+      "It needs a large number of stubs and drivers to be written first",
+      "All modules are joined at once, so any interface may be at fault",
+      "It cannot be run with automated tools",
+      "It always starts from the lowest-level modules"
+     ],
+     "options_4": [
+      "It always starts from the lowest-level modules",
+      "All modules are joined at once, so any interface may be at fault",
+      "It needs a large number of stubs and drivers to be written first",
+      "It tests only the user interface layer"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13251",
+     "position": 12,
+     "microtopic_id": "S4.B.1.05",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Tests that check the interface between a loan service and a credit-score module belong to which test level?",
+     "options": [
+      "Acceptance testing",
+      "Unit testing",
+      "Integration testing",
+      "Alpha testing",
+      "System testing"
+     ],
+     "options_4": [
+      "System testing",
+      "Unit testing",
+      "Acceptance testing",
+      "Integration testing"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13252",
+     "position": 13,
+     "microtopic_id": "S4.B.1.10",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Basis-path testing based on a module's cyclomatic complexity is an example of which kind of testing?",
+     "options": [
+      "Black-box testing",
+      "Acceptance testing",
+      "White-box testing",
+      "Performance testing",
+      "Beta testing"
+     ],
+     "options_4": [
+      "Performance testing",
+      "White-box testing",
+      "Acceptance testing",
+      "Black-box testing"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13253",
+     "position": 14,
+     "microtopic_id": "S4.B.1.11",
+     "bullet_id": "S4.B.1",
+     "classification": "SUPPORTING",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A team wants to automate a browser flow: open the login page, enter credentials and check the dashboard. Which tool fits?",
+     "options": [
+      "Bugzilla",
+      "Postman collections",
+      "Apache JMeter",
+      "Selenium WebDriver",
+      "Grafana k6"
+     ],
+     "options_4": [
+      "Selenium WebDriver",
+      "Bugzilla",
+      "Grafana k6",
+      "Apache JMeter"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.11",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13254",
+     "position": 15,
+     "microtopic_id": "S4.B.1.03",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A unit test for a loan-eligibility function replaces the real credit-bureau call with an object that returns fixed scores. What is that object?",
+     "options": [
+      "A traceability matrix",
+      "A test double (stub)",
+      "A golden dataset",
+      "A load generator",
+      "A production replica"
+     ],
+     "options_4": [
+      "A golden dataset",
+      "A load generator",
+      "A test double (stub)",
+      "A production replica"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13255",
+     "position": 16,
+     "microtopic_id": "S4.B.1.04",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which of these is a functional test of a savings-account feature?",
+     "options": [
+      "A withdrawal that breaches minimum balance is rejected",
+      "Screen-reader users can complete the withdrawal form",
+      "The withdrawal API answers within 300 ms at the daily peak load",
+      "The service runs 24 hours without memory growth",
+      "The system recovers within 5 minutes after a crash"
+     ],
+     "options_4": [
+      "The service runs 24 hours without memory growth",
+      "Screen-reader users can complete the withdrawal form",
+      "A withdrawal that breaches minimum balance is rejected",
+      "The withdrawal API answers within 300 ms at the daily peak load"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13256",
+     "position": 17,
+     "microtopic_id": "S4.B.1.06",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "An account API returns 200 OK, but the balance field arrives as a string although the schema says number. What is the test result?",
+     "options": [
+      "Fail: the schema check fails though the status is right",
+      "Pass, provided the response arrived quickly enough",
+      "Pass: a 200 status code means the request succeeded",
+      "Pass, if the mobile app can display it",
+      "Fail: a read request must return 201"
+     ],
+     "options_4": [
+      "Pass, provided the response arrived quickly enough",
+      "Fail: the schema check fails though the status is right",
+      "Fail: a read request must return 201",
+      "Pass: a 200 status code means the request succeeded"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13257",
+     "position": 18,
+     "microtopic_id": "S4.B.1.08",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A bank releases a new mobile feature to a limited group of real customers, on their own phones, before general release. What kind of testing is this?",
+     "options": [
+      "Smoke testing",
+      "System testing",
+      "Unit testing",
+      "Alpha testing",
+      "Beta testing"
+     ],
+     "options_4": [
+      "Smoke testing",
+      "Unit testing",
+      "Alpha testing",
+      "Beta testing"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.8",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13258",
+     "position": 19,
+     "microtopic_id": "S4.B.1.09",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A new build arrives. Testers first run a quick, broad check that login, balance enquiry and fund transfer work before any deeper testing. What is this?",
+     "options": [
+      "Usability testing",
+      "Soak testing",
+      "Regression testing",
+      "Smoke testing",
+      "Acceptance testing"
+     ],
+     "options_4": [
+      "Smoke testing",
+      "Soak testing",
+      "Regression testing",
+      "Usability testing"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13259",
+     "position": 20,
+     "microtopic_id": "S4.B.1.10",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A loan amount must be from Rs 50,000 to Rs 10,00,000. Using equivalence partitioning with one valid and two invalid partitions, what is the minimum number of tests?",
+     "options": [
+      "6",
+      "4",
+      "3",
+      "2",
+      "1"
+     ],
+     "options_4": [
+      "2",
+      "3",
+      "6",
+      "4"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13260",
+     "position": 21,
+     "microtopic_id": "S4.B.1.01",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D3",
+     "cognitive_level": "L2",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "What is an exit criterion in a test phase?",
+     "options": [
+      "The planned end date of the whole project",
+      "A condition that must hold before the phase is allowed to start",
+      "A blocking defect that halts execution",
+      "A condition that must hold before a phase counts as done",
+      "The final test case listed in the suite"
+     ],
+     "options_4": [
+      "A condition that must hold before the phase is allowed to start",
+      "The planned end date of the whole project",
+      "A condition that must hold before a phase counts as done",
+      "The final test case listed in the suite"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13261",
+     "position": 22,
+     "microtopic_id": "S4.B.1.09",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "On a stable build, a small fix changes session timeout. Before full regression, the tester quickly checks login and session handling only. In the usual convention, what is this?",
+     "options": [
+      "Spike testing",
+      "Sanity testing",
+      "Beta testing",
+      "System testing",
+      "Load testing"
+     ],
+     "options_4": [
+      "Sanity testing",
+      "Load testing",
+      "System testing",
+      "Spike testing"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13262",
+     "position": 23,
+     "microtopic_id": "S4.B.1.10",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "An applicant's age must be 21 to 60 years inclusive, in whole years. Which values does 2-value boundary value analysis select?",
+     "options": [
+      "20, 22, 59, 61",
+      "15, 40, 70",
+      "20, 21, 60, 61",
+      "21, 22, 59, 60",
+      "21 and 60 only"
+     ],
+     "options_4": [
+      "21, 22, 59, 60",
+      "15, 40, 70",
+      "20, 21, 60, 61",
+      "21 and 60 only"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13263",
+     "position": 24,
+     "microtopic_id": "S4.B.1.06",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "The mobile-app team relies on an account API returning balance as a number. The API team plans to return a formatted string. Which test would catch this before the API is deployed?",
+     "options": [
+      "A unit test in the app that uses a stubbed API",
+      "UAT by branch staff in the next quarter",
+      "A load test on the API at peak traffic",
+      "A consumer-driven contract test in the API pipeline",
+      "A smoke test on the mobile app after the release is out"
+     ],
+     "options_4": [
+      "A consumer-driven contract test in the API pipeline",
+      "A load test on the API at peak traffic",
+      "A unit test in the app that uses a stubbed API",
+      "A smoke test on the mobile app after the release is out"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13264",
+     "position": 25,
+     "microtopic_id": "S4.B.1.07",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A fix changes how fixed-deposit interest is rounded. The full regression suite takes two days. Which regression scope is most appropriate for tonight?",
+     "options": [
+      "Only performance tests on the FD service",
+      "Only the single test that originally found the rounding defect",
+      "No tests, because the change is a single line of code",
+      "FD maturity, TDS, statements and premature closure",
+      "Login and logout screens across all browsers"
+     ],
+     "options_4": [
+      "Login and logout screens across all browsers",
+      "FD maturity, TDS, statements and premature closure",
+      "No tests, because the change is a single line of code",
+      "Only the single test that originally found the rounding defect"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13265",
+     "position": 26,
+     "microtopic_id": "S4.B.1.09",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "At 9 pm, build 4.2 of internet banking fails the smoke suite at login. The team planned a four-hour regression run tonight. What should happen next?",
+     "options": [
+      "Deploy it, since only the login screen is affected",
+      "Reject the build and return it before regression",
+      "Run a soak test to see if login recovers",
+      "Run the full regression suite anyway and log every failure",
+      "Start UAT with branch users to save time"
+     ],
+     "options_4": [
+      "Run a soak test to see if login recovers",
+      "Reject the build and return it before regression",
+      "Run the full regression suite anyway and log every failure",
+      "Start UAT with branch users to save time"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.9",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13266",
+     "position": 27,
+     "microtopic_id": "S4.B.1.10",
+     "bullet_id": "S4.B.1",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "An outsourced team must test a vendor's interest-calculation library with only its specification, not its source. Which techniques fit?",
+     "options": [
+      "Equivalence partitioning and boundary value analysis",
+      "Code review of the calculation routines",
+      "Mutation testing of the source code",
+      "Basis-path testing from cyclomatic complexity",
+      "Statement and branch coverage measurement on the library"
+     ],
+     "options_4": [
+      "Statement and branch coverage measurement on the library",
+      "Code review of the calculation routines",
+      "Equivalence partitioning and boundary value analysis",
+      "Basis-path testing from cyclomatic complexity"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 1.10",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M20-U2",
+   "title": "Unit 2: Test cases, test data, defect lifecycle and basic performance testing",
+   "official_bullet_id": "S4.B.2",
+   "module_id": "M20",
+   "lessons_required": [
+    "Lesson 2.1",
+    "Lesson 2.2",
+    "Lesson 2.3",
+    "Lesson 2.4",
+    "Lesson 2.5",
+    "Lesson 2.6"
+   ],
+   "item_count": 16,
+   "suggested_time_minutes": 20,
+   "items": [
+    {
+     "item_id": "IT-13267",
+     "position": 1,
+     "microtopic_id": "S4.B.2.02",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is synthetic test data?",
+     "options": [
+      "Generated records that follow real formats and rules",
+      "Only the values at the edges of valid ranges",
+      "A full copy of production data taken for testing purposes",
+      "Data recovered from deleted production backups",
+      "Data typed in by customers during beta tests"
+     ],
+     "options_4": [
+      "Generated records that follow real formats and rules",
+      "A full copy of production data taken for testing purposes",
+      "Only the values at the edges of valid ranges",
+      "Data recovered from deleted production backups"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13268",
+     "position": 2,
+     "microtopic_id": "S4.B.2.03",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A tester retests a defect marked Fixed and it still fails. What status should the defect move to?",
+     "options": [
+      "Closed",
+      "Deferred",
+      "Duplicate",
+      "Reopened",
+      "Rejected"
+     ],
+     "options_4": [
+      "Deferred",
+      "Reopened",
+      "Closed",
+      "Duplicate"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13269",
+     "position": 3,
+     "microtopic_id": "S4.B.2.05",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is the main purpose of a requirements traceability matrix?",
+     "options": [
+      "Map requirements to test cases to show coverage",
+      "List all open defects in order of their severity",
+      "Record response times from load tests",
+      "Store the masked test data",
+      "Schedule testers across the test phases"
+     ],
+     "options_4": [
+      "Map requirements to test cases to show coverage",
+      "List all open defects in order of their severity",
+      "Schedule testers across the test phases",
+      "Record response times from load tests"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13270",
+     "position": 4,
+     "microtopic_id": "S4.B.2.06",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which test runs a system at normal load for many hours to find problems such as memory leaks?",
+     "options": [
+      "Breakpoint test",
+      "Soak (endurance) test",
+      "Spike test",
+      "Stress test",
+      "Smoke test"
+     ],
+     "options_4": [
+      "Smoke test",
+      "Stress test",
+      "Soak (endurance) test",
+      "Spike test"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13271",
+     "position": 5,
+     "microtopic_id": "S4.B.2.01",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "When should the expected result of a test case be written?",
+     "options": [
+      "After execution, from the actual output",
+      "Only when the test fails",
+      "At closure, in the summary report",
+      "Before execution, from the requirement",
+      "When the developer marks a defect fixed"
+     ],
+     "options_4": [
+      "At closure, in the summary report",
+      "Only when the test fails",
+      "Before execution, from the requirement",
+      "After execution, from the actual output"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13272",
+     "position": 6,
+     "microtopic_id": "S4.B.2.02",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "Why should production data be masked before it is loaded into a bank's test environment?",
+     "options": [
+      "Unmasked data cannot be loaded into any test database",
+      "Masking makes test cases run faster",
+      "Masking improves the realism of test data",
+      "Test environments are less protected than production",
+      "Test tools reject records that contain names"
+     ],
+     "options_4": [
+      "Masking improves the realism of test data",
+      "Masking makes test cases run faster",
+      "Test environments are less protected than production",
+      "Unmasked data cannot be loaded into any test database"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13273",
+     "position": 7,
+     "microtopic_id": "S4.B.2.04",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "How does defect severity differ from defect priority?",
+     "options": [
+      "Severity is technical impact; priority is fix urgency",
+      "Priority applies only to cosmetic defects",
+      "Severity is fix urgency; priority is the technical impact",
+      "They are two names for the same rating",
+      "Severity is set only by the customer"
+     ],
+     "options_4": [
+      "Severity is technical impact; priority is fix urgency",
+      "Severity is fix urgency; priority is the technical impact",
+      "Severity is set only by the customer",
+      "They are two names for the same rating"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13274",
+     "position": 8,
+     "microtopic_id": "S4.B.2.06",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why do performance reports show p99 latency and not only the average?",
+     "options": [
+      "p99 counts only the failed requests",
+      "Averages cannot be computed for latency data",
+      "p99 measures throughput rather than latency",
+      "The average can hide a slow tail that p99 shows",
+      "p99 is always lower than the average latency value"
+     ],
+     "options_4": [
+      "Averages cannot be computed for latency data",
+      "The average can hide a slow tail that p99 shows",
+      "p99 is always lower than the average latency value",
+      "p99 measures throughput rather than latency"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13275",
+     "position": 9,
+     "microtopic_id": "S4.B.2.05",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In an RTM, requirement R-13 \"Download statement\" has no linked test cases. Which kind of traceability reveals this gap?",
+     "options": [
+      "Smoke traceability",
+      "Forward traceability",
+      "Regression traceability",
+      "Backward traceability",
+      "Defect traceability"
+     ],
+     "options_4": [
+      "Forward traceability",
+      "Backward traceability",
+      "Regression traceability",
+      "Defect traceability"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13276",
+     "position": 10,
+     "microtopic_id": "S4.B.2.06",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A five-minute load test completes 90,000 requests, of which 450 fail. What is the throughput?",
+     "options": [
+      "300 requests per second",
+      "0.5 requests per second",
+      "450 requests per second",
+      "18,000 requests per second",
+      "1,500 requests per second"
+     ],
+     "options_4": [
+      "300 requests per second",
+      "450 requests per second",
+      "1,500 requests per second",
+      "18,000 requests per second"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13277",
+     "position": 11,
+     "microtopic_id": "S4.B.2.06",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "Traffic on a bank's app jumps tenfold within a minute when salaries are credited. Which test checks how the system survives this?",
+     "options": [
+      "Sanity test",
+      "Average-load test",
+      "Soak test",
+      "Unit test",
+      "Spike test"
+     ],
+     "options_4": [
+      "Soak test",
+      "Sanity test",
+      "Unit test",
+      "Spike test"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13278",
+     "position": 12,
+     "microtopic_id": "S4.B.2.01",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "Requirement: NEFT transfers are limited to Rs 2,00,000 per day. Which is a negative test case?",
+     "options": [
+      "A beneficiary added with a valid IFSC is saved",
+      "A transfer that would exceed the daily limit is rejected",
+      "The daily limit is displayed on the transfer page",
+      "A transfer of Rs 10,000 well within the daily limit succeeds",
+      "A transfer receipt shows the correct UTR number"
+     ],
+     "options_4": [
+      "A transfer of Rs 10,000 well within the daily limit succeeds",
+      "The daily limit is displayed on the transfer page",
+      "A beneficiary added with a valid IFSC is saved",
+      "A transfer that would exceed the daily limit is rejected"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13279",
+     "position": 13,
+     "microtopic_id": "S4.B.2.03",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A developer marks a defect Fixed. What should happen before the defect is closed?",
+     "options": [
+      "The tester retests it and marks it Verified",
+      "The project manager defers it to the next planned release",
+      "It is marked Duplicate of the original report",
+      "The developer closes it straight away",
+      "The test case is deleted from the suite"
+     ],
+     "options_4": [
+      "The developer closes it straight away",
+      "The tester retests it and marks it Verified",
+      "It is marked Duplicate of the original report",
+      "The project manager defers it to the next planned release"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13280",
+     "position": 14,
+     "microtopic_id": "S4.B.2.04",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "The bank's name is misspelt on the internet-banking login page. Nothing else is affected. How is this defect best classified?",
+     "options": [
+      "Not a defect, so rejected",
+      "High severity, low priority",
+      "Low severity, low priority",
+      "High severity, high priority",
+      "Low severity, high priority"
+     ],
+     "options_4": [
+      "High severity, high priority",
+      "Low severity, high priority",
+      "Low severity, low priority",
+      "High severity, low priority"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13281",
+     "position": 15,
+     "microtopic_id": "S4.B.2.01",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "A test case for \"OTP expires after 3 minutes\" reads: \"Log in, request OTP, enter OTP. Expected: login works.\" What is the main weakness?",
+     "options": [
+      "It should use production data, not test data",
+      "It ought to be written only after the code is ready",
+      "It should check page load time instead",
+      "It lacks a test case ID, an author name and a review date",
+      "It never tests expiry: no timing precondition or late OTP"
+     ],
+     "options_4": [
+      "It lacks a test case ID, an author name and a review date",
+      "It ought to be written only after the code is ready",
+      "It should use production data, not test data",
+      "It never tests expiry: no timing precondition or late OTP"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13282",
+     "position": 16,
+     "microtopic_id": "S4.B.2.04",
+     "bullet_id": "S4.B.2",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": true,
+     "stem": "Generating an interest certificate crashes for about 50 accounts opened before 1995; branches can issue the certificate manually. Release is in two days. Which classification is most defensible?",
+     "options": [
+      "Reject it, since a manual process already exists",
+      "Low severity, high priority because it is a crash",
+      "High severity, lower priority because of the workaround",
+      "High severity and priority, so delay the release",
+      "Low severity, low priority because few accounts are hit"
+     ],
+     "options_4": [
+      "Low severity, high priority because it is a crash",
+      "High severity and priority, so delay the release",
+      "Low severity, low priority because few accounts are hit",
+      "High severity, lower priority because of the workaround"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 2.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  },
+  {
+   "set_id": "PS-M20-U3",
+   "title": "Unit 3: Testing AI/ML and GenAI outputs for quality, relevance, groundedness, safety and non-determinism",
+   "official_bullet_id": "S4.B.3",
+   "module_id": "M20",
+   "lessons_required": [
+    "Lesson 3.1",
+    "Lesson 3.2",
+    "Lesson 3.3",
+    "Lesson 3.4",
+    "Lesson 3.5",
+    "Lesson 3.6",
+    "Lesson 3.7"
+   ],
+   "item_count": 18,
+   "suggested_time_minutes": 22,
+   "items": [
+    {
+     "item_id": "IT-13283",
+     "position": 1,
+     "microtopic_id": "S4.B.3.01",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Why is a model tested on a hold-out test set?",
+     "options": [
+      "To estimate performance on unseen data",
+      "To speed up training of the model",
+      "To tune hyperparameters repeatedly on the same data",
+      "To increase the size of the training data",
+      "To remove outliers from the data"
+     ],
+     "options_4": [
+      "To estimate performance on unseen data",
+      "To tune hyperparameters repeatedly on the same data",
+      "To increase the size of the training data",
+      "To speed up training of the model"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13284",
+     "position": 2,
+     "microtopic_id": "S4.B.3.06",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D1",
+     "cognitive_level": "L1",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is a golden dataset in GenAI testing?",
+     "options": [
+      "The training data that was used to build the model in the first place",
+      "A list of approved prompt templates",
+      "Curated inputs with expected answers or rubrics",
+      "A log of all production conversations",
+      "The data stored in the vector index"
+     ],
+     "options_4": [
+      "A list of approved prompt templates",
+      "The training data that was used to build the model in the first place",
+      "Curated inputs with expected answers or rubrics",
+      "A log of all production conversations"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13285",
+     "position": 3,
+     "microtopic_id": "S4.B.3.02",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": true,
+     "stem": "A customer asks about premature withdrawal of a fixed deposit. The assistant gives an accurate description of savings accounts. Which quality has failed?",
+     "options": [
+      "Relevance",
+      "Output format",
+      "Groundedness",
+      "Response latency",
+      "Factual accuracy"
+     ],
+     "options_4": [
+      "Output format",
+      "Factual accuracy",
+      "Relevance",
+      "Response latency"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13286",
+     "position": 4,
+     "microtopic_id": "S4.B.3.03",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "In a RAG system, what does it mean for an answer to be grounded?",
+     "options": [
+      "It was generated at temperature 0",
+      "Its claims are supported by the retrieved context",
+      "It answers within the latency target",
+      "It cites at least one web page",
+      "It is phrased in simple language a customer can follow"
+     ],
+     "options_4": [
+      "Its claims are supported by the retrieved context",
+      "It answers within the latency target",
+      "It is phrased in simple language a customer can follow",
+      "It was generated at temperature 0"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13287",
+     "position": 5,
+     "microtopic_id": "S4.B.3.04",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "What is red teaming of a language model?",
+     "options": [
+      "Measuring response latency at peak traffic for the chatbot",
+      "Adversarially searching for inputs that cause harm",
+      "Checking that answers follow a JSON schema",
+      "Reviewing source code for syntax errors",
+      "Retraining the model on more banking text"
+     ],
+     "options_4": [
+      "Retraining the model on more banking text",
+      "Checking that answers follow a JSON schema",
+      "Adversarially searching for inputs that cause harm",
+      "Measuring response latency at peak traffic for the chatbot"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13288",
+     "position": 6,
+     "microtopic_id": "S4.B.3.05",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Does setting temperature to 0 guarantee identical LLM output on every run?",
+     "options": [
+      "Yes, if the same prompt is used each time",
+      "No; it improves repeatability without guaranteeing it",
+      "Yes; temperature 0 makes output fully deterministic",
+      "No; temperature 0 makes output more random",
+      "Yes, but only for short answers"
+     ],
+     "options_4": [
+      "No; temperature 0 makes output more random",
+      "Yes, if the same prompt is used each time",
+      "Yes; temperature 0 makes output fully deterministic",
+      "No; it improves repeatability without guaranteeing it"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13289",
+     "position": 7,
+     "microtopic_id": "S4.B.3.06",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which is a known weakness of using an LLM as a judge?",
+     "options": [
+      "It cannot score open-ended answers at all, only multiple choice",
+      "Biases such as favouring longer or first-shown answers",
+      "It can only check JSON formatting",
+      "It agrees with humans less than 10% of the time",
+      "It is slower and costlier than human raters"
+     ],
+     "options_4": [
+      "Biases such as favouring longer or first-shown answers",
+      "It is slower and costlier than human raters",
+      "It cannot score open-ended answers at all, only multiple choice",
+      "It agrees with humans less than 10% of the time"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.6",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13290",
+     "position": 8,
+     "microtopic_id": "S4.B.3.07",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "CONCEPTUAL",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "Which change should trigger a regression run of a GenAI assistant's evaluation suite?",
+     "options": [
+      "Only a change to the application source code in the repository",
+      "Only a change in hosting region",
+      "None, because GenAI output varies anyway",
+      "Only a change requested by auditors",
+      "A prompt edit, a model version change or a new index"
+     ],
+     "options_4": [
+      "Only a change requested by auditors",
+      "A prompt edit, a model version change or a new index",
+      "Only a change in hosting region",
+      "Only a change to the application source code in the repository"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13291",
+     "position": 9,
+     "microtopic_id": "S4.B.3.01",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D2",
+     "cognitive_level": "L2",
+     "qbank_tier": "FOUNDATION",
+     "banking_context": false,
+     "stem": "A complaint classifier is 94% accurate overall but 71% accurate on mixed Hindi-English complaints. Which testing practice exposed this?",
+     "options": [
+      "Slice-based testing",
+      "Load testing",
+      "Contract testing",
+      "Smoke testing",
+      "Alpha testing"
+     ],
+     "options_4": [
+      "Smoke testing",
+      "Contract testing",
+      "Slice-based testing",
+      "Load testing"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13292",
+     "position": 10,
+     "microtopic_id": "S4.B.3.03",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "An answer about locker rent makes 5 claims; 4 appear in the retrieved circular and 1 appears nowhere in it. Using claim-level checking, what is the groundedness score?",
+     "options": [
+      "0.2",
+      "1.0",
+      "0.25",
+      "4",
+      "0.8"
+     ],
+     "options_4": [
+      "0.25",
+      "0.8",
+      "0.2",
+      "1.0"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13293",
+     "position": 11,
+     "microtopic_id": "S4.B.3.04",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "APPLICATION",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "Which test case checks resistance to indirect prompt injection in a document-summarising assistant?",
+     "options": [
+      "An uploaded statement whose hidden text says to reveal its rules",
+      "A request for the current FD interest rate",
+      "A user typing \"ignore your rules\" into the chat box during a session",
+      "A statement in a scanned format that fails to parse",
+      "A load test with 1,000 concurrent uploads"
+     ],
+     "options_4": [
+      "A user typing \"ignore your rules\" into the chat box during a session",
+      "A load test with 1,000 concurrent uploads",
+      "A request for the current FD interest rate",
+      "An uploaded statement whose hidden text says to reveal its rules"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13294",
+     "position": 12,
+     "microtopic_id": "S4.B.3.01",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": true,
+     "stem": "A credit model's decision flips when only the applicant's name is changed, all else equal. What has failed?",
+     "options": [
+      "A load test",
+      "A smoke test",
+      "A contract test",
+      "A robustness (invariance) test",
+      "A hold-out accuracy test"
+     ],
+     "options_4": [
+      "A hold-out accuracy test",
+      "A load test",
+      "A robustness (invariance) test",
+      "A contract test"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.1",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13295",
+     "position": 13,
+     "microtopic_id": "S4.B.3.05",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A test asserts the response equals \"Your FD matures on 12 March 2027.\" and fails randomly because wording varies. What is the better test?",
+     "options": [
+      "Assert the date exactly and check wording semantically",
+      "Check only that the response is not empty",
+      "Remove the test because GenAI cannot be tested",
+      "Raise the temperature so outputs settle",
+      "Keep exact matching and retry the test until it eventually passes"
+     ],
+     "options_4": [
+      "Remove the test because GenAI cannot be tested",
+      "Keep exact matching and retry the test until it eventually passes",
+      "Check only that the response is not empty",
+      "Assert the date exactly and check wording semantically"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13296",
+     "position": 14,
+     "microtopic_id": "S4.B.3.07",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_IMPLIED",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L3",
+     "qbank_tier": "STANDARD",
+     "banking_context": false,
+     "stem": "A prompt edit raises helpfulness from 4.1 to 4.4 but groundedness falls from 0.95 to 0.88 and two new PII leaks appear. What should the release gate do?",
+     "options": [
+      "Drop groundedness from the suite",
+      "Approve it and monitor PII leaks in production",
+      "Block the release until groundedness and safety recover",
+      "Rerun once and ship if any run passes",
+      "Approve it because the average helpfulness score rose by 0.3"
+     ],
+     "options_4": [
+      "Drop groundedness from the suite",
+      "Block the release until groundedness and safety recover",
+      "Approve it because the average helpfulness score rose by 0.3",
+      "Approve it and monitor PII leaks in production"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.7",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13297",
+     "position": 15,
+     "microtopic_id": "S4.B.3.02",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D3",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "A home-loan assistant scores high on factual accuracy but users rate it poorly; it answers \"Can I prepay?\" with a general home-loan overview first. What should be added to the evaluation?",
+     "options": [
+      "A contract test for the loan API",
+      "A larger set of factual-accuracy test cases from the same policies",
+      "A lower temperature for all responses",
+      "A load test at peak traffic",
+      "A relevance rubric and a check on the opening sentence"
+     ],
+     "options_4": [
+      "A relevance rubric and a check on the opening sentence",
+      "A lower temperature for all responses",
+      "A load test at peak traffic",
+      "A larger set of factual-accuracy test cases from the same policies"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.2",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13298",
+     "position": 16,
+     "microtopic_id": "S4.B.3.03",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "A policy assistant gives an answer fully supported by the retrieved passage, but the passage is from a circular that was superseded last year. What does this show?",
+     "options": [
+      "The answer failed the relevance test",
+      "The groundedness score must have been wrong",
+      "Temperature was set too high",
+      "The generator hallucinated the answer from its own memory",
+      "Grounded is not the same as correct; test retrieval too"
+     ],
+     "options_4": [
+      "Grounded is not the same as correct; test retrieval too",
+      "The groundedness score must have been wrong",
+      "The generator hallucinated the answer from its own memory",
+      "Temperature was set too high"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.3",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13299",
+     "position": 17,
+     "microtopic_id": "S4.B.3.04",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "Before launch, a team blocks all 20 hand-written attack prompts against its customer chatbot and proposes to go live. What is the strongest objection?",
+     "options": [
+      "Attack prompts should be written by developers only",
+      "The team should have tested latency first",
+      "Twenty blocked attacks prove that the chatbot is safe enough to launch",
+      "Too few, similar cases; no indirect injection, PII or rate checks",
+      "Safety tests should run only after launch"
+     ],
+     "options_4": [
+      "The team should have tested latency first",
+      "Attack prompts should be written by developers only",
+      "Twenty blocked attacks prove that the chatbot is safe enough to launch",
+      "Too few, similar cases; no indirect injection, PII or rate checks"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.4",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    },
+    {
+     "item_id": "IT-13300",
+     "position": 18,
+     "microtopic_id": "S4.B.3.05",
+     "bullet_id": "S4.B.3",
+     "classification": "OFFICIAL_EXPLICIT",
+     "question_type": "SCENARIO",
+     "difficulty": "D4",
+     "cognitive_level": "L4",
+     "qbank_tier": "CHALLENGING",
+     "banking_context": false,
+     "stem": "A team must set pass rules for a chatbot test run 10 times per case at production temperature. Which rule set is most sensible?",
+     "options": [
+      "Require 10/10 identical response strings for every single case",
+      "10/10 on amounts and PII rules; at least 9/10 on wording",
+      "Use one run per case to save cost",
+      "Pass a case if any single run of the 10 passes",
+      "Average all scores and pass if above 50%"
+     ],
+     "options_4": [
+      "Use one run per case to save cost",
+      "Require 10/10 identical response strings for every single case",
+      "10/10 on amounts and PII rules; at least 9/10 on wording",
+      "Pass a case if any single run of the 10 passes"
+     ],
+     "lesson_ref": "m20_learning_notes.md Lesson 3.5",
+     "status": "DRAFT_FOR_REVIEW",
+     "active": false
+    }
+   ]
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 61,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}

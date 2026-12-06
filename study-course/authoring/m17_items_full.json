@@ -1,0 +1,2998 @@
+{
+ "dataset": "M17 practice items - AUTHOR RECORDS (contains keys; not learner-facing)",
+ "version": "m17-v1",
+ "status": "REVIEWED (see review block)",
+ "active": false,
+ "schema_ref": "academic/source/mock_blueprints.json#item_schema (urn:sbi-dm:schema:item)",
+ "items": [
+  {
+   "item_id": "IT-13080",
+   "microtopic_id": "S3.B.1.01",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "In Roy Fielding's definition, what kind of thing is REST?",
+   "options": [
+    "A messaging protocol standardised by the W3C for XML",
+    "An encryption scheme that protects HTTP request bodies",
+    "A programming language for writing web servers quickly",
+    "An architectural style defined by constraints",
+    "A query language for databases"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Fielding defined REST in his 2000 dissertation as an architectural style for distributed hypermedia systems, described by constraints such as client-server, stateless, cache and uniform interface (SRC-369).",
+   "distractor_rationales": {
+    "0": "That describes SOAP, a W3C XML protocol, not REST.",
+    "2": "REST is not a language; servers are written in ordinary languages.",
+    "4": "REST is not a query language.",
+    "1": "Encryption over HTTP is provided by TLS, not REST."
+   },
+   "reference_source_ids": [
+    "SRC-369"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A programming language for writing web servers quickly",
+     "An architectural style defined by constraints",
+     "An encryption scheme that protects HTTP request bodies",
+     "A messaging protocol standardised by the W3C for XML"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13080",
+    "shuffle_seed": "IT-13080-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13080-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13081",
+   "microtopic_id": "S3.B.1.03",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "Which class of HTTP status codes indicates a server error?",
+   "options": [
+    "5xx",
+    "1xx",
+    "4xx",
+    "3xx",
+    "2xx"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "MDN groups status codes into informational (1xx), successful (2xx), redirection (3xx), client error (4xx) and server error (5xx) (SRC-420).",
+   "distractor_rationales": {
+    "2": "4xx are client errors.",
+    "3": "3xx are redirections.",
+    "4": "2xx indicate success.",
+    "1": "1xx are informational."
+   },
+   "reference_source_ids": [
+    "SRC-420"
+   ],
+   "four_option_variant": {
+    "options": [
+     "4xx",
+     "3xx",
+     "5xx",
+     "2xx"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13081",
+    "shuffle_seed": "IT-13081-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-13081-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13082",
+   "microtopic_id": "S3.B.1.04",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "In a SOAP 1.2 message, which element is mandatory inside the Envelope?",
+   "options": [
+    "Security",
+    "Binding",
+    "Body",
+    "Endpoint",
+    "Header"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A SOAP message is an Envelope containing an optional Header and a mandatory Body (SRC-370).",
+   "distractor_rationales": {
+    "4": "The Header is optional.",
+    "0": "wsse:Security is an optional header block from WS-Security.",
+    "1": "Binding is a WSDL component, not part of a SOAP message.",
+    "3": "Endpoint is a WSDL component."
+   },
+   "reference_source_ids": [
+    "SRC-370"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Binding",
+     "Body",
+     "Header",
+     "Security"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13082",
+    "shuffle_seed": "IT-13082-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-13082-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13083",
+   "microtopic_id": "S3.B.1.01",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "What does the REST statelessness constraint require?",
+   "options": [
+    "Every response must contain links to all other resources in the API",
+    "Each request carries everything the server needs to understand it",
+    "Responses must never be cached by clients or by intermediaries",
+    "The application must not store any customer data in a database at all",
+    "The server must keep a session for each client between its requests"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Under the stateless constraint, each request from client to server must contain all the information needed to understand it and cannot rely on stored context on the server (SRC-369). Data can still live in a database.",
+   "distractor_rationales": {
+    "3": "Stateless refers to per-client session context on the server, not to stored business data.",
+    "4": "This is the opposite of statelessness.",
+    "2": "REST has a separate cache constraint that labels responses cacheable or not.",
+    "0": "That exaggerates HATEOAS, which is a different constraint."
+   },
+   "reference_source_ids": [
+    "SRC-369"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The server must keep a session for each client between its requests",
+     "The application must not store any customer data in a database at all",
+     "Each request carries everything the server needs to understand it",
+     "Every response must contain links to all other resources in the API"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13083",
+    "shuffle_seed": "IT-13083-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.1",
+   "shuffle_seed_5opt": "IT-13083-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13084",
+   "microtopic_id": "S3.B.1.02",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "Which group contains only methods that are idempotent?",
+   "options": [
+    "GET, POST and DELETE",
+    "GET, PUT and DELETE",
+    "PATCH, HEAD and POST",
+    "POST, PUT and PATCH",
+    "POST, OPTIONS and GET"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Safe methods (GET, HEAD, OPTIONS) are idempotent, as are PUT and DELETE; POST and PATCH are not guaranteed to be idempotent (SRC-042).",
+   "distractor_rationales": {
+    "0": "POST is not idempotent.",
+    "3": "POST and PATCH are not guaranteed idempotent.",
+    "2": "PATCH and POST are not guaranteed idempotent.",
+    "4": "POST is not idempotent."
+   },
+   "reference_source_ids": [
+    "SRC-042"
+   ],
+   "four_option_variant": {
+    "options": [
+     "GET, POST and DELETE",
+     "POST, PUT and PATCH",
+     "GET, PUT and DELETE",
+     "PATCH, HEAD and POST"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13084",
+    "shuffle_seed": "IT-13084-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-13084-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13085",
+   "microtopic_id": "S3.B.1.04",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "What is the main purpose of WSDL for a SOAP web service?",
+   "options": [
+    "To encrypt and sign individual parts of each SOAP message body",
+    "To limit how many requests each client may send per minute",
+    "To report processing errors back to the client inside the Body",
+    "To describe the service's interface, bindings and endpoints",
+    "To store the service's business data as structured XML records"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "WSDL 2.0 is an XML language for describing Web services: interfaces, bindings (transport and wire format), services and endpoints (SRC-389).",
+   "distractor_rationales": {
+    "0": "Message-level signing and encryption is WS-Security.",
+    "4": "WSDL describes the service; it does not store business data.",
+    "2": "Errors are reported with the SOAP Fault element.",
+    "1": "Rate limiting is not part of WSDL."
+   },
+   "reference_source_ids": [
+    "SRC-389"
+   ],
+   "four_option_variant": {
+    "options": [
+     "To store the service's business data as structured XML records",
+     "To report processing errors back to the client inside the Body",
+     "To describe the service's interface, bindings and endpoints",
+     "To encrypt and sign individual parts of each SOAP message body"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13085",
+    "shuffle_seed": "IT-13085-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.5",
+   "shuffle_seed_5opt": "IT-13085-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13086",
+   "microtopic_id": "S3.B.1.05",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "Which statement correctly contrasts REST with SOAP?",
+   "options": [
+    "REST is an architectural style using any format; SOAP is an XML protocol",
+    "REST requires XML with a WSDL contract; SOAP can use JSON or any other format",
+    "REST reports errors in a Fault element, while SOAP uses HTTP status codes",
+    "REST runs only on HTTPS, while SOAP runs only on plain HTTP connections",
+    "REST and SOAP are both protocols published as W3C Recommendations"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "REST is an architectural style (SRC-369) whose representations are usually JSON but not fixed; SOAP is a W3C XML-based protocol with Envelope, Header, Body and Fault (SRC-370).",
+   "distractor_rationales": {
+    "1": "This reverses the two: SOAP is XML-only and uses WSDL.",
+    "3": "Neither is tied to one of these transports in this way.",
+    "2": "This reverses error handling: SOAP uses Fault; REST uses status codes.",
+    "4": "REST is not a protocol or a W3C Recommendation."
+   },
+   "reference_source_ids": [
+    "SRC-369",
+    "SRC-370"
+   ],
+   "four_option_variant": {
+    "options": [
+     "REST is an architectural style using any format; SOAP is an XML protocol",
+     "REST requires XML with a WSDL contract; SOAP can use JSON or any other format",
+     "REST runs only on HTTPS, while SOAP runs only on plain HTTP connections",
+     "REST reports errors in a Fault element, while SOAP uses HTTP status codes"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13086",
+    "shuffle_seed": "IT-13086-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-13086-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13087",
+   "microtopic_id": "S3.B.1.06",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "In the request GET /accounts/123456/transactions?fromDate=2026-11-01&limit=50, what is \"123456\"?",
+   "options": [
+    "A request body field that holds the account number",
+    "A query parameter that filters transactions by account",
+    "A status code returned to the caller by the server",
+    "A path parameter that identifies the account resource",
+    "A request header that carries the caller's credentials"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "The path identifies which resource is addressed; values after \"?\" are query parameters that filter or page the result (SRC-371, SRC-372). Here 123456 is a path segment naming the account.",
+   "distractor_rationales": {
+    "1": "fromDate and limit are the query parameters; 123456 is in the path.",
+    "4": "Headers are separate lines such as Authorization; they are not in the URL.",
+    "0": "A GET request here has no body.",
+    "2": "Status codes are in the response, not the request URL."
+   },
+   "reference_source_ids": [
+    "SRC-371",
+    "SRC-372"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A path parameter that identifies the account resource",
+     "A request body field that holds the account number",
+     "A request header that carries the caller's credentials",
+     "A query parameter that filters transactions by account"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13087",
+    "shuffle_seed": "IT-13087-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 8,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.2",
+   "shuffle_seed_5opt": "IT-13087-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13088",
+   "microtopic_id": "S3.B.1.03",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "A request to generate a year-long account statement is queued for background processing, and the server replies at once with a link to check progress. Which status code fits?",
+   "options": [
+    "201 Created",
+    "304 Not Modified",
+    "202 Accepted",
+    "204 No Content",
+    "200 OK"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "202 means the request has been received but not yet acted upon; Microsoft's guidance uses 202 with a status link for asynchronous processing (SRC-420, SRC-372).",
+   "distractor_rationales": {
+    "0": "201 means a resource has already been created.",
+    "3": "204 means success with nothing to return; here work has not finished.",
+    "4": "200 signals the request has completed successfully.",
+    "1": "304 is a caching response for a conditional GET."
+   },
+   "reference_source_ids": [
+    "SRC-420",
+    "SRC-372"
+   ],
+   "four_option_variant": {
+    "options": [
+     "204 No Content",
+     "201 Created",
+     "202 Accepted",
+     "200 OK"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13088",
+    "shuffle_seed": "IT-13088-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-13088-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13089",
+   "microtopic_id": "S3.B.1.02",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "A client needs to change only the mobile number of a customer record, leaving every other field as it is. Which method fits best?",
+   "options": [
+    "PUT, because it updates only the fields that are sent in the body",
+    "PATCH, because it applies a partial update to the resource",
+    "HEAD, because it changes headers without sending a request body",
+    "GET, with the new number in the query string",
+    "DELETE, followed by POST of a fresh record with the new number"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "PATCH performs a partial update; PUT replaces the whole resource, so omitted fields would be replaced (SRC-372).",
+   "distractor_rationales": {
+    "0": "PUT replaces the entire resource; fields left out are not kept as they were.",
+    "3": "GET is safe and must not change server state.",
+    "4": "Deleting and re-creating is unnecessary and may lose the record's history and ID.",
+    "2": "HEAD is a safe read of headers; it does not change anything."
+   },
+   "reference_source_ids": [
+    "SRC-372"
+   ],
+   "four_option_variant": {
+    "options": [
+     "PATCH, because it applies a partial update to the resource",
+     "PUT, because it updates only the fields that are sent in the body",
+     "GET, with the new number in the query string",
+     "HEAD, because it changes headers without sending a request body"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13089",
+    "shuffle_seed": "IT-13089-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 10,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-13089-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13090",
+   "microtopic_id": "S3.B.1.03",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "The bank's API gateway forwards a balance request to the core system, which fails to answer within the gateway's time limit. Which status code should the gateway return?",
+   "options": [
+    "502 Bad Gateway",
+    "500 Internal Server Error",
+    "429 Too Many Requests",
+    "504 Gateway Timeout",
+    "408 Request Timeout"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "504 is returned when a server acting as a gateway cannot get a response from upstream in time; 502 means it got an invalid response (SRC-420).",
+   "distractor_rationales": {
+    "0": "502 means the upstream did answer, but with an invalid response.",
+    "1": "500 is a generic server fault; 504 is the specific case of an upstream timeout.",
+    "4": "408 concerns the client being too slow to send its request, not an upstream delay.",
+    "2": "429 means the client exceeded a rate limit."
+   },
+   "reference_source_ids": [
+    "SRC-420"
+   ],
+   "four_option_variant": {
+    "options": [
+     "429 Too Many Requests",
+     "504 Gateway Timeout",
+     "502 Bad Gateway",
+     "500 Internal Server Error"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13090",
+    "shuffle_seed": "IT-13090-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 11,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.4",
+   "shuffle_seed_5opt": "IT-13090-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13091",
+   "microtopic_id": "S3.B.1.02",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "A mobile app sends POST /payments for Rs 2,500. The connection drops before any response arrives, so the app cannot tell whether the payment was made. What is the safest way to allow a retry?",
+   "options": [
+    "Send the retry as PATCH, because PATCH is always idempotent in HTTP",
+    "Retry the same POST at once, since HTTP guarantees POST runs only one time",
+    "Send an idempotency key with the POST so the server can recognise a repeat",
+    "Retry the POST three times quickly and ask the customer to reverse any extras",
+    "Switch the retry to GET /payments with the amount placed in the query string"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "POST is not idempotent, so a blind retry can pay twice (SRC-042). An idempotency key lets the server return the original result for a repeated request; creating the payment with PUT at a client-chosen ID is the other safe pattern.",
+   "distractor_rationales": {
+    "1": "HTTP gives no such guarantee for POST; it is not idempotent.",
+    "4": "GET must be safe and must not create payments.",
+    "3": "Repeated blind retries risk several debits and push the problem onto customers.",
+    "0": "PATCH is not guaranteed to be idempotent."
+   },
+   "reference_source_ids": [
+    "SRC-042"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Send the retry as PATCH, because PATCH is always idempotent in HTTP",
+     "Switch the retry to GET /payments with the amount placed in the query string",
+     "Retry the same POST at once, since HTTP guarantees POST runs only one time",
+     "Send an idempotency key with the POST so the server can recognise a repeat"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13091",
+    "shuffle_seed": "IT-13091-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 12,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.3",
+   "shuffle_seed_5opt": "IT-13091-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13092",
+   "microtopic_id": "S3.B.1.05",
+   "bullet_id": "S3.B.1",
+   "section_id": "S3",
+   "stem": "A bank's stable core system exposes a SOAP service with a WSDL contract and WS-Security message signing. A new mobile app needs the same data quickly and in a light format. Which approach is most appropriate?",
+   "options": [
+    "Keep the SOAP service and put a REST/JSON façade in front of it for the mobile app",
+    "Replace WS-Security with Basic authentication so the SOAP service becomes RESTful",
+    "Copy the core database to the mobile app nightly so that no API calls are needed",
+    "Rewrite the core interface in REST at once and retire the SOAP service the same week",
+    "Make the mobile app call the SOAP service directly, parsing the XML envelopes on the phone"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D4",
+   "cognitive_level": "L5",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "REST with JSON suits mobile clients; the stable SOAP interface can stay, wrapped by a REST façade (for example at the gateway or integration layer), rather than being rewritten (Lesson 1.6, built on SRC-369 and SRC-370).",
+   "distractor_rationales": {
+    "3": "Rewriting a stable core interface quickly adds cost and risk with no need.",
+    "4": "Heavy XML and WS-Security handling on the phone is a poor fit for a light mobile client.",
+    "2": "Copying core data to devices creates serious security and freshness problems.",
+    "1": "Changing the authentication scheme does not turn SOAP into REST and weakens security."
+   },
+   "reference_source_ids": [
+    "SRC-369",
+    "SRC-370"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Replace WS-Security with Basic authentication so the SOAP service becomes RESTful",
+     "Keep the SOAP service and put a REST/JSON façade in front of it for the mobile app",
+     "Make the mobile app call the SOAP service directly, parsing the XML envelopes on the phone",
+     "Rewrite the core interface in REST at once and retire the SOAP service the same week"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13092",
+    "shuffle_seed": "IT-13092-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U1",
+   "set_position": 13,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 1.6",
+   "shuffle_seed_5opt": "IT-13092-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13093",
+   "microtopic_id": "S3.B.2.01",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "Which URI follows common REST naming guidance for the collection of a customer's orders?",
+   "options": [
+    "/orders/fetch/all/5",
+    "/customer/5/getOrders",
+    "/customers/5/orders",
+    "/listCustomerOrders/5",
+    "/getOrdersForCustomer?id=5"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Guidance is to base URIs on nouns, use plural collection names and express simple relationships as /customers/5/orders (SRC-372).",
+   "distractor_rationales": {
+    "4": "Uses a verb in the URI; the HTTP method already expresses the action.",
+    "1": "Mixes a singular collection name with a verb.",
+    "0": "Verbs and an unclear structure in the path.",
+    "3": "Verb-based name, not resource-based."
+   },
+   "reference_source_ids": [
+    "SRC-372"
+   ],
+   "four_option_variant": {
+    "options": [
+     "/getOrdersForCustomer?id=5",
+     "/customer/5/getOrders",
+     "/customers/5/orders",
+     "/orders/fetch/all/5"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13093",
+    "shuffle_seed": "IT-13093-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13093-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13094",
+   "microtopic_id": "S3.B.2.02",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "What is an OpenAPI document?",
+   "options": [
+    "A database schema that stores the API's request logs for later analysis",
+    "A language-agnostic description of an HTTP API, written in JSON or YAML",
+    "A gateway rule file that limits how many calls each client may make",
+    "An XML contract for SOAP services that defines envelopes and faults",
+    "A compiled library that a client must install before it can call the API"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The OpenAPI Specification defines a standard, programming-language-agnostic interface description for HTTP APIs, written in JSON or YAML (SRC-371).",
+   "distractor_rationales": {
+    "4": "Client code can be generated from it, but the document itself is a description.",
+    "0": "It describes the API contract, not log storage.",
+    "3": "That is WSDL for SOAP services.",
+    "2": "Rate-limit policies are gateway configuration, not the OpenAPI document."
+   },
+   "reference_source_ids": [
+    "SRC-371"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A language-agnostic description of an HTTP API, written in JSON or YAML",
+     "A database schema that stores the API's request logs for later analysis",
+     "A compiled library that a client must install before it can call the API",
+     "An XML contract for SOAP services that defines envelopes and faults"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13094",
+    "shuffle_seed": "IT-13094-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.2",
+   "shuffle_seed_5opt": "IT-13094-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13095",
+   "microtopic_id": "S3.B.2.03",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "Which request uses URI versioning?",
+   "options": [
+    "GET /customers/3 with Accept: application/vnd.bank.v2+json",
+    "GET /customers/3 with header api-version: 2",
+    "GET /customers/3?version=2",
+    "GET /customers/3 with no version information",
+    "GET /v2/customers/3"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Microsoft lists URI versioning (/v2/...), query-string versioning, header versioning and media-type versioning (SRC-372).",
+   "distractor_rationales": {
+    "2": "This is query-string versioning.",
+    "1": "This is header versioning.",
+    "0": "This is media-type versioning.",
+    "3": "No versioning scheme is used."
+   },
+   "reference_source_ids": [
+    "SRC-372"
+   ],
+   "four_option_variant": {
+    "options": [
+     "GET /customers/3 with header api-version: 2",
+     "GET /customers/3?version=2",
+     "GET /customers/3 with Accept: application/vnd.bank.v2+json",
+     "GET /v2/customers/3"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13095",
+    "shuffle_seed": "IT-13095-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-13095-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13096",
+   "microtopic_id": "S3.B.2.04",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "In HTTP Basic authentication, how are the credentials carried in the Authorization header?",
+   "options": [
+    "The user-id and password encrypted with the server's public key",
+    "A signed token issued by an authorization server after login",
+    "A client certificate presented during the TLS handshake",
+    "User-id and password joined by a colon, then Base64-encoded",
+    "The password hashed with SHA-256 and sent without the user-id"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "RFC 7617: the client joins user-id, a colon and the password and Base64-encodes the result (SRC-387). Base64 is an encoding, so TLS is required.",
+   "distractor_rationales": {
+    "4": "Basic sends both user-id and password, encoded, not hashed.",
+    "1": "That describes a bearer token, not Basic auth.",
+    "2": "That is mutual TLS.",
+    "0": "Basic applies no encryption; it relies on TLS."
+   },
+   "reference_source_ids": [
+    "SRC-387"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A signed token issued by an authorization server after login",
+     "A client certificate presented during the TLS handshake",
+     "The password hashed with SHA-256 and sent without the user-id",
+     "User-id and password joined by a colon, then Base64-encoded"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13096",
+    "shuffle_seed": "IT-13096-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13096-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13097",
+   "microtopic_id": "S3.B.2.04",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "What does binding an OAuth access token to a client's mutual-TLS certificate achieve?",
+   "options": [
+    "The token's claims become encrypted so no holder can read them",
+    "The authorization server can skip authenticating the client",
+    "The client no longer needs TLS when it calls the resource server",
+    "The token no longer needs an expiry time or any scope at all",
+    "A stolen token cannot be used without the matching private key"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "RFC 8705: binding an access token to the client certificate prevents the use of stolen tokens or replay by unauthorised parties (SRC-388).",
+   "distractor_rationales": {
+    "3": "Expiry and scopes remain good practice.",
+    "0": "Binding does not encrypt the token's contents.",
+    "2": "The binding works through mutual TLS, so TLS is still used.",
+    "1": "The client is authenticated through its certificate; authentication is not skipped."
+   },
+   "reference_source_ids": [
+    "SRC-388"
+   ],
+   "four_option_variant": {
+    "options": [
+     "The token's claims become encrypted so no holder can read them",
+     "The token no longer needs an expiry time or any scope at all",
+     "A stolen token cannot be used without the matching private key",
+     "The client no longer needs TLS when it calls the resource server"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13097",
+    "shuffle_seed": "IT-13097-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13097-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13098",
+   "microtopic_id": "S3.B.2.05",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "Which rate-limiting algorithm allows short bursts up to a set capacity while holding the long-run average rate?",
+   "options": [
+    "Round-robin queue",
+    "Fixed window counter",
+    "Sliding window log",
+    "Token bucket",
+    "Leaky bucket"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In a token bucket, tokens refill at a fixed rate up to a capacity; a burst can spend saved tokens, then the client is held to the refill rate (SRC-373).",
+   "distractor_rationales": {
+    "4": "A leaky bucket drains at a constant rate and smooths bursts.",
+    "1": "A fixed window counts per window; its boundary bursts are a weakness, not a designed feature.",
+    "2": "A sliding log counts exactly within the window and does not allow saved-up bursts.",
+    "0": "Round-robin is a load-balancing method, not a rate-limiting algorithm."
+   },
+   "reference_source_ids": [
+    "SRC-373"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Token bucket",
+     "Fixed window counter",
+     "Sliding window log",
+     "Leaky bucket"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13098",
+    "shuffle_seed": "IT-13098-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-13098-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13099",
+   "microtopic_id": "S3.B.2.06",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "What is the difference between deprecating and retiring an API version?",
+   "options": [
+    "Deprecation adds new features to a version; retirement fixes its security bugs",
+    "Deprecated ones still work but get no new features; retired ones are off",
+    "They are two names for the same lifecycle stage",
+    "Deprecation applies only to SOAP services; retirement applies only to REST APIs",
+    "Deprecated versions are switched off at once; retired ones keep working for a year"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A deprecated API stays operational but receives no new updates, giving users time to migrate; retirement permanently removes and disables it (SRC-385).",
+   "distractor_rationales": {
+    "4": "This reverses the two stages.",
+    "3": "Both stages apply to any API style.",
+    "0": "Deprecation freezes a version; it does not add features.",
+    "2": "They are distinct, consecutive stages."
+   },
+   "reference_source_ids": [
+    "SRC-385"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Deprecated versions are switched off at once; retired ones keep working for a year",
+     "Deprecated ones still work but get no new features; retired ones are off",
+     "Deprecation applies only to SOAP services; retirement applies only to REST APIs",
+     "Deprecation adds new features to a version; retirement fixes its security bugs"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13099",
+    "shuffle_seed": "IT-13099-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.6",
+   "shuffle_seed_5opt": "IT-13099-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13100",
+   "microtopic_id": "S3.B.2.03",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "Which change to a published account API is a breaking change that calls for a new version?",
+   "options": [
+    "Adding a new endpoint for downloading statements as PDF",
+    "Adding a new optional field branchName to the response",
+    "Adding a new optional query parameter to sort the results",
+    "Renaming the response field balance to availableBalance",
+    "Fixing a typo in the documentation of an existing endpoint"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Breaking changes are not backward compatible and should be released as a new version; additive, non-breaking changes usually are not (SRC-385). Renaming a field breaks clients that read the old name.",
+   "distractor_rationales": {
+    "1": "Adding an optional field does not break clients that ignore unknown fields.",
+    "0": "A new endpoint leaves existing calls unchanged.",
+    "2": "An optional parameter does not affect existing requests.",
+    "4": "Documentation fixes do not change the API's behaviour."
+   },
+   "reference_source_ids": [
+    "SRC-385"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Adding a new endpoint for downloading statements as PDF",
+     "Adding a new optional field branchName to the response",
+     "Renaming the response field balance to availableBalance",
+     "Adding a new optional query parameter to sort the results"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13100",
+    "shuffle_seed": "IT-13100-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 8,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.3",
+   "shuffle_seed_5opt": "IT-13100-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13101",
+   "microtopic_id": "S3.B.2.01",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "A payment API must return errors in one consistent, machine-readable shape. Which design follows RFC 9457?",
+   "options": [
+    "A different custom error format chosen by each endpoint's own team",
+    "Always HTTP 200, with an \"error\": true flag inside the normal body",
+    "A plain-text body that holds the server's full stack trace for debugging",
+    "An empty body, relying on the status code alone",
+    "A JSON body with type, title, status, detail and instance members"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "RFC 9457 defines problem details (application/problem+json) with members type, title, status, detail and instance (SRC-382).",
+   "distractor_rationales": {
+    "2": "Stack traces leak internals and are not a standard error format.",
+    "1": "Hiding errors behind 200 breaks HTTP semantics and client handling.",
+    "0": "Per-endpoint formats are exactly the inconsistency to avoid.",
+    "3": "An empty body gives the client nothing specific to act on."
+   },
+   "reference_source_ids": [
+    "SRC-382"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A plain-text body that holds the server's full stack trace for debugging",
+     "Always HTTP 200, with an \"error\": true flag inside the normal body",
+     "A different custom error format chosen by each endpoint's own team",
+     "A JSON body with type, title, status, detail and instance members"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13101",
+    "shuffle_seed": "IT-13101-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 9,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.1",
+   "shuffle_seed_5opt": "IT-13101-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13102",
+   "microtopic_id": "S3.B.2.05",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "A partner exceeds its limit of 100 requests per minute. What should the API return, and how should the partner's client react?",
+   "options": [
+    "503 with no headers; the client retries immediately in a loop until it succeeds",
+    "404 Not Found; the client removes the endpoint from its configuration",
+    "429 with Retry-After; the client waits, then retries with backoff and jitter",
+    "200 with an empty body; the client assumes no data exists and moves on",
+    "401 Unauthorized; the client requests a fresh access token and repeats the call"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "429 Too Many Requests may carry Retry-After (SRC-071); clients should back off exponentially with jitter (SRC-070).",
+   "distractor_rationales": {
+    "0": "503 means the service is unavailable to everyone, and tight retry loops worsen overload.",
+    "4": "The token is valid; the problem is request rate, not authentication.",
+    "3": "Hiding the limit behind 200 misleads the client.",
+    "1": "The endpoint exists; only the rate is the issue."
+   },
+   "reference_source_ids": [
+    "SRC-071",
+    "SRC-070"
+   ],
+   "four_option_variant": {
+    "options": [
+     "429 with Retry-After; the client waits, then retries with backoff and jitter",
+     "503 with no headers; the client retries immediately in a loop until it succeeds",
+     "401 Unauthorized; the client requests a fresh access token and repeats the call",
+     "200 with an empty body; the client assumes no data exists and moves on"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13102",
+    "shuffle_seed": "IT-13102-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 10,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-13102-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13103",
+   "microtopic_id": "S3.B.2.04",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "A fintech partner's server calls the bank's account-verification API, with no customer present. Which combination gives the strongest authentication of the partner?",
+   "options": [
+    "A long-lived API key in a query parameter, so the partner can test calls easily in a browser",
+    "An API key embedded in the bank's public mobile app and shared with the partner",
+    "Mutual TLS plus a short-lived, narrowly scoped client-credentials token",
+    "No authentication, relying on the partner's IP address published on its website",
+    "HTTP Basic authentication with a shared password sent over plain HTTP for speed"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Mutual TLS authenticates the client by certificate and can bind tokens (SRC-388); the client credentials grant gives a machine client a scoped access token (SRC-023); bearer tokens should be short-lived and sent over TLS (SRC-364).",
+   "distractor_rationales": {
+    "0": "Static keys in URLs leak into logs and carry no scope or expiry.",
+    "4": "Basic over plain HTTP sends the password in cleartext (SRC-387).",
+    "1": "Keys in public apps can be extracted by anyone.",
+    "3": "A published IP address is not authentication."
+   },
+   "reference_source_ids": [
+    "SRC-388",
+    "SRC-023",
+    "SRC-364"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A long-lived API key in a query parameter, so the partner can test calls easily in a browser",
+     "Mutual TLS plus a short-lived, narrowly scoped client-credentials token",
+     "An API key embedded in the bank's public mobile app and shared with the partner",
+     "HTTP Basic authentication with a shared password sent over plain HTTP for speed"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13103",
+    "shuffle_seed": "IT-13103-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 11,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.4",
+   "shuffle_seed_5opt": "IT-13103-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13104",
+   "microtopic_id": "S3.B.2.05",
+   "bullet_id": "S3.B.2",
+   "section_id": "S3",
+   "stem": "An API uses a fixed one-minute window limit of 100 requests. Logs show a client sent 100 requests at 10:00:59 and 100 more at 10:01:00, and all were accepted. What explains this, and which change prevents it?",
+   "options": [
+    "Boundary burst; a sliding window would count all 200 in the last minute",
+    "Normal quota use; a monthly quota would block the second batch",
+    "A gateway bug; fixed windows always reject any second batch inside one minute",
+    "Clock drift on the client; asking clients to sync their clocks fixes the problem",
+    "Token bucket behaviour; switching to a fixed window would stop the burst"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A fixed window resets at each boundary, so a client can send up to twice the limit across the edge; sliding-window methods count requests within the last window (SRC-373).",
+   "distractor_rationales": {
+    "2": "This is expected fixed-window behaviour, not a bug.",
+    "3": "Server-side windows do not depend on client clocks.",
+    "4": "The system already uses a fixed window; that is the cause.",
+    "1": "A monthly quota caps total volume, not short bursts."
+   },
+   "reference_source_ids": [
+    "SRC-373"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Clock drift on the client; asking clients to sync their clocks fixes the problem",
+     "Boundary burst; a sliding window would count all 200 in the last minute",
+     "A gateway bug; fixed windows always reject any second batch inside one minute",
+     "Token bucket behaviour; switching to a fixed window would stop the burst"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13104",
+    "shuffle_seed": "IT-13104-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U2",
+   "set_position": 12,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 2.5",
+   "shuffle_seed_5opt": "IT-13104-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13105",
+   "microtopic_id": "S3.B.3.02",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "Which gateway function combines several back-end calls into a single response for the client?",
+   "options": [
+    "TLS termination",
+    "Offloading",
+    "Throttling",
+    "Aggregation",
+    "Routing"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Gateway aggregation combines multiple back-end requests into one client request to reduce chattiness (SRC-377).",
+   "distractor_rationales": {
+    "4": "Routing sends each request to the right back end.",
+    "1": "Offloading moves shared concerns such as authentication into the gateway.",
+    "2": "Throttling limits request rates.",
+    "0": "TLS termination ends the encrypted connection at the gateway."
+   },
+   "reference_source_ids": [
+    "SRC-377"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Throttling",
+     "Routing",
+     "Offloading",
+     "Aggregation"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13105",
+    "shuffle_seed": "IT-13105-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-13105-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13106",
+   "microtopic_id": "S3.B.3.06",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "Which of these stores messages in partitioned logs that consumers read by tracking their own offset?",
+   "options": [
+    "A canonical data model",
+    "An API gateway",
+    "A webhook endpoint",
+    "A WSDL contract",
+    "Apache Kafka"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Kafka consumers track their position (offset) in a partition, and ordering holds within a partition (SRC-375).",
+   "distractor_rationales": {
+    "1": "A gateway routes and secures API calls; it does not store message logs.",
+    "2": "A webhook endpoint receives HTTP POST callbacks.",
+    "3": "WSDL describes SOAP services.",
+    "0": "A canonical data model is an agreed message format, not a store."
+   },
+   "reference_source_ids": [
+    "SRC-375"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A webhook endpoint",
+     "An API gateway",
+     "A WSDL contract",
+     "Apache Kafka"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13106",
+    "shuffle_seed": "IT-13106-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.6",
+   "shuffle_seed_5opt": "IT-13106-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13107",
+   "microtopic_id": "S3.B.3.01",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "In API-led connectivity, what is the role of a process API?",
+   "options": [
+    "It formats data specifically for one mobile app or user interface",
+    "It replaces every system API so the core systems are called directly",
+    "It connects directly to a single core system such as a database or CRM",
+    "It encrypts traffic between the gateway and the back-end services",
+    "It combines data from system APIs and applies reusable business logic"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Trailhead: system APIs connect to core systems; process APIs orchestrate and process data from system APIs and other process APIs; experience APIs deliver data optimised for interfaces or devices (SRC-374).",
+   "distractor_rationales": {
+    "2": "That is a system API.",
+    "0": "That is an experience API.",
+    "3": "Encryption is TLS, not an API layer.",
+    "1": "Process APIs build on system APIs; they do not replace them."
+   },
+   "reference_source_ids": [
+    "SRC-374"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It encrypts traffic between the gateway and the back-end services",
+     "It connects directly to a single core system such as a database or CRM",
+     "It formats data specifically for one mobile app or user interface",
+     "It combines data from system APIs and applies reusable business logic"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13107",
+    "shuffle_seed": "IT-13107-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-13107-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13108",
+   "microtopic_id": "S3.B.3.03",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "Which feature is typical of microservices but NOT of classic SOA?",
+   "options": [
+    "Each service manages its own database and is deployed independently",
+    "Integration logic sits in a central enterprise service bus",
+    "Services are intended to be reused by several applications",
+    "Services expose reusable business capabilities through defined contracts",
+    "Services communicate across the network rather than in one process"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "Microservices are small services in their own process, independently deployable, usually managing their own database (SRC-067). Classic SOA often shares enterprise databases and puts integration logic in an ESB.",
+   "distractor_rationales": {
+    "3": "Both SOA and microservices use service contracts.",
+    "4": "Both are distributed across the network.",
+    "1": "A central ESB is typical of SOA, not microservices.",
+    "2": "Reuse is a core aim of SOA."
+   },
+   "reference_source_ids": [
+    "SRC-067"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Services expose reusable business capabilities through defined contracts",
+     "Integration logic sits in a central enterprise service bus",
+     "Services communicate across the network rather than in one process",
+     "Each service manages its own database and is deployed independently"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13108",
+    "shuffle_seed": "IT-13108-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-13108-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13109",
+   "microtopic_id": "S3.B.3.04",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "How does a publish-subscribe topic differ from a point-to-point queue?",
+   "options": [
+    "Every subscriber to a topic gets a copy; a queued message goes to one consumer",
+    "A topic requires SOAP messages; a queue requires JSON message bodies",
+    "A topic delivers each message to one consumer; a queue sends a copy to every reader",
+    "A topic stores messages permanently; a queue deletes messages before delivery",
+    "A topic works only synchronously; a queue works only over HTTP connections"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A Publish-Subscribe Channel delivers a copy of each message to every subscriber; a Point-to-Point Channel ensures only one receiver consumes a message (SRC-376, SRC-072).",
+   "distractor_rationales": {
+    "2": "This reverses the two.",
+    "3": "Retention varies by product; this is not the defining difference.",
+    "4": "Both are forms of asynchronous messaging, not tied to HTTP.",
+    "1": "Neither requires a particular payload format."
+   },
+   "reference_source_ids": [
+    "SRC-376",
+    "SRC-072"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A topic stores messages permanently; a queue deletes messages before delivery",
+     "Every subscriber to a topic gets a copy; a queued message goes to one consumer",
+     "A topic works only synchronously; a queue works only over HTTP connections",
+     "A topic delivers each message to one consumer; a queue sends a copy to every reader"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13109",
+    "shuffle_seed": "IT-13109-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 5,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-13109-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13110",
+   "microtopic_id": "S3.B.3.05",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "Under at-least-once delivery, what can happen to a message?",
+   "options": [
+    "It is never lost but may be delivered more than once",
+    "It is delivered only when every consumer is online",
+    "It is delivered exactly once with no extra features",
+    "It is always delivered in global order across partitions",
+    "It may be lost but is never delivered more than once"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 3,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "At least once: messages are never lost but may be redelivered; at most once: may be lost, never redelivered (SRC-375).",
+   "distractor_rationales": {
+    "4": "That is at-most-once.",
+    "2": "Exactly-once needs extra features such as an idempotent producer and transactions.",
+    "1": "Brokers store messages for consumers that are offline.",
+    "3": "Ordering is guaranteed only within a partition."
+   },
+   "reference_source_ids": [
+    "SRC-375"
+   ],
+   "four_option_variant": {
+    "options": [
+     "It is never lost but may be delivered more than once",
+     "It is delivered exactly once with no extra features",
+     "It may be lost but is never delivered more than once",
+     "It is delivered only when every consumer is online"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13110",
+    "shuffle_seed": "IT-13110-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 6,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-13110-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13111",
+   "microtopic_id": "S3.B.3.07",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "An integration component waits for responses from three credit bureaus and, once all have arrived, publishes one combined message. Which pattern is this?",
+   "options": [
+    "Splitter",
+    "Message filter",
+    "Recipient list",
+    "Message translator",
+    "Aggregator"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "An Aggregator collects related messages until a complete set has arrived, then publishes a single combined message (SRC-376).",
+   "distractor_rationales": {
+    "0": "A splitter breaks one message into several.",
+    "3": "A translator changes a message's format.",
+    "1": "A filter passes or drops messages.",
+    "2": "A recipient list sends one message to several receivers."
+   },
+   "reference_source_ids": [
+    "SRC-376"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Message translator",
+     "Splitter",
+     "Aggregator",
+     "Message filter"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13111",
+    "shuffle_seed": "IT-13111-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 7,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.7",
+   "shuffle_seed_5opt": "IT-13111-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13112",
+   "microtopic_id": "S3.B.3.02",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "An architect proposes putting the loan-eligibility rules inside the API gateway \"since every request passes through it anyway\". What is the best response?",
+   "options": [
+    "Agree, since gateways are designed to hold all of a bank's business rules",
+    "Disagree, since gateways work only with SOAP",
+    "Keep the gateway to shared concerns; rules belong in the loan service",
+    "Disagree, since gateways cannot inspect request contents or apply any policy",
+    "Agree, since putting rules there removes the need for any back-end services"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Gateway offloading covers shared concerns such as authentication, TLS termination, rate limiting and logging (SRC-377); business rules stay in services so the gateway does not become a central bottleneck that every team must change.",
+   "distractor_rationales": {
+    "0": "Gateways handle cross-cutting concerns, not all business logic.",
+    "4": "Services are still needed to implement the business.",
+    "3": "Gateways can validate and apply policies, so this reason is wrong.",
+    "1": "Gateways work with REST and other API styles."
+   },
+   "reference_source_ids": [
+    "SRC-377"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Keep the gateway to shared concerns; rules belong in the loan service",
+     "Disagree, since gateways cannot inspect request contents or apply any policy",
+     "Agree, since putting rules there removes the need for any back-end services",
+     "Agree, since gateways are designed to hold all of a bank's business rules"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13112",
+    "shuffle_seed": "IT-13112-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 8,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.3",
+   "shuffle_seed_5opt": "IT-13112-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13113",
+   "microtopic_id": "S3.B.3.03",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "A bank's ESB holds the routing and transformation logic for 60 services, owned by one middleware team. Every loan-rule change must wait for an ESB release. What is the main trade-off of moving the loan product to microservices?",
+   "options": [
+    "Independent change for the loan team, but harder monitoring and data consistency",
+    "Security improves automatically, because microservices cannot be reached over a network",
+    "Data consistency becomes simpler, because all services then share one central database",
+    "Release speed falls, as the ESB team must approve each deploy",
+    "Nothing is gained, because microservices still keep all integration logic inside the ESB"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Microservices are independently deployable and own their data (SRC-067), so the loan team can change on its own schedule; the cost is distributed operations: monitoring, service discovery and consistency across services.",
+   "distractor_rationales": {
+    "3": "Independent deployment removes the central release dependency.",
+    "4": "Microservices move integration logic out of a central bus.",
+    "1": "Microservices communicate over the network and need their own security.",
+    "2": "Microservices usually have a database per service, which makes consistency harder."
+   },
+   "reference_source_ids": [
+    "SRC-067"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Security improves automatically, because microservices cannot be reached over a network",
+     "Release speed falls, as the ESB team must approve each deploy",
+     "Nothing is gained, because microservices still keep all integration logic inside the ESB",
+     "Independent change for the loan team, but harder monitoring and data consistency"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13113",
+    "shuffle_seed": "IT-13113-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 9,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.2",
+   "shuffle_seed_5opt": "IT-13113-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13114",
+   "microtopic_id": "S3.B.3.04",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "A \"loan disbursed\" message must reach accounting, the SMS service and the data warehouse. The team put it on one queue that all three read, and each system now misses most messages. What is the fix?",
+   "options": [
+    "Shorten the queue's retention time so that messages are delivered sooner",
+    "Publish to a topic with a subscription for each of the three systems",
+    "Send each message three times to the same queue in quick succession",
+    "Make the three systems poll the loan database every second for changes",
+    "Add more consumer instances to the queue so that messages are read faster"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "On a point-to-point queue each message goes to only one consumer; a publish-subscribe topic gives every subscriber its own copy (SRC-376, SRC-072).",
+   "distractor_rationales": {
+    "4": "More consumers on a queue still share messages; each goes to one of them.",
+    "0": "Retention does not change who receives a message.",
+    "3": "Polling the database couples systems and adds load.",
+    "2": "Duplicates on one queue still land with whichever consumer takes them, unpredictably."
+   },
+   "reference_source_ids": [
+    "SRC-376",
+    "SRC-072"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Add more consumer instances to the queue so that messages are read faster",
+     "Shorten the queue's retention time so that messages are delivered sooner",
+     "Publish to a topic with a subscription for each of the three systems",
+     "Make the three systems poll the loan database every second for changes"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13114",
+    "shuffle_seed": "IT-13114-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 10,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.4",
+   "shuffle_seed_5opt": "IT-13114-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13115",
+   "microtopic_id": "S3.B.3.05",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "A consumer credits interest from a queue. It processes a message, credits Rs 120, then crashes before acknowledging; the broker redelivers and the account is credited twice. Which change best prevents this?",
+   "options": [
+    "Acknowledge each message before processing it so redelivery never happens",
+    "Send all failed messages straight to the dead-letter queue without a retry",
+    "Record processed message IDs and skip repeats (idempotent consumer)",
+    "Switch the queue to a topic so that every service receives the credit",
+    "Run more consumer instances to shorten the crash window"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 3,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Processing before committing gives at-least-once delivery, so redelivery after a crash is expected (SRC-375); an Idempotent Receiver can safely receive the same message more than once (SRC-376).",
+   "distractor_rationales": {
+    "0": "Committing first gives at-most-once delivery: a crash would lose the credit instead.",
+    "1": "The DLQ is for messages that keep failing, not for normal redelivery.",
+    "4": "More instances do not remove duplicates after a crash.",
+    "3": "A topic would deliver the credit message to more consumers, not fewer."
+   },
+   "reference_source_ids": [
+    "SRC-375",
+    "SRC-376"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Acknowledge each message before processing it so redelivery never happens",
+     "Send all failed messages straight to the dead-letter queue without a retry",
+     "Run more consumer instances to shorten the crash window",
+     "Record processed message IDs and skip repeats (idempotent consumer)"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13115",
+    "shuffle_seed": "IT-13115-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 11,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.5",
+   "shuffle_seed_5opt": "IT-13115-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13116",
+   "microtopic_id": "S3.B.3.01",
+   "bullet_id": "S3.B.3",
+   "section_id": "S3",
+   "stem": "A bank has core banking, CRM and loan systems. Mobile, branch and chatbot channels each need a combined customer view, and more channels are planned. Each channel team now builds its own links to all three back ends. Which design best reduces duplication as channels grow?",
+   "options": [
+    "Keep point-to-point links, and ask every new channel team to copy the code of the mobile team",
+    "Put the customer-view logic into the mobile app and let other channels call the app",
+    "System APIs per back end, one reusable process API, and a thin experience API per channel",
+    "Let each channel read the three back-end databases directly with shared read-only credentials",
+    "Merge all three back ends into a single new database before allowing any further channels"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D4",
+   "cognitive_level": "L5",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "API-led connectivity layers system, process and experience APIs so new consumers reuse existing APIs instead of building new point-to-point links (SRC-374). Point-to-point links grow roughly as n(n-1)/2.",
+   "distractor_rationales": {
+    "0": "Copying code multiplies point-to-point links and duplicated logic.",
+    "3": "Direct database access bypasses business rules and couples channels to schemas.",
+    "4": "A large migration is not needed to solve channel duplication.",
+    "1": "A mobile app is not a server-side integration layer."
+   },
+   "reference_source_ids": [
+    "SRC-374"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Keep point-to-point links, and ask every new channel team to copy the code of the mobile team",
+     "Merge all three back ends into a single new database before allowing any further channels",
+     "Let each channel read the three back-end databases directly with shared read-only credentials",
+     "System APIs per back end, one reusable process API, and a thin experience API per channel"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13116",
+    "shuffle_seed": "IT-13116-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U3",
+   "set_position": 12,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 3.1",
+   "shuffle_seed_5opt": "IT-13116-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13117",
+   "microtopic_id": "S3.B.4.02",
+   "bullet_id": "S3.B.4",
+   "section_id": "S3",
+   "stem": "Which standard specifies messages for card-originated financial transactions exchanged between acquirers and card issuers?",
+   "options": [
+    "ISO 4217",
+    "ISO 8583",
+    "ISO 20022",
+    "ISO 9001",
+    "ISO 27001"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "ISO 8583 provides a common interface for card-originated financial transaction messages between acquirers and issuers (SRC-383). ISO 20022 is the broad financial messaging methodology (SRC-378).",
+   "distractor_rationales": {
+    "2": "ISO 20022 covers broad financial messaging such as payments and securities.",
+    "4": "ISO 27001 is an information-security management standard.",
+    "3": "ISO 9001 is a quality-management standard.",
+    "0": "ISO 4217 defines currency codes."
+   },
+   "reference_source_ids": [
+    "SRC-383",
+    "SRC-378"
+   ],
+   "four_option_variant": {
+    "options": [
+     "ISO 27001",
+     "ISO 8583",
+     "ISO 9001",
+     "ISO 20022"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13117",
+    "shuffle_seed": "IT-13117-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U4",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 4.2",
+   "shuffle_seed_5opt": "IT-13117-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13118",
+   "microtopic_id": "S3.B.4.04",
+   "bullet_id": "S3.B.4",
+   "section_id": "S3",
+   "stem": "Which pattern passes on only the messages that meet given criteria and discards the rest?",
+   "options": [
+    "Aggregator",
+    "Content enricher",
+    "Splitter",
+    "Recipient list",
+    "Message filter"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A Message Filter lets a message through only if it meets given criteria and discards the rest (SRC-376).",
+   "distractor_rationales": {
+    "3": "A recipient list forwards a message to several chosen receivers.",
+    "0": "An aggregator combines several messages into one.",
+    "2": "A splitter breaks one message into several.",
+    "1": "An enricher adds data to a message."
+   },
+   "reference_source_ids": [
+    "SRC-376"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Message filter",
+     "Recipient list",
+     "Splitter",
+     "Aggregator"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13118",
+    "shuffle_seed": "IT-13118-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U4",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 4.4",
+   "shuffle_seed_5opt": "IT-13118-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13119",
+   "microtopic_id": "S3.B.4.05",
+   "bullet_id": "S3.B.4",
+   "section_id": "S3",
+   "stem": "What distinguishes choreography from orchestration?",
+   "options": [
+    "All services must share one database and one schema",
+    "Services may communicate only through a shared file",
+    "A central component directs each service step by step",
+    "Every step must run synchronously over SOAP messages",
+    "Services react to events with no central coordinator"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In choreography each service publishes and subscribes to events and decides for itself what to do, with no central coordinator; in orchestration a central orchestrator directs the services (SRC-073).",
+   "distractor_rationales": {
+    "2": "That describes orchestration.",
+    "0": "Neither style requires a shared database.",
+    "3": "Choreography usually uses asynchronous events.",
+    "1": "Shared files are a different integration style."
+   },
+   "reference_source_ids": [
+    "SRC-073"
+   ],
+   "four_option_variant": {
+    "options": [
+     "A central component directs each service step by step",
+     "Services react to events with no central coordinator",
+     "All services must share one database and one schema",
+     "Every step must run synchronously over SOAP messages"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13119",
+    "shuffle_seed": "IT-13119-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U4",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 4.5",
+   "shuffle_seed_5opt": "IT-13119-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13120",
+   "microtopic_id": "S3.B.4.06",
+   "bullet_id": "S3.B.4",
+   "section_id": "S3",
+   "stem": "A webhook receiver gets an HTTP POST claiming to be a payment-status event. What should it do before acting on it?",
+   "options": [
+    "Recompute the HMAC signature with the secret; compare in constant time",
+    "Poll the provider every second instead, since webhooks cannot be verified",
+    "Accept the event only if its JSON body contains the word \"verified\"",
+    "Reply with the shared secret so that the provider can confirm its identity",
+    "Trust the event, because only the provider could know the receiver's URL"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "GitHub's guidance: validate the signature before processing by recomputing the HMAC SHA-256 digest with the shared secret and comparing in constant time, never with plain equality (SRC-386).",
+   "distractor_rationales": {
+    "4": "URLs leak; anyone who learns one could send fake events.",
+    "3": "The secret must never be sent back or exposed.",
+    "1": "Webhooks can be verified by signature; polling wastes calls.",
+    "2": "Body text can be forged; only the signature proves origin."
+   },
+   "reference_source_ids": [
+    "SRC-386"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Recompute the HMAC signature with the secret; compare in constant time",
+     "Poll the provider every second instead, since webhooks cannot be verified",
+     "Reply with the shared secret so that the provider can confirm its identity",
+     "Trust the event, because only the provider could know the receiver's URL"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13120",
+    "shuffle_seed": "IT-13120-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U4",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 4.6",
+   "shuffle_seed_5opt": "IT-13120-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13121",
+   "microtopic_id": "S3.B.4.01",
+   "bullet_id": "S3.B.4",
+   "section_id": "S3",
+   "stem": "Eight bank systems exchange customer data in different formats. Why does adopting a canonical data model reduce integration work?",
+   "options": [
+    "It removes the need to validate any incoming customer message",
+    "It merges the eight systems' databases into one shared database",
+    "Each pair of systems agrees its own format",
+    "It forces every system to switch its internal storage to XML",
+    "Each system translates only to and from one shared format"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A Canonical Data Model is an application-independent format each application translates to and from, so fewer translators are needed (SRC-376): 2n instead of up to n(n-1).",
+   "distractor_rationales": {
+    "1": "A canonical model is a message format, not a shared database.",
+    "0": "Messages must still be validated.",
+    "3": "Systems keep their internal formats; only the exchange format is shared.",
+    "2": "Pairwise private formats are the problem a canonical model solves."
+   },
+   "reference_source_ids": [
+    "SRC-376"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Each system translates only to and from one shared format",
+     "It forces every system to switch its internal storage to XML",
+     "It removes the need to validate any incoming customer message",
+     "It merges the eight systems' databases into one shared database"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13121",
+    "shuffle_seed": "IT-13121-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U4",
+   "set_position": 5,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 4.1",
+   "shuffle_seed_5opt": "IT-13121-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13122",
+   "microtopic_id": "S3.B.4.03",
+   "bullet_id": "S3.B.4",
+   "section_id": "S3",
+   "stem": "Before a payment message is routed, an integration step looks up the IFSC code and adds the beneficiary bank's name and branch to the message. Which pattern is this?",
+   "options": [
+    "Message filter",
+    "Message translator",
+    "Dead letter channel",
+    "Content-based router",
+    "Content enricher"
+   ],
+   "answer_index": 4,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A Content Enricher accesses an external data source to add missing information to a message (SRC-376).",
+   "distractor_rationales": {
+    "0": "A filter passes or drops messages; it adds nothing.",
+    "3": "A router chooses a destination; it does not add data.",
+    "1": "A translator changes format, not content from another source.",
+    "2": "A dead letter channel holds messages that cannot be delivered or processed."
+   },
+   "reference_source_ids": [
+    "SRC-376"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Content enricher",
+     "Message filter",
+     "Content-based router",
+     "Message translator"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13122",
+    "shuffle_seed": "IT-13122-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U4",
+   "set_position": 6,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 4.3",
+   "shuffle_seed_5opt": "IT-13122-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13123",
+   "microtopic_id": "S3.B.4.04",
+   "bullet_id": "S3.B.4",
+   "section_id": "S3",
+   "stem": "Each high-value transfer must be sent to core banking, AML screening and the audit store, while low-value transfers go only to core banking. Which pattern decides the receivers for each message?",
+   "options": [
+    "Message translator",
+    "Recipient list",
+    "Point-to-point channel",
+    "Message filter",
+    "Splitter"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 2,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "A Recipient List inspects each message, determines a list of recipients and forwards the message to each of them (SRC-376).",
+   "distractor_rationales": {
+    "3": "A filter has one output and drops what does not match.",
+    "4": "A splitter breaks one message into parts; it does not choose recipients.",
+    "0": "A translator converts format.",
+    "2": "A point-to-point channel delivers each message to a single receiver."
+   },
+   "reference_source_ids": [
+    "SRC-376"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Message translator",
+     "Splitter",
+     "Message filter",
+     "Recipient list"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13123",
+    "shuffle_seed": "IT-13123-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U4",
+   "set_position": 7,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 4.4",
+   "shuffle_seed_5opt": "IT-13123-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13124",
+   "microtopic_id": "S3.B.4.05",
+   "bullet_id": "S3.B.4",
+   "section_id": "S3",
+   "stem": "Loan origination runs fixed steps: KYC, bureau check, scoring, underwriter approval, sanction letter and disbursement. Auditors need one place to see each application's status and failures. Which coordination style fits best, and why?",
+   "options": [
+    "Orchestration, because flow, state and error handling sit in one auditable place",
+    "Choreography, because services reacting to events give auditors the clearest end-to-end view",
+    "Neither; each loan step should be a separate batch job with no link to the others",
+    "Choreography, because ordered steps with human approvals cannot be run by an orchestrator",
+    "Orchestration, because services then need no logs"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 4,
+   "difficulty": "D4",
+   "cognitive_level": "L4",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "An orchestrator holds the process order and handles failures centrally, giving visibility; choreography makes the overall flow harder to see and monitor (SRC-073).",
+   "distractor_rationales": {
+    "1": "Choreography spreads the flow across services, making the end-to-end view harder.",
+    "3": "Orchestrators commonly manage ordered steps and human approvals.",
+    "2": "Unlinked batch jobs lose the process state auditors need.",
+    "4": "Services still need their own logs for audit."
+   },
+   "reference_source_ids": [
+    "SRC-073"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Neither; each loan step should be a separate batch job with no link to the others",
+     "Orchestration, because flow, state and error handling sit in one auditable place",
+     "Choreography, because services reacting to events give auditors the clearest end-to-end view",
+     "Choreography, because ordered steps with human approvals cannot be run by an orchestrator"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13124",
+    "shuffle_seed": "IT-13124-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U4",
+   "set_position": 8,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 4.5",
+   "shuffle_seed_5opt": "IT-13124-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13125",
+   "microtopic_id": "S3.B.5.02",
+   "bullet_id": "S3.B.5",
+   "section_id": "S3",
+   "stem": "Where should a bank keep the API key it uses to call a hosted LLM service?",
+   "options": [
+    "In a public code repository so that every team can find it quickly",
+    "On the bank's servers in a secrets vault, never inside client apps",
+    "In the URL query string of each request so that it is easy to rotate",
+    "Inside the mobile app's code so that requests go straight to the provider",
+    "In the web page's JavaScript so that browsers can call the model directly"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D1",
+   "cognitive_level": "L1",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "A leaked key lets anyone use the account and spend its budget, so keys stay server-side in a vault and calls go through the bank's back end or gateway (Lesson 5.2). The provider API reference (SRC-101) is the source for how requests are sent; key handling here is general security practice.",
+   "distractor_rationales": {
+    "3": "App code can be extracted by anyone who installs the app.",
+    "4": "Browser JavaScript is visible to every user.",
+    "2": "URLs are logged and cached.",
+    "0": "Public repositories expose secrets to everyone."
+   },
+   "reference_source_ids": [
+    "SRC-101"
+   ],
+   "four_option_variant": {
+    "options": [
+     "In the URL query string of each request so that it is easy to rotate",
+     "In the web page's JavaScript so that browsers can call the model directly",
+     "On the bank's servers in a secrets vault, never inside client apps",
+     "Inside the mobile app's code so that requests go straight to the provider"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13125",
+    "shuffle_seed": "IT-13125-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U5",
+   "set_position": 1,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 5.2",
+   "shuffle_seed_5opt": "IT-13125-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13126",
+   "microtopic_id": "S3.B.5.01",
+   "bullet_id": "S3.B.5",
+   "section_id": "S3",
+   "stem": "Under the Open Inference Protocol (V2), what does an orchestrator learn from a model server's readiness endpoint?",
+   "options": [
+    "What price is charged for each inference request",
+    "Which customers were scored in the last batch run",
+    "Whether it can accept inference traffic now",
+    "Whether the model's predictions are accurate enough",
+    "Tokens used by the last request"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 0,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "The protocol defines liveness (v2/health/live), readiness (v2/health/ready) and per-model ready endpoints, so traffic goes only to servers ready to serve (SRC-379).",
+   "distractor_rationales": {
+    "3": "Readiness does not measure model accuracy; that needs evaluation.",
+    "4": "Token usage is an LLM API concept, not a health check.",
+    "1": "Health endpoints return no business data.",
+    "0": "Pricing is not part of the protocol."
+   },
+   "reference_source_ids": [
+    "SRC-379"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Whether the model's predictions are accurate enough",
+     "Which customers were scored in the last batch run",
+     "Whether it can accept inference traffic now",
+     "Tokens used by the last request"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13126",
+    "shuffle_seed": "IT-13126-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U5",
+   "set_position": 2,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 5.1",
+   "shuffle_seed_5opt": "IT-13126-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13127",
+   "microtopic_id": "S3.B.5.03",
+   "bullet_id": "S3.B.5",
+   "section_id": "S3",
+   "stem": "Which use case is best served by batch inference?",
+   "options": [
+    "Checking a live UPI transfer for fraud before completion",
+    "Showing a balance prediction while the user waits on screen",
+    "Refreshing cross-sell scores for every customer overnight",
+    "Replying to a customer typing in the chatbot right now",
+    "Approving or blocking a card payment during authorisation"
+   ],
+   "answer_index": 2,
+   "drop_if_4": 1,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Batch inference scores large datasets on a schedule where throughput and cost matter more than latency; provider batch APIs are asynchronous and can take hours (SRC-384).",
+   "distractor_rationales": {
+    "4": "Card authorisation needs a synchronous, real-time score.",
+    "3": "A live chat needs an immediate response.",
+    "0": "Fraud checks before completion must be real-time.",
+    "1": "A user waiting on screen needs a synchronous answer."
+   },
+   "reference_source_ids": [
+    "SRC-384"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Refreshing cross-sell scores for every customer overnight",
+     "Checking a live UPI transfer for fraud before completion",
+     "Approving or blocking a card payment during authorisation",
+     "Replying to a customer typing in the chatbot right now"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13127",
+    "shuffle_seed": "IT-13127-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U5",
+   "set_position": 3,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 5.3",
+   "shuffle_seed_5opt": "IT-13127-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13128",
+   "microtopic_id": "S3.B.5.05",
+   "bullet_id": "S3.B.5",
+   "section_id": "S3",
+   "stem": "Why do AI gateways often limit LLM traffic by tokens rather than only by number of requests?",
+   "options": [
+    "Token limits remove the need to authenticate callers at the AI gateway",
+    "Token limits guarantee that every model answer is factually correct",
+    "Request counting is impossible for HTTP traffic that carries JSON bodies",
+    "Cost grows with tokens, so one long request can outweigh many short ones",
+    "Providers charge one flat price per request whatever its length"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 4,
+   "difficulty": "D2",
+   "cognitive_level": "L2",
+   "qbank_tier": "FOUNDATION",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "LLM cost and load depend on tokens; AI gateway features such as token-based limits and token metrics address this (SRC-380, one vendor's product, as an example of the general idea).",
+   "distractor_rationales": {
+    "0": "Authentication is still needed.",
+    "2": "Gateways count requests easily; it is just not enough on its own.",
+    "1": "Limits control usage; they say nothing about correctness.",
+    "4": "LLM providers commonly price by tokens, not per request."
+   },
+   "reference_source_ids": [
+    "SRC-380"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Token limits guarantee that every model answer is factually correct",
+     "Cost grows with tokens, so one long request can outweigh many short ones",
+     "Request counting is impossible for HTTP traffic that carries JSON bodies",
+     "Token limits remove the need to authenticate callers at the AI gateway"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13128",
+    "shuffle_seed": "IT-13128-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U5",
+   "set_position": 4,
+   "question_type": "CONCEPTUAL",
+   "lesson_ref": "m17_learning_notes.md Lesson 5.5",
+   "shuffle_seed_5opt": "IT-13128-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13129",
+   "microtopic_id": "S3.B.5.02",
+   "bullet_id": "S3.B.5",
+   "section_id": "S3",
+   "stem": "A summarisation call to Anthropic's Messages API returns stop_reason \"max_tokens\". What does this indicate, and what should the application do?",
+   "options": [
+    "Output hit its token limit and may be cut off; flag it or raise the limit",
+    "The provider is overloaded; switch to batch",
+    "The request was refused for safety reasons and must be rewritten by the user",
+    "The model finished naturally, so the summary can be shown to the user as complete",
+    "The API key has run out of credit, so the application should rotate the key"
+   ],
+   "answer_index": 0,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": false,
+   "source_basis": "ORIGINAL",
+   "explanation": "In Anthropic's API (provider-specific), max_tokens sets the maximum output length, and stop_reason \"max_tokens\" means generation stopped at that limit, so the answer may be truncated (SRC-101, SRC-102).",
+   "distractor_rationales": {
+    "3": "A natural finish is reported as end_turn.",
+    "4": "Billing problems are reported as errors, not as this stop reason.",
+    "2": "Refusals are reported with a different stop reason.",
+    "1": "Overload is reported with an error status, not this stop reason."
+   },
+   "reference_source_ids": [
+    "SRC-101",
+    "SRC-102"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Output hit its token limit and may be cut off; flag it or raise the limit",
+     "The API key has run out of credit, so the application should rotate the key",
+     "The request was refused for safety reasons and must be rewritten by the user",
+     "The model finished naturally, so the summary can be shown to the user as complete"
+    ],
+    "answer_index": 0,
+    "derived_from": "IT-13129",
+    "shuffle_seed": "IT-13129-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U5",
+   "set_position": 5,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 5.2",
+   "shuffle_seed_5opt": "IT-13129-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13130",
+   "microtopic_id": "S3.B.5.04",
+   "bullet_id": "S3.B.5",
+   "section_id": "S3",
+   "stem": "A credit-scoring model sometimes fails to respond within its time limit. How should the loan origination system handle this?",
+   "options": [
+    "Retry the scoring call indefinitely in a tight loop until it succeeds",
+    "Use a timeout with a fallback (rules or manual review) and log the case",
+    "Reject the loan automatically and stop accepting applications until fixed",
+    "Approve the loan automatically whenever the model does not respond in time",
+    "Wait without any time limit until the model eventually returns a score"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 0,
+   "difficulty": "D3",
+   "cognitive_level": "L3",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Integrations with AI services need timeouts and fallbacks (rules, previous score or manual review) so a model outage does not stop lending, plus audit logs of what was used (Lesson 5.4; retry guidance SRC-070).",
+   "distractor_rationales": {
+    "4": "Unbounded waits block the workflow.",
+    "3": "Auto-approval on failure is unsafe.",
+    "2": "Halting all lending for one dependency is disproportionate.",
+    "0": "Tight retry loops worsen overload (SRC-070)."
+   },
+   "reference_source_ids": [
+    "SRC-070"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Wait without any time limit until the model eventually returns a score",
+     "Reject the loan automatically and stop accepting applications until fixed",
+     "Use a timeout with a fallback (rules or manual review) and log the case",
+     "Approve the loan automatically whenever the model does not respond in time"
+    ],
+    "answer_index": 2,
+    "derived_from": "IT-13130",
+    "shuffle_seed": "IT-13130-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U5",
+   "set_position": 6,
+   "question_type": "APPLICATION",
+   "lesson_ref": "m17_learning_notes.md Lesson 5.4",
+   "shuffle_seed_5opt": "IT-13130-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13131",
+   "microtopic_id": "S3.B.5.03",
+   "bullet_id": "S3.B.5",
+   "section_id": "S3",
+   "stem": "Branch staff upload 40-page loan files for AI field extraction, which can take several minutes per file. The current design makes the loan system wait on one synchronous call, and requests time out. Which redesign fits best?",
+   "options": [
+    "Move extraction to a monthly batch run so the loan system never needs to wait",
+    "Remove extraction and ask staff to type every field into the system by hand",
+    "Raise the synchronous timeout to 30 minutes and keep the loan screen waiting",
+    "Return 202 with a job ID and notify the loan system when extraction is done",
+    "Retry the synchronous call five times in a row whenever it times out"
+   ],
+   "answer_index": 3,
+   "drop_if_4": 1,
+   "difficulty": "D3",
+   "cognitive_level": "L4",
+   "qbank_tier": "STANDARD",
+   "classification": "OFFICIAL_IMPLIED",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Long-running work suits asynchronous integration: accept with 202 and a status link or notification (SRC-372). A monthly batch is too slow for a live loan, and longer synchronous waits tie up the caller.",
+   "distractor_rationales": {
+    "2": "Long synchronous waits block users and resources.",
+    "0": "A monthly batch delays each loan by weeks.",
+    "4": "Repeated retries multiply load and cost without fixing the cause.",
+    "1": "This abandons the automation instead of integrating it properly."
+   },
+   "reference_source_ids": [
+    "SRC-372"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Retry the synchronous call five times in a row whenever it times out",
+     "Raise the synchronous timeout to 30 minutes and keep the loan screen waiting",
+     "Move extraction to a monthly batch run so the loan system never needs to wait",
+     "Return 202 with a job ID and notify the loan system when extraction is done"
+    ],
+    "answer_index": 3,
+    "derived_from": "IT-13131",
+    "shuffle_seed": "IT-13131-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U5",
+   "set_position": 7,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 5.3",
+   "shuffle_seed_5opt": "IT-13131-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  },
+  {
+   "item_id": "IT-13132",
+   "microtopic_id": "S3.B.5.04",
+   "bullet_id": "S3.B.5",
+   "section_id": "S3",
+   "stem": "A team proposes that an LLM read each loan file from the document management system and post the sanctioned loan directly into core banking. Which redesign best fits safe enterprise integration?",
+   "options": [
+    "Let the LLM post into core banking, and ask branch staff to check the ledger at the end of each month",
+    "LLM extracts fields; an underwriter approves; the loan system posts via the core API",
+    "Give the LLM write access to the core banking database so that postings happen without any API layer",
+    "Replace the loan system with the LLM so that one component handles documents, decisions and postings",
+    "Keep direct posting, but run the LLM twice and compare"
+   ],
+   "answer_index": 1,
+   "drop_if_4": 3,
+   "difficulty": "D4",
+   "cognitive_level": "L5",
+   "qbank_tier": "CHALLENGING",
+   "classification": "OFFICIAL_EXPLICIT",
+   "banking_context": true,
+   "source_basis": "ORIGINAL",
+   "explanation": "Model outputs should be recommendations: the system of record changes only through its own validated process, with human approval, least privilege and audit logs (Lesson 5.4). Data-location and other rules (for example RBI payment data storage, SRC-120) must also be checked before external processing.",
+   "distractor_rationales": {
+    "4": "Agreement between two runs does not add validation, approval or audit.",
+    "2": "Direct database writes bypass the core system's business rules and controls.",
+    "0": "Month-end checks find errors after money has moved.",
+    "3": "One component doing everything removes separation of duties and audit points."
+   },
+   "reference_source_ids": [
+    "SRC-120"
+   ],
+   "four_option_variant": {
+    "options": [
+     "Let the LLM post into core banking, and ask branch staff to check the ledger at the end of each month",
+     "LLM extracts fields; an underwriter approves; the loan system posts via the core API",
+     "Keep direct posting, but run the LLM twice and compare",
+     "Give the LLM write access to the core banking database so that postings happen without any API layer"
+    ],
+    "answer_index": 1,
+    "derived_from": "IT-13132",
+    "shuffle_seed": "IT-13132-4opt"
+   },
+   "stage": "PRACTICE-M17",
+   "status": "APPROVED",
+   "as_of_date": "2026-12-05",
+   "author": "Claude (study-course M17 v1)",
+   "reviewer": "Claude (delegated review for Virendra)",
+   "active": false,
+   "practice_set_id": "PS-M17-U5",
+   "set_position": 8,
+   "question_type": "SCENARIO",
+   "lesson_ref": "m17_learning_notes.md Lesson 5.4",
+   "shuffle_seed_5opt": "IT-13132-5opt",
+   "review_date": "2026-12-05",
+   "review_note": "Reviewed; no change needed."
+  }
+ ],
+ "review": {
+  "review_date": "2026-12-05",
+  "reviewer": "Claude (delegated review for Virendra)",
+  "approved_items": 53,
+  "draft_items": [],
+  "retired_items": [],
+  "note": "Items with status APPROVED passed the delegated review; RETIRED items are never served; DRAFT_FOR_REVIEW items need Virendra. active stays false until the app switches items on.",
+  "report": "review/review_report_2026-12-05.md"
+ }
+}
